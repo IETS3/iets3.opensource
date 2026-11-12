@@ -17,6 +17,7 @@ The project does _not_ follow Semantic Versioning and the changes are documented
 
 - Variability: The cyclic dependency between `org.iets3.variability.base` and `org.iets3.variability.featuremodel.base` has been removed. For this, the extension point `tailorIETS3Variability` and its settings classes have been moved to `org.iets3.variability.base`. Projects which tailor IETS3 Variability have to migrate and rebuild, see [these instructions](https://github.com/IETS3/iets3.opensource/issues/2044#issuecomment-6920740399).
 - Base: `ICanStoreCheckResult.storeLastResultWithDependencies` now takes the view model `Dependencies` instead of a `set<SNodeReference>`, following an API change in mps-extensions (JetBrains/MPS-extensions#2061).
+- KernelF interpreter: calls of lambdas, function references, decision tables and meta functions no longer build a computation trace of their body when the call itself is not traced (`contextTrace.newChild` instead of a new `ComputationTrace`). The initialization of state machines and multi-party decisions, and `TypeConstraintHelper.isValidInteractive` without a trace, evaluate with a `DummyComputationTrace` instead of a trace nobody sees. This saves time and memory with tracing off; the full effect needs the mbeddr interpreter to treat a `DummyComputationTrace` like no trace.
 
 ### Fixed
 
