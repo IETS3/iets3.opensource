@@ -4508,6 +4508,7 @@
           <module ref="ceab5195-25ea-4f22-9b92-103b95ca8c0c(jetbrains.mps.lang.core)" kind="cl" />
           <module ref="86ef8290-12bb-4ca7-947f-093788f263a9(jetbrains.mps.lang.project)" kind="cl" />
           <module ref="b0f8641f-bd77-4421-8425-30d9088a82f7(org.apache.commons)" kind="cl" />
+          <module ref="cfaa4966-b7d5-4b69-b66a-309a6e1a7290(org.iets3.core.expr.base)" kind="cl" />
           <module ref="cbb71b24-470d-4374-b77c-ebd0d3b3bb27(org.iets3.core.expr.plugin)" kind="cl" />
           <module ref="d441fba0-f46b-43cd-b723-dad7b65da615(org.iets3.core.expr.tests)" kind="cl" />
         </dependencies>
@@ -10637,6 +10638,7 @@
           <module ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224(MPS.Editor)" kind="cl" />
           <module ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5(MPS.IDEA)" kind="cl" />
           <module ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34(MPS.OpenAPI)" kind="cl" />
+          <module ref="742f6602-5a2f-4313-aa6e-ae1cd4ffdc61(MPS.Platform)" kind="cl" />
           <module ref="d4280a54-f6df-4383-aa41-d1b2bffa7eb1(com.mbeddr.core.base)" kind="cl" />
           <module ref="47f075a6-558e-4640-a606-7ce0236c8023(com.mbeddr.mpsutil.interpreter)" kind="cl" />
           <module ref="735f86bc-17fb-4d1c-a664-82c2b8e8a34e(com.mbeddr.mpsutil.interpreter.rt)" kind="cl" />
@@ -10653,6 +10655,7 @@
           <module ref="7b68d745-a7b8-48b9-bd9c-05c0f8725a35(org.iets3.core.base)" kind="cl" />
           <module ref="dbe08fb5-334d-4b64-86a0-622406fa0e87(org.iets3.core.expr.base.runtime)" kind="cl" />
           <module ref="00ca1323-762b-4f39-ab5a-6a6bd602dc4b(org.iets3.core.expr.base.shared.runtime)" kind="cl" />
+          <module ref="07e2118e-763f-4d93-8ae6-23cf5ede3d59(org.iets3.core.plugin)" kind="cl" />
         </dependencies>
         <uses>
           <language id="l:63e0e566-5131-447e-90e3-12ea330e1a00:com.mbeddr.mpsutil.blutil" />
@@ -18217,6 +18220,7 @@
         <path location="${iets3.lang.opensource}/solutions/org.iets3.core.expr.base.runtime/source_gen" />
         <path location="${iets3.lang.opensource}/languages/org.iets3.core.base/source_gen" />
         <path location="${iets3.lang.opensource}/languages/org.iets3.core.expr.base/source_gen" />
+        <path location="${iets3.lang.opensource}/languages/org.iets3.core.plugin/source_gen" />
       </src>
       <classpath>
         <fileset file="${artifacts.mps}/lib/mps-annotations.jar" />
@@ -18324,6 +18328,7 @@
         <fileset file="${artifacts.mps}/plugins/mps-httpsupport/solutions/jetbrains.mps.ide.httpsupport.runtime.jar" />
         <fileset file="${artifacts.mps}/plugins/mps-tooltips/languages/jetbrains.mps.lang.editor.tooltips.runtime.jar" />
         <fileset file="${artifacts.mps}/languages/languageDesign/jetbrains.mps.lang.typesystem.jar" />
+        <fileset file="${artifacts.com.mbeddr.platform}/com.mbeddr.mpsutil.projectview/languages/group.projectview/com.mbeddr.mpsutil.projectview.runtime.jar" />
         <pathelement path="${build.tmp}/java/out/org.iets3.core.expr.base.shared.runtime" />
       </classpath>
     </javac>
@@ -23445,7 +23450,7 @@
     </copy>
   </target>
   
-  <target name="java.compile.org.iets3.core.plugin" depends="java.compile.org.iets3.core.base, fetchDependencies">
+  <target name="java.compile.org.iets3.core.plugin" depends="java.compile.java.modules.cycle.2, fetchDependencies">
     <mkdir dir="${iets3.lang.opensource}/languages/org.iets3.core.plugin/source_gen" />
     <mkdir dir="${build.tmp}/java/out/org.iets3.core.plugin" />
     <javac2 destdir="${build.tmp}/java/out/org.iets3.core.plugin" fork="false" encoding="utf8" includeantruntime="false" debug="true" source="1.8" target="1.8">
@@ -23479,7 +23484,6 @@
         <fileset file="${artifacts.mps}/lib/mps-project-check.jar" />
         <fileset file="${artifacts.mps}/lib/mps-textgen.jar" />
         <fileset file="${artifacts.mps}/plugins/mps-vcs/lib/vcs-core.jar" />
-        <pathelement path="${build.tmp}/java/out/org.iets3.core.base" />
         <fileset file="${artifacts.mps}/lib/mps-icons.jar" />
         <fileset file="${artifacts.mps}/lib/mps-workbench.jar" />
         <fileset file="${artifacts.mps}/lib/annotations.jar" />
@@ -23521,6 +23525,7 @@
         <fileset file="${artifacts.mps}/languages/languageDesign/jetbrains.mps.lang.structure.jar" />
         <fileset file="${artifacts.mps}/languages/languageDesign/jetbrains.mps.lang.traceable.jar" />
         <fileset dir="${artifacts.com.mbeddr.platform}/mps-multiline/lib" includes="diff_match_patch.jar" />
+        <pathelement path="${build.tmp}/java.modules.cycle.2" />
         <path refid="path.jdk.classpath" />
       </classpath>
     </javac2>
