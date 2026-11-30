@@ -13,7 +13,7 @@ import jetbrains.mps.typesystem.inference.TypeCheckerHelper;
 import jetbrains.mps.typesystem.inference.TypeChecker;
 
 /**
- * Serves type queries from the TypecheckingSessionScope of the InterpreterSession open on the current thread. MPS asks it before its default provider. It declines whenever no session is open on the asking thread, for sessions of a particular root (an editor's) and during generation, so everything else keeps going to MPS's own provider. Installed and uninstalled only by TypecheckingApplicationPlugin, whose dispose runs when this module's classes are unloaded. Where no application plugins are loaded it is not installed and no type is cached; a session still keeps its other caches.   
+ * Serves type queries from the TypecheckingSessionScope of the InterpreterSession open on the current thread. MPS asks it before its default provider. It declines whenever no session is open on the asking thread, for sessions of a particular root (an editor's) and during generation, so everything else keeps going to MPS's own provider. Installed and uninstalled only by the extension ScopedTypecheckingProviderInstaller when this module's classes are loaded and unloaded, in every environment.
  */
 public final class ScopedTypecheckingProvider implements TypecheckingProvider<TypecheckingQueries> {
   private static final Object LOCK = new Object();
@@ -23,10 +23,10 @@ public final class ScopedTypecheckingProvider implements TypecheckingProvider<Ty
   }
 
   /**
-   * Installs the provider; called only by TypecheckingApplicationPlugin when this module's plugins are loaded, the same moment MPS registers its own provider (MPSTypesystem). Returns false if the platform has no typechecking backend or the level is taken.  
+   * Installs the provider; called only by ScopedTypecheckingProviderInstaller when this module's classes are loaded. Returns false if the platform has no typechecking backend or the level is taken.
    */
   public static boolean ensureInstalled() {
-    // Install and uninstall run on whatever thread loads and unloads this module's plugins; the lock keeps a second
+    // Install and uninstall run on whatever thread loads and unloads this module's classes; the lock keeps a second
     // install from racing the check of token, which would install the provider twice and make the backend throw.
     synchronized (LOCK) {
       if (token != null && token.isInstalled()) {
@@ -53,7 +53,7 @@ public final class ScopedTypecheckingProvider implements TypecheckingProvider<Ty
     return current != null && current.isInstalled();
   }
   /**
-   * Like MPS's own provider registration (MPSTypesystem), this takes no lock against threads that are selecting a provider at that moment: TypecheckingBackend offers none, and a model lock is not one.  
+   * Called only by ScopedTypecheckingProviderInstaller when this module's classes are unloaded, which happens under the repository write lock, so no type query is selecting a provider at that moment.
    */
   public static void uninstall() {
     // Serialises with ensureInstalled, so that an install racing the unload cannot leave a token behind that

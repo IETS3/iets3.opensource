@@ -1086,6 +1086,42 @@
       <unit id="3237442461100660170" at="13,0,356,0" name="org.iets3.core.expr.base.plugin.InfHelper" />
     </file>
   </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3252443760475536742">
+    <file name="ScopedTypecheckingProviderInstaller.java">
+      <node id="3252443760475536742" at="9,0,10,0" concept="15" trace="LOG" />
+      <node id="3252443760475536742" at="10,48,11,77" concept="17" />
+      <node id="3252443760475536761" at="13,26,14,107" concept="13" />
+      <node id="3252443760475536778" at="14,107,15,107" concept="13" />
+      <node id="3252443760475536801" at="15,107,16,107" concept="13" />
+      <node id="3252443760475536820" at="16,107,17,111" concept="13" />
+      <node id="3252443760475536838" at="17,111,18,109" concept="13" />
+      <node id="3252443760475536862" at="18,109,19,115" concept="13" />
+      <node id="3252443760475536881" at="19,115,20,106" concept="13" />
+      <node id="3252443760475536904" at="20,106,21,114" concept="13" />
+      <node id="3252443760475536928" at="21,114,22,114" concept="13" />
+      <node id="3252443760475536948" at="22,114,23,115" concept="13" />
+      <node id="3252443760475536978" at="25,31,26,112" concept="5" />
+      <node id="3252443760475536988" at="30,28,31,43" concept="5" />
+      <node id="3252443760475536998" at="33,24,34,52" concept="12" />
+      <node id="3252443760475536742" at="10,0,13,0" concept="3" trace="ScopedTypecheckingProviderInstaller#()V" />
+      <node id="3252443760475536978" at="24,58,27,7" concept="9" />
+      <node id="3252443760475536982" at="30,0,33,0" concept="0" trace="deactivate#()V" />
+      <node id="3252443760475536992" at="33,0,36,0" concept="0" trace="get#()Ljava/lang/Boolean;" />
+      <node id="3252443760475536969" at="23,115,28,5" concept="9" />
+      <node id="3252443760475536755" at="13,0,30,0" concept="0" trace="activate#()V" />
+      <scope id="3252443760475536742" at="10,48,11,77" />
+      <scope id="3252443760475536978" at="25,31,26,112" />
+      <scope id="3252443760475536987" at="30,28,31,43" />
+      <scope id="3252443760475536997" at="33,24,34,52" />
+      <scope id="3252443760475536742" at="10,0,13,0" />
+      <scope id="3252443760475536977" at="24,58,27,7" />
+      <scope id="3252443760475536982" at="30,0,33,0" />
+      <scope id="3252443760475536992" at="33,0,36,0" />
+      <scope id="3252443760475536760" at="13,26,28,5" />
+      <scope id="3252443760475536755" at="13,0,30,0" />
+      <unit id="3252443760475536742" at="8,0,37,0" name="org.iets3.core.expr.base.plugin.ScopedTypecheckingProviderInstaller" />
+    </file>
+  </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3252880548466328848">
     <file name="ArithmeticErrorHelper.java">
       <node id="3252880548466296930" at="11,9,12,44" concept="12" />
@@ -1508,21 +1544,19 @@
       <node id="3535636248683705047" at="34,66,35,65" concept="5" />
     </file>
     <file name="TypecheckingApplicationPlugin_AppPluginPart.java">
-      <node id="3535636248683705051" at="12,22,13,49" concept="5" />
-      <node id="6201753739590709881" at="13,49,14,87" concept="13" />
-      <node id="6201753739590709901" at="14,87,15,69" concept="5" />
-      <node id="6201753739590709905" at="18,25,19,71" concept="5" />
-      <node id="3535636248683705057" at="19,71,20,43" concept="5" />
+      <node id="6201753739590709881" at="12,22,13,87" concept="13" />
+      <node id="6201753739590709901" at="13,87,14,69" concept="5" />
+      <node id="6201753739590709905" at="17,25,18,71" concept="5" />
       <node id="3535636248683705047" at="9,0,11,0" concept="3" trace="TypecheckingApplicationPlugin_AppPluginPart#()V" />
-      <node id="3535636248683705047" at="17,0,22,0" concept="10" trace="dispose#()V" />
-      <node id="3535636248683705047" at="11,0,17,0" concept="10" trace="init#()V" />
+      <node id="3535636248683705047" at="16,0,20,0" concept="10" trace="dispose#()V" />
+      <node id="3535636248683705047" at="11,0,16,0" concept="10" trace="init#()V" />
       <scope id="3535636248683705047" at="9,56,9,56" />
+      <scope id="3535636248683705056" at="17,25,18,71" />
       <scope id="3535636248683705047" at="9,0,11,0" />
-      <scope id="3535636248683705056" at="18,25,20,43" />
-      <scope id="3535636248683705050" at="12,22,15,69" />
-      <scope id="3535636248683705047" at="17,0,22,0" />
-      <scope id="3535636248683705047" at="11,0,17,0" />
-      <unit id="3535636248683705047" at="8,0,23,0" name="org.iets3.core.expr.base.plugin.TypecheckingApplicationPlugin_AppPluginPart" />
+      <scope id="3535636248683705050" at="12,22,14,69" />
+      <scope id="3535636248683705047" at="16,0,20,0" />
+      <scope id="3535636248683705047" at="11,0,16,0" />
+      <unit id="3535636248683705047" at="8,0,21,0" name="org.iets3.core.expr.base.plugin.TypecheckingApplicationPlugin_AppPluginPart" />
     </file>
   </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3538736798830120316">

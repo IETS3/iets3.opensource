@@ -13,14 +13,14 @@ import jetbrains.mps.lang.test.runtime.TransformationTest;
 import org.junit.Assert;
 import org.iets3.core.expr.base.plugin.ScopedTypecheckingProvider;
 import java.util.List;
+import org.jetbrains.mps.openapi.model.SNode;
+import org.iets3.core.expr.base.plugin.InterpreterSession;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
+import jetbrains.mps.typechecking.TypecheckingFacade;
 import org.iets3.core.expr.base.plugin.InterpreterTestRunScope;
-import org.iets3.core.expr.base.plugin.InterpreterSession;
 import org.iets3.core.expr.base.plugin.TypecheckingSessionScope;
 import org.iets3.core.plugin.plugin.RunManuallyScopes;
-import org.jetbrains.mps.openapi.model.SNode;
-import jetbrains.mps.typechecking.TypecheckingFacade;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.smodel.SModel;
@@ -48,6 +48,10 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     super(ourParametersCacheExtension.getParametersCache());
   }
 
+  @Test
+  public void test_providerAnswersTypeQueriesWhereTestsRun() throws Throwable {
+    new TestBody(this).test_providerAnswersTypeQueriesWhereTestsRun();
+  }
   @Test
   public void test_runScopeOpensASessionThatCachesTypes() throws Throwable {
     new TestBody(this).test_runScopeOpensASessionThatCachesTypes();
@@ -116,11 +120,28 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
       prepareTestNodes("2946166939443365697", "2946166939443365709", "7567998526961534527");
     }
 
+    public void test_providerAnswersTypeQueriesWhereTestsRun() throws Exception {
+      initTestNodes();
+      runWithinCommand(() -> {
+        // Runs in MPS and in the command line build (buildAndRunTests). Without the provider every
+        // interpreter run would silently compute each type again; ScopedTypecheckingProviderInstaller
+        // installs it whenever the classes of org.iets3.core.expr.base are loaded.
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
+        List<SNode> types = InterpreterSession.withSession(() -> {
+          List<SNode> result = ListSequence.fromList(new ArrayList<SNode>());
+          ListSequence.fromList(result).addElement(TypecheckingFacade.getFromContext().getTypeOf(getAnnotatedNode("plus")));
+          ListSequence.fromList(result).addElement(TypecheckingFacade.getFromContext().getTypeOf(getAnnotatedNode("plus")));
+          return result;
+        });
+        Assert.assertEquals("in a session type queries are answered by the provider from its cache", true, ListSequence.fromList(types).getElement(0) == ListSequence.fromList(types).getElement(1));
+      });
+    }
     public void test_runScopeOpensASessionThatCachesTypes() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        // A NodesTestCase and not a BTestCase: the scoped typechecking provider is installed by an application plugin, which runs only inside MPS.
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        // A NodesTestCase and not a BTestCase: the scoped typechecking provider is installed when MPS loads
+        // the classes of org.iets3.core.expr.base, which a plain JUnit run does not.
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         final List<String> seen = ListSequence.fromList(new ArrayList<String>());
         InterpreterTestRunScope.withScope(() -> {
           if (InterpreterSession.current() != null) {
@@ -138,7 +159,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_nestedRunScopeRunsInTheOuterOne() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         final List<String> seen = ListSequence.fromList(new ArrayList<String>());
         InterpreterTestRunScope.withScope(() -> {
           final InterpreterSession outerSession = InterpreterSession.current();
@@ -164,7 +185,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_runManuallyRunsItsChecksInOneSession() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         // org.iets3.core.plugin does not depend on this language: TypecheckingApplicationPlugin registers the session as a scope of Run Manually.
         final List<InterpreterSession> seen = ListSequence.fromList(new ArrayList<InterpreterSession>());
         RunManuallyScopes.runInScopes(() -> {
@@ -179,7 +200,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_failingCloseActionStillEndsTheTypeCache() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         InterpreterSession session = InterpreterSession.open();
         boolean cachedInSession = TypecheckingSessionScope.current() != null;
         session.onClose(() -> {
@@ -200,7 +221,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_typeCacheBelongsToTheSession() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         boolean noneWithoutSession = TypecheckingSessionScope.current() == null;
         TypecheckingSessionScope first;
         TypecheckingSessionScope again;
@@ -225,7 +246,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_typesAreCachedForTheWholeSession() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         SNode unscopedFirst = TypecheckingFacade.getFromContext().getTypeOf(getAnnotatedNode("plus"));
         SNode unscopedSecond = TypecheckingFacade.getFromContext().getTypeOf(getAnnotatedNode("plus"));
         List<SNode> scoped = InterpreterSession.withSession(() -> {
@@ -246,7 +267,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_clearCacheDropsTheCachedTypesOfARoot() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         List<SNode> types = InterpreterSession.withSession(() -> {
           List<SNode> result = ListSequence.fromList(new ArrayList<SNode>());
           ListSequence.fromList(result).addElement(TypecheckingFacade.getFromContext().getTypeOf(getAnnotatedNode("plus")));
@@ -262,7 +283,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_derivedNodeIsBuiltOncePerSession() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         SNode outsideFirst = TypecheckingSessionScope.derivedNode(getAnnotatedNode("plus"), () -> SNodeOperations.copyNode(getAnnotatedNode("plus")));
         SNode outsideSecond = TypecheckingSessionScope.derivedNode(getAnnotatedNode("plus"), () -> SNodeOperations.copyNode(getAnnotatedNode("plus")));
         final List<SNode> built = ListSequence.fromList(new ArrayList<SNode>());
@@ -301,7 +322,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_nodesOfAModelOutsideARepositoryAreNotCached() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         // A model outside a repository is built by the code that runs, which may change it, so the types of its nodes are not kept.
         SModel data = new SModel(PersistenceFacade.getInstance().createModelReference(null, SModelId.generate(), "outsideRepository"));
         TrivialModelDescriptor outside = new TrivialModelDescriptor(data);
@@ -328,7 +349,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_testItemRunsInTheSessionOfTheRunScope() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         // The item's TestCase is in a Library and not in a TestSuite: the re-runnable migration removeNodeTestCaseFromTestSuite (org.iets3.core.expr.tests) moves a TestSuite test node to a root and deletes its NodesTestCase, and remigrate runs it on every CI build.
         final List<String> seen = ListSequence.fromList(new ArrayList<String>());
         InterpreterTestRunScope.withScope(() -> {
@@ -347,7 +368,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_testItemOutsideARunClosesTheSessionItOpened() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         boolean ok = AbstractTestItem__BehaviorDescriptor.executeTest_id4KZjPKUdEYm.invoke(getAnnotatedNode("item")).isOk();
         Assert.assertEquals("the item passes", true, ok);
         Assert.assertEquals("the item closes the session it ran in, and its type cache with it", true, InterpreterSession.current() == null);
@@ -356,7 +377,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_lambdaValuesShareOneCopyWithinASession() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         // The lambda captures nothing, so its values need no interpreter context. Each value puts the mapping of its copy on the lambda.
         new LambdaValue(getAnnotatedNode("lambda"), null, null, false);
         Map<SNode, SNode> unscopedFirst = LambdaExpression__BehaviorDescriptor.getNodeMapping_id3u8VfJfplfS.invoke(getAnnotatedNode("lambda"));
@@ -377,7 +398,7 @@ public class InterpreterSessionScopes_Test extends BaseTransformationTest {
     public void test_shortLambdaValuesShareOneExpansionWithinASession() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        Assert.assertEquals("the application plugin installed the scoped typechecking provider", true, ScopedTypecheckingProvider.isInstalled());
+        Assert.assertEquals("the scoped typechecking provider is installed", true, ScopedTypecheckingProvider.isInstalled());
         // The short lambda captures nothing, so its values need no interpreter context. Each value puts the mapping of its expansion on the short lambda.
         new ShortLambdaValue(getAnnotatedNode("shortLambda"), null, null, false);
         Map<SNode, SNode> unscopedFirst = ShortLambdaExpression__BehaviorDescriptor.getNodeMapping_id5s__jxDLZVE.invoke(getAnnotatedNode("shortLambda"));

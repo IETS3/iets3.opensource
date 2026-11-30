@@ -10,13 +10,11 @@ public class TypecheckingApplicationPlugin_AppPluginPart extends ApplicationPlug
   }
   @Override
   public void init() {
-    ScopedTypecheckingProvider.ensureInstalled();
     // so that the Run Manually actions run all their checks in one interpreter session
     RunManuallyScopes.register(InterpreterTestRunScope.RUN_MANUALLY);
   }
   @Override
   public void dispose() {
     RunManuallyScopes.unregister(InterpreterTestRunScope.RUN_MANUALLY);
-    ScopedTypecheckingProvider.uninstall();
   }
 }

@@ -1072,6 +1072,242 @@
         </node>
       </node>
     </node>
+    <node concept="1LZb2c" id="2Oz05SNlpvi" role="1SL9yI">
+      <property role="TrG5h" value="providerAnswersTypeQueriesWhereTestsRun" />
+      <node concept="3cqZAl" id="2Oz05SNlpvl" role="3clF45" />
+      <node concept="3clFbS" id="2Oz05SNlpvm" role="3clF47">
+        <node concept="3SKdUt" id="2Oz05SNlpvn" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SNlpvr" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SNlpvt" role="1PaTwD">
+              <property role="3oM_SC" value="Runs" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvu" role="1PaTwD">
+              <property role="3oM_SC" value="in" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvv" role="1PaTwD">
+              <property role="3oM_SC" value="MPS" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvw" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvx" role="1PaTwD">
+              <property role="3oM_SC" value="in" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvy" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvz" role="1PaTwD">
+              <property role="3oM_SC" value="command" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpv$" role="1PaTwD">
+              <property role="3oM_SC" value="line" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpv_" role="1PaTwD">
+              <property role="3oM_SC" value="build" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvA" role="1PaTwD">
+              <property role="3oM_SC" value="(buildAndRunTests)." />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvB" role="1PaTwD">
+              <property role="3oM_SC" value="Without" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvC" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvD" role="1PaTwD">
+              <property role="3oM_SC" value="provider" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvE" role="1PaTwD">
+              <property role="3oM_SC" value="every" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SNlpvF" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SNlpvJ" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SNlpvL" role="1PaTwD">
+              <property role="3oM_SC" value="interpreter" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvM" role="1PaTwD">
+              <property role="3oM_SC" value="run" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvN" role="1PaTwD">
+              <property role="3oM_SC" value="would" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvO" role="1PaTwD">
+              <property role="3oM_SC" value="silently" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvP" role="1PaTwD">
+              <property role="3oM_SC" value="compute" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvQ" role="1PaTwD">
+              <property role="3oM_SC" value="each" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvR" role="1PaTwD">
+              <property role="3oM_SC" value="type" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvS" role="1PaTwD">
+              <property role="3oM_SC" value="again;" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpvT" role="1PaTwD">
+              <property role="3oM_SC" value="ScopedTypecheckingProviderInstaller" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SNlpvU" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SNlpvY" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SNlpw0" role="1PaTwD">
+              <property role="3oM_SC" value="installs" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpw1" role="1PaTwD">
+              <property role="3oM_SC" value="it" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpw2" role="1PaTwD">
+              <property role="3oM_SC" value="whenever" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpw3" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpw4" role="1PaTwD">
+              <property role="3oM_SC" value="classes" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpw5" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpw6" role="1PaTwD">
+              <property role="3oM_SC" value="org.iets3.core.expr.base" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpw7" role="1PaTwD">
+              <property role="3oM_SC" value="are" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpw8" role="1PaTwD">
+              <property role="3oM_SC" value="loaded." />
+            </node>
+          </node>
+        </node>
+        <node concept="3vlDli" id="2Oz05SNlpw9" role="3cqZAp">
+          <node concept="2YIFZM" id="2Oz05SNlpwc" role="3tpDZA">
+            <ref role="1Pybhc" to="oq0c:34h6AY07jHB" resolve="ScopedTypecheckingProvider" />
+            <ref role="37wK5l" to="oq0c:fWrWheCfAA" resolve="isInstalled" />
+          </node>
+          <node concept="3clFbT" id="2Oz05SNlpwd" role="3tpDZB">
+            <property role="3clFbU" value="true" />
+          </node>
+          <node concept="3_1$Yv" id="2Oz05SNlpwe" role="3_9lra">
+            <node concept="Xl_RD" id="2Oz05SNlpwf" role="3_1BAH">
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
+            </node>
+          </node>
+        </node>
+        <node concept="3cpWs8" id="2Oz05SNlpwg" role="3cqZAp">
+          <node concept="3cpWsn" id="2Oz05SNlpwj" role="3cpWs9">
+            <property role="TrG5h" value="types" />
+            <node concept="_YKpA" id="2Oz05SNlpwl" role="1tU5fm">
+              <node concept="3Tqbb2" id="2Oz05SNlpwn" role="_ZDj9" />
+            </node>
+            <node concept="2YIFZM" id="2Oz05SNlpwo" role="33vP2m">
+              <ref role="1Pybhc" to="oq0c:3QECrxVxkzU" resolve="InterpreterSession" />
+              <ref role="37wK5l" to="oq0c:40zFNIrpMvh" resolve="withSession" />
+              <node concept="1bVj0M" id="2Oz05SNlpwp" role="37wK5m">
+                <node concept="3clFbS" id="2Oz05SNlpwr" role="1bW5cS">
+                  <node concept="3cpWs8" id="2Oz05SNlpws" role="3cqZAp">
+                    <node concept="3cpWsn" id="2Oz05SNlpwv" role="3cpWs9">
+                      <property role="TrG5h" value="result" />
+                      <node concept="_YKpA" id="2Oz05SNlpwx" role="1tU5fm">
+                        <node concept="3Tqbb2" id="2Oz05SNlpwz" role="_ZDj9" />
+                      </node>
+                      <node concept="2ShNRf" id="2Oz05SNlpw$" role="33vP2m">
+                        <node concept="Tc6Ow" id="2Oz05SNlpwA" role="2ShVmc">
+                          <node concept="3Tqbb2" id="2Oz05SNlpwB" role="HW$YZ" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="2Oz05SNlpwC" role="3cqZAp">
+                    <node concept="2OqwBi" id="2Oz05SNlpwE" role="3clFbG">
+                      <node concept="37vLTw" id="2Oz05SNlpwH" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2Oz05SNlpwv" resolve="result" />
+                      </node>
+                      <node concept="TSZUe" id="2Oz05SNlpwI" role="2OqNvi">
+                        <node concept="2OqwBi" id="2Oz05SNlpwK" role="25WWJ7">
+                          <node concept="2YIFZM" id="2Oz05SNlpwN" role="2Oq$k0">
+                            <ref role="1Pybhc" to="1ka:~TypecheckingFacade" resolve="TypecheckingFacade" />
+                            <ref role="37wK5l" to="1ka:~TypecheckingFacade.getFromContext()" resolve="getFromContext" />
+                          </node>
+                          <node concept="liA8E" id="2Oz05SNlpwO" role="2OqNvi">
+                            <ref role="37wK5l" to="1ka:~TypecheckingFacade.getTypeOf(org.jetbrains.mps.openapi.model.SNode)" resolve="getTypeOf" />
+                            <node concept="3xONca" id="2Oz05SNlpwP" role="37wK5m">
+                              <ref role="3xOPvv" node="2zySNzixot9" resolve="plus" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="2Oz05SNlpwQ" role="3cqZAp">
+                    <node concept="2OqwBi" id="2Oz05SNlpwS" role="3clFbG">
+                      <node concept="37vLTw" id="2Oz05SNlpwV" role="2Oq$k0">
+                        <ref role="3cqZAo" node="2Oz05SNlpwv" resolve="result" />
+                      </node>
+                      <node concept="TSZUe" id="2Oz05SNlpwW" role="2OqNvi">
+                        <node concept="2OqwBi" id="2Oz05SNlpwY" role="25WWJ7">
+                          <node concept="2YIFZM" id="2Oz05SNlpx1" role="2Oq$k0">
+                            <ref role="1Pybhc" to="1ka:~TypecheckingFacade" resolve="TypecheckingFacade" />
+                            <ref role="37wK5l" to="1ka:~TypecheckingFacade.getFromContext()" resolve="getFromContext" />
+                          </node>
+                          <node concept="liA8E" id="2Oz05SNlpx2" role="2OqNvi">
+                            <ref role="37wK5l" to="1ka:~TypecheckingFacade.getTypeOf(org.jetbrains.mps.openapi.model.SNode)" resolve="getTypeOf" />
+                            <node concept="3xONca" id="2Oz05SNlpx3" role="37wK5m">
+                              <ref role="3xOPvv" node="2zySNzixot9" resolve="plus" />
+                            </node>
+                          </node>
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="3clFbF" id="2Oz05SNlpx4" role="3cqZAp">
+                    <node concept="37vLTw" id="2Oz05SNlpx6" role="3clFbG">
+                      <ref role="3cqZAo" node="2Oz05SNlpwv" resolve="result" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3vlDli" id="2Oz05SNlpx7" role="3cqZAp">
+          <node concept="3clFbC" id="2Oz05SNlpxa" role="3tpDZA">
+            <node concept="2OqwBi" id="2Oz05SNlpxd" role="3uHU7B">
+              <node concept="37vLTw" id="2Oz05SNlpxg" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Oz05SNlpwj" resolve="types" />
+              </node>
+              <node concept="34jXtK" id="2Oz05SNlpxh" role="2OqNvi">
+                <node concept="3cmrfG" id="2Oz05SNlpxj" role="25WWJ7">
+                  <property role="3cmrfH" value="0" />
+                </node>
+              </node>
+            </node>
+            <node concept="2OqwBi" id="2Oz05SNlpxk" role="3uHU7w">
+              <node concept="37vLTw" id="2Oz05SNlpxn" role="2Oq$k0">
+                <ref role="3cqZAo" node="2Oz05SNlpwj" resolve="types" />
+              </node>
+              <node concept="34jXtK" id="2Oz05SNlpxo" role="2OqNvi">
+                <node concept="3cmrfG" id="2Oz05SNlpxq" role="25WWJ7">
+                  <property role="3cmrfH" value="1" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbT" id="2Oz05SNlpxr" role="3tpDZB">
+            <property role="3clFbU" value="true" />
+          </node>
+          <node concept="3_1$Yv" id="2Oz05SNlpxs" role="3_9lra">
+            <node concept="Xl_RD" id="2Oz05SNlpxt" role="3_1BAH">
+              <property role="Xl_RC" value="in a session type queries are answered by the provider from its cache" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
     <node concept="1LZb2c" id="5oh3yFRTMpf" role="1SL9yI">
       <property role="TrG5h" value="runScopeOpensASessionThatCachesTypes" />
       <node concept="3cqZAl" id="5oh3yFRTMpi" role="3clF45" />
@@ -1115,45 +1351,64 @@
               <property role="3oM_SC" value="installed" />
             </node>
             <node concept="3oM_SD" id="5oh3yFRTMpA" role="1PaTwD">
-              <property role="3oM_SC" value="by" />
+              <property role="3oM_SC" value="when" />
             </node>
             <node concept="3oM_SD" id="5oh3yFRTMpB" role="1PaTwD">
-              <property role="3oM_SC" value="an" />
+              <property role="3oM_SC" value="MPS" />
             </node>
             <node concept="3oM_SD" id="5oh3yFRTMpC" role="1PaTwD">
-              <property role="3oM_SC" value="application" />
-            </node>
-            <node concept="3oM_SD" id="5oh3yFRTMpD" role="1PaTwD">
-              <property role="3oM_SC" value="plugin," />
-            </node>
-            <node concept="3oM_SD" id="5oh3yFRTMpE" role="1PaTwD">
-              <property role="3oM_SC" value="which" />
-            </node>
-            <node concept="3oM_SD" id="5oh3yFRTMpF" role="1PaTwD">
-              <property role="3oM_SC" value="runs" />
-            </node>
-            <node concept="3oM_SD" id="5oh3yFRTMpG" role="1PaTwD">
-              <property role="3oM_SC" value="only" />
-            </node>
-            <node concept="3oM_SD" id="5oh3yFRTMpH" role="1PaTwD">
-              <property role="3oM_SC" value="inside" />
-            </node>
-            <node concept="3oM_SD" id="5oh3yFRTMpI" role="1PaTwD">
-              <property role="3oM_SC" value="MPS." />
+              <property role="3oM_SC" value="loads" />
             </node>
           </node>
         </node>
-        <node concept="3vlDli" id="5oh3yFRTMpJ" role="3cqZAp">
-          <node concept="2YIFZM" id="5oh3yFRTMpM" role="3tpDZA">
+        <node concept="3SKdUt" id="2Oz05SNlpxu" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SNlpxy" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SNlpx$" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpx_" role="1PaTwD">
+              <property role="3oM_SC" value="classes" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxA" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxB" role="1PaTwD">
+              <property role="3oM_SC" value="org.iets3.core.expr.base," />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxC" role="1PaTwD">
+              <property role="3oM_SC" value="which" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxD" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxE" role="1PaTwD">
+              <property role="3oM_SC" value="plain" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxF" role="1PaTwD">
+              <property role="3oM_SC" value="JUnit" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxG" role="1PaTwD">
+              <property role="3oM_SC" value="run" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxH" role="1PaTwD">
+              <property role="3oM_SC" value="does" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SNlpxI" role="1PaTwD">
+              <property role="3oM_SC" value="not." />
+            </node>
+          </node>
+        </node>
+        <node concept="3vlDli" id="2Oz05SNlpxJ" role="3cqZAp">
+          <node concept="2YIFZM" id="2Oz05SNlpxM" role="3tpDZA">
             <ref role="1Pybhc" to="oq0c:34h6AY07jHB" resolve="ScopedTypecheckingProvider" />
             <ref role="37wK5l" to="oq0c:fWrWheCfAA" resolve="isInstalled" />
           </node>
-          <node concept="3clFbT" id="5oh3yFRTMpN" role="3tpDZB">
+          <node concept="3clFbT" id="2Oz05SNlpxN" role="3tpDZB">
             <property role="3clFbU" value="true" />
           </node>
-          <node concept="3_1$Yv" id="5oh3yFRTMpO" role="3_9lra">
-            <node concept="Xl_RD" id="5oh3yFRTMpP" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+          <node concept="3_1$Yv" id="2Oz05SNlpxO" role="3_9lra">
+            <node concept="Xl_RD" id="2Oz05SNlpxP" role="3_1BAH">
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -1298,7 +1553,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMro" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMrp" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -1505,7 +1760,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFSLey6" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFSLey7" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -1706,7 +1961,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMtw" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMtx" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -1883,7 +2138,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMvo" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMvp" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -2135,7 +2390,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMxV" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMxW" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -2401,7 +2656,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTM_8" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTM_9" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -2581,7 +2836,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMBg" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMBh" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -2990,7 +3245,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMFW" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMFX" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -3332,7 +3587,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMJj" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMJk" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -3589,7 +3844,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMLu" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMLv" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -3658,7 +3913,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMMb" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMMc" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
@@ -3969,7 +4224,7 @@
           </node>
           <node concept="3_1$Yv" id="5oh3yFRTMPo" role="3_9lra">
             <node concept="Xl_RD" id="5oh3yFRTMPp" role="3_1BAH">
-              <property role="Xl_RC" value="the application plugin installed the scoped typechecking provider" />
+              <property role="Xl_RC" value="the scoped typechecking provider is installed" />
             </node>
           </node>
         </node>
