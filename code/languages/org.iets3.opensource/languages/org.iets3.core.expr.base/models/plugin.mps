@@ -17929,7 +17929,7 @@
     <node concept="3UR2Jj" id="34h6AY07jHD" role="lGtFl">
       <node concept="TZ5HA" id="34h6AY07jHE" role="TZ5H$">
         <node concept="1dT_AC" id="34h6AY07jHF" role="1dT_Ay">
-          <property role="1dT_AB" value="Serves type queries from the TypecheckingSessionScope of the InterpreterSession open on the current thread. MPS asks it before its default provider. It declines whenever no session is open on the asking thread, for sessions of a particular root (an editor's) and during generation, so everything else keeps going to MPS's own provider. Installed and uninstalled only by TypecheckingApplicationPlugin, whose dispose runs when this module's classes are unloaded. Where no application plugins are loaded it is not installed and no type is cached; a session still keeps its other caches.   " />
+          <property role="1dT_AB" value="Serves type queries from the TypecheckingSessionScope of the InterpreterSession open on the current thread. MPS asks it before its default provider. It declines whenever no session is open on the asking thread, for sessions of a particular root (an editor's) and during generation, so everything else keeps going to MPS's own provider. Installed and uninstalled only by the extension ScopedTypecheckingProviderInstaller when this module's classes are loaded and unloaded, in every environment." />
         </node>
       </node>
     </node>
@@ -17973,7 +17973,7 @@
       <node concept="3UR2Jj" id="34h6AY07jIj" role="lGtFl">
         <node concept="TZ5HA" id="34h6AY07jIk" role="TZ5H$">
           <node concept="1dT_AC" id="34h6AY07jIl" role="1dT_Ay">
-            <property role="1dT_AB" value="Installs the provider; called only by TypecheckingApplicationPlugin when this module's plugins are loaded, the same moment MPS registers its own provider (MPSTypesystem). Returns false if the platform has no typechecking backend or the level is taken.  " />
+            <property role="1dT_AB" value="Installs the provider; called only by ScopedTypecheckingProviderInstaller when this module's classes are loaded. Returns false if the platform has no typechecking backend or the level is taken." />
           </node>
         </node>
       </node>
@@ -18019,7 +18019,7 @@
               <property role="3oM_SC" value="module's" />
             </node>
             <node concept="3oM_SD" id="fWrWhfXe_P" role="1PaTwD">
-              <property role="3oM_SC" value="plugins;" />
+              <property role="3oM_SC" value="classes;" />
             </node>
             <node concept="3oM_SD" id="fWrWhfXe_Q" role="1PaTwD">
               <property role="3oM_SC" value="the" />
@@ -18389,7 +18389,7 @@
       <node concept="3UR2Jj" id="34h6AY1JB49" role="lGtFl">
         <node concept="TZ5HA" id="34h6AY1JB4a" role="TZ5H$">
           <node concept="1dT_AC" id="34h6AY1JB4b" role="1dT_Ay">
-            <property role="1dT_AB" value="Like MPS's own provider registration (MPSTypesystem), this takes no lock against threads that are selecting a provider at that moment: TypecheckingBackend offers none, and a model lock is not one.  " />
+            <property role="1dT_AB" value="Called only by ScopedTypecheckingProviderInstaller when this module's classes are unloaded, which happens under the repository write lock, so no type query is selecting a provider at that moment." />
           </node>
         </node>
       </node>
@@ -18586,12 +18586,6 @@
     <property role="3GE5qa" value="interpreter" />
     <node concept="2uRRBj" id="34h6AY1Mnbo" role="2uRRBE">
       <node concept="3clFbS" id="34h6AY1Mnbq" role="2VODD2">
-        <node concept="3clFbF" id="34h6AY1Mnbr" role="3cqZAp">
-          <node concept="2YIFZM" id="34h6AY1Mnbt" role="3clFbG">
-            <ref role="1Pybhc" node="34h6AY07jHB" resolve="ScopedTypecheckingProvider" />
-            <ref role="37wK5l" node="34h6AY07jIf" resolve="ensureInstalled" />
-          </node>
-        </node>
         <node concept="3SKdUt" id="5oh3yFSKj9T" role="3cqZAp">
           <node concept="1PaTwC" id="5oh3yFSKj9X" role="1aUNEU">
             <node concept="3oM_SD" id="5oh3yFSKj9Z" role="1PaTwD">
@@ -18660,12 +18654,6 @@
               <ref role="1PxDUh" node="p7mnEsF_W6" resolve="InterpreterTestRunScope" />
               <ref role="3cqZAo" node="5oh3yFSKalr" resolve="RUN_MANUALLY" />
             </node>
-          </node>
-        </node>
-        <node concept="3clFbF" id="34h6AY1Mnbx" role="3cqZAp">
-          <node concept="2YIFZM" id="34h6AY1Mnbz" role="3clFbG">
-            <ref role="1Pybhc" node="34h6AY07jHB" resolve="ScopedTypecheckingProvider" />
-            <ref role="37wK5l" node="34h6AY07jKG" resolve="uninstall" />
           </node>
         </node>
       </node>
@@ -20019,6 +20007,560 @@
             </node>
           </node>
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="vrV6u" id="2Oz05SN4fon">
+    <property role="TrG5h" value="scopedTypecheckingProviderInstallation" />
+    <property role="3GE5qa" value="calculation" />
+    <node concept="3uibUv" id="2Oz05SN4fop" role="luc8K">
+      <ref role="3uigEE" to="wyt6:~Boolean" resolve="Boolean" />
+    </node>
+  </node>
+  <node concept="1lYeZD" id="2Oz05SN57PA">
+    <property role="TrG5h" value="ScopedTypecheckingProviderInstaller" />
+    <property role="3GE5qa" value="calculation" />
+    <ref role="1lYe$Y" node="2Oz05SN4fon" resolve="scopedTypecheckingProviderInstallation" />
+    <node concept="3Tm1VV" id="2Oz05SN57PM" role="1B3o_S" />
+    <node concept="q3mfD" id="2Oz05SN57PN" role="jymVt">
+      <property role="TrG5h" value="activate" />
+      <ref role="2VtyIY" to="90d:3zLwYDe0CPy" resolve="activate" />
+      <node concept="3Tm1VV" id="2Oz05SN57PR" role="1B3o_S" />
+      <node concept="3clFbS" id="2Oz05SN57PS" role="3clF47">
+        <node concept="3SKdUt" id="2Oz05SN57PT" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57PX" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57PZ" role="1PaTwD">
+              <property role="3oM_SC" value="Workaround:" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q0" role="1PaTwD">
+              <property role="3oM_SC" value="this" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q1" role="1PaTwD">
+              <property role="3oM_SC" value="extension" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q2" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q3" role="1PaTwD">
+              <property role="3oM_SC" value="its" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q4" role="1PaTwD">
+              <property role="3oM_SC" value="point" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q5" role="1PaTwD">
+              <property role="3oM_SC" value="scopedTypecheckingProviderInstallation" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q6" role="1PaTwD">
+              <property role="3oM_SC" value="exist" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q7" role="1PaTwD">
+              <property role="3oM_SC" value="only" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q8" role="1PaTwD">
+              <property role="3oM_SC" value="for" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Q9" role="1PaTwD">
+              <property role="3oM_SC" value="their" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57Qa" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57Qe" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57Qg" role="1PaTwD">
+              <property role="3oM_SC" value="activate/deactivate" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qh" role="1PaTwD">
+              <property role="3oM_SC" value="callbacks;" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qi" role="1PaTwD">
+              <property role="3oM_SC" value="nobody" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qj" role="1PaTwD">
+              <property role="3oM_SC" value="asks" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qk" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Ql" role="1PaTwD">
+              <property role="3oM_SC" value="point" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qm" role="1PaTwD">
+              <property role="3oM_SC" value="for" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qn" role="1PaTwD">
+              <property role="3oM_SC" value="its" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qo" role="1PaTwD">
+              <property role="3oM_SC" value="objects." />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qp" role="1PaTwD">
+              <property role="3oM_SC" value="MPS" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qq" role="1PaTwD">
+              <property role="3oM_SC" value="has" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qr" role="1PaTwD">
+              <property role="3oM_SC" value="no" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qs" role="1PaTwD">
+              <property role="3oM_SC" value="API" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qt" role="1PaTwD">
+              <property role="3oM_SC" value="for" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qu" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qv" role="1PaTwD">
+              <property role="3oM_SC" value="module" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Qw" role="1PaTwD">
+              <property role="3oM_SC" value="to" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57Qx" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57Q_" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57QB" role="1PaTwD">
+              <property role="3oM_SC" value="contribute" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QC" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QD" role="1PaTwD">
+              <property role="3oM_SC" value="TypecheckingProvider:" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QE" role="1PaTwD">
+              <property role="3oM_SC" value="only" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QF" role="1PaTwD">
+              <property role="3oM_SC" value="its" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QG" role="1PaTwD">
+              <property role="3oM_SC" value="own" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QH" role="1PaTwD">
+              <property role="3oM_SC" value="core" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QI" role="1PaTwD">
+              <property role="3oM_SC" value="components" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QJ" role="1PaTwD">
+              <property role="3oM_SC" value="(MPSTypesystem)" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QK" role="1PaTwD">
+              <property role="3oM_SC" value="install" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QL" role="1PaTwD">
+              <property role="3oM_SC" value="one," />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QM" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QN" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57QO" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57QS" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57QU" role="1PaTwD">
+              <property role="3oM_SC" value="module" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QV" role="1PaTwD">
+              <property role="3oM_SC" value="activator" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QW" role="1PaTwD">
+              <property role="3oM_SC" value="(ModuleRuntime.Activator)" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QX" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QY" role="1PaTwD">
+              <property role="3oM_SC" value="provisional" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57QZ" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57R0" role="1PaTwD">
+              <property role="3oM_SC" value="not" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57R1" role="1PaTwD">
+              <property role="3oM_SC" value="available" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57R2" role="1PaTwD">
+              <property role="3oM_SC" value="to" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57R3" role="1PaTwD">
+              <property role="3oM_SC" value="languages." />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57R4" role="1PaTwD">
+              <property role="3oM_SC" value="An" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57R5" role="1PaTwD">
+              <property role="3oM_SC" value="application" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57R6" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57Ra" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57Rc" role="1PaTwD">
+              <property role="3oM_SC" value="plugin" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rd" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Re" role="1PaTwD">
+              <property role="3oM_SC" value="loaded" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rf" role="1PaTwD">
+              <property role="3oM_SC" value="only" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rg" role="1PaTwD">
+              <property role="3oM_SC" value="in" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rh" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Ri" role="1PaTwD">
+              <property role="3oM_SC" value="IntelliJ" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rj" role="1PaTwD">
+              <property role="3oM_SC" value="platform," />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rk" role="1PaTwD">
+              <property role="3oM_SC" value="not" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rl" role="1PaTwD">
+              <property role="3oM_SC" value="in" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rm" role="1PaTwD">
+              <property role="3oM_SC" value="an" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rn" role="1PaTwD">
+              <property role="3oM_SC" value="MpsEnvironment," />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Ro" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rp" role="1PaTwD">
+              <property role="3oM_SC" value="only" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rq" role="1PaTwD">
+              <property role="3oM_SC" value="some" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rr" role="1PaTwD">
+              <property role="3oM_SC" value="time" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rs" role="1PaTwD">
+              <property role="3oM_SC" value="after" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Rt" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57Ru" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57Ry" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57R$" role="1PaTwD">
+              <property role="3oM_SC" value="module" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57R_" role="1PaTwD">
+              <property role="3oM_SC" value="classes" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RA" role="1PaTwD">
+              <property role="3oM_SC" value="are" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RB" role="1PaTwD">
+              <property role="3oM_SC" value="loaded." />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RC" role="1PaTwD">
+              <property role="3oM_SC" value="MPS's" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RD" role="1PaTwD">
+              <property role="3oM_SC" value="ExtensionRegistry" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RE" role="1PaTwD">
+              <property role="3oM_SC" value="activates" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RF" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RG" role="1PaTwD">
+              <property role="3oM_SC" value="deactivates" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RH" role="1PaTwD">
+              <property role="3oM_SC" value="extensions" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RI" role="1PaTwD">
+              <property role="3oM_SC" value="in" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RJ" role="1PaTwD">
+              <property role="3oM_SC" value="every" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RK" role="1PaTwD">
+              <property role="3oM_SC" value="environment" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57RL" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57RP" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57RR" role="1PaTwD">
+              <property role="3oM_SC" value="when" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RS" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RT" role="1PaTwD">
+              <property role="3oM_SC" value="classes" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RU" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RV" role="1PaTwD">
+              <property role="3oM_SC" value="this" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RW" role="1PaTwD">
+              <property role="3oM_SC" value="module" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RX" role="1PaTwD">
+              <property role="3oM_SC" value="are" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RY" role="1PaTwD">
+              <property role="3oM_SC" value="loaded" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57RZ" role="1PaTwD">
+              <property role="3oM_SC" value="and" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57S0" role="1PaTwD">
+              <property role="3oM_SC" value="unloaded," />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57S1" role="1PaTwD">
+              <property role="3oM_SC" value="under" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57S2" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57S3" role="1PaTwD">
+              <property role="3oM_SC" value="repository" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57S4" role="1PaTwD">
+              <property role="3oM_SC" value="write" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57S5" role="1PaTwD">
+              <property role="3oM_SC" value="lock" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57S6" role="1PaTwD">
+              <property role="3oM_SC" value="that" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57S7" role="1PaTwD">
+              <property role="3oM_SC" value="class" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57S8" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57Sc" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57Se" role="1PaTwD">
+              <property role="3oM_SC" value="reloading" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sf" role="1PaTwD">
+              <property role="3oM_SC" value="takes." />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sg" role="1PaTwD">
+              <property role="3oM_SC" value="Type" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sh" role="1PaTwD">
+              <property role="3oM_SC" value="queries" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Si" role="1PaTwD">
+              <property role="3oM_SC" value="need" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sj" role="1PaTwD">
+              <property role="3oM_SC" value="read" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sk" role="1PaTwD">
+              <property role="3oM_SC" value="access," />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sl" role="1PaTwD">
+              <property role="3oM_SC" value="so" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sm" role="1PaTwD">
+              <property role="3oM_SC" value="installing" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sn" role="1PaTwD">
+              <property role="3oM_SC" value="here" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57So" role="1PaTwD">
+              <property role="3oM_SC" value="cannot" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sp" role="1PaTwD">
+              <property role="3oM_SC" value="race" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sq" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sr" role="1PaTwD">
+              <property role="3oM_SC" value="thread" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Ss" role="1PaTwD">
+              <property role="3oM_SC" value="that" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57St" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Su" role="1PaTwD">
+              <property role="3oM_SC" value="selecting" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57Sv" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57Sw" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57S$" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57SA" role="1PaTwD">
+              <property role="3oM_SC" value="provider" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SB" role="1PaTwD">
+              <property role="3oM_SC" value="in" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SC" role="1PaTwD">
+              <property role="3oM_SC" value="TypecheckingBackend," />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SD" role="1PaTwD">
+              <property role="3oM_SC" value="which" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SE" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SF" role="1PaTwD">
+              <property role="3oM_SC" value="not" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SG" role="1PaTwD">
+              <property role="3oM_SC" value="synchronized." />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SH" role="1PaTwD">
+              <property role="3oM_SC" value="Replace" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SI" role="1PaTwD">
+              <property role="3oM_SC" value="this" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SJ" role="1PaTwD">
+              <property role="3oM_SC" value="with" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SK" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SL" role="1PaTwD">
+              <property role="3oM_SC" value="supported" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SM" role="1PaTwD">
+              <property role="3oM_SC" value="registration" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SN" role="1PaTwD">
+              <property role="3oM_SC" value="once" />
+            </node>
+          </node>
+        </node>
+        <node concept="3SKdUt" id="2Oz05SN57SO" role="3cqZAp">
+          <node concept="1PaTwC" id="2Oz05SN57SS" role="1aUNEU">
+            <node concept="3oM_SD" id="2Oz05SN57SU" role="1PaTwD">
+              <property role="3oM_SC" value="MPS" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SV" role="1PaTwD">
+              <property role="3oM_SC" value="offers" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SW" role="1PaTwD">
+              <property role="3oM_SC" value="one," />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SX" role="1PaTwD">
+              <property role="3oM_SC" value="e.g." />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SY" role="1PaTwD">
+              <property role="3oM_SC" value="a" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57SZ" role="1PaTwD">
+              <property role="3oM_SC" value="TypecheckingSession" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T0" role="1PaTwD">
+              <property role="3oM_SC" value="flag" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T1" role="1PaTwD">
+              <property role="3oM_SC" value="for" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T2" role="1PaTwD">
+              <property role="3oM_SC" value="caching" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T3" role="1PaTwD">
+              <property role="3oM_SC" value="(Flags.caching()" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T4" role="1PaTwD">
+              <property role="3oM_SC" value="exists" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T5" role="1PaTwD">
+              <property role="3oM_SC" value="but" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T6" role="1PaTwD">
+              <property role="3oM_SC" value="is" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T7" role="1PaTwD">
+              <property role="3oM_SC" value="not" />
+            </node>
+            <node concept="3oM_SD" id="2Oz05SN57T8" role="1PaTwD">
+              <property role="3oM_SC" value="implemented)." />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbJ" id="2Oz05SN57T9" role="3cqZAp">
+          <node concept="3fqX7Q" id="2Oz05SN57Tc" role="3clFbw">
+            <node concept="1eOMI4" id="2Oz05SN57Te" role="3fr31v">
+              <node concept="2YIFZM" id="2Oz05SN57Tg" role="1eOMHV">
+                <ref role="1Pybhc" node="34h6AY07jHB" resolve="ScopedTypecheckingProvider" />
+                <ref role="37wK5l" node="34h6AY07jIf" resolve="ensureInstalled" />
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="2Oz05SN57Th" role="3clFbx">
+            <node concept="RRSsy" id="2Oz05SN57Ti" role="3cqZAp">
+              <property role="RRSoG" value="gZ5fh_4/error" />
+              <node concept="Xl_RD" id="2Oz05SN57Tk" role="RRSoy">
+                <property role="Xl_RC" value="ScopedTypecheckingProvider could not be installed: interpreter type queries are not cached" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="3cqZAl" id="2Oz05SN57Tl" role="3clF45" />
+    </node>
+    <node concept="q3mfD" id="2Oz05SN57Tm" role="jymVt">
+      <property role="TrG5h" value="deactivate" />
+      <ref role="2VtyIY" to="90d:3zLwYDe0BDO" resolve="deactivate" />
+      <node concept="3Tm1VV" id="2Oz05SN57Tq" role="1B3o_S" />
+      <node concept="3clFbS" id="2Oz05SN57Tr" role="3clF47">
+        <node concept="3clFbF" id="2Oz05SN57Ts" role="3cqZAp">
+          <node concept="2YIFZM" id="2Oz05SN57Tu" role="3clFbG">
+            <ref role="1Pybhc" node="34h6AY07jHB" resolve="ScopedTypecheckingProvider" />
+            <ref role="37wK5l" node="34h6AY07jKG" resolve="uninstall" />
+          </node>
+        </node>
+      </node>
+      <node concept="3cqZAl" id="2Oz05SN57Tv" role="3clF45" />
+    </node>
+    <node concept="q3mfD" id="2Oz05SN57Tw" role="jymVt">
+      <property role="TrG5h" value="get" />
+      <ref role="2VtyIY" to="90d:3zLwYDe0svr" resolve="get" />
+      <node concept="3Tm1VV" id="2Oz05SN57T$" role="1B3o_S" />
+      <node concept="3clFbS" id="2Oz05SN57T_" role="3clF47">
+        <node concept="3cpWs6" id="2Oz05SN57TA" role="3cqZAp">
+          <node concept="2YIFZM" id="2Oz05SN57TB" role="3cqZAk">
+            <ref role="1Pybhc" node="34h6AY07jHB" resolve="ScopedTypecheckingProvider" />
+            <ref role="37wK5l" node="fWrWheCfAA" resolve="isInstalled" />
+          </node>
+        </node>
+      </node>
+      <node concept="q3mfm" id="2Oz05SN57TC" role="3clF45">
+        <ref role="q3mfh" to="90d:3zLwYDe0sv$" />
+        <ref role="1QQUv3" node="2Oz05SN57Tw" resolve="get" />
       </node>
     </node>
   </node>
