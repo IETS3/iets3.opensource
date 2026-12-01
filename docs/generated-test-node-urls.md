@@ -13,7 +13,7 @@ and in the first line of the stack trace. Passing tests carry no URL.
 
 | Tests | Mechanism |
 |---|---|
-| MPS-side generated tests (`TestSuite` → `*_Test`, run inside MPS) | `TestRunner.doExecuteTest` (`org.iets3.core.expr.tests.rt`) |
+| MPS-side generated tests (`TestSuite` → `*_Test`, run inside MPS) | `TestRunner.doExecuteTest` (`org.iets3.core.expr.tests.rt`), with the port of the running MPS |
 | Standalone generated tests (`genjava.tests`, `Generated_*_Test`) | every generated `@Test` method is wrapped with `SourceNodeFailures.attach` |
 | Interpreter test runner | unchanged, URL in the failure message |
 
@@ -41,8 +41,11 @@ Steps:
 3. When generating the Java test method, compute the URL from the stored reference with a property macro on a string
    literal:
    ```java
-   SourceNodeUrls.forReferenceString(irNode.sourceRef)   // null if no reference was stored
+   String url = SourceNodeUrls.forReferenceString(irNode.sourceRef);   // null if no reference was stored
+   return url == null ? "" : url;
    ```
+   Return `""` instead of `null`: MPS generates a `null` property value as the string literal `"null"`, while
+   `SourceNodeFailures.attach` leaves the failure unchanged for an empty URL.
    Generators that copy (rather than create) nodes can call `SourceNodeUrls.forNode(node, genContext)` directly.
 4. Wrap the existing body of the generated test method; setup, evaluation, matchers and class discovery stay unchanged:
    ```java
@@ -57,7 +60,8 @@ Steps:
    ```
 
 The example language `test.org.iets3.genjava.nodeurl.example` (in `tests/`) implements exactly these steps with a
-lowering step and a separate Java step; `test.org.iets3.genjava.nodeurl` contains its fixtures and the tests.
+lowering step and a separate Java step. Its fixtures are in `test.org.iets3.genjava.nodeurl.fixtures`, the tests that
+check the generated URLs in `test.org.iets3.genjava.nodeurl`.
 
 ### Why the intermediate representation must carry the reference
 
@@ -68,9 +72,14 @@ reference to an intermediate node.
 
 ### Vectorized tests
 
-One generated method per vector row links to the row node (if the row exists in the original model); several
-executions of the same check (without rows) share the URL of the check. Only nodes of the original model are valid
-targets.
+A vectorized test is a check with a table of rows; the generator emits one test method per row.
+
+- Each row's test method links to its row node, if that row exists in the original model
+- Several executions of the same check without rows share the URL of the check
+- Only nodes of the original model are valid link targets; rows or checks created during generation have no URL
+
+The example language does this with `ExampleRow` (one vector row of a check); the tests in
+`test.org.iets3.genjava.nodeurl` check the URLs of rows and shared runs.
 
 ## Runtime semantics of `SourceNodeFailures.attach`
 
@@ -85,11 +94,11 @@ The original stack trace is kept.
 
 ## Limitations
 
-- The port is fixed to `63320`, the MPS default. If MPS runs on another port, the link points to the default port.
+- In standalone generated tests and custom generators the port is fixed to `63320`, the MPS default, because the URL is
+  computed during generation. If MPS runs on another port, the link points to the default port. MPS-side tests
+  (`TestRunner`) use the HTTP support port of the MPS instance that runs them (`ide.httpsupport.internalPort`).
 - Failures in `@Before`/`@BeforeClass` methods and static initializers are outside the wrapped method body and get no URL.
 - JUnit's `ComparisonFailure` becomes a plain `AssertionError`; the expected/actual text stays in the message, IDE diff
   views for that failure are lost.
 - MPS `jetbrains.mps.lang.test` tests (editor tests, node checks such as "has error") carry no node URL. Their failure
   messages come from the MPS test runtime, which iets3 does not control.
-- Models whose generation plan uses `org.iets3.core.expr.genall.advanced.devkit` need the corrected `Java_genplan`
-  (smodel and baseLanguageInternal steps) shipped with this change.
