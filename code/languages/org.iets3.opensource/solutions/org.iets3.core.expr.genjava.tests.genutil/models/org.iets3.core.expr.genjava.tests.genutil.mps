@@ -54,6 +54,7 @@
         <reference id="1144433057691" name="classifier" index="1PxDUh" />
       </concept>
       <concept id="1070534058343" name="jetbrains.mps.baseLanguage.structure.NullLiteral" flags="nn" index="10Nm6u" />
+      <concept id="1070534370425" name="jetbrains.mps.baseLanguage.structure.IntegerType" flags="in" index="10Oyi0" />
       <concept id="1070534644030" name="jetbrains.mps.baseLanguage.structure.BooleanType" flags="in" index="10P_77" />
       <concept id="1068390468198" name="jetbrains.mps.baseLanguage.structure.ClassConcept" flags="ig" index="312cEu" />
       <concept id="1068431474542" name="jetbrains.mps.baseLanguage.structure.VariableDeclaration" flags="ng" index="33uBYm">
@@ -95,6 +96,9 @@
       <concept id="1068581242863" name="jetbrains.mps.baseLanguage.structure.LocalVariableDeclaration" flags="nr" index="3cpWsn" />
       <concept id="1079359253375" name="jetbrains.mps.baseLanguage.structure.ParenthesizedExpression" flags="nn" index="1eOMI4">
         <child id="1079359253376" name="expression" index="1eOMHV" />
+      </concept>
+      <concept id="1081516740877" name="jetbrains.mps.baseLanguage.structure.NotExpression" flags="nn" index="3fqX7Q">
+        <child id="1081516765348" name="expression" index="3fr31v" />
       </concept>
       <concept id="1204053956946" name="jetbrains.mps.baseLanguage.structure.IMethodCall" flags="ngI" index="1ndlxa">
         <reference id="1068499141037" name="baseMethodDeclaration" index="37wK5l" />
@@ -802,6 +806,139 @@
       <node concept="TZ5HA" id="1xfJekm$kXV" role="TZ5H$">
         <node concept="1dT_AC" id="1xfJekm$kXW" role="1dT_Ay">
           <property role="1dT_AB" value="is still an input, store the result in the intermediate node and later call forReferenceString with it." />
+        </node>
+      </node>
+      <node concept="TZ5HA" id="76QD0emj8uN" role="TZ5H$">
+        <node concept="1dT_AC" id="76QD0emj8uO" role="1dT_Ay">
+          <property role="1dT_AB" value="" />
+        </node>
+      </node>
+      <node concept="TZ5HA" id="76QD0emj8uP" role="TZ5H$">
+        <node concept="1dT_AC" id="76QD0emj8uQ" role="1dT_Ay">
+          <property role="1dT_AB" value="Integrating a custom test generator (full guide: docs/generated-test-node-urls.md," />
+        </node>
+      </node>
+      <node concept="TZ5HA" id="76QD0emj8uR" role="TZ5H$">
+        <node concept="1dT_AC" id="76QD0emj8uS" role="1dT_Ay">
+          <property role="1dT_AB" value="https://github.com/IETS3/iets3.opensource/blob/maintenance/mps20251/docs/generated-test-node-urls.md):" />
+        </node>
+      </node>
+      <node concept="TZ5HA" id="76QD0emj8uT" role="TZ5H$">
+        <node concept="1dT_AC" id="76QD0emj8uU" role="1dT_Ay">
+          <property role="1dT_AB" value="1. Depend on org.iets3.core.expr.genjava.tests.genutil in the generator and on org.iets3.core.expr.genjava.tests.rt in the generated tests." />
+        </node>
+      </node>
+      <node concept="TZ5HA" id="76QD0emj8uV" role="TZ5H$">
+        <node concept="1dT_AC" id="76QD0emj8uW" role="1dT_Ay">
+          <property role="1dT_AB" value="2. While lowering, store originalReference(sourceNode, genContext) in the intermediate node." />
+        </node>
+      </node>
+      <node concept="TZ5HA" id="76QD0emj8uX" role="TZ5H$">
+        <node concept="1dT_AC" id="76QD0emj8uY" role="1dT_Ay">
+          <property role="1dT_AB" value="3. In the Java step, put forReferenceString(storedReference) into a string literal, &quot;&quot; if it returns null (a null property is generated as &quot;null&quot;)." />
+        </node>
+      </node>
+      <node concept="TZ5HA" id="76QD0emj8uZ" role="TZ5H$">
+        <node concept="1dT_AC" id="76QD0emj8v0" role="1dT_Ay">
+          <property role="1dT_AB" value="4. Wrap the generated test body: try { ... } catch (Throwable t) { throw SourceNodeFailures.attach(t, url); }" />
+        </node>
+      </node>
+      <node concept="TZ5HA" id="76QD0emj8v1" role="TZ5H$">
+        <node concept="1dT_AC" id="76QD0emj8v2" role="1dT_Ay">
+          <property role="1dT_AB" value="Example language: test.org.iets3.genjava.nodeurl.example; its tests: test.org.iets3.genjava.nodeurl." />
+        </node>
+      </node>
+    </node>
+    <node concept="2tJIrI" id="76QD0elLXUL" role="jymVt" />
+    <node concept="2YIFZL" id="76QD0elLXUE" role="jymVt">
+      <property role="TrG5h" value="withPort" />
+      <node concept="3Tm1VV" id="76QD0elLXUF" role="1B3o_S" />
+      <node concept="17QB3L" id="76QD0elLXUG" role="3clF45" />
+      <node concept="37vLTG" id="76QD0elLXUH" role="3clF46">
+        <property role="TrG5h" value="url" />
+        <node concept="17QB3L" id="76QD0elLXUI" role="1tU5fm" />
+      </node>
+      <node concept="37vLTG" id="76QD0elLXUJ" role="3clF46">
+        <property role="TrG5h" value="port" />
+        <node concept="10Oyi0" id="76QD0elLXUK" role="1tU5fm" />
+      </node>
+      <node concept="3clFbS" id="76QD0elLXUM" role="3clF47">
+        <node concept="3clFbJ" id="76QD0elLXUN" role="3cqZAp">
+          <node concept="22lmx$" id="76QD0elLXUO" role="3clFbw">
+            <node concept="3clFbC" id="76QD0elLXUP" role="3uHU7B">
+              <node concept="37vLTw" id="76QD0elLXUQ" role="3uHU7B">
+                <ref role="3cqZAo" node="76QD0elLXUH" resolve="url" />
+              </node>
+              <node concept="10Nm6u" id="76QD0elLXUR" role="3uHU7w" />
+            </node>
+            <node concept="3fqX7Q" id="76QD0elLXUS" role="3uHU7w">
+              <node concept="2OqwBi" id="76QD0elLZJ$" role="3fr31v">
+                <node concept="37vLTw" id="76QD0elLXUT" role="2Oq$k0">
+                  <ref role="3cqZAo" node="76QD0elLXUH" resolve="url" />
+                </node>
+                <node concept="liA8E" id="76QD0elLZJ_" role="2OqNvi">
+                  <ref role="37wK5l" to="wyt6:~String.startsWith(java.lang.String)" resolve="startsWith" />
+                  <node concept="10M0yZ" id="76QD0elLXUU" role="37wK5m">
+                    <ref role="1PxDUh" node="1xfJekm$kUf" resolve="SourceNodeUrls" />
+                    <ref role="3cqZAo" node="1xfJekm$kUh" resolve="URL_PREFIX" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3clFbS" id="76QD0elLZJA" role="3clFbx">
+            <node concept="3cpWs6" id="76QD0elLZJB" role="3cqZAp">
+              <node concept="37vLTw" id="76QD0elLZJC" role="3cqZAk">
+                <ref role="3cqZAo" node="76QD0elLXUH" resolve="url" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="76QD0elLZJP" role="3cqZAp">
+          <node concept="3cpWs3" id="76QD0elLZJD" role="3clFbG">
+            <node concept="3cpWs3" id="76QD0elLZJE" role="3uHU7B">
+              <node concept="3cpWs3" id="76QD0elLZJF" role="3uHU7B">
+                <node concept="Xl_RD" id="76QD0elLZJG" role="3uHU7B">
+                  <property role="Xl_RC" value="http://127.0.0.1:" />
+                </node>
+                <node concept="37vLTw" id="76QD0elLZJH" role="3uHU7w">
+                  <ref role="3cqZAo" node="76QD0elLXUJ" resolve="port" />
+                </node>
+              </node>
+              <node concept="Xl_RD" id="76QD0elLZJI" role="3uHU7w">
+                <property role="Xl_RC" value="/node?ref=" />
+              </node>
+            </node>
+            <node concept="2OqwBi" id="76QD0elLZJN" role="3uHU7w">
+              <node concept="37vLTw" id="76QD0elLZJJ" role="2Oq$k0">
+                <ref role="3cqZAo" node="76QD0elLXUH" resolve="url" />
+              </node>
+              <node concept="liA8E" id="76QD0elLZJO" role="2OqNvi">
+                <ref role="37wK5l" to="wyt6:~String.substring(int)" resolve="substring" />
+                <node concept="2OqwBi" id="76QD0elLZJL" role="37wK5m">
+                  <node concept="10M0yZ" id="76QD0elLZJK" role="2Oq$k0">
+                    <ref role="1PxDUh" node="1xfJekm$kUf" resolve="SourceNodeUrls" />
+                    <ref role="3cqZAo" node="1xfJekm$kUh" resolve="URL_PREFIX" />
+                  </node>
+                  <node concept="liA8E" id="76QD0elLZJM" role="2OqNvi">
+                    <ref role="37wK5l" to="wyt6:~String.length()" resolve="length" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="P$JXv" id="76QD0elLZJQ" role="lGtFl">
+        <node concept="TZ5HA" id="76QD0elLZJR" role="TZ5H$">
+          <node concept="1dT_AC" id="76QD0elLZJS" role="1dT_Ay">
+            <property role="1dT_AB" value="The node URL url with the port replaced by port, or url unchanged if it is null or does not start with URL_PREFIX." />
+          </node>
+        </node>
+        <node concept="TZ5HA" id="76QD0elLZJT" role="TZ5H$">
+          <node concept="1dT_AC" id="76QD0elLZJU" role="1dT_Ay">
+            <property role="1dT_AB" value="For code that runs inside MPS and knows the port of its HTTP support, e.g. TestRunner." />
+          </node>
         </node>
       </node>
     </node>
