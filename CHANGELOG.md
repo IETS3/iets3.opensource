@@ -11,6 +11,10 @@ The project does _not_ follow Semantic Versioning and the changes are documented
 
 - KernelF: interpreter runs that belong together share caches. `InterpreterSession` (in `org.iets3.core.expr.base.plugin`) groups them on one thread, offers `cached` for values computed from the models and `onClose` to release resources; `AbstractTestItem.executeTest` runs in one. While a session is open, the interpreter's `getTypeOf` queries are answered from a per-node type cache of the session (`TypecheckingSessionScope`, served by `ScopedTypecheckingProvider`) instead of being computed again on every call, and they record no dependencies. Known limitation: a stored test result is no longer invalidated when only a type it used changes (e.g. the declared type of a referenced declaration); run the check again to refresh it. `InterpreterTestRunScope` keeps one session open for a whole run of checks: the interpreter test runner (`JUnitInterpreterExecutor`, used by "Run Tests" and headless/CI runs), the actions "Run/Evaluate/Check All in Root/Model Manually" and "Run/Evaluate/Check Children Manually", the intention "Evaluate this …" on test item containers, `TestSuite.evaluateAll` (used by the test and interpreter coverage assessments), and the REPL's "Re-evaluate complete REPL" and sheet evaluation.
 
+### Changed
+
+- KernelF interpreter: calls of lambdas, function references, decision tables and meta functions no longer build a computation trace of their body when the call itself is not traced (`contextTrace.newChild` instead of a new `ComputationTrace`). The initialization of state machines and multi-party decisions, and `TypeConstraintHelper.isValidInteractive` without a trace, evaluate with a `DummyComputationTrace` instead of a trace nobody sees. This saves time and memory with tracing off; the full effect needs the interpreter runtime to treat a `DummyComputationTrace` like no trace (JetBrains/MPS-extensions#1980).
+
 ## November 2026
 
 ### Added
