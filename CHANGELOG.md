@@ -14,7 +14,7 @@ The project does _not_ follow Semantic Versioning and the changes are documented
 - Collections: elements of a list literal can carry a documentation comment (`DOC: Add Documentation`), e.g. to name the individual entries of long lists
 - Collections: list and set literals support conditional elements (`list(a, when c then b)`, the element is only added if the condition holds) and spread elements (`list(...xs, b)`, adds all elements of another collection); both can be combined (`when c then ...xs`). Supported by the interpreter and the Java generator
 - Collections: list literals can be laid out vertically, one element per line, with documentation comments placed above their element. The intention `Switch To Vertical Layout` forces it; otherwise a list switches automatically when an element is a big expression, carries a documentation comment, or the list would exceed about 80 characters
-- Standalone generated Java tests (`genjava`, `Generated_*_Test`): failures and errors end with the node URL of the failing test item, also for exceptions thrown before the assertion. Failures stay failures, errors stay errors, the original exception is kept as cause.
+- Standalone generated Java tests (`genjava`, `Generated_*_Test`): failures and errors end with the node URL of the failing test item, also for exceptions thrown before the assertion. Failures stay failures, errors stay errors, the original exception is kept as cause. Errors are now reported as `SourceNodeTestException`, so the `type` attribute of `<error>` in JUnit XML reports changes from the original exception class.
 - Custom test generators can add the same node URLs to their own generated JUnit classes with `SourceNodeUrls` (generation time) and `SourceNodeFailures` (test runtime); see `docs/generated-test-node-urls.md`. An iets3 update alone does not change the output of custom generators.
 
 ### Changed
@@ -24,6 +24,7 @@ The project does _not_ follow Semantic Versioning and the changes are documented
 - Generated iets3 JUnit tests (`TestSuite` → `MPSTestCase`): the node URL in failure messages no longer depends on the MPS HTTP support plugin being available; it always uses the default port 63320.
 
 ### Fixed
+
 - Java generation of models using `org.iets3.core.expr.genall.advanced.devkit` no longer fails with "No textgen" errors for smodel and baseLanguageInternal constructs left over by the test generators.
 - Variability: attribute values only proposed by the solver (e.g. default values) are no longer inherited by extending configurations.
 - Base: `ICanStoreCheckResult.getLastResult()` returns the stored result again for nodes in read-only models, e.g. the test models of a gradle build. The view model `CheckResults` refuses values for such nodes; the result is kept as a user object on the node then, as before the view models.
