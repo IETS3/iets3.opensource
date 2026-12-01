@@ -17,7 +17,7 @@
       <unit at="11,0,739,0" name="org.iets3.core.expr.collections.structure.ConceptPresentationAspectImpl" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <unit at="10,0,190,0" name="org.iets3.core.expr.collections.structure.LanguageConceptSwitch" />
+      <unit at="12,0,198,0" name="org.iets3.core.expr.collections.structure.LanguageConceptSwitch" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <unit at="18,0,1185,0" name="org.iets3.core.expr.collections.structure.StructureAspectDescriptor" />
@@ -88,8 +88,8 @@
       <scope id="1330041117646892901" at="189,52,196,40" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="1330041117646892901" at="23,0,24,0" concept="8" trace="CollectionSizeSpec" />
-      <node id="1330041117646892901" at="107,48,108,57" concept="1" />
+      <node id="1330041117646892901" at="25,0,26,0" concept="8" trace="CollectionSizeSpec" />
+      <node id="1330041117646892901" at="109,48,110,57" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="1330041117646892901" at="30,0,31,0" concept="2" trace="myConceptCollectionSizeSpec" />
@@ -125,8 +125,8 @@
       <scope id="1406572792884327605" at="362,43,369,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="1406572792884327605" at="47,0,48,0" concept="8" trace="IndexOfOp" />
-      <node id="1406572792884327605" at="131,47,132,48" concept="1" />
+      <node id="1406572792884327605" at="49,0,50,0" concept="8" trace="IndexOfOp" />
+      <node id="1406572792884327605" at="133,47,134,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="1406572792884327605" at="54,0,55,0" concept="2" trace="myConceptIndexOfOp" />
@@ -162,8 +162,8 @@
       <scope id="2156530943179783739" at="450,44,457,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2156530943179783739" at="58,0,59,0" concept="8" trace="ListWithOp" />
-      <node id="2156530943179783739" at="142,51,143,49" concept="1" />
+      <node id="2156530943179783739" at="60,0,61,0" concept="8" trace="ListWithOp" />
+      <node id="2156530943179783739" at="144,51,145,49" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="2156530943179783739" at="65,0,66,0" concept="2" trace="myConceptListWithOp" />
@@ -197,8 +197,8 @@
       <scope id="2156530943179855331" at="632,43,639,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2156530943179855331" at="81,0,82,0" concept="8" trace="SetWithOp" />
-      <node id="2156530943179855331" at="165,49,166,48" concept="1" />
+      <node id="2156530943179855331" at="83,0,84,0" concept="8" trace="SetWithOp" />
+      <node id="2156530943179855331" at="167,49,168,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="2156530943179855331" at="88,0,89,0" concept="2" trace="myConceptSetWithOp" />
@@ -232,8 +232,8 @@
       <scope id="24388123213992448" at="157,41,164,29" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="24388123213992448" at="19,0,20,0" concept="8" trace="AsMapOp" />
-      <node id="24388123213992448" at="103,55,104,44" concept="1" />
+      <node id="24388123213992448" at="21,0,22,0" concept="8" trace="AsMapOp" />
+      <node id="24388123213992448" at="105,55,106,44" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="24388123213992448" at="26,0,27,0" concept="2" trace="myConceptAsMapOp" />
@@ -269,8 +269,8 @@
       <scope id="24388123215615666" at="508,43,515,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="24388123215615666" at="65,0,66,0" concept="8" trace="MapSizeOp" />
-      <node id="24388123215615666" at="149,44,150,46" concept="1" />
+      <node id="24388123215615666" at="67,0,68,0" concept="8" trace="MapSizeOp" />
+      <node id="24388123215615666" at="151,44,152,46" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="24388123215615666" at="72,0,73,0" concept="2" trace="myConceptMapSizeOp" />
@@ -305,8 +305,8 @@
       <scope id="24388123216554083" at="245,45,252,33" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="24388123216554083" at="30,0,31,0" concept="8" trace="FindFirstOp" />
-      <node id="24388123216554083" at="114,66,115,48" concept="1" />
+      <node id="24388123216554083" at="32,0,33,0" concept="8" trace="FindFirstOp" />
+      <node id="24388123216554083" at="116,66,117,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="24388123216554083" at="37,0,38,0" concept="2" trace="myConceptFindFirstOp" />
@@ -344,8 +344,8 @@
       <scope id="2554784455264825928" at="269,43,276,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="2554784455264825928" at="33,0,34,0" concept="8" trace="FlattenOp" />
-      <node id="2554784455264825928" at="117,46,118,48" concept="1" />
+      <node id="2554784455264825928" at="35,0,36,0" concept="8" trace="FlattenOp" />
+      <node id="2554784455264825928" at="119,46,120,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="2554784455264825928" at="40,0,41,0" concept="2" trace="myConceptFlattenOp" />
@@ -381,8 +381,8 @@
       <scope id="362871314062739301" at="442,47,449,35" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="362871314062739301" at="57,0,58,0" concept="8" trace="ListWithAllOp" />
-      <node id="362871314062739301" at="141,47,142,51" concept="1" />
+      <node id="362871314062739301" at="59,0,60,0" concept="8" trace="ListWithAllOp" />
+      <node id="362871314062739301" at="143,47,144,51" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="362871314062739301" at="64,0,65,0" concept="2" trace="myConceptListWithAllOp" />
@@ -417,8 +417,8 @@
       <scope id="3831047747134047985" at="640,46,647,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="3831047747134047985" at="82,0,83,0" concept="8" trace="SetWithoutOp" />
-      <node id="3831047747134047985" at="166,48,167,51" concept="1" />
+      <node id="3831047747134047985" at="84,0,85,0" concept="8" trace="SetWithoutOp" />
+      <node id="3831047747134047985" at="168,48,169,51" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="3831047747134047985" at="89,0,90,0" concept="2" trace="myConceptSetWithoutOp" />
@@ -452,8 +452,8 @@
       <scope id="393796118209799325" at="696,40,703,28" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="393796118209799325" at="89,0,90,0" concept="8" trace="TailOp" />
-      <node id="393796118209799325" at="173,44,174,44" concept="1" />
+      <node id="393796118209799325" at="91,0,92,0" concept="8" trace="TailOp" />
+      <node id="393796118209799325" at="175,44,176,44" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="393796118209799325" at="96,0,97,0" concept="2" trace="myConceptTailOp" />
@@ -489,8 +489,8 @@
       <scope id="3989687177013570767" at="719,44,726,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="3989687177013570767" at="92,0,93,0" concept="8" trace="UpToTarget" />
-      <node id="3989687177013570767" at="176,54,177,49" concept="1" />
+      <node id="3989687177013570767" at="94,0,95,0" concept="8" trace="UpToTarget" />
+      <node id="3989687177013570767" at="178,54,179,49" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="3989687177013570767" at="99,0,100,0" concept="2" trace="myConceptUpToTarget" />
@@ -529,8 +529,8 @@
       <scope id="444732437356043012" at="115,48,123,36" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="444732437356043012" at="14,0,15,0" concept="8" trace="AllWithIndexOp" />
-      <node id="444732437356043012" at="98,44,99,52" concept="1" />
+      <node id="444732437356043012" at="16,0,17,0" concept="8" trace="AllWithIndexOp" />
+      <node id="444732437356043012" at="100,44,101,52" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="444732437356043012" at="21,0,22,0" concept="2" trace="myConceptAllWithIndexOp" />
@@ -565,8 +565,8 @@
       <scope id="444732437356045611" at="704,61,710,49" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="444732437356045611" at="90,0,91,0" concept="8" trace="TwoArgPredicateCollectionOp" />
-      <node id="444732437356045611" at="174,44,175,65" concept="1" />
+      <node id="444732437356045611" at="92,0,93,0" concept="8" trace="TwoArgPredicateCollectionOp" />
+      <node id="444732437356045611" at="176,44,177,65" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="444732437356045611" at="97,0,98,0" concept="2" trace="myConceptTwoArgPredicateCollectionOp" />
@@ -602,8 +602,8 @@
       <scope id="4481921169623440367" at="132,48,140,36" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4481921169623440367" at="16,0,17,0" concept="8" trace="AnyWithIndexOp" />
-      <node id="4481921169623440367" at="100,44,101,53" concept="1" />
+      <node id="4481921169623440367" at="18,0,19,0" concept="8" trace="AnyWithIndexOp" />
+      <node id="4481921169623440367" at="102,44,103,53" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="4481921169623440367" at="23,0,24,0" concept="2" trace="myConceptAnyWithIndexOp" />
@@ -639,8 +639,8 @@
       <scope id="4618483580248255217" at="711,49,718,37" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4618483580248255217" at="91,0,92,0" concept="8" trace="UnpackOptionsOp" />
-      <node id="4618483580248255217" at="175,65,176,54" concept="1" />
+      <node id="4618483580248255217" at="93,0,94,0" concept="8" trace="UnpackOptionsOp" />
+      <node id="4618483580248255217" at="177,65,178,54" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="4618483580248255217" at="98,0,99,0" concept="2" trace="myConceptUnpackOptionsOp" />
@@ -676,8 +676,8 @@
       <scope id="4931785860342338319" at="277,44,284,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4931785860342338319" at="34,0,35,0" concept="8" trace="FoldLeftOp" />
-      <node id="4931785860342338319" at="118,48,119,49" concept="1" />
+      <node id="4931785860342338319" at="36,0,37,0" concept="8" trace="FoldLeftOp" />
+      <node id="4931785860342338319" at="120,48,121,49" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="4931785860342338319" at="41,0,42,0" concept="2" trace="myConceptFoldLeftOp" />
@@ -712,8 +712,8 @@
       <scope id="4931785860342338320" at="285,40,291,28" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="4931785860342338320" at="35,0,36,0" concept="8" trace="FoldOp" />
-      <node id="4931785860342338320" at="119,49,120,45" concept="1" />
+      <node id="4931785860342338320" at="37,0,38,0" concept="8" trace="FoldOp" />
+      <node id="4931785860342338320" at="121,49,122,45" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="4931785860342338320" at="42,0,43,0" concept="2" trace="myConceptFoldOp" />
@@ -749,8 +749,8 @@
       <scope id="5070313213695398904" at="672,46,679,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5070313213695398904" at="86,0,87,0" concept="8" trace="StringJoinOp" />
-      <node id="5070313213695398904" at="170,62,171,51" concept="1" />
+      <node id="5070313213695398904" at="88,0,89,0" concept="8" trace="StringJoinOp" />
+      <node id="5070313213695398904" at="172,62,173,51" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5070313213695398904" at="93,0,94,0" concept="2" trace="myConceptStringJoinOp" />
@@ -786,8 +786,8 @@
       <scope id="5070313213697900736" at="680,51,687,39" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5070313213697900736" at="87,0,88,0" concept="8" trace="StringTerminateOp" />
-      <node id="5070313213697900736" at="171,51,172,56" concept="1" />
+      <node id="5070313213697900736" at="89,0,90,0" concept="8" trace="StringTerminateOp" />
+      <node id="5070313213697900736" at="173,51,174,56" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5070313213697900736" at="94,0,95,0" concept="2" trace="myConceptStringTerminateOp" />
@@ -822,8 +822,8 @@
       <scope id="5070313213698520477" at="100,58,106,46" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5070313213698520477" at="12,0,13,0" concept="8" trace="AbstractStringListJoiner" />
-      <node id="5070313213698520477" at="96,116,97,63" concept="1" />
+      <node id="5070313213698520477" at="14,0,15,0" concept="8" trace="AbstractStringListJoiner" />
+      <node id="5070313213698520477" at="98,116,99,63" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5070313213698520477" at="19,0,20,0" concept="2" trace="myConceptAbstractStringListJoiner" />
@@ -856,8 +856,8 @@
       <scope id="527291771330968213" at="348,46,353,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="527291771330968213" at="45,0,46,0" concept="8" trace="ISetOneArgOp" />
-      <node id="527291771330968213" at="129,52,130,50" concept="1" />
+      <node id="527291771330968213" at="47,0,48,0" concept="8" trace="ISetOneArgOp" />
+      <node id="527291771330968213" at="131,52,132,50" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="527291771330968213" at="52,0,53,0" concept="2" trace="myConceptISetOneArgOp" />
@@ -900,8 +900,8 @@
       <scope id="5291952221899372124" at="482,45,491,33" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5291952221899372124" at="62,0,63,0" concept="8" trace="MapLikeType" />
-      <node id="5291952221899372124" at="146,48,147,50" concept="1" />
+      <node id="5291952221899372124" at="64,0,65,0" concept="8" trace="MapLikeType" />
+      <node id="5291952221899372124" at="148,48,149,50" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5291952221899372124" at="69,0,70,0" concept="2" trace="myConceptMapLikeType" />
@@ -937,8 +937,8 @@
       <scope id="5291952221900249273" at="318,47,323,35" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5291952221900249273" at="40,0,41,0" concept="8" trace="IListOneArgOp" />
-      <node id="5291952221900249273" at="124,52,125,52" concept="1" />
+      <node id="5291952221900249273" at="42,0,43,0" concept="8" trace="IListOneArgOp" />
+      <node id="5291952221900249273" at="126,52,127,52" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5291952221900249273" at="47,0,48,0" concept="2" trace="myConceptIListOneArgOp" />
@@ -978,8 +978,8 @@
       <scope id="531692237848496057" at="426,44,433,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="531692237848496057" at="55,0,56,0" concept="8" trace="ListPickOp" />
-      <node id="531692237848496057" at="139,50,140,48" concept="1" />
+      <node id="531692237848496057" at="57,0,58,0" concept="8" trace="ListPickOp" />
+      <node id="531692237848496057" at="141,50,142,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="531692237848496057" at="62,0,63,0" concept="2" trace="myConceptListPickOp" />
@@ -1015,8 +1015,8 @@
       <scope id="5396945261017737777" at="592,43,599,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5396945261017737777" at="76,0,77,0" concept="8" trace="ReverseOp" />
-      <node id="5396945261017737777" at="160,70,161,48" concept="1" />
+      <node id="5396945261017737777" at="78,0,79,0" concept="8" trace="ReverseOp" />
+      <node id="5396945261017737777" at="162,70,163,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5396945261017737777" at="83,0,84,0" concept="2" trace="myConceptReverseOp" />
@@ -1052,8 +1052,8 @@
       <scope id="5396945261030611861" at="624,44,631,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5396945261030611861" at="80,0,81,0" concept="8" trace="SetUnionOp" />
-      <node id="5396945261030611861" at="164,46,165,49" concept="1" />
+      <node id="5396945261030611861" at="82,0,83,0" concept="8" trace="SetUnionOp" />
+      <node id="5396945261030611861" at="166,46,167,49" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5396945261030611861" at="87,0,88,0" concept="2" trace="myConceptSetUnionOp" />
@@ -1087,8 +1087,8 @@
       <scope id="5396945261038438968" at="600,43,607,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5396945261038438968" at="77,0,78,0" concept="8" trace="SetDiffOp" />
-      <node id="5396945261038438968" at="161,48,162,48" concept="1" />
+      <node id="5396945261038438968" at="79,0,80,0" concept="8" trace="SetDiffOp" />
+      <node id="5396945261038438968" at="163,48,164,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5396945261038438968" at="84,0,85,0" concept="2" trace="myConceptSetDiffOp" />
@@ -1122,8 +1122,8 @@
       <scope id="5585772046587930249" at="548,39,555,27" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5585772046587930249" at="70,0,71,0" concept="8" trace="MaxOp" />
-      <node id="5585772046587930249" at="154,51,155,44" concept="1" />
+      <node id="5585772046587930249" at="72,0,73,0" concept="8" trace="MaxOp" />
+      <node id="5585772046587930249" at="156,51,157,44" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5585772046587930249" at="77,0,78,0" concept="2" trace="myConceptMaxOp" />
@@ -1160,8 +1160,8 @@
       <scope id="5585772046594451299" at="688,39,695,27" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5585772046594451299" at="88,0,89,0" concept="8" trace="SumOp" />
-      <node id="5585772046594451299" at="172,56,173,44" concept="1" />
+      <node id="5585772046594451299" at="90,0,91,0" concept="8" trace="SumOp" />
+      <node id="5585772046594451299" at="174,56,175,44" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5585772046594451299" at="95,0,96,0" concept="2" trace="myConceptSumOp" />
@@ -1197,8 +1197,8 @@
       <scope id="5585772046596642164" at="253,42,260,30" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5585772046596642164" at="31,0,32,0" concept="8" trace="FirstNOp" />
-      <node id="5585772046596642164" at="115,48,116,47" concept="1" />
+      <node id="5585772046596642164" at="33,0,34,0" concept="8" trace="FirstNOp" />
+      <node id="5585772046596642164" at="117,48,118,47" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5585772046596642164" at="38,0,39,0" concept="2" trace="myConceptFirstNOp" />
@@ -1234,8 +1234,8 @@
       <scope id="5585772046597818717" at="394,41,401,29" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5585772046597818717" at="51,0,52,0" concept="8" trace="LastNOp" />
-      <node id="5585772046597818717" at="135,51,136,46" concept="1" />
+      <node id="5585772046597818717" at="53,0,54,0" concept="8" trace="LastNOp" />
+      <node id="5585772046597818717" at="137,51,138,46" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5585772046597818717" at="58,0,59,0" concept="2" trace="myConceptLastNOp" />
@@ -1271,8 +1271,8 @@
       <scope id="5849458724932670346" at="181,43,188,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="5849458724932670346" at="22,0,23,0" concept="8" trace="BracketOp" />
-      <node id="5849458724932670346" at="106,43,107,48" concept="1" />
+      <node id="5849458724932670346" at="24,0,25,0" concept="8" trace="BracketOp" />
+      <node id="5849458724932670346" at="108,43,109,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="5849458724932670346" at="29,0,30,0" concept="2" trace="myConceptBracketOp" />
@@ -1308,8 +1308,8 @@
       <scope id="6095949300270588116" at="378,46,385,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="6095949300270588116" at="49,0,50,0" concept="8" trace="IsNotEmptyOp" />
-      <node id="6095949300270588116" at="133,48,134,51" concept="1" />
+      <node id="6095949300270588116" at="51,0,52,0" concept="8" trace="IsNotEmptyOp" />
+      <node id="6095949300270588116" at="135,48,136,51" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="6095949300270588116" at="56,0,57,0" concept="2" trace="myConceptIsNotEmptyOp" />
@@ -1345,8 +1345,8 @@
       <scope id="6414340278546763815" at="165,49,172,37" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="6414340278546763815" at="20,0,21,0" concept="8" trace="AsSingletonList" />
-      <node id="6414340278546763815" at="104,44,105,54" concept="1" />
+      <node id="6414340278546763815" at="22,0,23,0" concept="8" trace="AsSingletonList" />
+      <node id="6414340278546763815" at="106,44,107,54" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="6414340278546763815" at="27,0,28,0" concept="2" trace="myConceptAsSingletonList" />
@@ -1381,8 +1381,8 @@
       <scope id="75413091695536841" at="354,43,361,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="75413091695536841" at="46,0,47,0" concept="8" trace="IndexExpr" />
-      <node id="75413091695536841" at="130,50,131,47" concept="1" />
+      <node id="75413091695536841" at="48,0,49,0" concept="8" trace="IndexExpr" />
+      <node id="75413091695536841" at="132,50,133,47" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="75413091695536841" at="53,0,54,0" concept="2" trace="myConceptIndexExpr" />
@@ -1418,8 +1418,8 @@
       <scope id="7554398283339749509" at="197,48,204,36" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339749509" at="24,0,25,0" concept="8" trace="CollectionType" />
-      <node id="7554398283339749509" at="108,57,109,53" concept="1" />
+      <node id="7554398283339749509" at="26,0,27,0" concept="8" trace="CollectionType" />
+      <node id="7554398283339749509" at="110,57,111,53" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339749509" at="31,0,32,0" concept="2" trace="myConceptCollectionType" />
@@ -1461,8 +1461,8 @@
       <scope id="7554398283339757344" at="434,42,441,30" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339757344" at="56,0,57,0" concept="8" trace="ListType" />
-      <node id="7554398283339757344" at="140,48,141,47" concept="1" />
+      <node id="7554398283339757344" at="58,0,59,0" concept="8" trace="ListType" />
+      <node id="7554398283339757344" at="142,48,143,47" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339757344" at="63,0,64,0" concept="2" trace="myConceptListType" />
@@ -1499,8 +1499,8 @@
       <scope id="7554398283339759319" at="418,45,425,33" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339759319" at="54,0,55,0" concept="8" trace="ListLiteral" />
-      <node id="7554398283339759319" at="138,50,139,50" concept="1" />
+      <node id="7554398283339759319" at="56,0,57,0" concept="8" trace="ListLiteral" />
+      <node id="7554398283339759319" at="140,50,141,50" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339759319" at="61,0,62,0" concept="2" trace="myConceptListLiteral" />
@@ -1540,8 +1540,8 @@
       <scope id="7554398283339790458" at="300,47,305,35" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339790458" at="37,0,38,0" concept="8" trace="ICollectionOp" />
-      <node id="7554398283339790458" at="121,48,122,52" concept="1" />
+      <node id="7554398283339790458" at="39,0,40,0" concept="8" trace="ICollectionOp" />
+      <node id="7554398283339790458" at="123,48,124,52" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339790458" at="44,0,45,0" concept="2" trace="myConceptICollectionOp" />
@@ -1580,8 +1580,8 @@
       <scope id="7554398283339795488" at="564,51,570,39" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339795488" at="72,0,73,0" concept="8" trace="NoArgCollectionOp" />
-      <node id="7554398283339795488" at="156,44,157,56" concept="1" />
+      <node id="7554398283339795488" at="74,0,75,0" concept="8" trace="NoArgCollectionOp" />
+      <node id="7554398283339795488" at="158,44,159,56" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339795488" at="79,0,80,0" concept="2" trace="myConceptNoArgCollectionOp" />
@@ -1614,8 +1614,8 @@
       <scope id="7554398283339796915" at="656,40,663,28" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339796915" at="84,0,85,0" concept="8" trace="SizeOp" />
-      <node id="7554398283339796915" at="168,50,169,45" concept="1" />
+      <node id="7554398283339796915" at="86,0,87,0" concept="8" trace="SizeOp" />
+      <node id="7554398283339796915" at="170,50,171,45" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339796915" at="91,0,92,0" concept="2" trace="myConceptSizeOp" />
@@ -1651,8 +1651,8 @@
       <scope id="7554398283339840476" at="370,43,377,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339840476" at="48,0,49,0" concept="8" trace="IsEmptyOp" />
-      <node id="7554398283339840476" at="132,48,133,48" concept="1" />
+      <node id="7554398283339840476" at="50,0,51,0" concept="8" trace="IsEmptyOp" />
+      <node id="7554398283339840476" at="134,48,135,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339840476" at="55,0,56,0" concept="2" trace="myConceptIsEmptyOp" />
@@ -1686,8 +1686,8 @@
       <scope id="7554398283339848519" at="330,52,335,40" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339848519" at="42,0,43,0" concept="8" trace="IOrderedCollection" />
-      <node id="7554398283339848519" at="126,51,127,57" concept="1" />
+      <node id="7554398283339848519" at="44,0,45,0" concept="8" trace="IOrderedCollection" />
+      <node id="7554398283339848519" at="128,51,129,57" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339848519" at="49,0,50,0" concept="2" trace="myConceptIOrderedCollection" />
@@ -1720,8 +1720,8 @@
       <scope id="7554398283339848559" at="336,54,341,42" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339848559" at="43,0,44,0" concept="8" trace="IOrderedCollectionOp" />
-      <node id="7554398283339848559" at="127,57,128,59" concept="1" />
+      <node id="7554398283339848559" at="45,0,46,0" concept="8" trace="IOrderedCollectionOp" />
+      <node id="7554398283339848559" at="129,57,130,59" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339848559" at="50,0,51,0" concept="2" trace="myConceptIOrderedCollectionOp" />
@@ -1763,8 +1763,8 @@
       <scope id="7554398283339850572" at="261,41,268,29" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339850572" at="32,0,33,0" concept="8" trace="FirstOp" />
-      <node id="7554398283339850572" at="116,47,117,46" concept="1" />
+      <node id="7554398283339850572" at="34,0,35,0" concept="8" trace="FirstOp" />
+      <node id="7554398283339850572" at="118,47,119,46" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339850572" at="39,0,40,0" concept="2" trace="myConceptFirstOp" />
@@ -1798,8 +1798,8 @@
       <scope id="7554398283339850588" at="312,47,317,35" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339850588" at="39,0,40,0" concept="8" trace="IElementTyped" />
-      <node id="7554398283339850588" at="123,58,124,52" concept="1" />
+      <node id="7554398283339850588" at="41,0,42,0" concept="8" trace="IElementTyped" />
+      <node id="7554398283339850588" at="125,58,126,52" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339850588" at="46,0,47,0" concept="2" trace="myConceptIElementTyped" />
@@ -1838,8 +1838,8 @@
       <scope id="7554398283339853806" at="402,40,409,28" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283339853806" at="52,0,53,0" concept="8" trace="LastOp" />
-      <node id="7554398283339853806" at="136,46,137,45" concept="1" />
+      <node id="7554398283339853806" at="54,0,55,0" concept="8" trace="LastOp" />
+      <node id="7554398283339853806" at="138,46,139,45" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283339853806" at="59,0,60,0" concept="2" trace="myConceptLastOp" />
@@ -1875,8 +1875,8 @@
       <scope id="7554398283340004826" at="173,38,180,26" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283340004826" at="21,0,22,0" concept="8" trace="AtOp" />
-      <node id="7554398283340004826" at="105,54,106,43" concept="1" />
+      <node id="7554398283340004826" at="23,0,24,0" concept="8" trace="AtOp" />
+      <node id="7554398283340004826" at="107,54,108,43" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283340004826" at="28,0,29,0" concept="2" trace="myConceptAtOp" />
@@ -1912,8 +1912,8 @@
       <scope id="7554398283340020764" at="571,52,577,40" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283340020764" at="73,0,74,0" concept="8" trace="OneArgCollectionOp" />
-      <node id="7554398283340020764" at="157,56,158,57" concept="1" />
+      <node id="7554398283340020764" at="75,0,76,0" concept="8" trace="OneArgCollectionOp" />
+      <node id="7554398283340020764" at="159,56,160,57" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283340020764" at="80,0,81,0" concept="2" trace="myConceptOneArgCollectionOp" />
@@ -1946,8 +1946,8 @@
       <scope id="7554398283340021069" at="306,53,311,41" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283340021069" at="38,0,39,0" concept="8" trace="IContextTypedCollOp" />
-      <node id="7554398283340021069" at="122,52,123,58" concept="1" />
+      <node id="7554398283340021069" at="40,0,41,0" concept="8" trace="IContextTypedCollOp" />
+      <node id="7554398283340021069" at="124,52,125,58" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283340021069" at="45,0,46,0" concept="2" trace="myConceptIContextTypedCollOp" />
@@ -1988,8 +1988,8 @@
       <scope id="7554398283340640412" at="500,39,507,27" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283340640412" at="64,0,65,0" concept="8" trace="MapOp" />
-      <node id="7554398283340640412" at="148,49,149,44" concept="1" />
+      <node id="7554398283340640412" at="66,0,67,0" concept="8" trace="MapOp" />
+      <node id="7554398283340640412" at="150,49,151,44" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283340640412" at="71,0,72,0" concept="2" trace="myConceptMapOp" />
@@ -2028,8 +2028,8 @@
       <scope id="7554398283340715406" at="727,41,734,29" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7554398283340715406" at="93,0,94,0" concept="8" trace="WhereOp" />
-      <node id="7554398283340715406" at="177,49,178,46" concept="1" />
+      <node id="7554398283340715406" at="95,0,96,0" concept="8" trace="WhereOp" />
+      <node id="7554398283340715406" at="179,49,180,46" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7554398283340715406" at="100,0,101,0" concept="2" trace="myConceptWhereOp" />
@@ -2067,8 +2067,8 @@
       <scope id="7740953487940081584" at="556,39,563,27" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7740953487940081584" at="71,0,72,0" concept="8" trace="MinOp" />
-      <node id="7740953487940081584" at="155,44,156,44" concept="1" />
+      <node id="7740953487940081584" at="73,0,74,0" concept="8" trace="MinOp" />
+      <node id="7740953487940081584" at="157,44,158,44" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7740953487940081584" at="78,0,79,0" concept="2" trace="myConceptMinOp" />
@@ -2103,8 +2103,8 @@
       <scope id="7757419675865128281" at="324,46,329,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7757419675865128281" at="41,0,42,0" concept="8" trace="IMapOneArgOp" />
-      <node id="7757419675865128281" at="125,52,126,51" concept="1" />
+      <node id="7757419675865128281" at="43,0,44,0" concept="8" trace="IMapOneArgOp" />
+      <node id="7757419675865128281" at="127,52,128,51" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7757419675865128281" at="48,0,49,0" concept="2" trace="myConceptIMapOneArgOp" />
@@ -2144,8 +2144,8 @@
       <scope id="7757419675876236259" at="466,50,473,38" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7757419675876236259" at="60,0,61,0" concept="8" trace="MapContainsKeyOp" />
-      <node id="7757419675876236259" at="144,51,145,55" concept="1" />
+      <node id="7757419675876236259" at="62,0,63,0" concept="8" trace="MapContainsKeyOp" />
+      <node id="7757419675876236259" at="146,51,147,55" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7757419675876236259" at="67,0,68,0" concept="2" trace="myConceptMapContainsKeyOp" />
@@ -2179,8 +2179,8 @@
       <scope id="7757419675876240958" at="524,45,531,33" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7757419675876240958" at="67,0,68,0" concept="8" trace="MapValuesOp" />
-      <node id="7757419675876240958" at="151,46,152,50" concept="1" />
+      <node id="7757419675876240958" at="69,0,70,0" concept="8" trace="MapValuesOp" />
+      <node id="7757419675876240958" at="153,46,154,50" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7757419675876240958" at="74,0,75,0" concept="2" trace="myConceptMapValuesOp" />
@@ -2215,8 +2215,8 @@
       <scope id="7757419675876255273" at="474,43,481,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="7757419675876255273" at="61,0,62,0" concept="8" trace="MapKeysOp" />
-      <node id="7757419675876255273" at="145,55,146,48" concept="1" />
+      <node id="7757419675876255273" at="63,0,64,0" concept="8" trace="MapKeysOp" />
+      <node id="7757419675876255273" at="147,55,148,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="7757419675876255273" at="68,0,69,0" concept="2" trace="myConceptMapKeysOp" />
@@ -2251,8 +2251,8 @@
       <scope id="8448265401163110902" at="516,41,523,29" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8448265401163110902" at="66,0,67,0" concept="8" trace="MapType" />
-      <node id="8448265401163110902" at="150,46,151,46" concept="1" />
+      <node id="8448265401163110902" at="68,0,69,0" concept="8" trace="MapType" />
+      <node id="8448265401163110902" at="152,46,153,46" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8448265401163110902" at="73,0,74,0" concept="2" trace="myConceptMapType" />
@@ -2292,8 +2292,8 @@
       <scope id="8448265401163111272" at="492,44,499,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8448265401163111272" at="63,0,64,0" concept="8" trace="MapLiteral" />
-      <node id="8448265401163111272" at="147,50,148,49" concept="1" />
+      <node id="8448265401163111272" at="65,0,66,0" concept="8" trace="MapLiteral" />
+      <node id="8448265401163111272" at="149,50,150,49" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8448265401163111272" at="70,0,71,0" concept="2" trace="myConceptMapLiteral" />
@@ -2334,8 +2334,8 @@
       <scope id="8448265401163111273" at="386,46,393,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8448265401163111273" at="50,0,51,0" concept="8" trace="KeyValuePair" />
-      <node id="8448265401163111273" at="134,51,135,51" concept="1" />
+      <node id="8448265401163111273" at="52,0,53,0" concept="8" trace="KeyValuePair" />
+      <node id="8448265401163111273" at="136,51,137,51" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8448265401163111273" at="57,0,58,0" concept="2" trace="myConceptKeyValuePair" />
@@ -2374,8 +2374,8 @@
       <scope id="8448265401163555724" at="532,43,539,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8448265401163555724" at="68,0,69,0" concept="8" trace="MapWithOp" />
-      <node id="8448265401163555724" at="152,50,153,48" concept="1" />
+      <node id="8448265401163555724" at="70,0,71,0" concept="8" trace="MapWithOp" />
+      <node id="8448265401163555724" at="154,50,155,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8448265401163555724" at="75,0,76,0" concept="2" trace="myConceptMapWithOp" />
@@ -2409,8 +2409,8 @@
       <scope id="8448265401163714133" at="540,46,547,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8448265401163714133" at="69,0,70,0" concept="8" trace="MapWithoutOp" />
-      <node id="8448265401163714133" at="153,48,154,51" concept="1" />
+      <node id="8448265401163714133" at="71,0,72,0" concept="8" trace="MapWithoutOp" />
+      <node id="8448265401163714133" at="155,48,156,51" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8448265401163714133" at="76,0,77,0" concept="2" trace="myConceptMapWithoutOp" />
@@ -2444,8 +2444,8 @@
       <scope id="8694548031077039769" at="237,61,244,49" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8694548031077039769" at="29,0,30,0" concept="8" trace="ElementTypeConstraintSingle" />
-      <node id="8694548031077039769" at="113,63,114,66" concept="1" />
+      <node id="8694548031077039769" at="31,0,32,0" concept="8" trace="ElementTypeConstraintSingle" />
+      <node id="8694548031077039769" at="115,63,116,66" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8694548031077039769" at="36,0,37,0" concept="2" trace="myConceptElementTypeConstraintSingle" />
@@ -2479,8 +2479,8 @@
       <scope id="8694548031078300776" at="229,58,236,46" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8694548031078300776" at="28,0,29,0" concept="8" trace="ElementTypeConstraintMap" />
-      <node id="8694548031078300776" at="112,49,113,63" concept="1" />
+      <node id="8694548031078300776" at="30,0,31,0" concept="8" trace="ElementTypeConstraintMap" />
+      <node id="8694548031078300776" at="114,49,115,63" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8694548031078300776" at="35,0,36,0" concept="2" trace="myConceptElementTypeConstraintMap" />
@@ -2515,8 +2515,8 @@
       <scope id="8872269265511400449" at="221,44,228,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265511400449" at="27,0,28,0" concept="8" trace="DistinctOp" />
-      <node id="8872269265511400449" at="111,49,112,49" concept="1" />
+      <node id="8872269265511400449" at="29,0,30,0" concept="8" trace="DistinctOp" />
+      <node id="8872269265511400449" at="113,49,114,49" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265511400449" at="34,0,35,0" concept="2" trace="myConceptDistinctOp" />
@@ -2552,8 +2552,8 @@
       <scope id="8872269265513219132" at="141,51,148,39" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265513219132" at="17,0,18,0" concept="8" trace="AsImmutableListOp" />
-      <node id="8872269265513219132" at="101,53,102,56" concept="1" />
+      <node id="8872269265513219132" at="19,0,20,0" concept="8" trace="AsImmutableListOp" />
+      <node id="8872269265513219132" at="103,53,104,56" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265513219132" at="24,0,25,0" concept="2" trace="myConceptAsImmutableListOp" />
@@ -2589,8 +2589,8 @@
       <scope id="8872269265514323710" at="213,44,220,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265514323710" at="26,0,27,0" concept="8" trace="ContainsOp" />
-      <node id="8872269265514323710" at="110,67,111,49" concept="1" />
+      <node id="8872269265514323710" at="28,0,29,0" concept="8" trace="ContainsOp" />
+      <node id="8872269265514323710" at="112,67,113,49" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265514323710" at="33,0,34,0" concept="2" trace="myConceptContainsOp" />
@@ -2625,8 +2625,8 @@
       <scope id="8872269265514351708" at="585,65,591,53" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265514351708" at="75,0,76,0" concept="8" trace="OneCollBaseTypedArgCollectionOp" />
-      <node id="8872269265514351708" at="159,66,160,70" concept="1" />
+      <node id="8872269265514351708" at="77,0,78,0" concept="8" trace="OneCollBaseTypedArgCollectionOp" />
+      <node id="8872269265514351708" at="161,66,162,70" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265514351708" at="82,0,83,0" concept="2" trace="myConceptOneCollBaseTypedArgCollectionOp" />
@@ -2661,8 +2661,8 @@
       <scope id="8872269265515327232" at="578,61,584,49" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265515327232" at="74,0,75,0" concept="8" trace="OneArgPredicateCollectionOp" />
-      <node id="8872269265515327232" at="158,57,159,66" concept="1" />
+      <node id="8872269265515327232" at="76,0,77,0" concept="8" trace="OneArgPredicateCollectionOp" />
+      <node id="8872269265515327232" at="160,57,161,66" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265515327232" at="81,0,82,0" concept="2" trace="myConceptOneArgPredicateCollectionOp" />
@@ -2700,8 +2700,8 @@
       <scope id="8872269265515619803" at="124,39,131,27" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265515619803" at="15,0,16,0" concept="8" trace="AnyOp" />
-      <node id="8872269265515619803" at="99,52,100,44" concept="1" />
+      <node id="8872269265515619803" at="17,0,18,0" concept="8" trace="AnyOp" />
+      <node id="8872269265515619803" at="101,52,102,44" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265515619803" at="22,0,23,0" concept="2" trace="myConceptAnyOp" />
@@ -2737,8 +2737,8 @@
       <scope id="8872269265518788050" at="107,39,114,27" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265518788050" at="13,0,14,0" concept="8" trace="AllOp" />
-      <node id="8872269265518788050" at="97,63,98,44" concept="1" />
+      <node id="8872269265518788050" at="15,0,16,0" concept="8" trace="AllOp" />
+      <node id="8872269265518788050" at="99,63,100,44" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265518788050" at="20,0,21,0" concept="2" trace="myConceptAllOp" />
@@ -2774,8 +2774,8 @@
       <scope id="8872269265520080263" at="616,41,623,29" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265520080263" at="79,0,80,0" concept="8" trace="SetType" />
-      <node id="8872269265520080263" at="163,49,164,46" concept="1" />
+      <node id="8872269265520080263" at="81,0,82,0" concept="8" trace="SetType" />
+      <node id="8872269265520080263" at="165,49,166,46" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265520080263" at="86,0,87,0" concept="2" trace="myConceptSetType" />
@@ -2811,8 +2811,8 @@
       <scope id="8872269265520081293" at="608,44,615,32" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265520081293" at="78,0,79,0" concept="8" trace="SetLiteral" />
-      <node id="8872269265520081293" at="162,48,163,49" concept="1" />
+      <node id="8872269265520081293" at="80,0,81,0" concept="8" trace="SetLiteral" />
+      <node id="8872269265520081293" at="164,48,165,49" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265520081293" at="85,0,86,0" concept="2" trace="myConceptSetLiteral" />
@@ -2852,8 +2852,8 @@
       <scope id="8872269265522211270" at="149,50,156,38" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="8872269265522211270" at="18,0,19,0" concept="8" trace="AsImmutableSetOp" />
-      <node id="8872269265522211270" at="102,56,103,55" concept="1" />
+      <node id="8872269265522211270" at="20,0,21,0" concept="8" trace="AsImmutableSetOp" />
+      <node id="8872269265522211270" at="104,56,105,55" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="8872269265522211270" at="25,0,26,0" concept="2" trace="myConceptAsImmutableSetOp" />
@@ -2889,8 +2889,8 @@
       <scope id="890435239346753529" at="648,46,655,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="890435239346753529" at="83,0,84,0" concept="8" trace="SimpleSortOp" />
-      <node id="890435239346753529" at="167,51,168,50" concept="1" />
+      <node id="890435239346753529" at="85,0,86,0" concept="8" trace="SimpleSortOp" />
+      <node id="890435239346753529" at="169,51,170,50" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="890435239346753529" at="90,0,91,0" concept="2" trace="myConceptSimpleSortOp" />
@@ -2927,8 +2927,8 @@
       <scope id="890442848561696122" at="458,47,465,35" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="890442848561696122" at="59,0,60,0" concept="8" trace="ListWithoutOp" />
-      <node id="890442848561696122" at="143,49,144,51" concept="1" />
+      <node id="890442848561696122" at="61,0,62,0" concept="8" trace="ListWithoutOp" />
+      <node id="890442848561696122" at="145,49,146,51" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="890442848561696122" at="66,0,67,0" concept="2" trace="myConceptListWithoutOp" />
@@ -2962,8 +2962,8 @@
       <scope id="890442848561707151" at="410,46,417,34" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="890442848561707151" at="53,0,54,0" concept="8" trace="ListInsertOp" />
-      <node id="890442848561707151" at="137,45,138,50" concept="1" />
+      <node id="890442848561707151" at="55,0,56,0" concept="8" trace="ListInsertOp" />
+      <node id="890442848561707151" at="139,45,140,50" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="890442848561707151" at="60,0,61,0" concept="2" trace="myConceptListInsertOp" />
@@ -3001,8 +3001,8 @@
       <scope id="9096503253604707548" at="205,62,212,50" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="9096503253604707548" at="25,0,26,0" concept="8" trace="ConditionalCollectionElement" />
-      <node id="9096503253604707548" at="109,53,110,67" concept="1" />
+      <node id="9096503253604707548" at="27,0,28,0" concept="8" trace="ConditionalCollectionElement" />
+      <node id="9096503253604707548" at="111,53,112,67" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="9096503253604707548" at="32,0,33,0" concept="2" trace="myConceptConditionalCollectionElement" />
@@ -3041,8 +3041,8 @@
       <scope id="9096503253604707552" at="664,57,671,45" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="9096503253604707552" at="85,0,86,0" concept="8" trace="SpreadCollectionElement" />
-      <node id="9096503253604707552" at="169,45,170,62" concept="1" />
+      <node id="9096503253604707552" at="87,0,88,0" concept="8" trace="SpreadCollectionElement" />
+      <node id="9096503253604707552" at="171,45,172,62" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="9096503253604707552" at="92,0,93,0" concept="2" trace="myConceptSpreadCollectionElement" />
@@ -3078,8 +3078,8 @@
       <scope id="9097157441616112342" at="342,47,347,35" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="9097157441616112342" at="44,0,45,0" concept="8" trace="IProvideIndex" />
-      <node id="9097157441616112342" at="128,59,129,52" concept="1" />
+      <node id="9097157441616112342" at="46,0,47,0" concept="8" trace="IProvideIndex" />
+      <node id="9097157441616112342" at="130,59,131,52" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="9097157441616112342" at="51,0,52,0" concept="2" trace="myConceptIProvideIndex" />
@@ -3119,8 +3119,8 @@
       <scope id="9097157441620016186" at="292,43,299,31" />
     </file>
     <file name="LanguageConceptSwitch.java">
-      <node id="9097157441620016186" at="36,0,37,0" concept="8" trace="ForeachOp" />
-      <node id="9097157441620016186" at="120,45,121,48" concept="1" />
+      <node id="9097157441620016186" at="38,0,39,0" concept="8" trace="ForeachOp" />
+      <node id="9097157441620016186" at="122,45,123,48" concept="1" />
     </file>
     <file name="StructureAspectDescriptor.java">
       <node id="9097157441620016186" at="43,0,44,0" concept="2" trace="myConceptForeachOp" />
