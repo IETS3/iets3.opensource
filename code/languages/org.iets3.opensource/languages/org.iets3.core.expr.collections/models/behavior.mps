@@ -176,15 +176,9 @@
       </concept>
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
-      <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
-      </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
       </concept>
     </language>
     <language id="3a13115c-633c-4c5c-bbcc-75c4219e9555" name="jetbrains.mps.lang.quotation">
@@ -217,7 +211,6 @@
       <concept id="1176544042499" name="jetbrains.mps.lang.typesystem.structure.Node_TypeOperation" flags="nn" index="3JvlWi" />
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="1204834851141" name="jetbrains.mps.lang.smodel.structure.PoundExpression" flags="ng" index="25Kdxt">
         <child id="1204834868751" name="expression" index="25KhWn" />
       </concept>
@@ -281,6 +274,14 @@
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
     <language id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections">
@@ -1782,7 +1783,7 @@
                       <node concept="2GrUjf" id="1wpDbQfX8Gw" role="2Oq$k0">
                         <ref role="2Gs0qQ" node="1wpDbQfX8Gp" resolve="e" />
                       </node>
-                      <node concept="2qgKlT" id="1wpDbQfX8Gu" role="2OqNvi">
+                      <node concept="3zqWPK" id="5nHj6gFt77C" role="2OqNvi">
                         <ref role="37wK5l" to="pbu6:4Y0vh0cfqjE" resolve="renderReadable" />
                       </node>
                     </node>
@@ -1822,19 +1823,118 @@
         </node>
       </node>
       <node concept="P$JXv" id="1wpDbQfX8GI" role="lGtFl">
-        <node concept="TZ5HA" id="1wpDbQfX8GJ" role="TZ5H$">
-          <node concept="1dT_AC" id="1wpDbQfX8GK" role="1dT_Ay">
-            <property role="1dT_AB" value="Whether the elements are laid out one per line: explicitly requested, or required because" />
+        <node concept="1PaTwC" id="5nHj6gFsBxX" role="1Vez_I">
+          <node concept="3oM_SD" id="5nHj6gFsBxY" role="1PaTwD">
+            <property role="3oM_SC" value="Whether" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBxZ" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy0" role="1PaTwD">
+            <property role="3oM_SC" value="elements" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy1" role="1PaTwD">
+            <property role="3oM_SC" value="are" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy2" role="1PaTwD">
+            <property role="3oM_SC" value="laid" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy3" role="1PaTwD">
+            <property role="3oM_SC" value="out" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy4" role="1PaTwD">
+            <property role="3oM_SC" value="one" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy5" role="1PaTwD">
+            <property role="3oM_SC" value="per" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy6" role="1PaTwD">
+            <property role="3oM_SC" value="line:" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy7" role="1PaTwD">
+            <property role="3oM_SC" value="explicitly" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy8" role="1PaTwD">
+            <property role="3oM_SC" value="requested," />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBy9" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBya" role="1PaTwD">
+            <property role="3oM_SC" value="required" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByb" role="1PaTwD">
+            <property role="3oM_SC" value="because" />
           </node>
         </node>
-        <node concept="TZ5HA" id="1wpDbQfX8GL" role="TZ5H$">
-          <node concept="1dT_AC" id="1wpDbQfX8GM" role="1dT_Ay">
-            <property role="1dT_AB" value="an element is big, carries a documentation comment (shown above the element), or the" />
+        <node concept="1PaTwC" id="5nHj6gFsByc" role="1Vez_I">
+          <node concept="3oM_SD" id="5nHj6gFsByd" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBye" role="1PaTwD">
+            <property role="3oM_SC" value="element" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByf" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByg" role="1PaTwD">
+            <property role="3oM_SC" value="big," />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByh" role="1PaTwD">
+            <property role="3oM_SC" value="carries" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByi" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByj" role="1PaTwD">
+            <property role="3oM_SC" value="documentation" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByk" role="1PaTwD">
+            <property role="3oM_SC" value="comment" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByl" role="1PaTwD">
+            <property role="3oM_SC" value="(shown" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsBym" role="1PaTwD">
+            <property role="3oM_SC" value="above" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByn" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByo" role="1PaTwD">
+            <property role="3oM_SC" value="element)," />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByp" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByq" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
           </node>
         </node>
-        <node concept="TZ5HA" id="1wpDbQfX8GN" role="TZ5H$">
-          <node concept="1dT_AC" id="1wpDbQfX8GO" role="1dT_Ay">
-            <property role="1dT_AB" value="literal would otherwise produce a very long line." />
+        <node concept="1PaTwC" id="5nHj6gFsByr" role="1Vez_I">
+          <node concept="3oM_SD" id="5nHj6gFsBys" role="1PaTwD">
+            <property role="3oM_SC" value="literal" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByt" role="1PaTwD">
+            <property role="3oM_SC" value="would" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByu" role="1PaTwD">
+            <property role="3oM_SC" value="otherwise" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByv" role="1PaTwD">
+            <property role="3oM_SC" value="produce" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByw" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByx" role="1PaTwD">
+            <property role="3oM_SC" value="very" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByy" role="1PaTwD">
+            <property role="3oM_SC" value="long" />
+          </node>
+          <node concept="3oM_SD" id="5nHj6gFsByz" role="1PaTwD">
+            <property role="3oM_SC" value="line." />
           </node>
         </node>
       </node>
@@ -5903,7 +6003,7 @@
                       <ref role="3Tt5mk" to="700h:7SXhoe9iMNu" resolve="condition" />
                     </node>
                   </node>
-                  <node concept="2qgKlT" id="7SXhoe9iMO3" role="2OqNvi">
+                  <node concept="3zqWPK" id="5nHj6gFt77I" role="2OqNvi">
                     <ref role="37wK5l" to="pbu6:4Y0vh0cfqjE" resolve="renderReadable" />
                   </node>
                 </node>
@@ -5919,7 +6019,7 @@
                   <ref role="3Tt5mk" to="700h:7SXhoe9iMNv" resolve="then" />
                 </node>
               </node>
-              <node concept="2qgKlT" id="7SXhoe9iMO9" role="2OqNvi">
+              <node concept="3zqWPK" id="5nHj6gFt77F" role="2OqNvi">
                 <ref role="37wK5l" to="pbu6:4Y0vh0cfqjE" resolve="renderReadable" />
               </node>
             </node>
@@ -5981,7 +6081,7 @@
                   <ref role="3Tt5mk" to="700h:7SXhoe9iMNy" resolve="collection" />
                 </node>
               </node>
-              <node concept="2qgKlT" id="7SXhoe9iMOz" role="2OqNvi">
+              <node concept="3zqWPK" id="5nHj6gFt77L" role="2OqNvi">
                 <ref role="37wK5l" to="pbu6:4Y0vh0cfqjE" resolve="renderReadable" />
               </node>
             </node>

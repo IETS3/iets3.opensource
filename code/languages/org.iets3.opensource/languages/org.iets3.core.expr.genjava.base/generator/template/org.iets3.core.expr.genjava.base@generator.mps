@@ -403,7 +403,6 @@
       <concept id="1176544042499" name="jetbrains.mps.lang.typesystem.structure.Node_TypeOperation" flags="nn" index="3JvlWi" />
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="1179168000618" name="jetbrains.mps.lang.smodel.structure.Node_GetIndexInParentOperation" flags="nn" index="2bSWHS" />
       <concept id="1177026924588" name="jetbrains.mps.lang.smodel.structure.RefConcept_Reference" flags="nn" index="chp4Y">
         <reference id="1177026940964" name="conceptDeclaration" index="cht4Q" />
@@ -3459,7 +3458,7 @@
           <node concept="3clFbF" id="7SXhoe9Jj4n" role="3cqZAp">
             <node concept="2OqwBi" id="7SXhoe9Jj4o" role="3clFbG">
               <node concept="30H73N" id="7SXhoe9Jj4p" role="2Oq$k0" />
-              <node concept="2qgKlT" id="7SXhoe9Jj4q" role="2OqNvi">
+              <node concept="3zqWPK" id="5nHj6gFya4Z" role="2OqNvi">
                 <ref role="37wK5l" to="8q4f:7SXhoe9Hw7Y" resolve="hasConditionalOrSpreadElements" />
               </node>
             </node>
@@ -3782,7 +3781,7 @@
           <node concept="3clFbF" id="7SXhoe9Jj4H" role="3cqZAp">
             <node concept="2OqwBi" id="7SXhoe9Jj4I" role="3clFbG">
               <node concept="30H73N" id="7SXhoe9Jj4J" role="2Oq$k0" />
-              <node concept="2qgKlT" id="7SXhoe9Jj4K" role="2OqNvi">
+              <node concept="3zqWPK" id="5nHj6gFya4X" role="2OqNvi">
                 <ref role="37wK5l" to="8q4f:7SXhoe9Hw8n" resolve="hasConditionalOrSpreadElements" />
               </node>
             </node>
