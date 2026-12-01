@@ -636,6 +636,58 @@
       <unit id="5088826354701256938" at="8,0,15,0" name="org.iets3.core.plugin.plugin.SpecConfigHelper" />
     </file>
   </root>
+  <root nodeRef="r:cdcdec44-a636-42c8-b599-c146eb2ca77d(org.iets3.core.plugin.plugin)/6201753739589287950">
+    <file name="IRunManuallyScope.java">
+      <node id="6201753739589287953" at="7,0,8,0" concept="7" trace="run#(Ljava/lang/Runnable;)V" />
+      <scope id="6201753739589287953" at="7,0,8,0">
+        <var name="checks" id="6201753739589287959" />
+      </scope>
+      <unit id="6201753739589287950" at="6,0,9,0" name="org.iets3.core.plugin.plugin.IRunManuallyScope" />
+    </file>
+  </root>
+  <root nodeRef="r:cdcdec44-a636-42c8-b599-c146eb2ca77d(org.iets3.core.plugin.plugin)/6201753739589409322">
+    <file name="RunManuallyScopes.java">
+      <node id="6201753739589409325" at="11,0,12,0" concept="12" trace="SCOPES" />
+      <node id="6201753739589409353" at="16,56,17,116" concept="10" />
+      <node id="6201753739589409377" at="17,116,18,121" concept="10" />
+      <node id="6201753739589409399" at="18,121,19,101" concept="10" />
+      <node id="6201753739589409418" at="19,101,20,52" concept="2" />
+      <node id="6201753739589409437" at="22,58,23,55" concept="2" />
+      <node id="6201753739589409456" at="25,51,26,85" concept="10" />
+      <node id="6201753739589409473" at="26,85,27,65" concept="2" />
+      <node id="6201753739589409513" at="30,33,31,19" concept="2" />
+      <node id="6201753739589409520" at="31,19,32,13" concept="9" />
+      <node id="6201753739589409521" at="33,5,34,98" concept="2" />
+      <node id="6201753739589409336" at="13,0,15,0" concept="1" trace="RunManuallyScopes#()V" />
+      <node id="6201753739589409427" at="22,0,25,0" concept="13" trace="unregister#(Lorg/iets3/core/plugin/plugin/IRunManuallyScope;)V" />
+      <node id="6201753739589409446" at="25,0,29,0" concept="13" trace="runInScopes#(Ljava/lang/Runnable;)V" />
+      <node id="6201753739589409500" at="29,109,33,5" concept="6" />
+      <node id="6201753739589409343" at="16,0,22,0" concept="13" trace="register#(Lorg/iets3/core/plugin/plugin/IRunManuallyScope;)V" />
+      <node id="6201753739589409483" at="29,0,36,0" concept="13" trace="runFrom#(Ljava/util/List;ILjava/lang/Runnable;)V" />
+      <scope id="6201753739589409341" at="13,31,13,31" />
+      <scope id="6201753739589409436" at="22,58,23,55" />
+      <scope id="6201753739589409336" at="13,0,15,0" />
+      <scope id="6201753739589409455" at="25,51,27,65" />
+      <scope id="6201753739589409512" at="30,33,32,13" />
+      <scope id="6201753739589409427" at="22,0,25,0">
+        <var name="scope" id="6201753739589409433" />
+      </scope>
+      <scope id="6201753739589409352" at="16,56,20,52" />
+      <scope id="6201753739589409446" at="25,0,29,0">
+        <var name="checks" id="6201753739589409452" />
+      </scope>
+      <scope id="6201753739589409499" at="29,109,34,98" />
+      <scope id="6201753739589409343" at="16,0,22,0">
+        <var name="scope" id="6201753739589409349" />
+      </scope>
+      <scope id="6201753739589409483" at="29,0,36,0">
+        <var name="checks" id="6201753739589409496" />
+        <var name="index" id="6201753739589409493" />
+        <var name="scopes" id="6201753739589409489" />
+      </scope>
+      <unit id="6201753739589409322" at="10,0,37,0" name="org.iets3.core.plugin.plugin.RunManuallyScopes" />
+    </file>
+  </root>
   <root nodeRef="r:cdcdec44-a636-42c8-b599-c146eb2ca77d(org.iets3.core.plugin.plugin)/6522391450369965191">
     <file name="ManuallyTriggeredAnalysesGroup_ActionGroup.java">
       <node id="6522391450369965191" at="10,0,11,0" concept="12" trace="ID" />
@@ -1122,7 +1174,7 @@
   </root>
   <root nodeRef="r:cdcdec44-a636-42c8-b599-c146eb2ca77d(org.iets3.core.plugin.plugin)/8947755611254274050">
     <file name="RunManuallyWithProgress.java">
-      <node id="8947755611254274087" at="22,149,23,91" concept="2" />
+      <node id="8947755611254274087" at="22,155,23,128" concept="2" />
       <node id="1559345515801664556" at="26,103,27,62" concept="8" />
       <node id="1559345515801664569" at="27,62,28,87" concept="8" />
       <node id="1559345515801664589" at="29,28,30,40" concept="2" />
@@ -1139,7 +1191,7 @@
       <node id="1559345515801664604" at="32,17,40,5" concept="5" />
       <node id="1559345515801664536" at="26,0,43,0" concept="13" trace="runNodes#(Ljetbrains/mps/openapi/editor/EditorContext;Ljava/lang/Iterable;Ljava/lang/Iterable;)V" />
       <scope id="8947755611254274059" at="19,36,19,36" />
-      <scope id="8947755611254274086" at="22,149,23,91" />
+      <scope id="8947755611254274086" at="22,155,23,128" />
       <scope id="1559345515801664588" at="29,28,30,40" />
       <scope id="8947755611254274054" at="19,0,21,0" />
       <scope id="1559345515801664619" at="34,30,36,84" />
