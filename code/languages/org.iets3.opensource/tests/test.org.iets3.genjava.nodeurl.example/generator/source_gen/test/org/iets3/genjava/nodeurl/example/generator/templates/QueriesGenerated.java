@@ -53,8 +53,10 @@ public class QueriesGenerated extends QueryProviderBase {
     return SPropertyOperations.getInteger(_context.getNode(), PROPS.expected$DyZy);
   }
   public static Object propertyMacro_GetValue_0_5(final PropertyMacroContext _context) {
-    // the persistent reference stored while lowering, not the IR node itself
-    return SourceNodeUrls.forReferenceString(SPropertyOperations.getString(_context.getNode(), PROPS.sourceRef$wPyH));
+    // the persistent reference stored while lowering, not tracing (the IR node has no original);
+    // empty instead of null, because a null property value would be generated as the string literal "null"
+    String url = SourceNodeUrls.forReferenceString(SPropertyOperations.getString(_context.getNode(), PROPS.sourceRef$wPyH));
+    return ((url == null ? "" : url));
   }
   public static Object propertyMacro_GetValue_0_6(final PropertyMacroContext _context) {
     return SPropertyOperations.getString(_context.getNode(), PROPS.name$MnvL);

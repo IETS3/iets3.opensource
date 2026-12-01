@@ -15,6 +15,7 @@ import org.jetbrains.mps.openapi.persistence.PersistenceFacade;
 import jetbrains.mps.ide.httpsupport.runtime.base.HttpSupportUtil;
 import org.junit.Assert;
 import org.iets3.core.expr.genjava.tests.genutil.SourceNodeUrls;
+import jetbrains.mps.ide.httpsupport.manager.plugin.MPSInternalPortManager;
 
 @MPSLaunch
 public class SourceNodeUrlsMatchHttpSupport_Test extends BaseTransformationTest {
@@ -44,11 +45,15 @@ public class SourceNodeUrlsMatchHttpSupport_Test extends BaseTransformationTest 
     public void test_sameUrlAsHttpSupport() throws Exception {
       initTestNodes();
       runWithinCommand(() -> {
-        // the port is fixed to 63320 by design, while HttpSupportUtil uses the port of the running IDE; the encoding must match
-        String[] references = new String[]{"r:a82269c7-66d1-4d66-b49d-c7d2453fe1a8(test.org.iets3.genjava.nodeurl.fixtures)/1751826472182681560", "r:a82269c7-66d1-4d66-b49d-c7d2453fe1a8(my.mödel~v1@tests)/42"};
+        // generated code uses the fixed port 63320, HttpSupportUtil the port of the running IDE; the encoding must match.
+        // the references cover non-ASCII characters, '~', '@', '*' and a space (the characters URLEncoder treats differently);
+        // model names can't contain a space, foreign node ids can
+        String[] references = new String[]{"r:a82269c7-66d1-4d66-b49d-c7d2453fe1a8(test.org.iets3.genjava.nodeurl.fixtures)/1751826472182681560", "r:a82269c7-66d1-4d66-b49d-c7d2453fe1a8(my.mödel~v1@tests)/42", "r:a82269c7-66d1-4d66-b49d-c7d2453fe1a8(my.model*v2)/~a b*c"};
         for (String reference : references) {
           SNodeReference parsed = PersistenceFacade.getInstance().createNodeReference(reference);
           String expected = HttpSupportUtil.getURL(parsed);
+          // TestRunner (MPS-side tests) replaces the fixed port by the port of the running IDE
+          Assert.assertEquals(expected, SourceNodeUrls.withPort(SourceNodeUrls.forReference(parsed), MPSInternalPortManager.getCurrentPort()));
           expected = expected.substring(expected.indexOf("/node?ref="));
           Assert.assertEquals("http://127.0.0.1:63320" + expected, SourceNodeUrls.forReferenceString(reference));
           Assert.assertEquals("http://127.0.0.1:63320" + expected, SourceNodeUrls.forReference(parsed));

@@ -7,6 +7,7 @@ import org.junit.Assert;
 import org.iets3.core.expr.tests.behavior.IEvalResult;
 import org.iets3.core.expr.tests.behavior.AbstractTestItem__BehaviorDescriptor;
 import org.iets3.core.expr.genjava.tests.genutil.SourceNodeUrls;
+import jetbrains.mps.ide.httpsupport.manager.plugin.MPSInternalPortManager;
 
 public class TestRunner {
 
@@ -19,7 +20,20 @@ public class TestRunner {
   }
 
   private static String nodeUrlSuffix(SNode node) {
-    String url = SourceNodeUrls.forNode(node);
+    String url = SourceNodeUrls.withPort(SourceNodeUrls.forNode(node), currentPort());
     return ((url == null ? "" : " [" + url + "]"));
+  }
+
+  /**
+   * Port of the HTTP support of the running MPS (Registry key ide.httpsupport.internalPort), so the URL opens the node
+   * in the MPS instance that runs the test. 63320 if MPS has no application (e.g. generation without IDE platform)
+   * or the HTTP support classes are not available.
+   */
+  private static int currentPort() {
+    try {
+      return MPSInternalPortManager.getCurrentPort();
+    } catch (RuntimeException | LinkageError e) {
+      return 63320;
+    }
   }
 }

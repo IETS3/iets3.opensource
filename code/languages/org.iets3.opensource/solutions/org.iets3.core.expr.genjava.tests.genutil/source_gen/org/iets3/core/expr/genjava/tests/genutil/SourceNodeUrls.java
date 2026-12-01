@@ -18,6 +18,14 @@ import java.nio.charset.StandardCharsets;
  * 
  * Generators that lower test nodes to an intermediate representation call originalReference while the source node
  * is still an input, store the result in the intermediate node and later call forReferenceString with it.
+ * 
+ * Integrating a custom test generator (full guide: docs/generated-test-node-urls.md,
+ * https://github.com/IETS3/iets3.opensource/blob/maintenance/mps20251/docs/generated-test-node-urls.md):
+ * 1. Depend on org.iets3.core.expr.genjava.tests.genutil in the generator and on org.iets3.core.expr.genjava.tests.rt in the generated tests.
+ * 2. While lowering, store originalReference(sourceNode, genContext) in the intermediate node.
+ * 3. In the Java step, put forReferenceString(storedReference) into a string literal, "" if it returns null (a null property is generated as "null").
+ * 4. Wrap the generated test body: try { ... } catch (Throwable t) { throw SourceNodeFailures.attach(t, url); }
+ * Example language: test.org.iets3.genjava.nodeurl.example; its tests: test.org.iets3.genjava.nodeurl.
  */
 public class SourceNodeUrls {
   /**
@@ -96,5 +104,16 @@ public class SourceNodeUrls {
   private static String encode(String value) {
     // same output as netty QueryStringEncoder, which MPS uses for node URLs: %20 for space, '~' unencoded
     return URLEncoder.encode(value, StandardCharsets.UTF_8).replace("+", "%20").replace("%7E", "~");
+  }
+
+  /**
+   * The node URL url with the port replaced by port, or url unchanged if it is null or does not start with URL_PREFIX.
+   * For code that runs inside MPS and knows the port of its HTTP support, e.g. TestRunner.
+   */
+  public static String withPort(String url, int port) {
+    if (url == null || !(url.startsWith(SourceNodeUrls.URL_PREFIX))) {
+      return url;
+    }
+    return "http://127.0.0.1:" + port + "/node?ref=" + url.substring(SourceNodeUrls.URL_PREFIX.length());
   }
 }

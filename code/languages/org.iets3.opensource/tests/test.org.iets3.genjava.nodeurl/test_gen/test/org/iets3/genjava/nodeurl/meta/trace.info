@@ -54,34 +54,40 @@
       <node id="1751826472182751828" at="85,109,86,98" concept="1" />
       <node id="1751826472182751838" at="86,98,87,82" concept="5" />
       <node id="1751826472182751839" at="87,82,88,104" concept="1" />
-      <node id="1751826472182694070" at="94,101,95,90" concept="5" />
-      <node id="1751826472182694078" at="96,36,97,95" concept="11" />
-      <node id="1751826472182694095" at="99,40,100,18" concept="6" />
-      <node id="1751826472182694105" at="101,5,102,50" concept="5" />
-      <node id="1751826472182694109" at="102,50,103,34" concept="6" />
-      <node id="1751826472182684698" at="109,89,110,71" concept="5" />
-      <node id="1751826472182684720" at="111,122,112,90" concept="11" />
-      <node id="1751826472182684741" at="113,5,114,135" concept="6" />
-      <node id="1751826472182766748" at="117,92,118,71" concept="6" />
-      <node id="1751826472182694071" at="95,90,98,5" concept="3" />
-      <node id="1751826472182694088" at="98,5,101,5" concept="3" />
-      <node id="1751826472182684699" at="110,71,113,5" concept="3" />
-      <node id="1751826472182766729" at="117,0,120,0" concept="9" trace="isA#(Ljava/lang/Object;Ljava/lang/String;)Z" />
+      <node id="8193916907360592908" at="91,75,92,113" concept="7" />
+      <node id="8193916907360592933" at="92,113,93,53" concept="5" />
+      <node id="8193916907360592934" at="93,53,94,71" concept="1" />
+      <node id="8193916907360592939" at="94,71,95,73" concept="1" />
+      <node id="8193916907360592944" at="95,73,96,51" concept="1" />
+      <node id="1751826472182694070" at="102,101,103,90" concept="5" />
+      <node id="1751826472182694078" at="104,36,105,95" concept="11" />
+      <node id="1751826472182694095" at="107,40,108,18" concept="6" />
+      <node id="1751826472182694105" at="109,5,110,50" concept="5" />
+      <node id="1751826472182694109" at="110,50,111,34" concept="6" />
+      <node id="1751826472182684698" at="117,89,118,71" concept="5" />
+      <node id="1751826472182684720" at="119,122,120,90" concept="11" />
+      <node id="1751826472182684741" at="121,5,122,135" concept="6" />
+      <node id="1751826472182766748" at="125,92,126,71" concept="6" />
+      <node id="1751826472182694071" at="103,90,106,5" concept="3" />
+      <node id="1751826472182694088" at="106,5,109,5" concept="3" />
+      <node id="1751826472182684699" at="118,71,121,5" concept="3" />
+      <node id="1751826472182766729" at="125,0,128,0" concept="9" trace="isA#(Ljava/lang/Object;Ljava/lang/String;)Z" />
       <node id="1751826472182704688" at="44,0,50,0" concept="4" trace="test_passingTestsHaveNoFailure#()V" />
       <node id="1751826472182715814" at="50,0,56,0" concept="4" trace="test_vectorRowsLinkToTheirOriginalRows#()V" />
       <node id="1751826472182727294" at="56,0,62,0" concept="4" trace="test_repeatedExecutionsShareTheCheckUrl#()V" />
       <node id="1751826472182739059" at="62,0,68,0" concept="4" trace="test_loweredNodesAreNotTraceableSoTheIrCarriesTheReference#()V" />
       <node id="1751826472182751749" at="68,0,75,0" concept="4" trace="test_standardAssertionStaysFailureWithItemUrl#()V" />
       <node id="1751826472182751816" at="83,0,90,0" concept="4" trace="test_attachKeepsExistingUrlsAndSkippedTests#()V" />
-      <node id="1751826472182684684" at="109,0,116,0" concept="9" trace="referenceIn#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="1751826472182684684" at="117,0,124,0" concept="9" trace="referenceIn#(Ljava/lang/String;)Ljava/lang/String;" />
       <node id="1751826472182751779" at="75,0,83,0" concept="4" trace="test_standardEvaluationErrorStaysErrorWithItemUrl#()V" />
+      <node id="8193916907360592904" at="90,0,98,0" concept="4" trace="test_testAttachWithoutUrlKeepsTheFailure#()V" />
       <node id="1751826472182703709" at="26,0,35,0" concept="4" trace="test_customAssertionMismatchStaysFailureWithCheckUrl#()V" />
       <node id="1751826472182704646" at="35,0,44,0" concept="4" trace="test_customExceptionBeforeAssertionStaysErrorWithCheckUrl#()V" />
-      <node id="1751826472182684488" at="94,0,105,0" concept="9" trace="failureOf#(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Throwable;" />
-      <scope id="1751826472182694077" at="96,36,97,95" />
-      <scope id="1751826472182694094" at="99,40,100,18" />
-      <scope id="1751826472182684719" at="111,122,112,90" />
-      <scope id="1751826472182766738" at="117,92,118,71" />
+      <node id="1751826472182684488" at="102,0,113,0" concept="9" trace="failureOf#(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Throwable;" />
+      <scope id="1751826472182694077" at="104,36,105,95" />
+      <scope id="1751826472182694094" at="107,40,108,18" />
+      <scope id="1751826472182684719" at="119,122,120,90" />
+      <scope id="1751826472182766738" at="125,92,126,71" />
       <scope id="1751826472182704691" at="45,65,48,154" />
       <scope id="1751826472182715817" at="51,73,54,145">
         <var name="fixture" id="1751826472182715818" />
@@ -92,7 +98,7 @@
       <scope id="1751826472182739062" at="63,93,66,40">
         <var name="traced" id="1751826472182739080" />
       </scope>
-      <scope id="1751826472182766729" at="117,0,120,0">
+      <scope id="1751826472182766729" at="125,0,128,0">
         <var name="className" id="1751826472182766734" />
         <var name="value" id="1751826472182766732" />
       </scope>
@@ -106,7 +112,10 @@
       <scope id="1751826472182826348" at="76,84,81,119">
         <var name="failure" id="1751826472182826349" />
       </scope>
-      <scope id="1751826472182684691" at="109,89,114,135">
+      <scope id="8193916907360592907" at="91,75,96,51">
+        <var name="failure" id="8193916907360592928" />
+      </scope>
+      <scope id="1751826472182684691" at="117,89,122,135">
         <var name="start" id="1751826472182684692" />
       </scope>
       <scope id="1751826472182781572" at="27,87,33,119">
@@ -121,69 +130,74 @@
       <scope id="1751826472182739059" at="62,0,68,0" />
       <scope id="1751826472182751749" at="68,0,75,0" />
       <scope id="1751826472182751816" at="83,0,90,0" />
-      <scope id="1751826472182684684" at="109,0,116,0">
+      <scope id="1751826472182684684" at="117,0,124,0">
         <var name="message" id="1751826472182684687" />
       </scope>
       <scope id="1751826472182751779" at="75,0,83,0" />
+      <scope id="8193916907360592904" at="90,0,98,0" />
       <scope id="1751826472182703709" at="26,0,35,0" />
       <scope id="1751826472182704646" at="35,0,44,0" />
-      <scope id="1751826472182694059" at="94,101,103,34">
+      <scope id="1751826472182694059" at="102,101,111,34">
         <var name="failure" id="1751826472182694097" />
         <var name="result" id="1751826472182694060" />
       </scope>
-      <scope id="1751826472182684488" at="94,0,105,0">
+      <scope id="1751826472182684488" at="102,0,113,0">
         <var name="method" id="1751826472182694056" />
         <var name="testClass" id="1751826472182694054" />
       </scope>
-      <unit id="1751826472182684045" at="16,0,121,0" name="test.org.iets3.genjava.nodeurl.meta.SourceNodeUrlFailures_Test" />
+      <unit id="1751826472182684045" at="16,0,129,0" name="test.org.iets3.genjava.nodeurl.meta.SourceNodeUrlFailures_Test" />
     </file>
   </root>
   <root nodeRef="r:40c08193-f6c7-4a51-a01e-002faaa378ef(test.org.iets3.genjava.nodeurl.meta@tests)/1751826472182860376">
     <file name="SourceNodeUrlsMatchHttpSupport_Test.java">
-      <node id="1751826472182860376" at="24,48,25,60" concept="10" />
-      <node id="1751826472182860515" at="29,60,30,51" concept="1" />
-      <node id="1751826472182860376" at="35,52,36,19" concept="10" />
-      <node id="1751826472182860376" at="40,36,41,25" concept="1" />
-      <node id="1751826472182860515" at="44,62,45,22" concept="1" />
-      <node id="1751826472182872052" at="46,30,47,128" concept="7" />
-      <node id="1751826472182872083" at="47,128,48,210" concept="5" />
-      <node id="1751826472182872095" at="49,45,50,97" concept="5" />
-      <node id="1751826472182872100" at="50,97,51,59" concept="5" />
-      <node id="1751826472182872110" at="51,59,52,72" concept="1" />
-      <node id="1751826472182872111" at="52,72,53,113" concept="1" />
-      <node id="1751826472182872117" at="53,113,54,104" concept="1" />
-      <node id="1751826472182860376" at="21,0,23,0" concept="8" trace="ourParametersCacheExtension" />
-      <node id="1751826472182860376" at="24,0,27,0" concept="0" trace="SourceNodeUrlsMatchHttpSupport_Test#()V" />
-      <node id="1751826472182860376" at="35,0,38,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
-      <node id="1751826472182860515" at="28,0,32,0" concept="4" trace="test_sameUrlAsHttpSupport#()V" />
-      <node id="1751826472182860376" at="39,0,43,0" concept="4" trace="initTestNodes#()V" />
-      <node id="1751826472182872085" at="48,210,55,9" concept="2" />
-      <node id="1751826472182860515" at="45,22,56,9" concept="1" />
-      <node id="1751826472182860515" at="44,0,58,0" concept="4" trace="test_sameUrlAsHttpSupport#()V" />
-      <scope id="1751826472182860376" at="24,48,25,60" />
-      <scope id="1751826472182860515" at="29,60,30,51" />
-      <scope id="1751826472182860376" at="35,52,36,19" />
-      <scope id="1751826472182860376" at="40,36,41,25" />
-      <scope id="1751826472182860376" at="24,0,27,0" />
-      <scope id="1751826472182860376" at="35,0,38,0">
+      <node id="1751826472182860376" at="25,48,26,60" concept="10" />
+      <node id="1751826472182860515" at="30,60,31,51" concept="1" />
+      <node id="1751826472182860376" at="36,52,37,19" concept="10" />
+      <node id="1751826472182860376" at="41,36,42,25" concept="1" />
+      <node id="1751826472182860515" at="45,62,46,22" concept="1" />
+      <node id="8193916907360685991" at="47,30,48,122" concept="7" />
+      <node id="8193916907360686011" at="48,122,49,127" concept="7" />
+      <node id="8193916907360686029" at="49,127,50,66" concept="7" />
+      <node id="8193916907360686050" at="50,66,51,272" concept="5" />
+      <node id="8193916907360686062" at="52,45,53,97" concept="5" />
+      <node id="8193916907360686067" at="53,97,54,59" concept="5" />
+      <node id="8193916907360686068" at="54,59,55,95" concept="7" />
+      <node id="8193916907360686084" at="55,95,56,143" concept="1" />
+      <node id="8193916907360686099" at="56,143,57,72" concept="1" />
+      <node id="8193916907360686100" at="57,72,58,113" concept="1" />
+      <node id="8193916907360686106" at="58,113,59,104" concept="1" />
+      <node id="1751826472182860376" at="22,0,24,0" concept="8" trace="ourParametersCacheExtension" />
+      <node id="1751826472182860376" at="25,0,28,0" concept="0" trace="SourceNodeUrlsMatchHttpSupport_Test#()V" />
+      <node id="1751826472182860376" at="36,0,39,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="1751826472182860515" at="29,0,33,0" concept="4" trace="test_sameUrlAsHttpSupport#()V" />
+      <node id="1751826472182860376" at="40,0,44,0" concept="4" trace="initTestNodes#()V" />
+      <node id="8193916907360686052" at="51,272,60,9" concept="2" />
+      <node id="1751826472182860515" at="46,22,61,9" concept="1" />
+      <node id="1751826472182860515" at="45,0,63,0" concept="4" trace="test_sameUrlAsHttpSupport#()V" />
+      <scope id="1751826472182860376" at="25,48,26,60" />
+      <scope id="1751826472182860515" at="30,60,31,51" />
+      <scope id="1751826472182860376" at="36,52,37,19" />
+      <scope id="1751826472182860376" at="41,36,42,25" />
+      <scope id="1751826472182860376" at="25,0,28,0" />
+      <scope id="1751826472182860376" at="36,0,39,0">
         <var name="owner" id="1751826472182860376" />
       </scope>
-      <scope id="1751826472182860515" at="28,0,32,0" />
-      <scope id="1751826472182860376" at="39,0,43,0" />
-      <scope id="1751826472182872088" at="49,45,54,104">
-        <var name="expected" id="1751826472182872096" />
-        <var name="parsed" id="1751826472182872089" />
+      <scope id="1751826472182860515" at="29,0,33,0" />
+      <scope id="1751826472182860376" at="40,0,44,0" />
+      <scope id="8193916907360686055" at="52,45,59,104">
+        <var name="expected" id="8193916907360686063" />
+        <var name="parsed" id="8193916907360686056" />
       </scope>
-      <scope id="1751826472182872085" at="48,210,55,9">
-        <var name="reference" id="1751826472182872086" />
+      <scope id="8193916907360686052" at="51,272,60,9">
+        <var name="reference" id="8193916907360686053" />
       </scope>
-      <scope id="1751826472182860515" at="46,30,55,9">
-        <var name="references" id="1751826472182872075" />
+      <scope id="1751826472182860515" at="47,30,60,9">
+        <var name="references" id="8193916907360686041" />
       </scope>
-      <scope id="1751826472182860515" at="44,62,56,9" />
-      <scope id="1751826472182860515" at="44,0,58,0" />
-      <unit id="1751826472182860376" at="33,0,60,0" name="test.org.iets3.genjava.nodeurl.meta.SourceNodeUrlsMatchHttpSupport_Test$TestBody" />
-      <unit id="1751826472182860376" at="19,0,61,0" name="test.org.iets3.genjava.nodeurl.meta.SourceNodeUrlsMatchHttpSupport_Test" />
+      <scope id="1751826472182860515" at="45,62,61,9" />
+      <scope id="1751826472182860515" at="45,0,63,0" />
+      <unit id="1751826472182860376" at="34,0,65,0" name="test.org.iets3.genjava.nodeurl.meta.SourceNodeUrlsMatchHttpSupport_Test$TestBody" />
+      <unit id="1751826472182860376" at="20,0,66,0" name="test.org.iets3.genjava.nodeurl.meta.SourceNodeUrlsMatchHttpSupport_Test" />
     </file>
   </root>
 </debug-info>

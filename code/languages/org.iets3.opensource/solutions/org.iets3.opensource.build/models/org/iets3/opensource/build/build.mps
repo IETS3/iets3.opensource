@@ -7972,6 +7972,11 @@
             <ref role="3bR37D" node="1xfJekm$mwt" resolve="org.iets3.core.expr.genjava.tests.genutil" />
           </node>
         </node>
+        <node concept="1SiIV0" id="76QD0emj8zN" role="3bR37C">
+          <node concept="3bR9La" id="76QD0emj8zO" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:6pse5qHNhL7" resolve="jetbrains.mps.ide.httpsupport.manager" />
+          </node>
+        </node>
       </node>
       <node concept="1E1JtD" id="3iESbJs02VW" role="2G$12L">
         <property role="BnDLt" value="true" />

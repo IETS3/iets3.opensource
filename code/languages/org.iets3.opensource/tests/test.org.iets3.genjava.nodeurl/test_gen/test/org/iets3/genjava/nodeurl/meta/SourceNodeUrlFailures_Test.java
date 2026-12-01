@@ -87,6 +87,14 @@ public class SourceNodeUrlFailures_Test {
     AssumptionViolatedException skipped = new AssumptionViolatedException("skip");
     Assert.assertSame(skipped, SourceNodeFailures.attach(skipped, "http://127.0.0.1:63320/node?ref=a"));
   }
+  @Test
+  public void test_testAttachWithoutUrlKeepsTheFailure() throws Exception {
+    // generators pass "" when the test node has no original node (created during generation), see the URL macros
+    AssertionError failure = new AssertionError("x");
+    Assert.assertSame(failure, SourceNodeFailures.attach(failure, ""));
+    Assert.assertSame(failure, SourceNodeFailures.attach(failure, null));
+    Assert.assertEquals("x", failure.getMessage());
+  }
 
   /**
    * Runs one fixture test method standalone with JUnit and returns its failure, or null if it passed.

@@ -87,8 +87,10 @@ public class QueriesGenerated extends QueryProviderBase {
     return (String) ITestMethod__BehaviorDescriptor.getTestName_idhGBohAB.invoke(_context.getNode());
   }
   public static Object propertyMacro_GetValue_0_1(final PropertyMacroContext _context) {
-    // null (no URL, failures stay unchanged) if the test item was created during generation
-    return SourceNodeUrls.forNode(_context.getNode(), _context);
+    // empty (no URL, failures stay unchanged) if the test item was created during generation;
+    // a null property value would be generated as the string literal "null"
+    String url = SourceNodeUrls.forNode(_context.getNode(), _context);
+    return ((url == null ? "" : url));
   }
   public static Object propertyMacro_GetValue_1_0(final PropertyMacroContext _context) {
     return (String) TestSuite__BehaviorDescriptor.getSimpleClassNameForGenerator_id6VjyfUYe5Ll.invoke(_context.getNode());
