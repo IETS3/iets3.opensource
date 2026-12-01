@@ -43,9 +43,7 @@ import jetbrains.mps.nodeEditor.cells.EditorCell_Constant;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.AttributeOperations;
-import com.mbeddr.mpsutil.grammarcells.runtime.CellActionWithReadAccess;
-import com.mbeddr.mpsutil.grammarcells.runtime.SavedCaretPosition;
-import com.mbeddr.mpsutil.grammarcells.runtime.DelegateToParentCellAction;
+import com.mbeddr.mpsutil.grammarcells.runtime.OptionalCellUtil;
 import java.util.List;
 import jetbrains.mps.lang.editor.menus.MenuPart;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuItem;
@@ -296,26 +294,11 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
   private EditorCell createCustomFactory_4(final EditorContext editorContext, final SNode node) {
 
 
-    final EditorCell cell = createCustomFactory_7();
+    final EditorCell cell = createRefNode_2();
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
-      cell.setAction(CellActionType.BACKSPACE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-          caretPosition.save();
-          SNodeOperations.deleteNode(SLinkOperations.getTarget(node, LINKS.elseSection$kbJ$));
-          editorContext.flushEvents();
-          caretPosition.restore(true);
-        }
-      });
-      cell.setAction(CellActionType.DELETE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-          caretPosition.save();
-          SNodeOperations.deleteNode(SLinkOperations.getTarget(node, LINKS.elseSection$kbJ$));
-          editorContext.flushEvents();
-          caretPosition.restore(false);
-        }
-      });
+      final SNode childNode = SLinkOperations.getTarget(myNode, LINKS.elseSection$kbJ$);
+      OptionalCellUtil.delegateChildDeleteActionsToParent(cell, childNode);
+      OptionalCellUtil.setDeleteChildActions(cell, myNode, LINKS.elseSection$kbJ$);
       return cell;
     }).invoke();
     return editorCell;
@@ -323,42 +306,15 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
   private EditorCell createCustomFactory_5() {
     return createCustomFactory_4(getEditorContext(), getNode());
   }
-  private EditorCell createCustomFactory_6(final EditorContext editorContext, final SNode node) {
-
-
-    final EditorCell cell = createRefNode_2();
-    EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
-      final SNode childNode = SLinkOperations.getTarget(myNode, LINKS.elseSection$kbJ$);
-      new Object() {
-        public void removeDeleteAction(EditorCell descendantCell) {
-          if (descendantCell.getSNode() == childNode) {
-            descendantCell.setAction(CellActionType.DELETE, new DelegateToParentCellAction(descendantCell, CellActionType.DELETE));
-            descendantCell.setAction(CellActionType.BACKSPACE, new DelegateToParentCellAction(descendantCell, CellActionType.BACKSPACE));
-          } else {
-            if (descendantCell instanceof EditorCell_Collection) {
-              for (EditorCell childCell : Sequence.fromIterable(((EditorCell_Collection) descendantCell))) {
-                removeDeleteAction(childCell);
-              }
-            }
-          }
-        }
-      }.removeDeleteAction(cell);
-      return cell;
-    }).invoke();
-    return editorCell;
-  }
-  private EditorCell createCustomFactory_7() {
-    return createCustomFactory_6(getEditorContext(), getNode());
-  }
   private EditorCell createRefNode_2() {
-    SingleRoleCellProvider provider = new elseSectionSingleRoleHandler_gff6z_a0a4a0(myNode, LINKS.elseSection$kbJ$, getEditorContext());
+    SingleRoleCellProvider provider = new elseSectionSingleRoleHandler_gff6z_a0e0a(myNode, LINKS.elseSection$kbJ$, getEditorContext());
     return provider.createCell();
   }
-  private static class elseSectionSingleRoleHandler_gff6z_a0a4a0 extends SingleRoleCellProvider {
+  private static class elseSectionSingleRoleHandler_gff6z_a0e0a extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public elseSectionSingleRoleHandler_gff6z_a0a4a0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public elseSectionSingleRoleHandler_gff6z_a0e0a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
@@ -387,8 +343,8 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
         editorCell.setSRole(LINKS.elseSection$kbJ$);
       }
       Style style = new StyleImpl();
-      style.set(StyleAttributes.INDENT_LAYOUT_ON_NEW_LINE, _StyleParameter_QueryFunction_gff6z_a0a0a4a0());
-      style.set(StyleAttributes.INDENT_LAYOUT_INDENT, _StyleParameter_QueryFunction_gff6z_a1a0a4a0());
+      style.set(StyleAttributes.INDENT_LAYOUT_ON_NEW_LINE, _StyleParameter_QueryFunction_gff6z_a0a0e0a());
+      style.set(StyleAttributes.INDENT_LAYOUT_INDENT, _StyleParameter_QueryFunction_gff6z_a1a0e0a());
       editorCell.getStyle().putAll(style);
     }
     @Override
@@ -408,10 +364,10 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     protected String getNoTargetText() {
       return "<no elseSection>";
     }
-    private boolean _StyleParameter_QueryFunction_gff6z_a0a0a4a0() {
+    private boolean _StyleParameter_QueryFunction_gff6z_a0a0e0a() {
       return SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SLinkOperations.getTarget(getNode(), LINKS.elseSection$kbJ$), LINKS.expr$CW3E), CONCEPTS.IWantNewLine$M1) || SNodeOperations.isInstanceOf(SLinkOperations.getTarget(getNode(), LINKS.thenPart$bVSc), CONCEPTS.IWantNewLine$M1);
     }
-    private boolean _StyleParameter_QueryFunction_gff6z_a1a0a4a0() {
+    private boolean _StyleParameter_QueryFunction_gff6z_a1a0e0a() {
       return SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SLinkOperations.getTarget(getNode(), LINKS.elseSection$kbJ$), LINKS.expr$CW3E), CONCEPTS.IWantNewLine$M1) || SNodeOperations.isInstanceOf(SLinkOperations.getTarget(getNode(), LINKS.thenPart$bVSc), CONCEPTS.IWantNewLine$M1);
     }
   }
