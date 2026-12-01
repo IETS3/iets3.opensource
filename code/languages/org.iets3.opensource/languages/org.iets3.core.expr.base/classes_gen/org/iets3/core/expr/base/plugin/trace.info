@@ -19,6 +19,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1163670490218:jetbrains.mps.baseLanguage.structure.SwitchStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1170075670744:jetbrains.mps.baseLanguage.structure.SynchronizedStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1164991038168:jetbrains.mps.baseLanguage.structure.ThrowStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/5351203823916750322:jetbrains.mps.baseLanguage.structure.TryUniversalStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1076505808687:jetbrains.mps.baseLanguage.structure.WhileStatement" />
@@ -232,65 +233,65 @@
   </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/2396718651921658740">
     <file name="TypeConstraintHelper.java">
-      <node id="2396718651921678841" at="17,31,18,18" concept="12" />
-      <node id="8580023318722821318" at="19,5,20,129" concept="11" />
-      <node id="2396718651921662678" at="21,58,22,73" concept="5" />
-      <node id="6515169867105235992" at="23,81,24,85" concept="5" />
-      <node id="8505972469182752014" at="24,85,25,44" concept="11" />
-      <node id="4577412849443505593" at="25,44,26,97" concept="11" />
-      <node id="5528978585139668414" at="26,97,27,57" concept="11" />
-      <node id="3315773615452605443" at="27,57,28,170" concept="5" />
-      <node id="1307222191617705730" at="30,5,31,16" concept="12" />
-      <node id="8219602584770820953" at="35,31,36,72" concept="12" />
-      <node id="391130747003646693" at="37,5,38,0" concept="14" />
-      <node id="8219602584770820959" at="39,128,40,66" concept="5" />
-      <node id="5081827455279802792" at="40,66,41,51" concept="11" />
-      <node id="5081827455279815717" at="42,26,43,19" concept="5" />
-      <node id="391130747003643411" at="45,151,46,24" concept="13" />
-      <node id="391130747003641744" at="47,34,48,19" concept="4" />
-      <node id="391130747003642133" at="49,9,50,0" concept="14" />
-      <node id="8505972469182754285" at="50,0,51,44" concept="11" />
-      <node id="8219602584770820970" at="51,44,52,94" concept="11" />
-      <node id="5528978585139677698" at="52,94,53,57" concept="11" />
-      <node id="8219602584770843150" at="54,22,55,108" concept="12" />
-      <node id="8219602584770837970" at="58,5,59,38" concept="12" />
-      <node id="2396718651921677527" at="16,177,19,5" concept="9" />
-      <node id="8219602584770820951" at="34,147,37,5" concept="9" />
-      <node id="5081827455279810359" at="41,51,44,7" concept="9" />
-      <node id="391130747003637907" at="46,24,49,9" concept="9" />
-      <node id="8219602584770842348" at="53,57,56,9" concept="9" />
-      <node id="2396718651921226192" at="22,73,29,7" concept="8" />
-      <node id="3315773615452593563" at="20,129,30,5" concept="9" />
-      <node id="8219602584770820967" at="44,7,57,7" concept="8" />
-      <node id="2396718651921659163" at="16,0,33,0" concept="16" trace="isValidFatal#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;Ljava/lang/Object;Lcom/mbeddr/mpsutil/interpreter/rt/IContext;Ljava/lang/String;Lcom/mbeddr/mpsutil/interpreter/rt/ICoverageAnalyzer;Lcom/mbeddr/mpsutil/interpreter/rt/ComputationTrace;)Z" />
-      <node id="8219602584770820957" at="38,0,58,5" concept="9" />
-      <node id="8219602584770820947" at="34,0,61,0" concept="16" trace="isValidInteractive#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;Lcom/mbeddr/mpsutil/interpreter/rt/IContext;Lcom/mbeddr/mpsutil/interpreter/rt/ICoverageAnalyzer;Lcom/mbeddr/mpsutil/interpreter/rt/ComputationTrace;)Lorg/iets3/core/expr/base/plugin/ValidValue;" />
-      <scope id="2396718651921677529" at="17,31,18,18" />
-      <scope id="8219602584770820952" at="35,31,36,72" />
-      <scope id="5081827455279810361" at="42,26,43,19" />
-      <scope id="391130747003637909" at="47,34,48,19" />
-      <scope id="8219602584770842350" at="54,22,55,108" />
-      <scope id="2396718651921226198" at="23,81,28,170">
+      <node id="2396718651921678841" at="18,31,19,18" concept="12" />
+      <node id="8580023318722821318" at="20,5,21,129" concept="11" />
+      <node id="2396718651921662678" at="22,58,23,73" concept="5" />
+      <node id="6515169867105235992" at="24,81,25,85" concept="5" />
+      <node id="8505972469182752014" at="25,85,26,44" concept="11" />
+      <node id="4577412849443505593" at="26,44,27,97" concept="11" />
+      <node id="5528978585139668414" at="27,97,28,57" concept="11" />
+      <node id="3315773615452605443" at="28,57,29,170" concept="5" />
+      <node id="1307222191617705730" at="31,5,32,16" concept="12" />
+      <node id="8219602584770820953" at="36,31,37,72" concept="12" />
+      <node id="391130747003646693" at="38,5,39,0" concept="14" />
+      <node id="8219602584770820959" at="40,128,41,66" concept="5" />
+      <node id="5081827455279802792" at="41,66,42,94" concept="11" />
+      <node id="391130747003643411" at="43,151,44,24" concept="13" />
+      <node id="391130747003641744" at="45,34,46,19" concept="4" />
+      <node id="391130747003642133" at="47,9,48,0" concept="14" />
+      <node id="8505972469182754285" at="48,0,49,44" concept="11" />
+      <node id="8219602584770820970" at="49,44,50,94" concept="11" />
+      <node id="5528978585139677698" at="50,94,51,57" concept="11" />
+      <node id="8219602584770843150" at="52,22,53,108" concept="12" />
+      <node id="8219602584770837970" at="56,5,57,38" concept="12" />
+      <node id="2396718651921677527" at="17,177,20,5" concept="9" />
+      <node id="8219602584770820951" at="35,147,38,5" concept="9" />
+      <node id="391130747003637907" at="44,24,47,9" concept="9" />
+      <node id="8219602584770842348" at="51,57,54,9" concept="9" />
+      <node id="2396718651921226192" at="23,73,30,7" concept="8" />
+      <node id="3315773615452593563" at="21,129,31,5" concept="9" />
+      <node id="8219602584770820967" at="42,94,55,7" concept="8" />
+      <node id="2396718651921659163" at="17,0,34,0" concept="16" trace="isValidFatal#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;Ljava/lang/Object;Lcom/mbeddr/mpsutil/interpreter/rt/IContext;Ljava/lang/String;Lcom/mbeddr/mpsutil/interpreter/rt/ICoverageAnalyzer;Lcom/mbeddr/mpsutil/interpreter/rt/ComputationTrace;)Z" />
+      <node id="8219602584770820957" at="39,0,56,5" concept="9" />
+      <node id="8219602584770820947" at="35,0,59,0" concept="16" trace="isValidInteractive#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/Object;Lcom/mbeddr/mpsutil/interpreter/rt/IContext;Lcom/mbeddr/mpsutil/interpreter/rt/ICoverageAnalyzer;Lcom/mbeddr/mpsutil/interpreter/rt/ComputationTrace;)Lorg/iets3/core/expr/base/plugin/ValidValue;" />
+      <scope id="2396718651921677529" at="18,31,19,18" />
+      <scope id="8219602584770820952" at="36,31,37,72" />
+      <scope id="391130747003637909" at="45,34,46,19" />
+      <scope id="8219602584770842350" at="52,22,53,108" />
+      <scope id="2396718651921226198" at="24,81,29,170">
         <var name="evalResult" id="4577412849443505594" />
         <var name="expr" id="8505972469182752015" />
         <var name="isOk" id="5528978585139668417" />
       </scope>
-      <scope id="2396718651921226192" at="22,73,29,7">
+      <scope id="2396718651921226192" at="23,73,30,7">
         <var name="conAndError" id="2396718651921226194" />
       </scope>
-      <scope id="3315773615452593565" at="21,58,29,7" />
-      <scope id="8219602584770820969" at="45,151,56,9">
+      <scope id="3315773615452593565" at="22,58,30,7" />
+      <scope id="8219602584770820969" at="43,151,54,9">
         <var name="evalResult" id="8219602584770820971" />
         <var name="expr" id="8505972469182754286" />
         <var name="isOk" id="5528978585139677699" />
       </scope>
-      <scope id="8219602584770820967" at="44,7,57,7">
+      <scope id="8219602584770820967" at="42,94,55,7">
         <var name="conAndError" id="8219602584770820968" />
       </scope>
-      <scope id="2396718651921659167" at="16,177,31,16">
+      <scope id="2396718651921659167" at="17,177,32,16">
         <var name="constraints" id="8580023318722821319" />
       </scope>
-      <scope id="2396718651921659163" at="16,0,33,0">
+      <scope id="8219602584770820958" at="40,128,55,7">
+        <var name="ct" id="5081827455279802793" />
+      </scope>
+      <scope id="2396718651921659163" at="17,0,34,0">
         <var name="causingValue" id="2396718651921660809" />
         <var name="coverage" id="5285810042921525774" />
         <var name="ctx" id="2396718651921661548" />
@@ -299,18 +300,15 @@
         <var name="kind" id="4774967512956783772" />
         <var name="trace" id="2662069320760078573" />
       </scope>
-      <scope id="8219602584770820958" at="39,128,57,7">
-        <var name="ct" id="5081827455279802793" />
-      </scope>
-      <scope id="8219602584770820950" at="34,147,59,38" />
-      <scope id="8219602584770820947" at="34,0,61,0">
+      <scope id="8219602584770820950" at="35,147,57,38" />
+      <scope id="8219602584770820947" at="35,0,59,0">
         <var name="coverage" id="5285810042921528761" />
         <var name="ctx" id="8219602584770821008" />
         <var name="expectedType" id="8219602584770821004" />
         <var name="trace" id="5081827455279469634" />
         <var name="value" id="8219602584770821006" />
       </scope>
-      <unit id="2396718651921658740" at="14,0,63,0" name="org.iets3.core.expr.base.plugin.TypeConstraintHelper" />
+      <unit id="2396718651921658740" at="15,0,61,0" name="org.iets3.core.expr.base.plugin.TypeConstraintHelper" />
     </file>
   </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/2417394483934995298">
@@ -538,12 +536,12 @@
       <node id="7984809885340517805" at="48,274,51,7" concept="9" />
       <node id="2731303994839287091" at="55,266,58,7" concept="9" />
       <node id="2731303994839290206" at="62,262,65,7" concept="9" />
-      <node id="2731303994839242701" at="25,26,32,5" concept="21" />
-      <node id="6603722298917218480" at="32,5,39,5" concept="21" />
-      <node id="6603722298917126175" at="39,5,46,5" concept="21" />
-      <node id="7984809885340517781" at="46,5,53,5" concept="21" />
-      <node id="2731303994839287067" at="53,5,60,5" concept="21" />
-      <node id="2731303994839290182" at="60,5,67,5" concept="21" />
+      <node id="2731303994839242701" at="25,26,32,5" concept="22" />
+      <node id="6603722298917218480" at="32,5,39,5" concept="22" />
+      <node id="6603722298917126175" at="39,5,46,5" concept="22" />
+      <node id="7984809885340517781" at="46,5,53,5" concept="22" />
+      <node id="2731303994839287067" at="53,5,60,5" concept="22" />
+      <node id="2731303994839290182" at="60,5,67,5" concept="22" />
       <node id="2731303994839238097" at="25,0,69,0" concept="10" trace="simplify#()V" />
       <scope id="2731303994839238658" at="21,30,22,13" />
       <scope id="2731303994839258996" at="28,47,29,14" />
@@ -582,8 +580,8 @@
   </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/2850154554919909342">
     <file name="Base_ApplicationPlugin.java">
-      <node id="2850154554919909342" at="24,66,25,54" concept="5" />
-      <node id="2850154554919909349" at="27,37,28,123" concept="5" />
+      <node id="2850154554919909342" at="26,66,27,54" concept="5" />
+      <node id="2850154554919909349" at="29,37,30,123" concept="5" />
     </file>
     <file name="TestCoverageGroup_ActionGroup.java">
       <node id="2850154554919909342" at="10,0,11,0" concept="15" trace="ID" />
@@ -629,23 +627,66 @@
   </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/2850154554919963611">
     <file name="Base_ApplicationPlugin.java">
-      <node id="2850154554919963611" at="11,0,12,0" concept="6" trace="myId" />
-      <node id="2850154554919963611" at="17,27,18,16" concept="12" />
-      <node id="2850154554919963611" at="21,30,22,29" concept="13" />
-      <node id="2850154554919963611" at="22,29,23,13" concept="13" />
-      <node id="2850154554919963611" at="13,0,15,0" concept="3" trace="Base_ApplicationPlugin#()V" />
-      <node id="2850154554919963611" at="16,0,20,0" concept="10" trace="getId#()Lcom/intellij/openapi/extensions/PluginId;" />
-      <node id="2850154554919963611" at="27,0,31,0" concept="10" trace="adjustRegularGroups#()V" />
-      <node id="2850154554919963611" at="21,0,27,0" concept="10" trace="createGroups#()V" />
-      <scope id="2850154554919963611" at="13,35,13,35" />
-      <scope id="2850154554919963611" at="17,27,18,16" />
-      <scope id="2850154554919963611" at="13,0,15,0" />
-      <scope id="2850154554919963611" at="27,37,29,113" />
-      <scope id="2850154554919963611" at="16,0,20,0" />
-      <scope id="2850154554919963611" at="21,30,25,54" />
-      <scope id="2850154554919963611" at="27,0,31,0" />
-      <scope id="2850154554919963611" at="21,0,27,0" />
-      <unit id="2850154554919963611" at="10,0,32,0" name="org.iets3.core.expr.base.plugin.Base_ApplicationPlugin" />
+      <node id="2850154554919963611" at="13,0,14,0" concept="6" trace="myId" />
+      <node id="2850154554919963611" at="19,27,20,16" concept="12" />
+      <node id="2850154554919963611" at="23,30,24,29" concept="13" />
+      <node id="2850154554919963611" at="24,29,25,13" concept="13" />
+      <node id="2850154554919963611" at="15,0,17,0" concept="3" trace="Base_ApplicationPlugin#()V" />
+      <node id="2850154554919963611" at="18,0,22,0" concept="10" trace="getId#()Lcom/intellij/openapi/extensions/PluginId;" />
+      <node id="2850154554919963611" at="29,0,33,0" concept="10" trace="adjustRegularGroups#()V" />
+      <node id="2850154554919963611" at="33,0,37,0" concept="10" trace="fillCustomParts#(Ljava/util/List;)V" />
+      <node id="2850154554919963611" at="23,0,29,0" concept="10" trace="createGroups#()V" />
+      <scope id="2850154554919963611" at="15,35,15,35" />
+      <scope id="2850154554919963611" at="19,27,20,16" />
+      <scope id="2850154554919963611" at="34,66,35,64" />
+      <scope id="2850154554919963611" at="15,0,17,0" />
+      <scope id="2850154554919963611" at="29,37,31,113" />
+      <scope id="2850154554919963611" at="18,0,22,0" />
+      <scope id="2850154554919963611" at="23,30,27,54" />
+      <scope id="2850154554919963611" at="29,0,33,0" />
+      <scope id="2850154554919963611" at="33,0,37,0">
+        <var name="parts" id="2850154554919963611" />
+      </scope>
+      <scope id="2850154554919963611" at="23,0,29,0" />
+      <unit id="2850154554919963611" at="12,0,38,0" name="org.iets3.core.expr.base.plugin.Base_ApplicationPlugin" />
+    </file>
+  </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/2946166939440192288">
+    <file name="CleanupFailures.java">
+      <node id="2946166939440192294" at="10,0,11,0" concept="6" trace="first" />
+      <node id="2946166939440192323" at="19,9,20,17" concept="5" />
+      <node id="2946166939440192349" at="22,26,23,18" concept="5" />
+      <node id="2946166939440192365" at="24,30,25,31" concept="5" />
+      <node id="2946166939440192393" at="34,44,35,37" concept="20" />
+      <node id="2946166939440192409" at="37,33,38,26" concept="20" />
+      <node id="2946166939440192425" at="40,24,41,40" concept="20" />
+      <node id="2946166939440192300" at="12,0,14,0" concept="3" trace="CleanupFailures#()V" />
+      <node id="2946166939440192384" at="33,30,36,5" concept="9" />
+      <node id="2946166939440192400" at="36,5,39,5" concept="9" />
+      <node id="2946166939440192416" at="39,5,42,5" concept="9" />
+      <node id="2946166939440192340" at="21,27,26,7" concept="9" />
+      <node id="2946166939440192320" at="18,34,27,5" concept="21" />
+      <node id="2946166939440192307" at="18,0,29,0" concept="10" trace="run#(Ljava/lang/Runnable;)V" />
+      <node id="2946166939440192374" at="33,0,44,0" concept="10" trace="rethrowFirst#()V" />
+      <scope id="2946166939440192305" at="12,28,12,28" />
+      <scope id="2946166939440192322" at="19,9,20,17" />
+      <scope id="2946166939440192348" at="22,26,23,18" />
+      <scope id="2946166939440192364" at="24,30,25,31" />
+      <scope id="2946166939440192392" at="34,44,35,37" />
+      <scope id="2946166939440192408" at="37,33,38,26" />
+      <scope id="2946166939440192424" at="40,24,41,40" />
+      <scope id="2946166939440192300" at="12,0,14,0" />
+      <scope id="2946166939440192339" at="21,27,26,7" />
+      <scope id="2946166939440192330" at="21,5,27,5">
+        <var name="e" id="2946166939440192334" />
+      </scope>
+      <scope id="2946166939440192319" at="18,34,27,5" />
+      <scope id="2946166939440192383" at="33,30,42,5" />
+      <scope id="2946166939440192307" at="18,0,29,0">
+        <var name="step" id="2946166939440192316" />
+      </scope>
+      <scope id="2946166939440192374" at="33,0,44,0" />
+      <unit id="2946166939440192288" at="9,0,45,0" name="org.iets3.core.expr.base.plugin.CleanupFailures" />
     </file>
   </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3237442461100660170">
@@ -738,8 +779,8 @@
       <node id="8001037074499008144" at="319,41,320,15" concept="12" />
       <node id="8001037074498960762" at="324,57,325,41" concept="12" />
       <node id="35605586627739970" at="328,57,329,41" concept="12" />
-      <node id="1685849590314110500" at="335,18,336,48" concept="19" />
-      <node id="1685849590314479711" at="337,18,338,48" concept="19" />
+      <node id="1685849590314110500" at="335,18,336,48" concept="20" />
+      <node id="1685849590314479711" at="337,18,338,48" concept="20" />
       <node id="1685849590311817823" at="340,52,341,42" concept="5" />
       <node id="1685849590311176244" at="342,9,343,37" concept="12" />
       <node id="1685849590324392515" at="348,65,349,42" concept="11" />
@@ -813,7 +854,7 @@
       <node id="1685849590319027670" at="105,31,110,7" concept="9" />
       <node id="1685849590319027688" at="112,31,117,7" concept="9" />
       <node id="1685849590319185385" at="151,48,156,7" concept="9" />
-      <node id="8001037074498991482" at="316,57,321,5" concept="20" />
+      <node id="8001037074498991482" at="316,57,321,5" concept="21" />
       <node id="8001037074498925874" at="309,0,315,0" concept="16" trace="isZero#(Ljava/lang/String;)Z" />
       <node id="1685849590319027632" at="90,102,97,5" concept="9" />
       <node id="1685849590319027650" at="97,5,104,5" concept="9" />
@@ -1045,11 +1086,47 @@
       <unit id="3237442461100660170" at="13,0,356,0" name="org.iets3.core.expr.base.plugin.InfHelper" />
     </file>
   </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3252443760475536742">
+    <file name="ScopedTypecheckingProviderInstaller.java">
+      <node id="3252443760475536742" at="9,0,10,0" concept="15" trace="LOG" />
+      <node id="3252443760475536742" at="10,48,11,77" concept="17" />
+      <node id="3252443760475536761" at="13,26,14,107" concept="13" />
+      <node id="3252443760475536778" at="14,107,15,107" concept="13" />
+      <node id="3252443760475536801" at="15,107,16,107" concept="13" />
+      <node id="3252443760475536820" at="16,107,17,111" concept="13" />
+      <node id="3252443760475536838" at="17,111,18,109" concept="13" />
+      <node id="3252443760475536862" at="18,109,19,115" concept="13" />
+      <node id="3252443760475536881" at="19,115,20,106" concept="13" />
+      <node id="3252443760475536904" at="20,106,21,114" concept="13" />
+      <node id="3252443760475536928" at="21,114,22,114" concept="13" />
+      <node id="3252443760475536948" at="22,114,23,115" concept="13" />
+      <node id="3252443760475536978" at="25,31,26,112" concept="5" />
+      <node id="3252443760475536988" at="30,28,31,43" concept="5" />
+      <node id="3252443760475536998" at="33,24,34,52" concept="12" />
+      <node id="3252443760475536742" at="10,0,13,0" concept="3" trace="ScopedTypecheckingProviderInstaller#()V" />
+      <node id="3252443760475536978" at="24,58,27,7" concept="9" />
+      <node id="3252443760475536982" at="30,0,33,0" concept="0" trace="deactivate#()V" />
+      <node id="3252443760475536992" at="33,0,36,0" concept="0" trace="get#()Ljava/lang/Boolean;" />
+      <node id="3252443760475536969" at="23,115,28,5" concept="9" />
+      <node id="3252443760475536755" at="13,0,30,0" concept="0" trace="activate#()V" />
+      <scope id="3252443760475536742" at="10,48,11,77" />
+      <scope id="3252443760475536978" at="25,31,26,112" />
+      <scope id="3252443760475536987" at="30,28,31,43" />
+      <scope id="3252443760475536997" at="33,24,34,52" />
+      <scope id="3252443760475536742" at="10,0,13,0" />
+      <scope id="3252443760475536977" at="24,58,27,7" />
+      <scope id="3252443760475536982" at="30,0,33,0" />
+      <scope id="3252443760475536992" at="33,0,36,0" />
+      <scope id="3252443760475536760" at="13,26,28,5" />
+      <scope id="3252443760475536755" at="13,0,30,0" />
+      <unit id="3252443760475536742" at="8,0,37,0" name="org.iets3.core.expr.base.plugin.ScopedTypecheckingProviderInstaller" />
+    </file>
+  </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3252880548466328848">
     <file name="ArithmeticErrorHelper.java">
       <node id="3252880548466296930" at="11,9,12,44" concept="12" />
-      <node id="3252880548466296966" at="13,38,14,160" concept="19" />
-      <node id="3252880548466296928" at="10,183,15,5" concept="20" />
+      <node id="3252880548466296966" at="13,38,14,160" concept="20" />
+      <node id="3252880548466296928" at="10,183,15,5" concept="21" />
       <node id="3252880548466364260" at="10,0,17,0" concept="16" trace="handleDivisionByZero#(Ljava/lang/Object;Lorg/jetbrains/mps/openapi/model/SNode;Lcom/mbeddr/mpsutil/interpreter/rt/Evaluator;Ljetbrains/mps/baseLanguage/closures/runtime/_FunctionTypes/_return_P0_E0;)Ljava/lang/Object;" />
       <scope id="3252880548466296929" at="11,9,12,44" />
       <scope id="3252880548466296965" at="13,38,14,160" />
@@ -1194,6 +1271,294 @@
       <unit id="3354991355801402730" at="6,0,11,0" name="org.iets3.core.expr.base.plugin.IDiffable" />
     </file>
   </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3535636248655002255">
+    <file name="ScopedTypecheckingLevel.java">
+      <node id="3535636248655002262" at="12,0,13,0" concept="15" trace="LEVEL_ID" />
+      <node id="3535636248655002284" at="18,30,19,20" concept="12" />
+      <node id="3535636248655002312" at="24,45,25,15" concept="12" />
+      <node id="3535636248655002328" at="27,71,28,15" concept="12" />
+      <node id="3535636248655002330" at="29,5,30,49" concept="12" />
+      <node id="3535636248655002350" at="34,25,35,31" concept="12" />
+      <node id="3535636248655002368" at="39,38,40,137" concept="12" />
+      <node id="3535636248655002269" at="14,0,16,0" concept="3" trace="ScopedTypecheckingLevel#()V" />
+      <node id="3535636248655002298" at="23,64,26,5" concept="9" />
+      <node id="3535636248655002314" at="26,5,29,5" concept="9" />
+      <node id="3535636248655002276" at="17,0,21,0" concept="10" trace="getLevelID#()Ljava/lang/String;" />
+      <node id="3535636248655002342" at="33,0,37,0" concept="10" trace="hashCode#()I" />
+      <node id="3535636248655002357" at="38,0,42,0" concept="10" trace="equals#(Ljava/lang/Object;)Z" />
+      <node id="3535636248655002287" at="22,0,32,0" concept="10" trace="compareTo#(Ljetbrains/mps/typechecking/backend/TypecheckingBackend/ProviderLevel;)I" />
+      <scope id="3535636248655002274" at="14,36,14,36" />
+      <scope id="3535636248655002283" at="18,30,19,20" />
+      <scope id="3535636248655002311" at="24,45,25,15" />
+      <scope id="3535636248655002327" at="27,71,28,15" />
+      <scope id="3535636248655002349" at="34,25,35,31" />
+      <scope id="3535636248655002367" at="39,38,40,137" />
+      <scope id="3535636248655002269" at="14,0,16,0" />
+      <scope id="3535636248655002276" at="17,0,21,0" />
+      <scope id="3535636248655002342" at="33,0,37,0" />
+      <scope id="3535636248655002357" at="38,0,42,0">
+        <var name="that" id="3535636248655002364" />
+      </scope>
+      <scope id="3535636248655002297" at="23,64,30,49" />
+      <scope id="3535636248655002287" at="22,0,32,0">
+        <var name="that" id="3535636248655002294" />
+      </scope>
+      <unit id="3535636248655002255" at="11,0,43,0" name="org.iets3.core.expr.base.plugin.ScopedTypecheckingLevel" />
+    </file>
+  </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3535636248655546736">
+    <file name="ScopedTypecheckingQueries.java">
+      <node id="3535636248655546743" at="24,0,25,0" concept="6" trace="helper" />
+      <node id="3535636248655546758" at="26,62,27,25" concept="5" />
+      <node id="3535636248655546790" at="32,29,33,18" concept="12" />
+      <node id="7950973179627348913" at="34,5,35,117" concept="13" />
+      <node id="7950973179627348938" at="35,117,36,118" concept="13" />
+      <node id="7950973179627348966" at="36,118,37,84" concept="13" />
+      <node id="7950973179627349015" at="37,84,38,52" concept="5" />
+      <node id="7950973179627349022" at="39,9,40,81" concept="11" />
+      <node id="7567998527101186793" at="41,33,42,55" concept="12" />
+      <node id="7567998527101186801" at="43,7,44,70" concept="12" />
+      <node id="7950973179627349103" at="45,15,46,53" concept="5" />
+      <node id="3535636248655546875" at="52,29,53,18" concept="12" />
+      <node id="3535636248655546877" at="54,5,55,78" concept="12" />
+      <node id="3535636248655546904" at="59,55,60,70" concept="12" />
+      <node id="3535636248655546949" at="65,41,66,19" concept="12" />
+      <node id="3535636248655546951" at="67,5,68,70" concept="12" />
+      <node id="3535636248655546996" at="73,41,74,19" concept="12" />
+      <node id="3535636248655546998" at="75,5,76,71" concept="12" />
+      <node id="3535636248655547024" at="80,63,81,71" concept="11" />
+      <node id="3535636248655547052" at="82,112,83,58" concept="5" />
+      <node id="3535636248655547061" at="84,5,85,18" concept="12" />
+      <node id="3535636248655547087" at="90,23,91,18" concept="12" />
+      <node id="3535636248655547089" at="92,5,93,99" concept="12" />
+      <node id="3535636248655547129" at="98,23,99,18" concept="12" />
+      <node id="3535636248655547131" at="100,5,101,73" concept="12" />
+      <node id="3535636248655547168" at="106,23,107,18" concept="12" />
+      <node id="3535636248655547170" at="108,5,109,100" concept="12" />
+      <node id="3535636248655547210" at="114,23,115,18" concept="12" />
+      <node id="3535636248655547212" at="116,5,117,74" concept="12" />
+      <node id="6201753739574838945" at="121,93,122,97" concept="13" />
+      <node id="3535636248655547341" at="126,38,127,79" concept="11" />
+      <node id="2946166939440730554" at="128,31,129,36" concept="5" />
+      <node id="3535636248655547382" at="134,46,135,17" concept="12" />
+      <node id="3535636248655546749" at="26,0,29,0" concept="3" trace="ScopedTypecheckingQueries#(Ljetbrains/mps/typesystem/inference/TypeCheckerHelper;)V" />
+      <node id="3535636248655546781" at="31,44,34,5" concept="9" />
+      <node id="7950973179627349029" at="40,81,43,7" concept="9" />
+      <node id="3535636248655546866" at="51,50,54,5" concept="9" />
+      <node id="3535636248655546932" at="64,54,67,5" concept="9" />
+      <node id="3535636248655546979" at="72,60,75,5" concept="9" />
+      <node id="3535636248655547036" at="81,71,84,5" concept="8" />
+      <node id="3535636248655547078" at="89,61,92,5" concept="9" />
+      <node id="3535636248655547120" at="97,75,100,5" concept="9" />
+      <node id="3535636248655547159" at="105,67,108,5" concept="9" />
+      <node id="3535636248655547201" at="113,81,116,5" concept="9" />
+      <node id="287227365190434562" at="127,79,130,5" concept="9" />
+      <node id="3535636248655546890" at="58,0,62,0" concept="10" trace="convertsTo#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="3535636248655547226" at="120,0,124,0" concept="10" trace="checkRecursively#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/util/function/Consumer;)V" />
+      <node id="3535636248655547371" at="133,0,137,0" concept="10" trace="isCacheUpToDate#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="3535636248655546855" at="50,0,57,0" concept="10" trace="getInferredType#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="3535636248655546918" at="63,0,70,0" concept="10" trace="isSubtype#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="3535636248655546965" at="71,0,78,0" concept="10" trace="isStrongSubtype#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="3535636248655547064" at="88,0,95,0" concept="10" trace="coerceType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SConcept;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="3535636248655547106" at="96,0,103,0" concept="10" trace="coerceType#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/lang/pattern/INodeMatchingPattern;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="3535636248655547145" at="104,0,111,0" concept="10" trace="strongCoerceType#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SConcept;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="3535636248655547187" at="112,0,119,0" concept="10" trace="strongCoerceType#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/lang/pattern/INodeMatchingPattern;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="3535636248655547330" at="125,0,132,0" concept="10" trace="clearCache#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3535636248655547012" at="79,0,87,0" concept="10" trace="getImmediateSupertypes#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/util/Collection;" />
+      <node id="7950973179627349019" at="38,52,47,5" concept="21" />
+      <node id="3535636248655546770" at="30,0,49,0" concept="10" trace="getTypeOf#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <scope id="3535636248655546757" at="26,62,27,25" />
+      <scope id="3535636248655546789" at="32,29,33,18" />
+      <scope id="7950973179627349037" at="41,33,42,55" />
+      <scope id="7950973179627349102" at="45,15,46,53" />
+      <scope id="3535636248655546874" at="52,29,53,18" />
+      <scope id="3535636248655546903" at="59,55,60,70" />
+      <scope id="3535636248655546948" at="65,41,66,19" />
+      <scope id="3535636248655546995" at="73,41,74,19" />
+      <scope id="3535636248655547051" at="82,112,83,58" />
+      <scope id="3535636248655547086" at="90,23,91,18" />
+      <scope id="3535636248655547128" at="98,23,99,18" />
+      <scope id="3535636248655547167" at="106,23,107,18" />
+      <scope id="3535636248655547209" at="114,23,115,18" />
+      <scope id="3535636248655547242" at="121,93,122,97" />
+      <scope id="287227365190434570" at="128,31,129,36" />
+      <scope id="3535636248655547381" at="134,46,135,17" />
+      <scope id="3535636248655546749" at="26,0,29,0">
+        <var name="helper" id="3535636248655546754" />
+      </scope>
+      <scope id="3535636248655547036" at="81,71,84,5">
+        <var name="supertype" id="3535636248655547040" />
+      </scope>
+      <scope id="3535636248655546865" at="51,50,55,78" />
+      <scope id="3535636248655546890" at="58,0,62,0">
+        <var name="typeA" id="3535636248655546897" />
+        <var name="typeB" id="3535636248655546900" />
+      </scope>
+      <scope id="3535636248655546931" at="64,54,68,70" />
+      <scope id="3535636248655546978" at="72,60,76,71" />
+      <scope id="3535636248655547077" at="89,61,93,99" />
+      <scope id="3535636248655547119" at="97,75,101,73" />
+      <scope id="3535636248655547158" at="105,67,109,100" />
+      <scope id="3535636248655547200" at="113,81,117,74" />
+      <scope id="3535636248655547226" at="120,0,124,0">
+        <var name="errorsConsumer" id="3535636248655547236" />
+        <var name="root" id="3535636248655547233" />
+      </scope>
+      <scope id="3535636248655547340" at="126,38,130,5">
+        <var name="currentScope" id="3535636248655547344" />
+      </scope>
+      <scope id="3535636248655547371" at="133,0,137,0">
+        <var name="root" id="3535636248655547378" />
+      </scope>
+      <scope id="7950973179627349021" at="39,9,44,70">
+        <var name="currentScope" id="7950973179627349025" />
+      </scope>
+      <scope id="3535636248655547023" at="80,63,85,18">
+        <var name="result" id="3535636248655547027" />
+      </scope>
+      <scope id="3535636248655546855" at="50,0,57,0">
+        <var name="expression" id="3535636248655546862" />
+      </scope>
+      <scope id="3535636248655546918" at="63,0,70,0">
+        <var name="typeA" id="3535636248655546925" />
+        <var name="typeB" id="3535636248655546928" />
+      </scope>
+      <scope id="3535636248655546965" at="71,0,78,0">
+        <var name="typeA" id="3535636248655546972" />
+        <var name="typeB" id="3535636248655546975" />
+      </scope>
+      <scope id="3535636248655547064" at="88,0,95,0">
+        <var name="type" id="3535636248655547071" />
+        <var name="typeConcept" id="3535636248655547074" />
+      </scope>
+      <scope id="3535636248655547106" at="96,0,103,0">
+        <var name="targetPattern" id="3535636248655547116" />
+        <var name="type" id="3535636248655547113" />
+      </scope>
+      <scope id="3535636248655547145" at="104,0,111,0">
+        <var name="type" id="3535636248655547152" />
+        <var name="typeConcept" id="3535636248655547155" />
+      </scope>
+      <scope id="3535636248655547187" at="112,0,119,0">
+        <var name="targetPattern" id="3535636248655547197" />
+        <var name="type" id="3535636248655547194" />
+      </scope>
+      <scope id="3535636248655547330" at="125,0,132,0">
+        <var name="root" id="3535636248655547337" />
+      </scope>
+      <scope id="3535636248655547012" at="79,0,87,0">
+        <var name="type" id="3535636248655547020" />
+      </scope>
+      <scope id="3535636248655546780" at="31,44,47,5" />
+      <scope id="3535636248655546770" at="30,0,49,0">
+        <var name="expression" id="3535636248655546777" />
+      </scope>
+      <unit id="3535636248655546736" at="23,0,138,0" name="org.iets3.core.expr.base.plugin.ScopedTypecheckingQueries" />
+    </file>
+  </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3535636248655641447">
+    <file name="ScopedTypecheckingProvider.java">
+      <node id="3535636248655641455" at="19,0,20,0" concept="15" trace="LOCK" />
+      <node id="3535636248655641469" at="20,0,21,0" concept="15" trace="token" />
+      <node id="287227365190592867" at="28,43,29,116" concept="13" />
+      <node id="287227365190592891" at="29,116,30,113" concept="13" />
+      <node id="3535636248655641519" at="32,49,33,20" concept="12" />
+      <node id="3535636248655641521" at="34,7,35,135" concept="11" />
+      <node id="3535636248682983687" at="36,40,37,21" concept="12" />
+      <node id="3535636248655641551" at="39,11,40,117" concept="5" />
+      <node id="3535636248655641578" at="41,41,42,21" concept="12" />
+      <node id="3535636248655641641" at="43,7,44,18" concept="12" />
+      <node id="287227365190555802" at="51,39,52,54" concept="11" />
+      <node id="287227365190555809" at="52,54,53,52" concept="12" />
+      <node id="287227365190627956" at="58,34,59,109" concept="13" />
+      <node id="287227365190627978" at="59,109,60,53" concept="13" />
+      <node id="3535636248655641665" at="62,26,63,26" concept="5" />
+      <node id="3535636248655641672" at="63,26,64,21" concept="5" />
+      <node id="3535636248655641724" at="70,105,71,118" concept="12" />
+      <node id="3535636248655641774" at="75,73,76,72" concept="11" />
+      <node id="3535636248655641795" at="77,25,78,64" concept="5" />
+      <node id="3535636248655641806" at="79,5,80,49" concept="12" />
+      <node id="3535636248655641821" at="84,55,85,37" concept="12" />
+      <node id="3535636248655641480" at="22,0,24,0" concept="3" trace="ScopedTypecheckingProvider#()V" />
+      <node id="3535636248655641502" at="31,25,34,7" concept="9" />
+      <node id="3535636248682983678" at="35,135,38,7" concept="9" />
+      <node id="3535636248655641786" at="76,72,79,5" concept="9" />
+      <node id="3535636248655641824" at="88,0,91,0" concept="10" trace="disposeQueries#(Ljetbrains/mps/typechecking/TypecheckingQueries;)V" />
+      <node id="287227365168314790" at="51,0,55,0" concept="16" trace="isInstalled#()Z" />
+      <node id="3535636248655641656" at="61,25,65,7" concept="9" />
+      <node id="3535636248655641704" at="69,0,73,0" concept="10" trace="isRelevant#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SConcept;Ljetbrains/mps/typechecking/TypecheckingSession/Flags;)Z" />
+      <node id="3535636248655641812" at="83,0,87,0" concept="10" trace="getQueriesClass#()Ljava/lang/Class;" />
+      <node id="3535636248655641548" at="38,7,43,7" concept="21" />
+      <node id="3535636248655641651" at="60,53,66,5" concept="19" />
+      <node id="3535636248655641763" at="74,0,82,0" concept="10" trace="createQueries#(Ljetbrains/mps/typechecking/TypecheckingSession;)Ljetbrains/mps/typechecking/TypecheckingQueries;" />
+      <node id="3535636248655641644" at="58,0,68,0" concept="16" trace="uninstall#()V" />
+      <node id="3535636248655641497" at="30,113,45,5" concept="19" />
+      <node id="3535636248655641487" at="28,0,47,0" concept="16" trace="ensureInstalled#()Z" />
+      <scope id="3535636248655641485" at="22,40,22,40" />
+      <scope id="3535636248655641834" at="89,59,89,59" />
+      <scope id="3535636248655641518" at="32,49,33,20" />
+      <scope id="3535636248682983686" at="36,40,37,21" />
+      <scope id="3535636248655641550" at="39,11,40,117" />
+      <scope id="3535636248655641577" at="41,41,42,21" />
+      <scope id="3535636248655641723" at="70,105,71,118" />
+      <scope id="3535636248655641794" at="77,25,78,64" />
+      <scope id="3535636248655641820" at="84,55,85,37" />
+      <scope id="3535636248655641480" at="22,0,24,0" />
+      <scope id="3535636248655641568" at="41,7,43,7">
+        <var name="e" id="3535636248655641572" />
+      </scope>
+      <scope id="287227365168314799" at="51,39,53,52">
+        <var name="current" id="287227365190555805" />
+      </scope>
+      <scope id="3535636248655641664" at="62,26,64,21" />
+      <scope id="3535636248655641824" at="88,0,91,0">
+        <var name="queries" id="3535636248655641831" />
+      </scope>
+      <scope id="287227365168314790" at="51,0,55,0" />
+      <scope id="3535636248655641655" at="61,25,65,7" />
+      <scope id="3535636248655641704" at="69,0,73,0">
+        <var name="flags" id="3535636248655641720" />
+        <var name="src" id="3535636248655641711" />
+        <var name="trg" id="3535636248655641714" />
+        <var name="trgConcept" id="3535636248655641717" />
+      </scope>
+      <scope id="3535636248655641812" at="83,0,87,0" />
+      <scope id="3535636248655641773" at="75,73,80,49">
+        <var name="helper" id="3535636248655641777" />
+      </scope>
+      <scope id="3535636248655641650" at="58,34,66,5" />
+      <scope id="3535636248655641763" at="74,0,82,0">
+        <var name="session" id="3535636248655641770" />
+      </scope>
+      <scope id="3535636248655641644" at="58,0,68,0" />
+      <scope id="3535636248655641501" at="31,25,44,18">
+        <var name="typecheckingBackend" id="3535636248655641524" />
+      </scope>
+      <scope id="3535636248655641496" at="28,43,45,5" />
+      <scope id="3535636248655641487" at="28,0,47,0" />
+      <unit id="3535636248655641447" at="18,0,92,0" name="org.iets3.core.expr.base.plugin.ScopedTypecheckingProvider" />
+    </file>
+  </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3535636248683705047">
+    <file name="Base_ApplicationPlugin.java">
+      <node id="3535636248683705047" at="34,66,35,64" concept="5" />
+    </file>
+    <file name="InterpreterRunManuallyPlugin_AppPluginPart.java">
+      <node id="6201753739590709881" at="12,22,13,87" concept="13" />
+      <node id="6201753739590709901" at="13,87,14,69" concept="5" />
+      <node id="6201753739590709905" at="17,25,18,71" concept="5" />
+      <node id="3535636248683705047" at="9,0,11,0" concept="3" trace="InterpreterRunManuallyPlugin_AppPluginPart#()V" />
+      <node id="3535636248683705047" at="16,0,20,0" concept="10" trace="dispose#()V" />
+      <node id="3535636248683705047" at="11,0,16,0" concept="10" trace="init#()V" />
+      <scope id="3535636248683705047" at="9,55,9,55" />
+      <scope id="3535636248683705056" at="17,25,18,71" />
+      <scope id="3535636248683705047" at="9,0,11,0" />
+      <scope id="3535636248683705050" at="12,22,14,69" />
+      <scope id="3535636248683705047" at="16,0,20,0" />
+      <scope id="3535636248683705047" at="11,0,16,0" />
+      <unit id="3535636248683705047" at="8,0,21,0" name="org.iets3.core.expr.base.plugin.InterpreterRunManuallyPlugin_AppPluginPart" />
+    </file>
+  </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3538736798830120316">
     <file name="DefaultTypesystemCustomizer.java">
       <node id="3538736798830210626" at="7,0,8,0" concept="15" trace="instance" />
@@ -1213,6 +1578,101 @@
       <node id="3538736798830874894" at="7,0,8,0" concept="10" trace="checkDuplicateValuesInEnums#()Z" />
       <scope id="3538736798830874894" at="7,0,8,0" />
       <unit id="3538736798830874790" at="6,0,9,0" name="org.iets3.core.expr.base.plugin.TypesystemCustomizer" />
+    </file>
+  </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/362656789098937920">
+    <file name="TypecheckingSessionScope.java">
+      <node id="362656789163765998" at="25,0,26,0" concept="6" trace="derivedNodes" />
+      <node id="3535636248657104933" at="26,0,27,0" concept="6" trace="derivedRoots" />
+      <node id="7567998527100714666" at="27,0,28,0" concept="6" trace="types" />
+      <node id="6201753739576628174" at="39,52,40,62" concept="11" />
+      <node id="6201753739576628181" at="40,62,41,68" concept="12" />
+      <node id="362656789163766030" at="47,101,48,47" concept="11" />
+      <node id="362656789163766050" at="49,24,50,30" concept="12" />
+      <node id="3535636248657210889" at="52,70,53,39" concept="11" />
+      <node id="3535636248657210900" at="53,39,54,64" concept="5" />
+      <node id="3535636248657210924" at="55,28,56,103" concept="5" />
+      <node id="362656789163766120" at="58,5,59,60" concept="12" />
+      <node id="4443541796072975540" at="65,39,66,57" concept="11" />
+      <node id="2946166939440482802" at="66,57,67,54" concept="11" />
+      <node id="2946166939440482813" at="67,54,68,120" concept="12" />
+      <node id="7567998527100932785" at="74,55,75,50" concept="12" />
+      <node id="7567998527100932791" at="76,5,77,43" concept="11" />
+      <node id="7567998527100932806" at="78,25,79,49" concept="5" />
+      <node id="7567998527100932817" at="80,5,81,16" concept="12" />
+      <node id="7567998527100755728" at="86,73,87,90" concept="11" />
+      <node id="7567998527100755742" at="88,9,89,70" concept="12" />
+      <node id="7567998527100755753" at="90,15,91,30" concept="5" />
+      <node id="2946166939440624029" at="97,38,98,63" concept="11" />
+      <node id="7567998527101035486" at="99,175,100,50" concept="5" />
+      <node id="362656789098937952" at="32,0,34,0" concept="3" trace="TypecheckingSessionScope#()V" />
+      <node id="362656789163766041" at="48,47,51,5" concept="9" />
+      <node id="3535636248657210915" at="54,64,57,7" concept="9" />
+      <node id="7567998527100932774" at="73,61,76,5" concept="9" />
+      <node id="7567998527100932800" at="77,43,80,5" concept="9" />
+      <node id="7567998527101035447" at="98,63,101,5" concept="8" />
+      <node id="362656789098938046" at="39,0,43,0" concept="16" trace="current#()Lorg/iets3/core/expr/base/plugin/TypecheckingSessionScope;" />
+      <node id="4443541796072975527" at="65,0,70,0" concept="10" trace="isStable#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="7567998527100755739" at="87,90,92,5" concept="21" />
+      <node id="2946166939440624016" at="97,0,103,0" concept="10" trace="clearCache#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="362656789163766056" at="51,5,58,5" concept="9" />
+      <node id="7567998527100755712" at="86,0,94,0" concept="16" trace="computeType#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckerHelper;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="7567998527100932758" at="73,0,83,0" concept="10" trace="typeOf#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckerHelper;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="362656789163766012" at="47,0,61,0" concept="16" trace="derivedNode#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/baseLanguage/closures/runtime/_FunctionTypes/_return_P0_E0;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <scope id="362656789098937957" at="32,42,32,42" />
+      <scope id="362656789163766049" at="49,24,50,30" />
+      <scope id="3535636248657210923" at="55,28,56,103" />
+      <scope id="7567998527100932784" at="74,55,75,50" />
+      <scope id="7567998527100932805" at="78,25,79,49" />
+      <scope id="7567998527100755741" at="88,9,89,70" />
+      <scope id="7567998527100755752" at="90,15,91,30" />
+      <scope id="7567998527101035485" at="99,175,100,50" />
+      <scope id="362656789098937952" at="32,0,34,0" />
+      <scope id="362656789098938055" at="39,52,41,68">
+        <var name="session" id="6201753739576628177" />
+      </scope>
+      <scope id="4443541796072975539" at="65,39,68,120">
+        <var name="root" id="4443541796072975543" />
+        <var name="rootModel" id="2946166939440482805" />
+      </scope>
+      <scope id="7567998527101035447" at="98,63,101,5">
+        <var name="typed" id="7567998527101035451" />
+      </scope>
+      <scope id="362656789098938046" at="39,0,43,0" />
+      <scope id="2946166939440624028" at="97,38,101,5">
+        <var name="root" id="2946166939440624032" />
+      </scope>
+      <scope id="362656789163766072" at="52,70,57,7">
+        <var name="derived" id="3535636248657210892" />
+      </scope>
+      <scope id="4443541796072975527" at="65,0,70,0">
+        <var name="node" id="4443541796072975536" />
+      </scope>
+      <scope id="7567998527100755727" at="86,73,92,5">
+        <var name="targetContext" id="7567998527100755731" />
+      </scope>
+      <scope id="2946166939440624016" at="97,0,103,0">
+        <var name="node" id="2946166939440624025" />
+      </scope>
+      <scope id="7567998527100932773" at="73,61,81,16">
+        <var name="type" id="7567998527100932794" />
+      </scope>
+      <scope id="7567998527100755712" at="86,0,94,0">
+        <var name="helper" id="7567998527100755724" />
+        <var name="node" id="7567998527100755721" />
+      </scope>
+      <scope id="7567998527100932758" at="73,0,83,0">
+        <var name="helper" id="7567998527100932770" />
+        <var name="node" id="7567998527100932767" />
+      </scope>
+      <scope id="362656789163766029" at="47,101,59,60">
+        <var name="scope" id="362656789163766033" />
+      </scope>
+      <scope id="362656789163766012" at="47,0,61,0">
+        <var name="factory" id="362656789163766024" />
+        <var name="key" id="362656789163766021" />
+      </scope>
+      <unit id="362656789098937920" at="23,0,105,0" name="org.iets3.core.expr.base.plugin.TypecheckingSessionScope" />
     </file>
   </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/3878179565988477732">
@@ -1763,6 +2223,158 @@
       <unit id="4394073590212340362" at="7,0,44,0" name="org.iets3.core.expr.base.plugin.DefaultIdentifierConfigurator" />
     </file>
   </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/4443541796072802554">
+    <file name="InterpreterSession.java">
+      <node id="4443541796072802557" at="14,0,15,0" concept="15" trace="CURRENT" />
+      <node id="4443541796072802568" at="16,0,17,0" concept="6" trace="closeActions" />
+      <node id="452428670805647641" at="17,0,18,0" concept="6" trace="cache" />
+      <node id="6201753739576600660" at="18,0,19,0" concept="6" trace="typecheckingScope" />
+      <node id="4443541796072802594" at="23,43,24,115" concept="13" />
+      <node id="4443541796072802619" at="24,115,25,125" concept="13" />
+      <node id="287227365190704684" at="25,125,26,118" concept="13" />
+      <node id="6201753739576600678" at="26,118,27,47" concept="13" />
+      <node id="4443541796072802640" at="27,47,28,119" concept="13" />
+      <node id="4443541796072802681" at="29,32,30,18" concept="12" />
+      <node id="4443541796072802683" at="31,5,32,58" concept="11" />
+      <node id="4443541796072802692" at="32,58,33,25" concept="5" />
+      <node id="4443541796072802700" at="33,25,34,19" concept="12" />
+      <node id="4443541796072802710" at="37,46,38,25" concept="12" />
+      <node id="4621730313157421024" at="43,60,44,59" concept="11" />
+      <node id="4621730313157421034" at="45,9,46,31" concept="12" />
+      <node id="4621730313157421052" at="48,28,49,24" concept="5" />
+      <node id="4443541796072802727" at="54,40,55,59" concept="5" />
+      <node id="452428670805647669" at="58,62,59,115" concept="13" />
+      <node id="287227365190742013" at="59,115,60,84" concept="13" />
+      <node id="452428670805647689" at="60,84,61,132" concept="13" />
+      <node id="452428670805647730" at="62,57,63,57" concept="5" />
+      <node id="452428670805647745" at="64,5,65,47" concept="12" />
+      <node id="6201753739576600706" at="72,36,73,57" concept="5" />
+      <node id="6201753739576600715" at="74,5,75,29" concept="12" />
+      <node id="4443541796072802744" at="81,23,82,53" concept="11" />
+      <node id="2946166939440283974" at="83,80,84,70" concept="5" />
+      <node id="2946166939440283988" at="85,5,86,48" concept="5" />
+      <node id="2946166939440283995" at="86,48,87,39" concept="5" />
+      <node id="6201753739576600718" at="87,39,88,29" concept="5" />
+      <node id="2946166939440284002" at="88,29,89,21" concept="5" />
+      <node id="2946166939440284009" at="89,21,90,28" concept="5" />
+      <node id="4443541796072802580" at="20,0,22,0" concept="3" trace="InterpreterSession#()V" />
+      <node id="4443541796072802668" at="28,119,31,5" concept="9" />
+      <node id="4443541796072802703" at="37,0,40,0" concept="16" trace="current#()Lorg/iets3/core/expr/base/plugin/InterpreterSession;" />
+      <node id="4621730313157421043" at="47,15,50,7" concept="9" />
+      <node id="4443541796072802717" at="54,0,57,0" concept="10" trace="onClose#(Ljava/lang/Runnable;)V" />
+      <node id="452428670805647717" at="61,132,64,5" concept="9" />
+      <node id="6201753739576600697" at="71,60,74,5" concept="9" />
+      <node id="2946166939440283950" at="82,53,85,5" concept="7" />
+      <node id="6201753739576600688" at="71,0,77,0" concept="10" trace="typecheckingScope#()Lorg/iets3/core/expr/base/plugin/TypecheckingSessionScope;" />
+      <node id="4621730313157421031" at="44,59,51,5" concept="21" />
+      <node id="452428670805647655" at="58,0,67,0" concept="10" trace="cached#(Ljava/lang/Object;Ljava/util/function/Supplier;)Ljava/lang/Object;" />
+      <node id="4621730313157421009" at="43,0,53,0" concept="16" trace="withSession#(Ljava/util/function/Supplier;)null" />
+      <node id="4443541796072802737" at="81,0,92,0" concept="10" trace="close#()V" />
+      <node id="4443541796072802587" at="23,0,36,0" concept="16" trace="open#()Lorg/iets3/core/expr/base/plugin/InterpreterSession;" />
+      <scope id="4443541796072802585" at="20,32,20,32" />
+      <scope id="4443541796072802680" at="29,32,30,18" />
+      <scope id="4443541796072802709" at="37,46,38,25" />
+      <scope id="4621730313157421033" at="45,9,46,31" />
+      <scope id="4621730313157421051" at="48,28,49,24" />
+      <scope id="4443541796072802726" at="54,40,55,59" />
+      <scope id="452428670805647729" at="62,57,63,57" />
+      <scope id="6201753739576600705" at="72,36,73,57" />
+      <scope id="2946166939440283973" at="83,80,84,70" />
+      <scope id="4443541796072802580" at="20,0,22,0" />
+      <scope id="4443541796072802703" at="37,0,40,0" />
+      <scope id="4621730313157421042" at="47,15,50,7" />
+      <scope id="4443541796072802717" at="54,0,57,0">
+        <var name="action" id="4443541796072802723" />
+      </scope>
+      <scope id="2946166939440283950" at="82,53,85,5">
+        <var name="i" id="2946166939440283953" />
+      </scope>
+      <scope id="6201753739576600696" at="71,60,75,29" />
+      <scope id="6201753739576600688" at="71,0,77,0" />
+      <scope id="452428670805647668" at="58,62,65,47" />
+      <scope id="4621730313157421023" at="43,60,51,5">
+        <var name="session" id="4621730313157421027" />
+      </scope>
+      <scope id="452428670805647655" at="58,0,67,0">
+        <var name="compute" id="452428670805647664" />
+        <var name="key" id="452428670805647661" />
+      </scope>
+      <scope id="4443541796072802743" at="81,23,90,28">
+        <var name="failures" id="4443541796072802747" />
+      </scope>
+      <scope id="4621730313157421009" at="43,0,53,0">
+        <var name="computation" id="4621730313157421019" />
+      </scope>
+      <scope id="4443541796072802593" at="23,43,34,19">
+        <var name="session" id="4443541796072802686" />
+      </scope>
+      <scope id="4443541796072802737" at="81,0,92,0" />
+      <scope id="4443541796072802587" at="23,0,36,0" />
+      <unit id="4443541796072802554" at="13,0,93,0" name="org.iets3.core.expr.base.plugin.InterpreterSession" />
+    </file>
+  </root>
+  <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/452428670723579654">
+    <file name="InterpreterTestRunScope.java">
+      <node id="452428670723579654" at="12,0,13,0" concept="15" trace="LOG" />
+      <node id="6201753739590673780" at="19,38,20,24" concept="5" />
+      <node id="4621730313158718792" at="27,49,28,45" concept="11" />
+      <node id="4621730313158718803" at="29,9,30,19" concept="5" />
+      <node id="4621730313158718813" at="31,15,32,24" concept="5" />
+      <node id="6201753739575492564" at="37,9,38,39" concept="12" />
+      <node id="1620150705621243434" at="40,31,41,69" concept="5" />
+      <node id="1620150705621243438" at="42,7,43,18" concept="12" />
+      <node id="1620150705621243460" at="48,26,49,13" concept="12" />
+      <node id="1620150705621243464" at="51,9,52,22" concept="5" />
+      <node id="1620150705621243481" at="54,31,55,69" concept="5" />
+      <node id="1620150705621243370" at="13,0,15,0" concept="3" trace="InterpreterTestRunScope#()V" />
+      <node id="6201753739590673770" at="19,0,22,0" concept="10" trace="run#(Ljava/lang/Runnable;)V" />
+      <node id="1620150705621243434" at="39,34,42,7" concept="9" />
+      <node id="1620150705621243451" at="47,60,50,5" concept="9" />
+      <node id="1620150705621243481" at="53,34,56,7" concept="9" />
+      <node id="6201753739590673755" at="18,0,23,0" concept="15" trace="RUN_MANUALLY" />
+      <node id="4621730313158718800" at="28,45,33,5" concept="21" />
+      <node id="1620150705621243461" at="50,5,57,5" concept="21" />
+      <node id="4621730313158718776" at="27,0,35,0" concept="16" trace="withScope#(Ljava/lang/Runnable;)V" />
+      <node id="1620150705621243393" at="36,49,44,5" concept="21" />
+      <node id="1620150705621243376" at="36,0,46,0" concept="16" trace="beforeRun#()Lorg/iets3/core/expr/base/plugin/InterpreterSession;" />
+      <node id="1620150705621243441" at="47,0,59,0" concept="16" trace="afterRun#(Lorg/iets3/core/expr/base/plugin/InterpreterSession;)V" />
+      <scope id="1620150705621243375" at="13,37,13,37" />
+      <scope id="6201753739590673779" at="19,38,20,24" />
+      <scope id="4621730313158718802" at="29,9,30,19" />
+      <scope id="4621730313158718812" at="31,15,32,24" />
+      <scope id="1620150705621243395" at="37,9,38,39" />
+      <scope id="1620150705621243434" at="40,31,41,69" />
+      <scope id="1620150705621243459" at="48,26,49,13" />
+      <scope id="1620150705621243463" at="51,9,52,22" />
+      <scope id="1620150705621243481" at="54,31,55,69" />
+      <scope id="1620150705621243370" at="13,0,15,0" />
+      <scope id="6201753739590673770" at="19,0,22,0">
+        <var name="checks" id="6201753739590673776" />
+      </scope>
+      <scope id="1620150705621243480" at="53,34,56,7" />
+      <scope id="1620150705621243429" at="39,34,43,18" />
+      <scope id="1620150705621243471" at="53,5,57,5">
+        <var name="e" id="1620150705621243475" />
+      </scope>
+      <scope id="1620150705621243420" at="39,5,44,5">
+        <var name="e" id="1620150705621243424" />
+      </scope>
+      <scope id="4621730313158718791" at="27,49,33,5">
+        <var name="session" id="4621730313158718795" />
+      </scope>
+      <scope id="4621730313158718776" at="27,0,35,0">
+        <var name="checks" id="4621730313158718788" />
+      </scope>
+      <scope id="1620150705621243385" at="36,49,44,5" />
+      <scope id="1620150705621243376" at="36,0,46,0" />
+      <scope id="1620150705621243450" at="47,60,57,5" />
+      <scope id="1620150705621243441" at="47,0,59,0">
+        <var name="session" id="1620150705621243447" />
+      </scope>
+      <unit id="6201753739590673768" at="18,59,22,3" name="org.iets3.core.expr.base.plugin.InterpreterTestRunScope$1" />
+      <unit id="452428670723579654" at="11,0,60,0" name="org.iets3.core.expr.base.plugin.InterpreterTestRunScope" />
+    </file>
+  </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/4577412849442981177">
     <file name="ConstraintViolationHandler.java">
       <node id="4577412849442982025" at="11,0,12,0" concept="10" trace="reportError#(Ljava/lang/String;Ljava/lang/Object;Lcom/mbeddr/mpsutil/interpreter/rt/IContext;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/iets3/core/expr/base/plugin/MessageValue;Lcom/mbeddr/mpsutil/interpreter/rt/ComputationTrace;)V" />
@@ -1930,7 +2542,7 @@
     <file name="ThrowConstraintViolationHandler.java">
       <node id="2662069320769409404" at="11,138,12,47" concept="5" />
       <node id="1054099405306293387" at="12,47,13,69" concept="5" />
-      <node id="4577412849443510942" at="13,69,14,92" concept="19" />
+      <node id="4577412849443510942" at="13,69,14,92" concept="20" />
       <node id="4770439604296625080" at="18,142,19,108" concept="5" />
       <node id="4770439604296484255" at="17,0,21,0" concept="10" trace="reportWarning#(Ljava/lang/String;Ljava/lang/Object;Lcom/mbeddr/mpsutil/interpreter/rt/IContext;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/iets3/core/expr/base/plugin/MessageValue;Lcom/mbeddr/mpsutil/interpreter/rt/ComputationTrace;)V" />
       <node id="4577412849443509537" at="11,0,16,0" concept="10" trace="reportError#(Ljava/lang/String;Ljava/lang/Object;Lcom/mbeddr/mpsutil/interpreter/rt/IContext;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/iets3/core/expr/base/plugin/MessageValue;Lcom/mbeddr/mpsutil/interpreter/rt/ComputationTrace;)V" />
@@ -1957,8 +2569,8 @@
   </root>
   <root nodeRef="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)/4630855354763479366">
     <file name="Base_ApplicationPlugin.java">
-      <node id="4630855354763479366" at="23,13,24,66" concept="5" />
-      <node id="4630855354763479368" at="28,123,29,113" concept="5" />
+      <node id="4630855354763479366" at="25,13,26,66" concept="5" />
+      <node id="4630855354763479368" at="30,123,31,113" concept="5" />
     </file>
     <file name="Group_interpreterTestCoverage_ActionGroup.java">
       <node id="4630855354763479366" at="11,0,12,0" concept="15" trace="ID" />
@@ -2040,7 +2652,7 @@
       <node id="5043470053396677515" at="54,10,57,5" concept="1" />
       <node id="7817105210362948397" at="66,0,69,0" concept="10" trace="toEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5043470053396679277" at="19,0,23,0" concept="3" trace="ValueStructureRenderer#(Ljava/lang/Object;)V" />
-      <node id="2996860416625888751" at="32,46,36,7" concept="21" />
+      <node id="2996860416625888751" at="32,46,36,7" concept="22" />
       <node id="5043470053396788384" at="61,0,65,0" concept="10" trace="toString#()Ljava/lang/String;" />
       <node id="5043470053396672886" at="24,52,57,5" concept="9" />
       <node id="5043470053396670965" at="24,0,59,0" concept="10" trace="render#(Ljava/lang/Object;Lorg/iets3/core/expr/base/plugin/RenderNode;)V" />

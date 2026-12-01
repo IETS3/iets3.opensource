@@ -19,8 +19,8 @@ public class RunManuallyWithProgress {
   public RunManuallyWithProgress() {
   }
 
-  public static void run(String message, Project project, final EditorContext context, final Iterable<SNode> toRun, final Iterable<SNode> toUpdate) {
-    CommandWithMessage.execute(message, project, () -> runNodes(context, toRun, toUpdate));
+  public static void run(String message, final Project project, final EditorContext context, final Iterable<SNode> toRun, final Iterable<SNode> toUpdate) {
+    CommandWithMessage.execute(message, project, () -> RunManuallyScopes.runInScopes(() -> runNodes(context, toRun, toUpdate)));
   }
 
   public static void runNodes(EditorContext context, Iterable<SNode> toRun, Iterable<SNode> toUpdate) {
