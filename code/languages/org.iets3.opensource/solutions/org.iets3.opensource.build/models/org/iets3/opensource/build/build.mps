@@ -7967,9 +7967,14 @@
             <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
           </node>
         </node>
-        <node concept="1SiIV0" id="2Bi$RVuoPWK" role="3bR37C">
-          <node concept="3bR9La" id="2Bi$RVuoPWL" role="1SiIV1">
-            <ref role="3bR37D" to="ffeo:xSXmQZAqVi" resolve="jetbrains.mps.ide.httpsupport.runtime" />
+        <node concept="1SiIV0" id="1xfJekm$yEc" role="3bR37C">
+          <node concept="3bR9La" id="1xfJekm$yEd" role="1SiIV1">
+            <ref role="3bR37D" node="1xfJekm$mwt" resolve="org.iets3.core.expr.genjava.tests.genutil" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="76QD0emj8zN" role="3bR37C">
+          <node concept="3bR9La" id="76QD0emj8zO" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:6pse5qHNhL7" resolve="jetbrains.mps.ide.httpsupport.manager" />
           </node>
         </node>
       </node>
@@ -10975,6 +10980,81 @@
           </node>
         </node>
       </node>
+      <node concept="1E1JtA" id="1xfJekm$mwt" role="2G$12L">
+        <property role="BnDLt" value="true" />
+        <property role="TrG5h" value="org.iets3.core.expr.genjava.tests.genutil" />
+        <property role="3LESm3" value="c51317cf-7edb-4089-991b-42c7b3a5f8e5" />
+        <node concept="398BVA" id="1xfJekm$mwu" role="3LF7KH">
+          <ref role="398BVh" node="5wLtKNeTaqD" resolve="iets3.lang.opensource" />
+          <node concept="2Ry0Ak" id="1xfJekm$mwv" role="iGT6I">
+            <property role="2Ry0Am" value="solutions" />
+            <node concept="2Ry0Ak" id="1xfJekm$mww" role="2Ry0An">
+              <property role="2Ry0Am" value="org.iets3.core.expr.genjava.tests.genutil" />
+              <node concept="2Ry0Ak" id="1xfJekm$mwx" role="2Ry0An">
+                <property role="2Ry0Am" value="org.iets3.core.expr.genjava.tests.genutil.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1xfJekm$mwy" role="3bR37C">
+          <node concept="3bR9La" id="1xfJekm$mwz" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:mXGwHwhVPj" resolve="JDK" />
+          </node>
+        </node>
+        <node concept="3rtmxn" id="1xfJekm$mw$" role="3bR31x">
+          <node concept="3LXTmp" id="1xfJekm$mw_" role="3rtmxm">
+            <node concept="3qWCbU" id="1xfJekm$mwA" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+            <node concept="398BVA" id="1xfJekm$mwB" role="3LXTmr">
+              <ref role="398BVh" node="5wLtKNeTaqD" resolve="iets3.lang.opensource" />
+              <node concept="2Ry0Ak" id="1xfJekm$mwC" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="1xfJekm$mwD" role="2Ry0An">
+                  <property role="2Ry0Am" value="org.iets3.core.expr.genjava.tests.genutil" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="1xfJekm$mwE" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1Hdu6h" value="true" />
+          <property role="1HemKv" value="true" />
+          <node concept="3LXTmp" id="1xfJekm$mwF" role="1HemKq">
+            <node concept="398BVA" id="1xfJekm$mwG" role="3LXTmr">
+              <ref role="398BVh" node="5wLtKNeTaqD" resolve="iets3.lang.opensource" />
+              <node concept="2Ry0Ak" id="1xfJekm$mwH" role="iGT6I">
+                <property role="2Ry0Am" value="solutions" />
+                <node concept="2Ry0Ak" id="1xfJekm$mwI" role="2Ry0An">
+                  <property role="2Ry0Am" value="org.iets3.core.expr.genjava.tests.genutil" />
+                  <node concept="2Ry0Ak" id="1xfJekm$mwJ" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="1xfJekm$mwK" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1xfJekm$mEd" role="3bR37C">
+          <node concept="3bR9La" id="1xfJekm$mEe" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1xfJekm$mEf" role="3bR37C">
+          <node concept="3bR9La" id="1xfJekm$mEg" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1TaHNgiIbIQ" resolve="MPS.Core" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1xfJekm$mEh" role="3bR37C">
+          <node concept="3bR9La" id="1xfJekm$mEi" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:rD7wKO6k$" resolve="MPS.Generator" />
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="2G$12M" id="7uAdOXh22Xw" role="3989C9">
       <property role="TrG5h" value="iets3.core.expr.devkits" />
@@ -12755,6 +12835,11 @@
           <node concept="1SiIV0" id="7DfYVnp3kR8" role="3bR37C">
             <node concept="3bR9La" id="7DfYVnp3kR7" role="1SiIV1">
               <ref role="3bR37D" node="26tZ$Z4rnV1" resolve="org.iets3.core.expr.genjava.base#8286534136181746510" />
+            </node>
+          </node>
+          <node concept="1SiIV0" id="1xfJekm$yEe" role="3bR37C">
+            <node concept="3bR9La" id="1xfJekm$yEf" role="1SiIV1">
+              <ref role="3bR37D" node="1xfJekm$mwt" resolve="org.iets3.core.expr.genjava.tests.genutil" />
             </node>
           </node>
         </node>
@@ -16442,6 +16527,15 @@
         <node concept="L2wRC" id="76EiapPSb0Y" role="39821P">
           <ref role="L2wRA" node="4Ifs9kimNd8" resolve="test.org.iets3.core.expr.typetags.physunits" />
         </node>
+        <node concept="L2wRC" id="23vWPXftHzz" role="39821P">
+          <ref role="L2wRA" node="1daRvsOetYR" resolve="test.org.iets3.genjava.nodeurl.example" />
+        </node>
+        <node concept="L2wRC" id="23vWPXftHz$" role="39821P">
+          <ref role="L2wRA" node="1daRvsOetZo" resolve="test.org.iets3.genjava.nodeurl" />
+        </node>
+        <node concept="L2wRC" id="4WvvJVThd4w" role="39821P">
+          <ref role="L2wRA" node="4WvvJVTh5k1" resolve="test.org.iets3.genjava.nodeurl.fixtures" />
+        </node>
       </node>
     </node>
     <node concept="10PD9b" id="OJuIQpzfqU" role="10PD9s" />
@@ -18011,6 +18105,192 @@
           </node>
         </node>
       </node>
+      <node concept="1E1JtD" id="1daRvsOetYR" role="2G$12L">
+        <property role="TrG5h" value="test.org.iets3.genjava.nodeurl.example" />
+        <property role="3LESm3" value="08f92e62-6243-46b2-b786-8c306d6dd401" />
+        <property role="BnDLt" value="true" />
+        <node concept="398BVA" id="1daRvsOetYS" role="3LF7KH">
+          <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+          <node concept="2Ry0Ak" id="1daRvsOetYT" role="iGT6I">
+            <property role="2Ry0Am" value="tests" />
+            <node concept="2Ry0Ak" id="1daRvsOetYU" role="2Ry0An">
+              <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.example" />
+              <node concept="2Ry0Ak" id="1daRvsOetYV" role="2Ry0An">
+                <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.example.mpl" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="1daRvsOetYW" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1HemKv" value="true" />
+          <property role="1Hdu6h" value="true" />
+          <node concept="3LXTmp" id="1daRvsOetYX" role="1HemKq">
+            <node concept="398BVA" id="1daRvsOetYY" role="3LXTmr">
+              <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+              <node concept="2Ry0Ak" id="1daRvsOetYZ" role="iGT6I">
+                <property role="2Ry0Am" value="tests" />
+                <node concept="2Ry0Ak" id="1daRvsOetZ0" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.example" />
+                  <node concept="2Ry0Ak" id="1daRvsOetZ1" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="1daRvsOetZ2" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="1daRvsOetZ3" role="3bR31x">
+          <node concept="3LXTmp" id="1daRvsOetZ4" role="3rtmxm">
+            <node concept="3qWCbU" id="1daRvsOetZ5" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+            <node concept="398BVA" id="1daRvsOetZ6" role="3LXTmr">
+              <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+              <node concept="2Ry0Ak" id="1daRvsOetZ7" role="iGT6I">
+                <property role="2Ry0Am" value="tests" />
+                <node concept="2Ry0Ak" id="1daRvsOetZ8" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.example" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1yeLz9" id="1daRvsOetZ9" role="1TViLv">
+          <property role="TrG5h" value="test.org.iets3.genjava.nodeurl.example.generator" />
+          <property role="3LESm3" value="7cb06506-1241-4291-bc42-b59435dbeefe" />
+          <property role="BnDLt" value="true" />
+          <node concept="1BupzO" id="1daRvsOetZa" role="3bR31x">
+            <property role="3ZfqAx" value="generator/templates" />
+            <property role="1HemKv" value="true" />
+            <property role="1Hdu6h" value="true" />
+            <node concept="3LXTmp" id="1daRvsOetZb" role="1HemKq">
+              <node concept="398BVA" id="1daRvsOetZc" role="3LXTmr">
+                <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+                <node concept="2Ry0Ak" id="1daRvsOetZd" role="iGT6I">
+                  <property role="2Ry0Am" value="tests" />
+                  <node concept="2Ry0Ak" id="1daRvsOetZe" role="2Ry0An">
+                    <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.example" />
+                    <node concept="2Ry0Ak" id="1daRvsOetZf" role="2Ry0An">
+                      <property role="2Ry0Am" value="generator" />
+                      <node concept="2Ry0Ak" id="1daRvsOetZg" role="2Ry0An">
+                        <property role="2Ry0Am" value="templates" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="3qWCbU" id="1daRvsOetZh" role="3LXTna">
+                <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+              </node>
+            </node>
+          </node>
+          <node concept="1SiIV0" id="1daRvsOetZi" role="3bR37C">
+            <node concept="3bR9La" id="1daRvsOetZj" role="1SiIV1">
+              <ref role="3bR37D" to="ffeo:1xb0AuwN7WS" resolve="JUnit" />
+            </node>
+          </node>
+          <node concept="1SiIV0" id="1daRvsOetZk" role="3bR37C">
+            <node concept="3bR9La" id="1daRvsOetZl" role="1SiIV1">
+              <ref role="3bR37D" node="5v$Gz_MUO6K" resolve="org.iets3.core.expr.genjava.tests.rt" />
+            </node>
+          </node>
+          <node concept="1SiIV0" id="1daRvsOetZm" role="3bR37C">
+            <node concept="3bR9La" id="1daRvsOetZn" role="1SiIV1">
+              <ref role="3bR37D" node="1xfJekm$mwt" resolve="org.iets3.core.expr.genjava.tests.genutil" />
+            </node>
+          </node>
+        </node>
+      </node>
+      <node concept="1E1JtA" id="1daRvsOetZo" role="2G$12L">
+        <property role="TrG5h" value="test.org.iets3.genjava.nodeurl" />
+        <property role="3LESm3" value="2783c34f-1fa1-4e6b-bb12-c318c26054dd" />
+        <property role="BnDLt" value="true" />
+        <property role="aoJFB" value="eYcmk9QOlj/sources_and_tests" />
+        <node concept="398BVA" id="1daRvsOetZp" role="3LF7KH">
+          <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+          <node concept="2Ry0Ak" id="1daRvsOetZq" role="iGT6I">
+            <property role="2Ry0Am" value="tests" />
+            <node concept="2Ry0Ak" id="1daRvsOetZr" role="2Ry0An">
+              <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl" />
+              <node concept="2Ry0Ak" id="1daRvsOetZs" role="2Ry0An">
+                <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="1daRvsOetZt" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1HemKv" value="true" />
+          <property role="1Hdu6h" value="true" />
+          <node concept="3LXTmp" id="1daRvsOetZu" role="1HemKq">
+            <node concept="398BVA" id="1daRvsOetZv" role="3LXTmr">
+              <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+              <node concept="2Ry0Ak" id="1daRvsOetZw" role="iGT6I">
+                <property role="2Ry0Am" value="tests" />
+                <node concept="2Ry0Ak" id="1daRvsOetZx" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl" />
+                  <node concept="2Ry0Ak" id="1daRvsOetZy" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="1daRvsOetZz" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="3rtmxn" id="1daRvsOetZ$" role="3bR31x">
+          <node concept="3LXTmp" id="1daRvsOetZ_" role="3rtmxm">
+            <node concept="3qWCbU" id="1daRvsOetZA" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+            <node concept="398BVA" id="1daRvsOetZB" role="3LXTmr">
+              <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+              <node concept="2Ry0Ak" id="1daRvsOetZC" role="iGT6I">
+                <property role="2Ry0Am" value="tests" />
+                <node concept="2Ry0Ak" id="1daRvsOetZD" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1daRvsOetZE" role="3bR37C">
+          <node concept="3bR9La" id="1daRvsOetZF" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1xb0AuwN7WS" resolve="JUnit" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1daRvsOetZG" role="3bR37C">
+          <node concept="3bR9La" id="1daRvsOetZH" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1H905DlDUSw" resolve="MPS.OpenAPI" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1daRvsOetZI" role="3bR37C">
+          <node concept="3bR9La" id="1daRvsOetZJ" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:xSXmQZAqVi" resolve="jetbrains.mps.ide.httpsupport.runtime" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1daRvsOetZK" role="3bR37C">
+          <node concept="3bR9La" id="1daRvsOetZL" role="1SiIV1">
+            <ref role="3bR37D" node="5v$Gz_MUO6K" resolve="org.iets3.core.expr.genjava.tests.rt" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1daRvsOetZM" role="3bR37C">
+          <node concept="3bR9La" id="1daRvsOetZN" role="1SiIV1">
+            <ref role="3bR37D" node="1xfJekm$mwt" resolve="org.iets3.core.expr.genjava.tests.genutil" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="1daRvsOetZO" role="3bR37C">
+          <node concept="3bR9La" id="1daRvsOetZP" role="1SiIV1">
+            <ref role="3bR37D" node="4WvvJVTh5k1" resolve="test.org.iets3.genjava.nodeurl.fixtures" />
+          </node>
+        </node>
+      </node>
     </node>
     <node concept="1E1JtA" id="4O1MtdoYzuV" role="3989C9">
       <property role="BnDLt" value="true" />
@@ -18497,6 +18777,74 @@
     </node>
     <node concept="2vP9LM" id="3ZBI8Awdbww" role="1hWBAP">
       <ref role="2vP9LP" node="OJuIQq2vpw" resolve="tests" />
+    </node>
+    <node concept="2G$12M" id="4WvvJVTh5k0" role="3989C9">
+      <property role="TrG5h" value="tests.fixtures" />
+      <node concept="1E1JtA" id="4WvvJVTh5k1" role="2G$12L">
+        <property role="TrG5h" value="test.org.iets3.genjava.nodeurl.fixtures" />
+        <property role="3LESm3" value="0ddd5441-b2b2-4080-b60a-69d74bfd8935" />
+        <property role="BnDLt" value="true" />
+        <node concept="398BVA" id="4WvvJVTh5k2" role="3LF7KH">
+          <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+          <node concept="2Ry0Ak" id="4WvvJVTh5k3" role="iGT6I">
+            <property role="2Ry0Am" value="tests" />
+            <node concept="2Ry0Ak" id="4WvvJVTh5k4" role="2Ry0An">
+              <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.fixtures" />
+              <node concept="2Ry0Ak" id="4WvvJVTh5k5" role="2Ry0An">
+                <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.fixtures.msd" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="1BupzO" id="4WvvJVTh5k6" role="3bR31x">
+          <property role="3ZfqAx" value="models" />
+          <property role="1HemKv" value="true" />
+          <property role="1Hdu6h" value="true" />
+          <node concept="3LXTmp" id="4WvvJVTh5k7" role="1HemKq">
+            <node concept="398BVA" id="4WvvJVTh5k8" role="3LXTmr">
+              <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+              <node concept="2Ry0Ak" id="4WvvJVTh5k9" role="iGT6I">
+                <property role="2Ry0Am" value="tests" />
+                <node concept="2Ry0Ak" id="4WvvJVTh5ka" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.fixtures" />
+                  <node concept="2Ry0Ak" id="4WvvJVTh5kb" role="2Ry0An">
+                    <property role="2Ry0Am" value="models" />
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="3qWCbU" id="4WvvJVTh5kc" role="3LXTna">
+              <property role="3qWCbO" value="**/*.mps, **/*.mpsr, **/.model" />
+            </node>
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4WvvJVTh5kd" role="3bR37C">
+          <node concept="3bR9La" id="4WvvJVTh5ke" role="1SiIV1">
+            <ref role="3bR37D" to="ffeo:1xb0AuwN7WS" resolve="JUnit" />
+          </node>
+        </node>
+        <node concept="1SiIV0" id="4WvvJVTh5kf" role="3bR37C">
+          <node concept="3bR9La" id="4WvvJVTh5kg" role="1SiIV1">
+            <ref role="3bR37D" node="5v$Gz_MUO6K" resolve="org.iets3.core.expr.genjava.tests.rt" />
+          </node>
+        </node>
+        <node concept="3rtmxn" id="72raHjw41G$" role="3bR31x">
+          <node concept="3LXTmp" id="72raHjw41G_" role="3rtmxm">
+            <node concept="3qWCbU" id="72raHjw41GA" role="3LXTna">
+              <property role="3qWCbO" value="icons/**, resources/**" />
+            </node>
+            <node concept="398BVA" id="72raHjw41GB" role="3LXTmr">
+              <ref role="398BVh" node="OJuIQp$deE" resolve="iets3.lang.opensource" />
+              <node concept="2Ry0Ak" id="72raHjw41GC" role="iGT6I">
+                <property role="2Ry0Am" value="tests" />
+                <node concept="2Ry0Ak" id="72raHjw41GD" role="2Ry0An">
+                  <property role="2Ry0Am" value="test.org.iets3.genjava.nodeurl.fixtures" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="1l3spW" id="71zSQigYEMA">
