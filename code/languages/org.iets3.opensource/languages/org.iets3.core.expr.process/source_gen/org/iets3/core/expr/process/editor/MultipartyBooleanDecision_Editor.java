@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MultipartyBooleanDecision_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MultipartyBooleanDecision_EditorBuilder_a(editorContext, node).createCell();
+    return new MultipartyBooleanDecision_EditorBuilder(editorContext, node).createCell();
   }
 }

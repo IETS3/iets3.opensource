@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RateLimitInterceptor_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RateLimitInterceptor_EditorBuilder_a(editorContext, node).createCell();
+    return new RateLimitInterceptor_EditorBuilder(editorContext, node).createCell();
   }
 }

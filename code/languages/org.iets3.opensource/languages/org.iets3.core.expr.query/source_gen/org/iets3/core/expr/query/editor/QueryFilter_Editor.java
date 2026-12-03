@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class QueryFilter_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new QueryFilter_EditorBuilder_a(editorContext, node).createCell();
+    return new QueryFilter_EditorBuilder(editorContext, node).createCell();
   }
 }

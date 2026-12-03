@@ -24,6 +24,7 @@
   <uses language="l:8585453e-6bfb-4d80-98de-b16074f1d86c:jetbrains.mps.lang.test" />
   <uses language="l:c7fb639f-be78-4307-89b0-b5959c3fa8c8:jetbrains.mps.lang.text" />
   <uses language="l:7a5dda62-9140-4668-ab76-d5ed1746f2b2:jetbrains.mps.lang.typesystem" />
+  <uses language="l:b4244272-c048-403b-93da-1c4a1df18d3f:org.iets3.analysis.logic.operator" />
   <uses language="l:7b68d745-a7b8-48b9-bd9c-05c0f8725a35:org.iets3.core.base" />
   <uses language="l:5fe6cb13-2fbd-4e21-9842-785bdd6fc5b1:org.iets3.core.expr.adt" />
   <uses language="l:cfaa4966-b7d5-4b69-b66a-309a6e1a7290:org.iets3.core.expr.base" />
@@ -134,6 +135,7 @@
   <uses module="cb91a38e-738a-4811-a96d-448d08f526fa(org.iets3.core.expr.typetags.units)" kind="dp" />
   <uses module="1c761cfd-81b1-4794-9999-148fa76881b8(org.iets3.core.expr.typetags.units.si)" kind="dp" />
   <uses module="8bb1251e-eae5-47ab-9843-33adfae8edaa(org.iets3.core.expr.util)" kind="dp" />
+  <uses module="07e2118e-763f-4d93-8ae6-23cf5ede3d59(org.iets3.core.plugin)" kind="dp" />
   <uses module="63b449db-0918-4a4a-a891-2c430ab133e4(org.junit.junit5)" kind="rt+dp" />
   <uses module="cf55cddb-d431-4f2e-93f4-3a4305c63d12(test.ts.expr.os)" kind="dp" />
   <uses module="b80fab4e-53f2-409c-81d8-3475855e0e42(test.ts.expr.os.nix)" kind="dp" />

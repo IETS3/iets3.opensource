@@ -18,6 +18,6 @@ public class ReplEntryRef_tooltipHint_9v71jy_a_Editor extends DefaultNodeEditor 
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ReplEntryRef_tooltipHint_9v71jy_a_EditorBuilder_a(editorContext, node).createCell();
+    return new ReplEntryRef_tooltipHint_9v71jy_a_EditorBuilder(editorContext, node).createCell();
   }
 }

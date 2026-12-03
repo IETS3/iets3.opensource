@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class UserDirectory_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new UserDirectory_EditorBuilder_a(editorContext, node).createCell();
+    return new UserDirectory_EditorBuilder(editorContext, node).createCell();
   }
 }

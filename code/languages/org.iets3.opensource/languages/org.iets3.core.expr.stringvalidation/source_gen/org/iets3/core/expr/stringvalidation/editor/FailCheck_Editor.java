@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FailCheck_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FailCheck_EditorBuilder_a(editorContext, node).createCell();
+    return new FailCheck_EditorBuilder(editorContext, node).createCell();
   }
 }

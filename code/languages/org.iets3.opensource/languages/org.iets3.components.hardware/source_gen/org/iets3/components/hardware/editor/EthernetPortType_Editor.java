@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EthernetPortType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EthernetPortType_EditorBuilder_a(editorContext, node).createCell();
+    return new EthernetPortType_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new EthernetPortType_InspectorBuilder_a(editorContext, node).createCell();
+    return new EthernetPortType_InspectorBuilder(editorContext, node).createCell();
   }
 }

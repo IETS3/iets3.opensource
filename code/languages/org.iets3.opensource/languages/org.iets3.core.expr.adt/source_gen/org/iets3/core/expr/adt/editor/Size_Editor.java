@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class Size_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Size_EditorBuilder_a(editorContext, node).createCell();
+    return new Size_EditorBuilder(editorContext, node).createCell();
   }
 }

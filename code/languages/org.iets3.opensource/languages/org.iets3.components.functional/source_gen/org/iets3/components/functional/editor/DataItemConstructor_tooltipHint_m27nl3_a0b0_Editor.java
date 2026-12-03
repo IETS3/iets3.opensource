@@ -18,6 +18,6 @@ public class DataItemConstructor_tooltipHint_m27nl3_a0b0_Editor extends DefaultN
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DataItemConstructor_tooltipHint_m27nl3_a0b0_EditorBuilder_a(editorContext, node).createCell();
+    return new DataItemConstructor_tooltipHint_m27nl3_a0b0_EditorBuilder(editorContext, node).createCell();
   }
 }

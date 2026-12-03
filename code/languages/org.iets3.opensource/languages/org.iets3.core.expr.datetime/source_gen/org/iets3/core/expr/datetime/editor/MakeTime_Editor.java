@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MakeTime_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MakeTime_EditorBuilder_a(editorContext, node).createCell();
+    return new MakeTime_EditorBuilder(editorContext, node).createCell();
   }
 }

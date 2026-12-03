@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ProtocolVariableValExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ProtocolVariableValExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new ProtocolVariableValExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

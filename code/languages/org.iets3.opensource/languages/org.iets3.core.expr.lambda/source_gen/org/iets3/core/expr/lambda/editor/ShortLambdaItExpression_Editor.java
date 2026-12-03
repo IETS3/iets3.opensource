@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ShortLambdaItExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ShortLambdaItExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new ShortLambdaItExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -18,9 +18,9 @@ public class AbstractComponentInstanceBase_isInDiagram_wiringDiagram_Editor exte
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AbstractComponentInstanceBase_isInDiagram_wiringDiagram_EditorBuilder_a(editorContext, node).createCell();
+    return new AbstractComponentInstanceBase_isInDiagram_wiringDiagram_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new AbstractComponentInstanceBase_isInDiagram_wiringDiagram_InspectorBuilder_a(editorContext, node).createCell();
+    return new AbstractComponentInstanceBase_isInDiagram_wiringDiagram_InspectorBuilder(editorContext, node).createCell();
   }
 }

@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:a315f517-bad0-47d6-9964-2167bfa9d413(test.iest3.component.attribute.editor)/4448734902938499281">
     <file name="TestAttribute_Editor.java">
-      <node id="4448734902938499281" at="11,79,12,79" concept="6" />
+      <node id="4448734902938499281" at="11,79,12,77" concept="6" />
       <node id="4448734902938499281" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4448734902938499281" at="11,79,12,79" />
+      <scope id="4448734902938499281" at="11,79,12,77" />
       <scope id="4448734902938499281" at="11,0,14,0">
         <var name="editorContext" id="4448734902938499281" />
         <var name="node" id="4448734902938499281" />
       </scope>
       <unit id="4448734902938499281" at="10,0,15,0" name="test.iest3.component.attribute.editor.TestAttribute_Editor" />
     </file>
-    <file name="TestAttribute_EditorBuilder_a.java">
-      <node id="4448734902938499281" at="18,93,19,19" concept="8" />
+    <file name="TestAttribute_EditorBuilder.java">
+      <node id="4448734902938499281" at="18,91,19,19" concept="8" />
       <node id="4448734902938499281" at="19,19,20,18" concept="1" />
       <node id="4448734902938499281" at="25,26,26,18" concept="6" />
       <node id="4448734902938499281" at="29,39,30,29" concept="6" />
@@ -43,13 +43,13 @@
       <node id="4448734902938499283" at="44,119,45,22" concept="6" />
       <node id="4448734902938499281" at="15,0,17,0" concept="2" trace="myNode" />
       <node id="4448734902938499281" at="29,0,32,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="4448734902938499281" at="18,0,22,0" concept="0" trace="TestAttribute_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4448734902938499281" at="18,0,22,0" concept="0" trace="TestAttribute_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4448734902938499283" at="43,0,47,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4448734902938499281" at="23,0,28,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4448734902938499281" at="33,0,43,0" concept="4" trace="createTooltip_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="4448734902938499281" at="25,26,26,18" />
       <scope id="4448734902938499281" at="29,39,30,29" />
-      <scope id="4448734902938499281" at="18,93,20,18" />
+      <scope id="4448734902938499281" at="18,91,20,18" />
       <scope id="4448734902938499283" at="43,42,45,22">
         <var name="editorCell" id="4448734902938499283" />
       </scope>
@@ -66,16 +66,16 @@
         <var name="visibleCell" id="4448734902938499281" />
       </scope>
       <scope id="4448734902938499281" at="33,0,43,0" />
-      <unit id="4448734902938499281" at="14,0,48,0" name="test.iest3.component.attribute.editor.TestAttribute_EditorBuilder_a" />
+      <unit id="4448734902938499281" at="14,0,48,0" name="test.iest3.component.attribute.editor.TestAttribute_EditorBuilder" />
     </file>
     <file name="TestAttribute_tooltipHint_mb9os1_a_Editor.java">
       <node id="4773799153885796219" at="14,0,15,0" concept="2" trace="myContextHints" />
       <node id="4773799153885796219" at="17,47,18,26" concept="6" />
-      <node id="4773799153885796219" at="20,79,21,100" concept="6" />
+      <node id="4773799153885796219" at="20,79,21,98" concept="6" />
       <node id="4773799153885796219" at="20,0,23,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4773799153885796219" at="15,0,20,0" concept="4" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="4773799153885796219" at="17,47,18,26" />
-      <scope id="4773799153885796219" at="20,79,21,100" />
+      <scope id="4773799153885796219" at="20,79,21,98" />
       <scope id="4773799153885796219" at="20,0,23,0">
         <var name="editorContext" id="4773799153885796219" />
         <var name="node" id="4773799153885796219" />
@@ -83,8 +83,8 @@
       <scope id="4773799153885796219" at="15,0,20,0" />
       <unit id="4773799153885796219" at="13,0,24,0" name="test.iest3.component.attribute.editor.TestAttribute_tooltipHint_mb9os1_a_Editor" />
     </file>
-    <file name="TestAttribute_tooltipHint_mb9os1_a_EditorBuilder_a.java">
-      <node id="4773799153885796219" at="27,114,28,19" concept="8" />
+    <file name="TestAttribute_tooltipHint_mb9os1_a_EditorBuilder.java">
+      <node id="4773799153885796219" at="27,112,28,19" concept="8" />
       <node id="4773799153885796219" at="28,19,29,18" concept="1" />
       <node id="4773799153885796219" at="34,26,35,18" concept="6" />
       <node id="4773799153885796219" at="38,39,39,32" concept="6" />
@@ -109,7 +109,7 @@
       <node id="4773799153885796219" at="24,0,26,0" concept="2" trace="myNode" />
       <node id="4773799153885796219" at="38,0,41,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4773799153885796219" at="59,0,62,0" concept="4" trace="getText#()Ljava/lang/String;" />
-      <node id="4773799153885796219" at="27,0,31,0" concept="0" trace="TestAttribute_tooltipHint_mb9os1_a_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4773799153885796219" at="27,0,31,0" concept="0" trace="TestAttribute_tooltipHint_mb9os1_a_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4773799153885796219" at="32,0,37,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4773799153885796219" at="57,54,62,15" concept="5" />
       <node id="4773799153885796219" at="46,31,54,5" concept="9" />
@@ -119,7 +119,7 @@
       <scope id="4773799153885796219" at="38,39,39,32" />
       <scope id="4773799153885796219" at="52,15,53,40" />
       <scope id="4773799153885796225" at="59,31,60,256" />
-      <scope id="4773799153885796219" at="27,114,29,18" />
+      <scope id="4773799153885796219" at="27,112,29,18" />
       <scope id="4773799153885796219" at="38,0,41,0" />
       <scope id="4773799153885796219" at="59,0,62,0" />
       <scope id="4773799153885796219" at="27,0,31,0">
@@ -137,23 +137,23 @@
       </scope>
       <scope id="4773799153885796219" at="57,0,71,0" />
       <scope id="4773799153885796219" at="42,0,57,0" />
-      <unit id="4773799153885796219" at="58,88,62,5" name="test.iest3.component.attribute.editor.TestAttribute_tooltipHint_mb9os1_a_EditorBuilder_a$1" />
-      <unit id="4773799153885796219" at="23,0,72,0" name="test.iest3.component.attribute.editor.TestAttribute_tooltipHint_mb9os1_a_EditorBuilder_a" />
+      <unit id="4773799153885796219" at="58,88,62,5" name="test.iest3.component.attribute.editor.TestAttribute_tooltipHint_mb9os1_a_EditorBuilder$1" />
+      <unit id="4773799153885796219" at="23,0,72,0" name="test.iest3.component.attribute.editor.TestAttribute_tooltipHint_mb9os1_a_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a315f517-bad0-47d6-9964-2167bfa9d413(test.iest3.component.attribute.editor)/4448734902940638343">
     <file name="TestPortCategoryAccepts_Editor.java">
-      <node id="4448734902940638343" at="11,79,12,89" concept="6" />
+      <node id="4448734902940638343" at="11,79,12,87" concept="6" />
       <node id="4448734902940638343" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4448734902940638343" at="11,79,12,89" />
+      <scope id="4448734902940638343" at="11,79,12,87" />
       <scope id="4448734902940638343" at="11,0,14,0">
         <var name="editorContext" id="4448734902940638343" />
         <var name="node" id="4448734902940638343" />
       </scope>
       <unit id="4448734902940638343" at="10,0,15,0" name="test.iest3.component.attribute.editor.TestPortCategoryAccepts_Editor" />
     </file>
-    <file name="TestPortCategoryAccepts_EditorBuilder_a.java">
-      <node id="4448734902940638343" at="16,103,17,19" concept="8" />
+    <file name="TestPortCategoryAccepts_EditorBuilder.java">
+      <node id="4448734902940638343" at="16,101,17,19" concept="8" />
       <node id="4448734902940638343" at="17,19,18,18" concept="1" />
       <node id="4448734902940638343" at="23,26,24,18" concept="6" />
       <node id="4448734902940638343" at="27,39,28,31" concept="6" />
@@ -164,13 +164,13 @@
       <node id="4448734902940638348" at="37,5,38,22" concept="6" />
       <node id="4448734902940638343" at="13,0,15,0" concept="2" trace="myNode" />
       <node id="4448734902940638343" at="27,0,30,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="4448734902940638343" at="16,0,20,0" concept="0" trace="TestPortCategoryAccepts_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4448734902940638343" at="16,0,20,0" concept="0" trace="TestPortCategoryAccepts_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4448734902940638348" at="33,72,37,5" concept="3" />
       <node id="4448734902940638343" at="21,0,26,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4448734902940638348" at="31,0,40,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="4448734902940638343" at="23,26,24,18" />
       <scope id="4448734902940638343" at="27,39,28,31" />
-      <scope id="4448734902940638343" at="16,103,18,18" />
+      <scope id="4448734902940638343" at="16,101,18,18" />
       <scope id="4448734902940638348" at="34,26,36,30" />
       <scope id="4448734902940638343" at="27,0,30,0" />
       <scope id="4448734902940638343" at="16,0,20,0">
@@ -183,22 +183,22 @@
         <var name="editorCell" id="4448734902940638348" />
       </scope>
       <scope id="4448734902940638348" at="31,0,40,0" />
-      <unit id="4448734902940638343" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestPortCategoryAccepts_EditorBuilder_a" />
+      <unit id="4448734902940638343" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestPortCategoryAccepts_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a315f517-bad0-47d6-9964-2167bfa9d413(test.iest3.component.attribute.editor)/4448734902940641327">
     <file name="TestPortType_Editor.java">
-      <node id="4448734902940641327" at="11,79,12,78" concept="6" />
+      <node id="4448734902940641327" at="11,79,12,76" concept="6" />
       <node id="4448734902940641327" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4448734902940641327" at="11,79,12,78" />
+      <scope id="4448734902940641327" at="11,79,12,76" />
       <scope id="4448734902940641327" at="11,0,14,0">
         <var name="editorContext" id="4448734902940641327" />
         <var name="node" id="4448734902940641327" />
       </scope>
       <unit id="4448734902940641327" at="10,0,15,0" name="test.iest3.component.attribute.editor.TestPortType_Editor" />
     </file>
-    <file name="TestPortType_EditorBuilder_a.java">
-      <node id="4448734902940641327" at="16,92,17,19" concept="8" />
+    <file name="TestPortType_EditorBuilder.java">
+      <node id="4448734902940641327" at="16,90,17,19" concept="8" />
       <node id="4448734902940641327" at="17,19,18,18" concept="1" />
       <node id="4448734902940641327" at="23,26,24,18" concept="6" />
       <node id="4448734902940641327" at="27,39,28,31" concept="6" />
@@ -209,13 +209,13 @@
       <node id="4448734902940641332" at="37,5,38,22" concept="6" />
       <node id="4448734902940641327" at="13,0,15,0" concept="2" trace="myNode" />
       <node id="4448734902940641327" at="27,0,30,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="4448734902940641327" at="16,0,20,0" concept="0" trace="TestPortType_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4448734902940641327" at="16,0,20,0" concept="0" trace="TestPortType_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4448734902940641332" at="33,72,37,5" concept="3" />
       <node id="4448734902940641327" at="21,0,26,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4448734902940641332" at="31,0,40,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="4448734902940641327" at="23,26,24,18" />
       <scope id="4448734902940641327" at="27,39,28,31" />
-      <scope id="4448734902940641327" at="16,92,18,18" />
+      <scope id="4448734902940641327" at="16,90,18,18" />
       <scope id="4448734902940641332" at="34,26,36,30" />
       <scope id="4448734902940641327" at="27,0,30,0" />
       <scope id="4448734902940641327" at="16,0,20,0">
@@ -228,22 +228,22 @@
         <var name="editorCell" id="4448734902940641332" />
       </scope>
       <scope id="4448734902940641332" at="31,0,40,0" />
-      <unit id="4448734902940641327" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestPortType_EditorBuilder_a" />
+      <unit id="4448734902940641327" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestPortType_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a315f517-bad0-47d6-9964-2167bfa9d413(test.iest3.component.attribute.editor)/4448734902941599391">
     <file name="TestKindA_Editor.java">
-      <node id="4448734902941599391" at="11,79,12,75" concept="6" />
+      <node id="4448734902941599391" at="11,79,12,73" concept="6" />
       <node id="4448734902941599391" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4448734902941599391" at="11,79,12,75" />
+      <scope id="4448734902941599391" at="11,79,12,73" />
       <scope id="4448734902941599391" at="11,0,14,0">
         <var name="editorContext" id="4448734902941599391" />
         <var name="node" id="4448734902941599391" />
       </scope>
       <unit id="4448734902941599391" at="10,0,15,0" name="test.iest3.component.attribute.editor.TestKindA_Editor" />
     </file>
-    <file name="TestKindA_EditorBuilder_a.java">
-      <node id="4448734902941599391" at="16,89,17,19" concept="8" />
+    <file name="TestKindA_EditorBuilder.java">
+      <node id="4448734902941599391" at="16,87,17,19" concept="8" />
       <node id="4448734902941599391" at="17,19,18,18" concept="1" />
       <node id="4448734902941599391" at="23,26,24,18" concept="6" />
       <node id="4448734902941599391" at="27,39,28,31" concept="6" />
@@ -254,13 +254,13 @@
       <node id="4448734902941599396" at="37,5,38,22" concept="6" />
       <node id="4448734902941599391" at="13,0,15,0" concept="2" trace="myNode" />
       <node id="4448734902941599391" at="27,0,30,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="4448734902941599391" at="16,0,20,0" concept="0" trace="TestKindA_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4448734902941599391" at="16,0,20,0" concept="0" trace="TestKindA_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4448734902941599396" at="33,72,37,5" concept="3" />
       <node id="4448734902941599391" at="21,0,26,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4448734902941599396" at="31,0,40,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="4448734902941599391" at="23,26,24,18" />
       <scope id="4448734902941599391" at="27,39,28,31" />
-      <scope id="4448734902941599391" at="16,89,18,18" />
+      <scope id="4448734902941599391" at="16,87,18,18" />
       <scope id="4448734902941599396" at="34,26,36,30" />
       <scope id="4448734902941599391" at="27,0,30,0" />
       <scope id="4448734902941599391" at="16,0,20,0">
@@ -273,22 +273,22 @@
         <var name="editorCell" id="4448734902941599396" />
       </scope>
       <scope id="4448734902941599396" at="31,0,40,0" />
-      <unit id="4448734902941599391" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestKindA_EditorBuilder_a" />
+      <unit id="4448734902941599391" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestKindA_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a315f517-bad0-47d6-9964-2167bfa9d413(test.iest3.component.attribute.editor)/4448734902941687233">
     <file name="TestPortCategoryOffers_Editor.java">
-      <node id="4448734902941687233" at="11,79,12,88" concept="6" />
+      <node id="4448734902941687233" at="11,79,12,86" concept="6" />
       <node id="4448734902941687233" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4448734902941687233" at="11,79,12,88" />
+      <scope id="4448734902941687233" at="11,79,12,86" />
       <scope id="4448734902941687233" at="11,0,14,0">
         <var name="editorContext" id="4448734902941687233" />
         <var name="node" id="4448734902941687233" />
       </scope>
       <unit id="4448734902941687233" at="10,0,15,0" name="test.iest3.component.attribute.editor.TestPortCategoryOffers_Editor" />
     </file>
-    <file name="TestPortCategoryOffers_EditorBuilder_a.java">
-      <node id="4448734902941687233" at="16,102,17,19" concept="8" />
+    <file name="TestPortCategoryOffers_EditorBuilder.java">
+      <node id="4448734902941687233" at="16,100,17,19" concept="8" />
       <node id="4448734902941687233" at="17,19,18,18" concept="1" />
       <node id="4448734902941687233" at="23,26,24,18" concept="6" />
       <node id="4448734902941687233" at="27,39,28,31" concept="6" />
@@ -299,13 +299,13 @@
       <node id="4448734902941687252" at="37,5,38,22" concept="6" />
       <node id="4448734902941687233" at="13,0,15,0" concept="2" trace="myNode" />
       <node id="4448734902941687233" at="27,0,30,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="4448734902941687233" at="16,0,20,0" concept="0" trace="TestPortCategoryOffers_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4448734902941687233" at="16,0,20,0" concept="0" trace="TestPortCategoryOffers_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4448734902941687252" at="33,72,37,5" concept="3" />
       <node id="4448734902941687233" at="21,0,26,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4448734902941687252" at="31,0,40,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="4448734902941687233" at="23,26,24,18" />
       <scope id="4448734902941687233" at="27,39,28,31" />
-      <scope id="4448734902941687233" at="16,102,18,18" />
+      <scope id="4448734902941687233" at="16,100,18,18" />
       <scope id="4448734902941687252" at="34,26,36,30" />
       <scope id="4448734902941687233" at="27,0,30,0" />
       <scope id="4448734902941687233" at="16,0,20,0">
@@ -318,22 +318,22 @@
         <var name="editorCell" id="4448734902941687252" />
       </scope>
       <scope id="4448734902941687252" at="31,0,40,0" />
-      <unit id="4448734902941687233" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestPortCategoryOffers_EditorBuilder_a" />
+      <unit id="4448734902941687233" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestPortCategoryOffers_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a315f517-bad0-47d6-9964-2167bfa9d413(test.iest3.component.attribute.editor)/8956532715637145386">
     <file name="TestKindB_Editor.java">
-      <node id="8956532715637145386" at="11,79,12,75" concept="6" />
+      <node id="8956532715637145386" at="11,79,12,73" concept="6" />
       <node id="8956532715637145386" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8956532715637145386" at="11,79,12,75" />
+      <scope id="8956532715637145386" at="11,79,12,73" />
       <scope id="8956532715637145386" at="11,0,14,0">
         <var name="editorContext" id="8956532715637145386" />
         <var name="node" id="8956532715637145386" />
       </scope>
       <unit id="8956532715637145386" at="10,0,15,0" name="test.iest3.component.attribute.editor.TestKindB_Editor" />
     </file>
-    <file name="TestKindB_EditorBuilder_a.java">
-      <node id="8956532715637145386" at="16,89,17,19" concept="8" />
+    <file name="TestKindB_EditorBuilder.java">
+      <node id="8956532715637145386" at="16,87,17,19" concept="8" />
       <node id="8956532715637145386" at="17,19,18,18" concept="1" />
       <node id="8956532715637145386" at="23,26,24,18" concept="6" />
       <node id="8956532715637145386" at="27,39,28,31" concept="6" />
@@ -344,13 +344,13 @@
       <node id="8956532715637145388" at="37,5,38,22" concept="6" />
       <node id="8956532715637145386" at="13,0,15,0" concept="2" trace="myNode" />
       <node id="8956532715637145386" at="27,0,30,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="8956532715637145386" at="16,0,20,0" concept="0" trace="TestKindB_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8956532715637145386" at="16,0,20,0" concept="0" trace="TestKindB_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8956532715637145388" at="33,72,37,5" concept="3" />
       <node id="8956532715637145386" at="21,0,26,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="8956532715637145388" at="31,0,40,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="8956532715637145386" at="23,26,24,18" />
       <scope id="8956532715637145386" at="27,39,28,31" />
-      <scope id="8956532715637145386" at="16,89,18,18" />
+      <scope id="8956532715637145386" at="16,87,18,18" />
       <scope id="8956532715637145388" at="34,26,36,30" />
       <scope id="8956532715637145386" at="27,0,30,0" />
       <scope id="8956532715637145386" at="16,0,20,0">
@@ -363,22 +363,22 @@
         <var name="editorCell" id="8956532715637145388" />
       </scope>
       <scope id="8956532715637145388" at="31,0,40,0" />
-      <unit id="8956532715637145386" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestKindB_EditorBuilder_a" />
+      <unit id="8956532715637145386" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestKindB_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a315f517-bad0-47d6-9964-2167bfa9d413(test.iest3.component.attribute.editor)/8956532715640070502">
     <file name="TestKindC_Editor.java">
-      <node id="8956532715640070502" at="11,79,12,75" concept="6" />
+      <node id="8956532715640070502" at="11,79,12,73" concept="6" />
       <node id="8956532715640070502" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8956532715640070502" at="11,79,12,75" />
+      <scope id="8956532715640070502" at="11,79,12,73" />
       <scope id="8956532715640070502" at="11,0,14,0">
         <var name="editorContext" id="8956532715640070502" />
         <var name="node" id="8956532715640070502" />
       </scope>
       <unit id="8956532715640070502" at="10,0,15,0" name="test.iest3.component.attribute.editor.TestKindC_Editor" />
     </file>
-    <file name="TestKindC_EditorBuilder_a.java">
-      <node id="8956532715640070502" at="16,89,17,19" concept="8" />
+    <file name="TestKindC_EditorBuilder.java">
+      <node id="8956532715640070502" at="16,87,17,19" concept="8" />
       <node id="8956532715640070502" at="17,19,18,18" concept="1" />
       <node id="8956532715640070502" at="23,26,24,18" concept="6" />
       <node id="8956532715640070502" at="27,39,28,31" concept="6" />
@@ -389,13 +389,13 @@
       <node id="8956532715640070507" at="37,5,38,22" concept="6" />
       <node id="8956532715640070502" at="13,0,15,0" concept="2" trace="myNode" />
       <node id="8956532715640070502" at="27,0,30,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="8956532715640070502" at="16,0,20,0" concept="0" trace="TestKindC_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8956532715640070502" at="16,0,20,0" concept="0" trace="TestKindC_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8956532715640070507" at="33,72,37,5" concept="3" />
       <node id="8956532715640070502" at="21,0,26,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="8956532715640070507" at="31,0,40,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="8956532715640070502" at="23,26,24,18" />
       <scope id="8956532715640070502" at="27,39,28,31" />
-      <scope id="8956532715640070502" at="16,89,18,18" />
+      <scope id="8956532715640070502" at="16,87,18,18" />
       <scope id="8956532715640070507" at="34,26,36,30" />
       <scope id="8956532715640070502" at="27,0,30,0" />
       <scope id="8956532715640070502" at="16,0,20,0">
@@ -408,7 +408,7 @@
         <var name="editorCell" id="8956532715640070507" />
       </scope>
       <scope id="8956532715640070507" at="31,0,40,0" />
-      <unit id="8956532715640070502" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestKindC_EditorBuilder_a" />
+      <unit id="8956532715640070502" at="12,0,41,0" name="test.iest3.component.attribute.editor.TestKindC_EditorBuilder" />
     </file>
   </root>
 </debug-info>

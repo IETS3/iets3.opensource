@@ -18,6 +18,6 @@ public class SimpleState_tooltipHint_cx143a_c0a0a_Editor extends DefaultNodeEdit
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SimpleState_tooltipHint_cx143a_c0a0a_EditorBuilder_a(editorContext, node).createCell();
+    return new SimpleState_tooltipHint_cx143a_c0a0a_EditorBuilder(editorContext, node).createCell();
   }
 }

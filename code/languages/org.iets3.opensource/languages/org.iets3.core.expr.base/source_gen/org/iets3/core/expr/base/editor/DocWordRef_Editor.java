@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DocWordRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DocWordRef_EditorBuilder_a(editorContext, node).createCell();
+    return new DocWordRef_EditorBuilder(editorContext, node).createCell();
   }
 }

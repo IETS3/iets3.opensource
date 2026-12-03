@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class OptionalNameSpecifier_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new OptionalNameSpecifier_EditorBuilder_a(editorContext, node).createCell();
+    return new OptionalNameSpecifier_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -18,6 +18,6 @@ public class ComponentSubstructure_tooltipHint_3b3739_a0b1a_Editor extends Defau
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ComponentSubstructure_tooltipHint_3b3739_a0b1a_EditorBuilder_a(editorContext, node).createCell();
+    return new ComponentSubstructure_tooltipHint_3b3739_a0b1a_EditorBuilder(editorContext, node).createCell();
   }
 }

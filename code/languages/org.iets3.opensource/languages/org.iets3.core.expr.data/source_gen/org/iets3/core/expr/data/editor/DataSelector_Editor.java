@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DataSelector_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DataSelector_EditorBuilder_a(editorContext, node).createCell();
+    return new DataSelector_EditorBuilder(editorContext, node).createCell();
   }
 }

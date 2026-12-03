@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ForceCastExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ForceCastExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new ForceCastExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

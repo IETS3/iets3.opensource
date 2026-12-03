@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class GroupTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new GroupTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new GroupTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

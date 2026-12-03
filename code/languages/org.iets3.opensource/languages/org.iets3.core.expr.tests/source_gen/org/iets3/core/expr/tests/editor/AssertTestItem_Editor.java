@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AssertTestItem_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AssertTestItem_EditorBuilder_a(editorContext, node).createCell();
+    return new AssertTestItem_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new AssertTestItem_InspectorBuilder_a(editorContext, node).createCell();
+    return new AssertTestItem_InspectorBuilder(editorContext, node).createCell();
   }
 }

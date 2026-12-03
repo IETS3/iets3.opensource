@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EmptyTag_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EmptyTag_EditorBuilder_a(editorContext, node).createCell();
+    return new EmptyTag_EditorBuilder(editorContext, node).createCell();
   }
 }

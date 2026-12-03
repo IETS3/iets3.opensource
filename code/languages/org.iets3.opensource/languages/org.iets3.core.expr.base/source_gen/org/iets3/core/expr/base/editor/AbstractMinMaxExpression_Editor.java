@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AbstractMinMaxExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AbstractMinMaxExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new AbstractMinMaxExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

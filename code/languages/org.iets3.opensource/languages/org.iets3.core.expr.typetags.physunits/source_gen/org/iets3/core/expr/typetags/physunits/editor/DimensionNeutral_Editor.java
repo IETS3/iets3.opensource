@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DimensionNeutral_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DimensionNeutral_EditorBuilder_a(editorContext, node).createCell();
+    return new DimensionNeutral_EditorBuilder(editorContext, node).createCell();
   }
 }

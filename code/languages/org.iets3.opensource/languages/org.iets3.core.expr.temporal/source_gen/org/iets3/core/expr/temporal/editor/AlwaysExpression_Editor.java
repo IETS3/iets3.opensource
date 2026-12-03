@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AlwaysExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AlwaysExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new AlwaysExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

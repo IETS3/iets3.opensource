@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class BoundsExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new BoundsExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new BoundsExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

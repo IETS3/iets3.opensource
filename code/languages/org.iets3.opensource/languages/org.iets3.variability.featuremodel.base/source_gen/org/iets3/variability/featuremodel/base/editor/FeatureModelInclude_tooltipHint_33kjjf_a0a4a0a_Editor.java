@@ -18,6 +18,6 @@ public class FeatureModelInclude_tooltipHint_33kjjf_a0a4a0a_Editor extends Defau
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureModelInclude_tooltipHint_33kjjf_a0a4a0a_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureModelInclude_tooltipHint_33kjjf_a0a4a0a_EditorBuilder(editorContext, node).createCell();
   }
 }

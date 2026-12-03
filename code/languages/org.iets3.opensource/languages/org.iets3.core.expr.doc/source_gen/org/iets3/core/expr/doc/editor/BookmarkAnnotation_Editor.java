@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class BookmarkAnnotation_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new BookmarkAnnotation_EditorBuilder_a(editorContext, node).createCell();
+    return new BookmarkAnnotation_EditorBuilder(editorContext, node).createCell();
   }
 }

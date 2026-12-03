@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TrySuccessClause_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TrySuccessClause_EditorBuilder_a(editorContext, node).createCell();
+    return new TrySuccessClause_EditorBuilder(editorContext, node).createCell();
   }
 }

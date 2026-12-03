@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ScreenshotPathSpec_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ScreenshotPathSpec_EditorBuilder_a(editorContext, node).createCell();
+    return new ScreenshotPathSpec_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new ScreenshotPathSpec_InspectorBuilder_a(editorContext, node).createCell();
+    return new ScreenshotPathSpec_InspectorBuilder(editorContext, node).createCell();
   }
 }

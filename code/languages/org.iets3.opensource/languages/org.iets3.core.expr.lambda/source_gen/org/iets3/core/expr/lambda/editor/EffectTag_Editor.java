@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EffectTag_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EffectTag_EditorBuilder_a(editorContext, node).createCell();
+    return new EffectTag_EditorBuilder(editorContext, node).createCell();
   }
 }

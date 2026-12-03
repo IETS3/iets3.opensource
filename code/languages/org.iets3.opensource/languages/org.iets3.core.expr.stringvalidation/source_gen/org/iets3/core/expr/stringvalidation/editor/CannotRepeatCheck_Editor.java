@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CannotRepeatCheck_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CannotRepeatCheck_EditorBuilder_a(editorContext, node).createCell();
+    return new CannotRepeatCheck_EditorBuilder(editorContext, node).createCell();
   }
 }

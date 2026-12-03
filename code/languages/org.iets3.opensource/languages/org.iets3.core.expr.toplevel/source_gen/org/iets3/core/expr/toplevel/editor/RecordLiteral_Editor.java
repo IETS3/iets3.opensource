@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RecordLiteral_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RecordLiteral_EditorBuilder_a(editorContext, node).createCell();
+    return new RecordLiteral_EditorBuilder(editorContext, node).createCell();
   }
 }

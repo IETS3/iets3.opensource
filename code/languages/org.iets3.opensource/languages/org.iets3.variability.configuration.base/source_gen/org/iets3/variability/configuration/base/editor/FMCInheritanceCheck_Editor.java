@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FMCInheritanceCheck_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FMCInheritanceCheck_EditorBuilder_a(editorContext, node).createCell();
+    return new FMCInheritanceCheck_EditorBuilder(editorContext, node).createCell();
   }
 }

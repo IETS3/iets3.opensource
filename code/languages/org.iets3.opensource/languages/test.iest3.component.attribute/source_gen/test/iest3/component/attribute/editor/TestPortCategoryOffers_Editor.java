@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TestPortCategoryOffers_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TestPortCategoryOffers_EditorBuilder_a(editorContext, node).createCell();
+    return new TestPortCategoryOffers_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DelegateConnector_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DelegateConnector_EditorBuilder_a(editorContext, node).createCell();
+    return new DelegateConnector_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new DelegateConnector_InspectorBuilder_a(editorContext, node).createCell();
+    return new DelegateConnector_InspectorBuilder(editorContext, node).createCell();
   }
 }

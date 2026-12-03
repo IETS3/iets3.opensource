@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TableCallExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TableCallExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new TableCallExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

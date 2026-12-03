@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class GenericPortType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new GenericPortType_EditorBuilder_a(editorContext, node).createCell();
+    return new GenericPortType_EditorBuilder(editorContext, node).createCell();
   }
 }

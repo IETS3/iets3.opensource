@@ -16,6 +16,6 @@ public class ReqChunkDetails implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ReqChunkDetails_ComponentBuilder_a(editorContext, node).createCell();
+    return new ReqChunkDetails_ComponentBuilder(editorContext, node).createCell();
   }
 }

@@ -16,6 +16,6 @@ public class DefaultState_Editor implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DefaultState_Editor_ComponentBuilder_a(editorContext, node).createCell();
+    return new DefaultState_Editor_ComponentBuilder(editorContext, node).createCell();
   }
 }

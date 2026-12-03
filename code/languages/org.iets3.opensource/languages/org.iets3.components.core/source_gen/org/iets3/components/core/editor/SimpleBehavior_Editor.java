@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SimpleBehavior_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SimpleBehavior_EditorBuilder_a(editorContext, node).createCell();
+    return new SimpleBehavior_EditorBuilder(editorContext, node).createCell();
   }
 }

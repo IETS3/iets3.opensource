@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ProducesPortCategory_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ProducesPortCategory_EditorBuilder_a(editorContext, node).createCell();
+    return new ProducesPortCategory_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new ProducesPortCategory_InspectorBuilder_a(editorContext, node).createCell();
+    return new ProducesPortCategory_InspectorBuilder(editorContext, node).createCell();
   }
 }

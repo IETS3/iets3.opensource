@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class IsInvalid_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new IsInvalid_EditorBuilder_a(editorContext, node).createCell();
+    return new IsInvalid_EditorBuilder(editorContext, node).createCell();
   }
 }

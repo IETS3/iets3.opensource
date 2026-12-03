@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TemporalLiteral_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TemporalLiteral_EditorBuilder_a(editorContext, node).createCell();
+    return new TemporalLiteral_EditorBuilder(editorContext, node).createCell();
   }
 }

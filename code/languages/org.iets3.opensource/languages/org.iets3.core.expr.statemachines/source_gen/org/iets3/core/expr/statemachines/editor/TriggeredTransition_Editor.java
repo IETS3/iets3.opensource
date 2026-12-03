@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TriggeredTransition_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TriggeredTransition_EditorBuilder_a(editorContext, node).createCell();
+    return new TriggeredTransition_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new TriggeredTransition_InspectorBuilder_a(editorContext, node).createCell();
+    return new TriggeredTransition_InspectorBuilder(editorContext, node).createCell();
   }
 }

@@ -18,6 +18,6 @@ public class ICanStoreCheckResult_tooltipHint_91i49b_a0_Editor extends DefaultNo
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ICanStoreCheckResult_tooltipHint_91i49b_a0_EditorBuilder_a(editorContext, node).createCell();
+    return new ICanStoreCheckResult_tooltipHint_91i49b_a0_EditorBuilder(editorContext, node).createCell();
   }
 }

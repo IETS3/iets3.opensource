@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MutationEngine_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MutationEngine_EditorBuilder_a(editorContext, node).createCell();
+    return new MutationEngine_EditorBuilder(editorContext, node).createCell();
   }
 }

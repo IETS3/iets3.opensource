@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AbstractOccurrenceConstraint_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AbstractOccurrenceConstraint_EditorBuilder_a(editorContext, node).createCell();
+    return new AbstractOccurrenceConstraint_EditorBuilder(editorContext, node).createCell();
   }
 }

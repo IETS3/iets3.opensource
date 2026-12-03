@@ -16,6 +16,6 @@ public class FeatureIncludeToolTip implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureIncludeToolTip_ComponentBuilder_a(editorContext, node).createCell();
+    return new FeatureIncludeToolTip_ComponentBuilder(editorContext, node).createCell();
   }
 }

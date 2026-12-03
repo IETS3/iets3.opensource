@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class Instance_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Instance_EditorBuilder_a(editorContext, node).createCell();
+    return new Instance_EditorBuilder(editorContext, node).createCell();
   }
 }

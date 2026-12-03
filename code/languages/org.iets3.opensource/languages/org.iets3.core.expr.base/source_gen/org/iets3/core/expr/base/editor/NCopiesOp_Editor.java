@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NCopiesOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NCopiesOp_EditorBuilder_a(editorContext, node).createCell();
+    return new NCopiesOp_EditorBuilder(editorContext, node).createCell();
   }
 }

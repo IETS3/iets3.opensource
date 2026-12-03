@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class LocalException_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new LocalException_EditorBuilder_a(editorContext, node).createCell();
+    return new LocalException_EditorBuilder(editorContext, node).createCell();
   }
 }

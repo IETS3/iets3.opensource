@@ -33,17 +33,17 @@
   </root>
   <root nodeRef="r:8a68dc0a-09ac-4a20-bd08-c5ca350aacc6(org.iets3.core.expr.natlang.editor)/1693890388431451498">
     <file name="NatLangCallSyntax_Editor.java">
-      <node id="1693890388431451498" at="11,79,12,83" concept="8" />
+      <node id="1693890388431451498" at="11,79,12,81" concept="8" />
       <node id="1693890388431451498" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1693890388431451498" at="11,79,12,83" />
+      <scope id="1693890388431451498" at="11,79,12,81" />
       <scope id="1693890388431451498" at="11,0,14,0">
         <var name="editorContext" id="1693890388431451498" />
         <var name="node" id="1693890388431451498" />
       </scope>
       <unit id="1693890388431451498" at="10,0,15,0" name="org.iets3.core.expr.natlang.editor.NatLangCallSyntax_Editor" />
     </file>
-    <file name="NatLangCallSyntax_EditorBuilder_a.java">
-      <node id="1693890388431451498" at="34,97,35,19" concept="13" />
+    <file name="NatLangCallSyntax_EditorBuilder.java">
+      <node id="1693890388431451498" at="34,95,35,19" concept="13" />
       <node id="1693890388431451498" at="35,19,36,18" concept="2" />
       <node id="1693890388431451498" at="41,26,42,18" concept="8" />
       <node id="1693890388431451498" at="45,39,46,32" concept="8" />
@@ -113,7 +113,7 @@
       <node id="1693890388431451498" at="112,7,115,7" concept="5" />
       <node id="1693890388431451498" at="131,0,134,0" concept="6" trace="getNoTargetText#()Ljava/lang/String;" />
       <node id="6738534954533504513" at="146,0,149,0" concept="6" trace="_StyleParameter_QueryFunction_7q97ji_a1c0a#()Ljava/awt/Color;" />
-      <node id="1693890388431451498" at="34,0,38,0" concept="1" trace="NatLangCallSyntax_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1693890388431451498" at="34,0,38,0" concept="1" trace="NatLangCallSyntax_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1693890388431451498" at="80,0,84,0" concept="6" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1693890388431451498" at="88,0,92,0" concept="1" trace="syntaxSingleRoleHandler_7q97ji_b0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="1693890388431451498" at="39,0,44,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -136,7 +136,7 @@
       <scope id="1693890388431451498" at="127,17,128,42" />
       <scope id="1693890388431451498" at="131,40,132,27" />
       <scope id="6738534954533504514" at="146,62,147,31" />
-      <scope id="1693890388431451498" at="34,97,36,18" />
+      <scope id="1693890388431451498" at="34,95,36,18" />
       <scope id="1693890388431451498" at="80,40,82,33">
         <var name="provider" id="1693890388431451498" />
       </scope>
@@ -197,24 +197,24 @@
       <scope id="1693890388431451498" at="118,44,129,7" />
       <scope id="1693890388431451498" at="135,0,146,0" />
       <scope id="1693890388431451498" at="117,0,131,0" />
-      <unit id="1693890388431451498" at="155,0,158,0" name="org.iets3.core.expr.natlang.editor.NatLangCallSyntax_EditorBuilder_a$LINKS" />
-      <unit id="1693890388431451498" at="84,0,135,0" name="org.iets3.core.expr.natlang.editor.NatLangCallSyntax_EditorBuilder_a$syntaxSingleRoleHandler_7q97ji_b0a" />
-      <unit id="1693890388431451498" at="30,0,159,0" name="org.iets3.core.expr.natlang.editor.NatLangCallSyntax_EditorBuilder_a" />
+      <unit id="1693890388431451498" at="155,0,158,0" name="org.iets3.core.expr.natlang.editor.NatLangCallSyntax_EditorBuilder$LINKS" />
+      <unit id="1693890388431451498" at="84,0,135,0" name="org.iets3.core.expr.natlang.editor.NatLangCallSyntax_EditorBuilder$syntaxSingleRoleHandler_7q97ji_b0a" />
+      <unit id="1693890388431451498" at="30,0,159,0" name="org.iets3.core.expr.natlang.editor.NatLangCallSyntax_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8a68dc0a-09ac-4a20-bd08-c5ca350aacc6(org.iets3.core.expr.natlang.editor)/1693890388432028885">
     <file name="NatLangFunctionArgRef_Editor.java">
-      <node id="1693890388432028885" at="11,79,12,87" concept="8" />
+      <node id="1693890388432028885" at="11,79,12,85" concept="8" />
       <node id="1693890388432028885" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1693890388432028885" at="11,79,12,87" />
+      <scope id="1693890388432028885" at="11,79,12,85" />
       <scope id="1693890388432028885" at="11,0,14,0">
         <var name="editorContext" id="1693890388432028885" />
         <var name="node" id="1693890388432028885" />
       </scope>
       <unit id="1693890388432028885" at="10,0,15,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_Editor" />
     </file>
-    <file name="NatLangFunctionArgRef_EditorBuilder_a.java">
-      <node id="1693890388432028885" at="57,101,58,19" concept="13" />
+    <file name="NatLangFunctionArgRef_EditorBuilder.java">
+      <node id="1693890388432028885" at="57,99,58,19" concept="13" />
       <node id="1693890388432028885" at="58,19,59,18" concept="2" />
       <node id="1693890388432028885" at="64,26,65,18" concept="8" />
       <node id="1693890388432028885" at="68,39,69,32" concept="8" />
@@ -310,7 +310,7 @@
       <node id="1693890388432028916" at="153,0,156,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8355348994406520984" at="187,0,190,0" concept="6" trace="_StyleParameter_QueryFunction_kom1tg_a0a0b0#()Ljava/awt/Color;" />
       <node id="6738534954533576628" at="215,0,218,0" concept="6" trace="_StyleParameter_QueryFunction_kom1tg_a1c0#()Ljava/awt/Color;" />
-      <node id="1693890388432028885" at="57,0,61,0" concept="1" trace="NatLangFunctionArgRef_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1693890388432028885" at="57,0,61,0" concept="1" trace="NatLangFunctionArgRef_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1790111001738660958" at="102,0,106,0" concept="6" trace="createEditorMenuDescriptor#(Ljetbrains/mps/nodeEditor/cellMenu/CellContext;Ljetbrains/mps/openapi/editor/EditorContext;)Ljetbrains/mps/openapi/editor/menus/EditorMenuDescriptor;" />
       <node id="1693890388432028885" at="128,0,132,5" concept="5" />
       <node id="1693890388432028885" at="62,0,67,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -343,7 +343,7 @@
       <scope id="8297803270193781651" at="196,71,197,61" />
       <scope id="8297803270193781651" at="201,78,202,61" />
       <scope id="6738534954533576629" at="215,61,216,31" />
-      <scope id="1693890388432028885" at="57,101,59,18" />
+      <scope id="1693890388432028885" at="57,99,59,18" />
       <scope id="1790111001738660958" at="97,0,99,0" />
       <scope id="1693890388432028885" at="129,40,131,44" />
       <scope id="1693890388432028885" at="136,73,138,145">
@@ -420,14 +420,14 @@
         <var name="referenceLink" id="1693890388432028885" />
       </scope>
       <scope id="1693890388432028885" at="107,0,142,0" />
-      <unit id="1693890388432028885" at="225,0,228,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder_a$LINKS" />
-      <unit id="1693890388432028885" at="229,0,232,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder_a$PROPS" />
-      <unit id="1693890388432028885" at="219,0,224,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder_a$CONCEPTS" />
-      <unit id="1790111001738660958" at="96,0,107,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder_a$ReplaceWith_IWord_cellMenu_kom1tg_a0a0" />
-      <unit id="8297803270193781651" at="191,0,205,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder_a$NatLangFunctionArgRef_param_cellMenu_kom1tg_a0b0" />
-      <unit id="1693890388432028885" at="109,42,124,5" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder_a$1" />
-      <unit id="1693890388432028916" at="142,0,191,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder_a$Inline_Builder0" />
-      <unit id="1693890388432028885" at="53,0,233,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder_a" />
+      <unit id="1693890388432028885" at="225,0,228,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder$LINKS" />
+      <unit id="1693890388432028885" at="229,0,232,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder$PROPS" />
+      <unit id="1693890388432028885" at="219,0,224,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder$CONCEPTS" />
+      <unit id="1790111001738660958" at="96,0,107,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder$ReplaceWith_IWord_cellMenu_kom1tg_a0a0" />
+      <unit id="8297803270193781651" at="191,0,205,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder$NatLangFunctionArgRef_param_cellMenu_kom1tg_a0b0" />
+      <unit id="1693890388432028885" at="109,42,124,5" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder$1" />
+      <unit id="1693890388432028916" at="142,0,191,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder$Inline_Builder0" />
+      <unit id="1693890388432028885" at="53,0,233,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionArgRef_EditorBuilder" />
     </file>
     <file name="PresentationProviders.java">
       <node id="8297803270193781653" at="11,0,12,0" concept="11" trace="PRESENTATION_kom1tg_a0a1a" />
@@ -630,17 +630,17 @@
   </root>
   <root nodeRef="r:8a68dc0a-09ac-4a20-bd08-c5ca350aacc6(org.iets3.core.expr.natlang.editor)/6738534954532061673">
     <file name="NatLangArgument_Editor.java">
-      <node id="6738534954532061673" at="11,79,12,81" concept="8" />
+      <node id="6738534954532061673" at="11,79,12,79" concept="8" />
       <node id="6738534954532061673" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="6738534954532061673" at="11,79,12,81" />
+      <scope id="6738534954532061673" at="11,79,12,79" />
       <scope id="6738534954532061673" at="11,0,14,0">
         <var name="editorContext" id="6738534954532061673" />
         <var name="node" id="6738534954532061673" />
       </scope>
       <unit id="6738534954532061673" at="10,0,15,0" name="org.iets3.core.expr.natlang.editor.NatLangArgument_Editor" />
     </file>
-    <file name="NatLangArgument_EditorBuilder_a.java">
-      <node id="6738534954532061673" at="26,95,27,19" concept="13" />
+    <file name="NatLangArgument_EditorBuilder.java">
+      <node id="6738534954532061673" at="26,93,27,19" concept="13" />
       <node id="6738534954532061673" at="27,19,28,18" concept="2" />
       <node id="6738534954532061673" at="33,26,34,18" concept="8" />
       <node id="6738534954532061673" at="37,39,38,32" concept="8" />
@@ -678,7 +678,7 @@
       <node id="6738534954532061673" at="78,87,81,7" concept="5" />
       <node id="6738534954532061673" at="81,7,84,7" concept="5" />
       <node id="6738534954532061673" at="100,0,103,0" concept="6" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="6738534954532061673" at="26,0,30,0" concept="1" trace="NatLangArgument_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6738534954532061673" at="26,0,30,0" concept="1" trace="NatLangArgument_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6738534954532061673" at="49,0,53,0" concept="6" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6738534954532061673" at="57,0,61,0" concept="1" trace="valueSingleRoleHandler_7psm00_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="6738534954532061673" at="31,0,36,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -695,7 +695,7 @@
       <scope id="6738534954532061673" at="82,42,83,46" />
       <scope id="6738534954532061673" at="96,17,97,42" />
       <scope id="6738534954532061673" at="100,40,101,26" />
-      <scope id="6738534954532061673" at="26,95,28,18" />
+      <scope id="6738534954532061673" at="26,93,28,18" />
       <scope id="6738534954532061673" at="49,40,51,33">
         <var name="provider" id="6738534954532061673" />
       </scope>
@@ -735,24 +735,24 @@
       </scope>
       <scope id="6738534954532061673" at="87,44,98,7" />
       <scope id="6738534954532061673" at="86,0,100,0" />
-      <unit id="6738534954532061673" at="105,0,108,0" name="org.iets3.core.expr.natlang.editor.NatLangArgument_EditorBuilder_a$LINKS" />
-      <unit id="6738534954532061673" at="53,0,104,0" name="org.iets3.core.expr.natlang.editor.NatLangArgument_EditorBuilder_a$valueSingleRoleHandler_7psm00_a0" />
-      <unit id="6738534954532061673" at="22,0,109,0" name="org.iets3.core.expr.natlang.editor.NatLangArgument_EditorBuilder_a" />
+      <unit id="6738534954532061673" at="105,0,108,0" name="org.iets3.core.expr.natlang.editor.NatLangArgument_EditorBuilder$LINKS" />
+      <unit id="6738534954532061673" at="53,0,104,0" name="org.iets3.core.expr.natlang.editor.NatLangArgument_EditorBuilder$valueSingleRoleHandler_7psm00_a0" />
+      <unit id="6738534954532061673" at="22,0,109,0" name="org.iets3.core.expr.natlang.editor.NatLangArgument_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8a68dc0a-09ac-4a20-bd08-c5ca350aacc6(org.iets3.core.expr.natlang.editor)/6738534954532105825">
     <file name="NatLangFunctionCall_Editor.java">
-      <node id="6738534954532105825" at="11,79,12,85" concept="8" />
+      <node id="6738534954532105825" at="11,79,12,83" concept="8" />
       <node id="6738534954532105825" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="6738534954532105825" at="11,79,12,85" />
+      <scope id="6738534954532105825" at="11,79,12,83" />
       <scope id="6738534954532105825" at="11,0,14,0">
         <var name="editorContext" id="6738534954532105825" />
         <var name="node" id="6738534954532105825" />
       </scope>
       <unit id="6738534954532105825" at="10,0,15,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionCall_Editor" />
     </file>
-    <file name="NatLangFunctionCall_EditorBuilder_a.java">
-      <node id="6738534954532105825" at="22,99,23,19" concept="13" />
+    <file name="NatLangFunctionCall_EditorBuilder.java">
+      <node id="6738534954532105825" at="22,97,23,19" concept="13" />
       <node id="6738534954532105825" at="23,19,24,18" concept="2" />
       <node id="6738534954532105825" at="29,26,30,18" concept="8" />
       <node id="6738534954532105825" at="33,39,34,28" concept="8" />
@@ -769,7 +769,7 @@
       <node id="6738534954532105825" at="19,0,21,0" concept="3" trace="myNode" />
       <node id="6738534954532105825" at="33,0,36,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6738534954532226205" at="45,0,48,0" concept="6" trace="getTemplateLinkOnCallNode#()Lorg/jetbrains/mps/openapi/language/SReferenceLink;" />
-      <node id="6738534954532105825" at="22,0,26,0" concept="1" trace="NatLangFunctionCall_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6738534954532105825" at="22,0,26,0" concept="1" trace="NatLangFunctionCall_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7654866447399330442" at="41,0,45,0" concept="6" trace="getValueSlotOnParameterNode#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="6738534954532145909" at="52,72,56,5" concept="5" />
       <node id="6738534954532105825" at="27,0,32,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -780,7 +780,7 @@
       <scope id="6738534954532105825" at="33,39,34,28" />
       <scope id="7654866447399330447" at="42,63,43,34" />
       <scope id="6738534954532226209" at="45,59,46,35" />
-      <scope id="6738534954532105825" at="22,99,24,18" />
+      <scope id="6738534954532105825" at="22,97,24,18" />
       <scope id="6738534954532145909" at="53,26,55,30" />
       <scope id="6738534954532105825" at="33,0,36,0" />
       <scope id="6738534954532226205" at="45,0,48,0" />
@@ -797,9 +797,9 @@
         <var name="provider" id="6738534954532145909" />
       </scope>
       <scope id="6738534954532145909" at="37,0,59,0" />
-      <unit id="6738534954532105825" at="60,0,64,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionCall_EditorBuilder_a$LINKS" />
-      <unit id="6738534954532226195" at="39,17,48,7" name="org.iets3.core.expr.natlang.editor.NatLangFunctionCall_EditorBuilder_a$1" />
-      <unit id="6738534954532105825" at="18,0,65,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionCall_EditorBuilder_a" />
+      <unit id="6738534954532105825" at="60,0,64,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionCall_EditorBuilder$LINKS" />
+      <unit id="6738534954532226195" at="39,17,48,7" name="org.iets3.core.expr.natlang.editor.NatLangFunctionCall_EditorBuilder$1" />
+      <unit id="6738534954532105825" at="18,0,65,0" name="org.iets3.core.expr.natlang.editor.NatLangFunctionCall_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8a68dc0a-09ac-4a20-bd08-c5ca350aacc6(org.iets3.core.expr.natlang.editor)/6738534954533495697">

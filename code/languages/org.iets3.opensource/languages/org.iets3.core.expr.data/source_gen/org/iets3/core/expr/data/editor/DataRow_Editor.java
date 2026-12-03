@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DataRow_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DataRow_EditorBuilder_a(editorContext, node).createCell();
+    return new DataRow_EditorBuilder(editorContext, node).createCell();
   }
 }

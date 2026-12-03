@@ -16,6 +16,6 @@ public class relation implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new relation_ComponentBuilder_a(editorContext, node).createCell();
+    return new relation_ComponentBuilder(editorContext, node).createCell();
   }
 }

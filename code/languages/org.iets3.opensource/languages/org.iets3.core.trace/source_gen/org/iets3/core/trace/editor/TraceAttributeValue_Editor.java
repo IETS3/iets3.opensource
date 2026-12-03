@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TraceAttributeValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TraceAttributeValue_EditorBuilder_a(editorContext, node).createCell();
+    return new TraceAttributeValue_EditorBuilder(editorContext, node).createCell();
   }
 }

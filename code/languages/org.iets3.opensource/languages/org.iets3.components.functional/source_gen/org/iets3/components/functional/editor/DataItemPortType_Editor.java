@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DataItemPortType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DataItemPortType_EditorBuilder_a(editorContext, node).createCell();
+    return new DataItemPortType_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new DataItemPortType_InspectorBuilder_a(editorContext, node).createCell();
+    return new DataItemPortType_InspectorBuilder(editorContext, node).createCell();
   }
 }

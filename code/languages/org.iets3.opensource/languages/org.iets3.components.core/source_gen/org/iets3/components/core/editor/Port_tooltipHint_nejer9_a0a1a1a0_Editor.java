@@ -18,6 +18,6 @@ public class Port_tooltipHint_nejer9_a0a1a1a0_Editor extends DefaultNodeEditor {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Port_tooltipHint_nejer9_a0a1a1a0_EditorBuilder_a(editorContext, node).createCell();
+    return new Port_tooltipHint_nejer9_a0a1a1a0_EditorBuilder(editorContext, node).createCell();
   }
 }

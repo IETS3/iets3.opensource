@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class LabelExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new LabelExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new LabelExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

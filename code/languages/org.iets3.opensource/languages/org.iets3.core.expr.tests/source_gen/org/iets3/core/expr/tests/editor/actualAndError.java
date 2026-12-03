@@ -16,6 +16,6 @@ public class actualAndError implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new actualAndError_ComponentBuilder_a(editorContext, node).createCell();
+    return new actualAndError_ComponentBuilder(editorContext, node).createCell();
   }
 }

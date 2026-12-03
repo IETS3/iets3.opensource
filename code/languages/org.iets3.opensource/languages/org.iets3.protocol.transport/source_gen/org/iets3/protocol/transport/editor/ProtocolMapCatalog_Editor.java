@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ProtocolMapCatalog_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ProtocolMapCatalog_EditorBuilder_a(editorContext, node).createCell();
+    return new ProtocolMapCatalog_EditorBuilder(editorContext, node).createCell();
   }
 }

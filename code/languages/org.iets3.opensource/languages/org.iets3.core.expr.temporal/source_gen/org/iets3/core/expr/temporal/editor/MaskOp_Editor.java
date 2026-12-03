@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MaskOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MaskOp_EditorBuilder_a(editorContext, node).createCell();
+    return new MaskOp_EditorBuilder(editorContext, node).createCell();
   }
 }

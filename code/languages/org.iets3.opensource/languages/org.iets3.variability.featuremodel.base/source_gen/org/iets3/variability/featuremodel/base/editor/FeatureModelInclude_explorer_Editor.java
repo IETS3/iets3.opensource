@@ -18,9 +18,9 @@ public class FeatureModelInclude_explorer_Editor extends DefaultNodeEditor {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureModelInclude_explorer_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureModelInclude_explorer_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new FeatureModelInclude_explorer_InspectorBuilder_a(editorContext, node).createCell();
+    return new FeatureModelInclude_explorer_InspectorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ValueAtOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ValueAtOp_EditorBuilder_a(editorContext, node).createCell();
+    return new ValueAtOp_EditorBuilder(editorContext, node).createCell();
   }
 }

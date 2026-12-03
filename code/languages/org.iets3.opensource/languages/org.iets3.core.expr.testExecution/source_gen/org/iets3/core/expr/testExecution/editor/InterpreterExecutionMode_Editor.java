@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class InterpreterExecutionMode_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new InterpreterExecutionMode_EditorBuilder_a(editorContext, node).createCell();
+    return new InterpreterExecutionMode_EditorBuilder(editorContext, node).createCell();
   }
 }

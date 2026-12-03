@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class BoxValueTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new BoxValueTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new BoxValueTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

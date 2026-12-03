@@ -18,6 +18,6 @@ public class UnitReference_tooltipHint_tapd9e_a_Editor extends DefaultNodeEditor
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new UnitReference_tooltipHint_tapd9e_a_EditorBuilder_a(editorContext, node).createCell();
+    return new UnitReference_tooltipHint_tapd9e_a_EditorBuilder(editorContext, node).createCell();
   }
 }

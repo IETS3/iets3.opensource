@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TimeDeltaToNumberOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TimeDeltaToNumberOp_EditorBuilder_a(editorContext, node).createCell();
+    return new TimeDeltaToNumberOp_EditorBuilder(editorContext, node).createCell();
   }
 }

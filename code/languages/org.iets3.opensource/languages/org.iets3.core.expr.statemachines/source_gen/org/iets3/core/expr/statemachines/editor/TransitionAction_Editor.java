@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TransitionAction_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TransitionAction_EditorBuilder_a(editorContext, node).createCell();
+    return new TransitionAction_EditorBuilder(editorContext, node).createCell();
   }
 }

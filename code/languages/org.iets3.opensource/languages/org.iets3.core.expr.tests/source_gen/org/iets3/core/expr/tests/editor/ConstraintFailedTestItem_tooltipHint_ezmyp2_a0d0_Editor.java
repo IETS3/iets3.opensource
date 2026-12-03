@@ -18,6 +18,6 @@ public class ConstraintFailedTestItem_tooltipHint_ezmyp2_a0d0_Editor extends Def
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ConstraintFailedTestItem_tooltipHint_ezmyp2_a0d0_EditorBuilder_a(editorContext, node).createCell();
+    return new ConstraintFailedTestItem_tooltipHint_ezmyp2_a0d0_EditorBuilder(editorContext, node).createCell();
   }
 }

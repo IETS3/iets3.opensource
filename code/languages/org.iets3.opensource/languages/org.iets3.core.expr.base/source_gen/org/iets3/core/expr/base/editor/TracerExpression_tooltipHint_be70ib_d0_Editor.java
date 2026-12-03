@@ -18,6 +18,6 @@ public class TracerExpression_tooltipHint_be70ib_d0_Editor extends DefaultNodeEd
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TracerExpression_tooltipHint_be70ib_d0_EditorBuilder_a(editorContext, node).createCell();
+    return new TracerExpression_tooltipHint_be70ib_d0_EditorBuilder(editorContext, node).createCell();
   }
 }

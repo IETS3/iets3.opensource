@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RatExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RatExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new RatExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NatLangCallSyntax_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NatLangCallSyntax_EditorBuilder_a(editorContext, node).createCell();
+    return new NatLangCallSyntax_EditorBuilder(editorContext, node).createCell();
   }
 }

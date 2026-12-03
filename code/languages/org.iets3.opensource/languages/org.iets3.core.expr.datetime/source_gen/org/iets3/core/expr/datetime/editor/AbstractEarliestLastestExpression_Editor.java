@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AbstractEarliestLastestExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AbstractEarliestLastestExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new AbstractEarliestLastestExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

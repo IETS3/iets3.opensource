@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SequenceMatcher_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SequenceMatcher_EditorBuilder_a(editorContext, node).createCell();
+    return new SequenceMatcher_EditorBuilder(editorContext, node).createCell();
   }
 }

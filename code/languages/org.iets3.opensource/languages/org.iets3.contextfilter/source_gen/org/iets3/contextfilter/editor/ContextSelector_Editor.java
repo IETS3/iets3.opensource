@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ContextSelector_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ContextSelector_EditorBuilder_a(editorContext, node).createCell();
+    return new ContextSelector_EditorBuilder(editorContext, node).createCell();
   }
 }

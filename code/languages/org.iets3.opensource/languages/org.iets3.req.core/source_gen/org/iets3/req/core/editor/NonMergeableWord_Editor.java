@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NonMergeableWord_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NonMergeableWord_EditorBuilder_a(editorContext, node).createCell();
+    return new NonMergeableWord_EditorBuilder(editorContext, node).createCell();
   }
 }

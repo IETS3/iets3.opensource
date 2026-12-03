@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class Postcondition_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Postcondition_EditorBuilder_a(editorContext, node).createCell();
+    return new Postcondition_EditorBuilder(editorContext, node).createCell();
   }
 }

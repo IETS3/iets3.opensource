@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NameAnnotationRefExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NameAnnotationRefExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new NameAnnotationRefExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

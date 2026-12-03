@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RecordMemberRefInConstraint_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RecordMemberRefInConstraint_EditorBuilder_a(editorContext, node).createCell();
+    return new RecordMemberRefInConstraint_EditorBuilder(editorContext, node).createCell();
   }
 }

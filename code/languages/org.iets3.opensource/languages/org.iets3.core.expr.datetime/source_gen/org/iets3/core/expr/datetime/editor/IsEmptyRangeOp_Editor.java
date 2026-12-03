@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class IsEmptyRangeOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new IsEmptyRangeOp_EditorBuilder_a(editorContext, node).createCell();
+    return new IsEmptyRangeOp_EditorBuilder(editorContext, node).createCell();
   }
 }
