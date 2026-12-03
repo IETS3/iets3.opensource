@@ -15,7 +15,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1163670490218:jetbrains.mps.baseLanguage.structure.SwitchStatement" />
   <root>
     <file name="ExtensionDescriptor.java">
-      <unit at="8,0,13,0" name="org.iets3.variability.base.plugin.ExtensionDescriptor" />
+      <unit at="9,0,14,0" name="org.iets3.variability.base.plugin.ExtensionDescriptor" />
     </file>
   </root>
   <root nodeRef="r:aeef8772-8af4-45c3-a762-623d4009d953(org.iets3.variability.base.plugin)/1342167717103798298">
@@ -88,106 +88,167 @@
       <unit id="22121517987728218" at="12,0,37,0" name="org.iets3.variability.base.plugin.TestableExtensionWithPriority" />
     </file>
   </root>
+  <root nodeRef="r:aeef8772-8af4-45c3-a762-623d4009d953(org.iets3.variability.base.plugin)/3460963097059760991">
+    <file name="IETS3VariabilitySettings.java">
+      <node id="9082423779754888934" at="18,33,19,28" concept="6" />
+      <node id="9082423779754945519" at="29,25,30,71" concept="7" />
+      <node id="9082423779754943198" at="30,71,31,30" concept="6" />
+      <node id="3460963097059909991" at="34,0,35,0" concept="4" trace="aliasFeatureModel#()Ljava/lang/String;" />
+      <node id="3460963097073597492" at="35,0,36,0" concept="4" trace="aliasFeature#()Ljava/lang/String;" />
+      <node id="3852013213351482497" at="36,0,37,0" concept="4" trace="aliasFeatureModelInclude#()Ljava/lang/String;" />
+      <node id="4249804086705137568" at="37,0,38,0" concept="4" trace="aliasConfiguration#()Ljava/lang/String;" />
+      <node id="3789754953812668807" at="45,71,46,31" concept="6" />
+      <node id="6441425252273382190" at="49,89,50,61" concept="6" />
+      <node id="198723497268093720" at="52,68,53,81" concept="5" />
+      <node id="198723497268093720" at="53,81,54,26" concept="6" />
+      <node id="3460963097059760991" at="58,0,59,0" concept="9" trace="VariabilityModelChunk$Tl" />
+      <node id="3789754953812585302" at="45,0,48,0" concept="4" trace="getVerbosity_ForAllVariantsExecutionWarning#()Lorg/iets3/variability/base/plugin/IETS3VariabilitySettings/VerbosityLevel;" />
+      <node id="6441425252273377645" at="49,0,52,0" concept="4" trace="getVariabilityContainerFactory#()Ljetbrains/mps/baseLanguage/closures/runtime/_FunctionTypes/_return_P0_E0;" />
+      <node id="2417394483935010466" at="17,0,21,0" concept="4" trace="getPriorityLevel#()I" />
+      <node id="198723497268093720" at="52,0,56,0" concept="10" trace="createVariabilityModelChunk_k441l_a0a0a0o#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="9082423779754891434" at="28,0,33,0" concept="4" trace="priority#()I" />
+      <scope id="2417394483935010469" at="18,33,19,28" />
+      <scope id="3460963097059909991" at="34,0,35,0" />
+      <scope id="3460963097073597492" at="35,0,36,0" />
+      <scope id="3852013213351482497" at="36,0,37,0" />
+      <scope id="4249804086705137568" at="37,0,38,0" />
+      <scope id="7290247273133928133" at="45,71,46,31" />
+      <scope id="6441425252273377648" at="49,89,50,61" />
+      <scope id="9082423779754891441" at="29,25,31,30" />
+      <scope id="198723497268093720" at="52,68,54,26">
+        <var name="n0" id="198723497268093720" />
+      </scope>
+      <scope id="3789754953812585302" at="45,0,48,0" />
+      <scope id="6441425252273377645" at="49,0,52,0" />
+      <scope id="2417394483935010466" at="17,0,21,0" />
+      <scope id="198723497268093720" at="52,0,56,0" />
+      <scope id="9082423779754891434" at="28,0,33,0" />
+      <unit id="3460963097059760991" at="57,0,60,0" name="org.iets3.variability.base.plugin.IETS3VariabilitySettings$CONCEPTS" />
+      <unit id="3789754953812586416" at="39,0,44,0" name="org.iets3.variability.base.plugin.IETS3VariabilitySettings$VerbosityLevel" />
+      <unit id="3460963097059760991" at="11,0,61,0" name="org.iets3.variability.base.plugin.IETS3VariabilitySettings" />
+    </file>
+  </root>
+  <root nodeRef="r:aeef8772-8af4-45c3-a762-623d4009d953(org.iets3.variability.base.plugin)/3460963097059915390">
+    <file name="DefaultIETS3VariabilitySettings.java">
+      <node id="3460963097073597718" at="9,37,10,27" concept="6" />
+      <node id="3460963097059915561" at="14,32,15,21" concept="6" />
+      <node id="3852013213351482845" at="19,44,20,35" concept="6" />
+      <node id="4249804086705140345" at="24,38,25,27" concept="6" />
+      <node id="3460963097073597714" at="8,0,12,0" concept="4" trace="aliasFeatureModel#()Ljava/lang/String;" />
+      <node id="3460963097059915554" at="13,0,17,0" concept="4" trace="aliasFeature#()Ljava/lang/String;" />
+      <node id="3852013213351482841" at="18,0,22,0" concept="4" trace="aliasFeatureModelInclude#()Ljava/lang/String;" />
+      <node id="4249804086705138219" at="23,0,27,0" concept="4" trace="aliasConfiguration#()Ljava/lang/String;" />
+      <scope id="3460963097073597717" at="9,37,10,27" />
+      <scope id="3460963097059915558" at="14,32,15,21" />
+      <scope id="3852013213351482844" at="19,44,20,35" />
+      <scope id="4249804086705138223" at="24,38,25,27" />
+      <scope id="3460963097073597714" at="8,0,12,0" />
+      <scope id="3460963097059915554" at="13,0,17,0" />
+      <scope id="3852013213351482841" at="18,0,22,0" />
+      <scope id="4249804086705138219" at="23,0,27,0" />
+      <unit id="3460963097059915390" at="6,0,28,0" name="org.iets3.variability.base.plugin.DefaultIETS3VariabilitySettings" />
+    </file>
+  </root>
   <root nodeRef="r:aeef8772-8af4-45c3-a762-623d4009d953(org.iets3.variability.base.plugin)/3460963097059934688">
     <file name="Settings.java">
-      <node id="2417394483935030100" at="17,0,18,0" concept="9" trace="settings" />
-      <node id="2417394483935030109" at="28,27,29,163" concept="5" />
-      <node id="9082423779755000991" at="29,163,30,124" concept="2" />
-      <node id="3291376013177712832" at="31,5,32,24" concept="5" />
-      <node id="2417394483935030149" at="32,24,33,20" concept="6" />
-      <node id="3460963097070299877" at="37,57,38,50" concept="5" />
-      <node id="3460963097060069083" at="38,50,39,38" concept="6" />
-      <node id="3460963097073605615" at="42,52,43,45" concept="5" />
-      <node id="3460963097073605621" at="43,45,44,38" concept="6" />
-      <node id="4249804086705143247" at="47,64,48,57" concept="5" />
-      <node id="4249804086705143253" at="48,57,49,38" concept="6" />
-      <node id="3852013213351485801" at="52,58,53,51" concept="5" />
-      <node id="3852013213351485807" at="53,51,54,38" concept="6" />
-      <node id="3460963097070267816" at="58,47,59,18" concept="6" />
-      <node id="3460963097070298894" at="62,27,63,34" concept="6" />
-      <node id="3852013213350819653" at="64,27,65,40" concept="5" />
-      <node id="3852013213350882123" at="65,40,66,103" concept="6" />
-      <node id="3852013213351516024" at="67,21,68,40" concept="5" />
-      <node id="3852013213351516032" at="68,40,69,100" concept="6" />
-      <node id="4249804086717443932" at="70,22,71,38" concept="6" />
-      <node id="3460963097070259481" at="72,14,73,28" concept="7" />
-      <node id="3460963097070258813" at="73,28,74,20" concept="6" />
-      <node id="3852013213350824300" at="78,51,79,40" concept="5" />
-      <node id="3852013213350824308" at="79,40,80,36" concept="5" />
-      <node id="3852013213350825194" at="80,36,81,38" concept="6" />
-      <node id="3789754953812944019" at="85,94,86,68" concept="6" />
-      <node id="6441425252274076975" at="89,96,90,55" concept="6" />
-      <node id="3460963097070263166" at="57,65,60,5" concept="3" />
-      <node id="3789754953812940035" at="85,0,88,0" concept="10" trace="showForAllVariantsExecutionWarning#()Lorg/iets3/variability/featuremodel/base/plugin/IETS3VariabilitySettings/VerbosityLevel;" />
-      <node id="6441425252274071664" at="89,0,92,0" concept="10" trace="getVariabilityContainerFactory#()Ljetbrains/mps/baseLanguage/closures/runtime/_FunctionTypes/_return_P0_E0;" />
-      <node id="2417394483935030107" at="27,54,31,5" concept="3" />
-      <node id="3460963097059965758" at="37,0,41,0" concept="10" trace="aliasFeatureModel#(Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
-      <node id="3460963097073605611" at="42,0,46,0" concept="10" trace="aliasFeature#(Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
-      <node id="4249804086705143243" at="47,0,51,0" concept="10" trace="aliasFeatureModelInclude#(Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
-      <node id="3852013213351485797" at="52,0,56,0" concept="10" trace="aliasConfiguration#(Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
-      <node id="3852013213350823579" at="78,0,83,0" concept="10" trace="toFirstUpper#(Ljava/lang/String;)Ljava/lang/String;" />
-      <node id="2417394483935030105" at="27,0,35,0" concept="10" trace="instance#()Lorg/iets3/variability/featuremodel/base/plugin/IETS3VariabilitySettings;" />
-      <node id="3460963097070257144" at="60,5,75,5" concept="12" />
-      <node id="3460963097070302603" at="57,0,77,0" concept="10" trace="applyFormat#(Ljava/lang/String;Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
-      <scope id="3460963097070263168" at="58,47,59,18" />
-      <scope id="3460963097070258069" at="62,27,63,34" />
-      <scope id="4249804086717443230" at="70,22,71,38" />
-      <scope id="3789754953812585305" at="85,94,86,68" />
-      <scope id="6441425252274071667" at="89,96,90,55" />
-      <scope id="2417394483935030108" at="28,27,30,124">
+      <node id="2417394483935030100" at="12,0,13,0" concept="9" trace="settings" />
+      <node id="2417394483935030109" at="23,27,24,150" concept="5" />
+      <node id="9082423779755000991" at="24,150,25,124" concept="2" />
+      <node id="3291376013177712832" at="26,5,27,24" concept="5" />
+      <node id="2417394483935030149" at="27,24,28,20" concept="6" />
+      <node id="3460963097070299877" at="32,57,33,50" concept="5" />
+      <node id="3460963097060069083" at="33,50,34,38" concept="6" />
+      <node id="3460963097073605615" at="37,52,38,45" concept="5" />
+      <node id="3460963097073605621" at="38,45,39,38" concept="6" />
+      <node id="4249804086705143247" at="42,64,43,57" concept="5" />
+      <node id="4249804086705143253" at="43,57,44,38" concept="6" />
+      <node id="3852013213351485801" at="47,58,48,51" concept="5" />
+      <node id="3852013213351485807" at="48,51,49,38" concept="6" />
+      <node id="3460963097070267816" at="53,47,54,18" concept="6" />
+      <node id="3460963097070298894" at="57,27,58,34" concept="6" />
+      <node id="3852013213350819653" at="59,27,60,40" concept="5" />
+      <node id="3852013213350882123" at="60,40,61,103" concept="6" />
+      <node id="3852013213351516024" at="62,21,63,40" concept="5" />
+      <node id="3852013213351516032" at="63,40,64,100" concept="6" />
+      <node id="4249804086717443932" at="65,22,66,38" concept="6" />
+      <node id="3460963097070259481" at="67,14,68,28" concept="7" />
+      <node id="3460963097070258813" at="68,28,69,20" concept="6" />
+      <node id="3852013213350824300" at="73,51,74,40" concept="5" />
+      <node id="3852013213350824308" at="74,40,75,36" concept="5" />
+      <node id="3852013213350825194" at="75,36,76,38" concept="6" />
+      <node id="3789754953812944019" at="80,94,81,68" concept="6" />
+      <node id="6441425252274076975" at="84,96,85,55" concept="6" />
+      <node id="3460963097070263166" at="52,65,55,5" concept="3" />
+      <node id="3789754953812940035" at="80,0,83,0" concept="10" trace="showForAllVariantsExecutionWarning#()Lorg/iets3/variability/base/plugin/IETS3VariabilitySettings/VerbosityLevel;" />
+      <node id="6441425252274071664" at="84,0,87,0" concept="10" trace="getVariabilityContainerFactory#()Ljetbrains/mps/baseLanguage/closures/runtime/_FunctionTypes/_return_P0_E0;" />
+      <node id="2417394483935030107" at="22,54,26,5" concept="3" />
+      <node id="3460963097059965758" at="32,0,36,0" concept="10" trace="aliasFeatureModel#(Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
+      <node id="3460963097073605611" at="37,0,41,0" concept="10" trace="aliasFeature#(Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
+      <node id="4249804086705143243" at="42,0,46,0" concept="10" trace="aliasFeatureModelInclude#(Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
+      <node id="3852013213351485797" at="47,0,51,0" concept="10" trace="aliasConfiguration#(Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
+      <node id="3852013213350823579" at="73,0,78,0" concept="10" trace="toFirstUpper#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="2417394483935030105" at="22,0,30,0" concept="10" trace="instance#()Lorg/iets3/variability/base/plugin/IETS3VariabilitySettings;" />
+      <node id="3460963097070257144" at="55,5,70,5" concept="12" />
+      <node id="3460963097070302603" at="52,0,72,0" concept="10" trace="applyFormat#(Ljava/lang/String;Lorg/iets3/variability/base/plugin/Settings/Format;)Ljava/lang/String;" />
+      <scope id="3460963097070263168" at="53,47,54,18" />
+      <scope id="3460963097070258069" at="57,27,58,34" />
+      <scope id="4249804086717443230" at="65,22,66,38" />
+      <scope id="3789754953812585305" at="80,94,81,68" />
+      <scope id="6441425252274071667" at="84,96,85,55" />
+      <scope id="2417394483935030108" at="23,27,25,124">
         <var name="ep" id="2417394483935030110" />
       </scope>
-      <scope id="3460963097059965761" at="37,57,39,38">
+      <scope id="3460963097059965761" at="32,57,34,38">
         <var name="alias" id="3460963097070299878" />
       </scope>
-      <scope id="3460963097073605614" at="42,52,44,38">
+      <scope id="3460963097073605614" at="37,52,39,38">
         <var name="alias" id="3460963097073605616" />
       </scope>
-      <scope id="4249804086705143246" at="47,64,49,38">
+      <scope id="4249804086705143246" at="42,64,44,38">
         <var name="alias" id="4249804086705143248" />
       </scope>
-      <scope id="3852013213351485800" at="52,58,54,38">
+      <scope id="3852013213351485800" at="47,58,49,38">
         <var name="alias" id="3852013213351485802" />
       </scope>
-      <scope id="3852013213350816047" at="64,27,66,103">
+      <scope id="3852013213350816047" at="59,27,61,103">
         <var name="spl1" id="3852013213350819654" />
       </scope>
-      <scope id="3852013213351516023" at="67,21,69,100">
+      <scope id="3852013213351516023" at="62,21,64,100">
         <var name="spl2" id="3852013213351516025" />
       </scope>
-      <scope id="3460963097070258352" at="72,14,74,20" />
-      <scope id="3852013213350823582" at="78,51,81,38">
+      <scope id="3460963097070258352" at="67,14,69,20" />
+      <scope id="3852013213350823582" at="73,51,76,38">
         <var name="first" id="3852013213350824301" />
         <var name="rest" id="3852013213350824309" />
       </scope>
-      <scope id="3789754953812940035" at="85,0,88,0" />
-      <scope id="6441425252274071664" at="89,0,92,0" />
-      <scope id="3460963097059965758" at="37,0,41,0">
+      <scope id="3789754953812940035" at="80,0,83,0" />
+      <scope id="6441425252274071664" at="84,0,87,0" />
+      <scope id="3460963097059965758" at="32,0,36,0">
         <var name="format" id="3460963097070251366" />
       </scope>
-      <scope id="3460963097073605611" at="42,0,46,0">
+      <scope id="3460963097073605611" at="37,0,41,0">
         <var name="format" id="3460963097073605612" />
       </scope>
-      <scope id="4249804086705143243" at="47,0,51,0">
+      <scope id="4249804086705143243" at="42,0,46,0">
         <var name="format" id="4249804086705143244" />
       </scope>
-      <scope id="3852013213351485797" at="52,0,56,0">
+      <scope id="3852013213351485797" at="47,0,51,0">
         <var name="format" id="3852013213351485798" />
       </scope>
-      <scope id="3852013213350823579" at="78,0,83,0">
+      <scope id="3852013213350823579" at="73,0,78,0">
         <var name="text" id="3852013213350824093" />
       </scope>
-      <scope id="2417394483935030106" at="27,54,33,20">
+      <scope id="2417394483935030106" at="22,54,28,20">
         <var name="string" id="3291376013177712833" />
       </scope>
-      <scope id="2417394483935030105" at="27,0,35,0" />
-      <scope id="3460963097070251759" at="57,65,75,5" />
-      <scope id="3460963097070302603" at="57,0,77,0">
+      <scope id="2417394483935030105" at="22,0,30,0" />
+      <scope id="3460963097070251759" at="52,65,70,5" />
+      <scope id="3460963097070302603" at="52,0,72,0">
         <var name="format" id="3460963097070252186" />
         <var name="text" id="3460963097070252025" />
       </scope>
-      <unit id="3460963097070249928" at="19,0,26,0" name="org.iets3.variability.base.plugin.Settings$Format" />
-      <unit id="3460963097059934688" at="13,0,93,0" name="org.iets3.variability.base.plugin.Settings" />
+      <unit id="3460963097070249928" at="14,0,21,0" name="org.iets3.variability.base.plugin.Settings$Format" />
+      <unit id="3460963097059934688" at="11,0,88,0" name="org.iets3.variability.base.plugin.Settings" />
     </file>
   </root>
   <root nodeRef="r:aeef8772-8af4-45c3-a762-623d4009d953(org.iets3.variability.base.plugin)/5894467721015638561">
@@ -239,6 +300,31 @@
         <var name="col" id="1468624851304979340" />
       </scope>
       <unit id="5945895419954055713" at="12,0,22,0" name="org.iets3.variability.base.plugin.ITableWriter" />
+    </file>
+  </root>
+  <root nodeRef="r:aeef8772-8af4-45c3-a762-623d4009d953(org.iets3.variability.base.plugin)/6268037462346826453">
+    <file name="EmptyVariabilityContentHelper.java">
+      <node id="6268037462346826479" at="27,191,28,13" concept="6" />
+      <node id="6268037462346826488" at="29,5,30,112" concept="5" />
+      <node id="6268037462346826498" at="30,112,31,300" concept="2" />
+      <node id="6268037462346826453" at="35,0,36,0" concept="9" trace="EmptyVariabilityContent$Xk" />
+      <node id="6268037462346826453" at="39,0,40,0" concept="9" trace="contents$7Ohx" />
+      <node id="6268037462346826455" at="19,0,21,0" concept="1" trace="EmptyVariabilityContentHelper#()V" />
+      <node id="6268037462346826466" at="26,69,29,5" concept="3" />
+      <node id="6268037462346826458" at="26,0,33,0" concept="10" trace="ensureEmptyLineAfter#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <scope id="6268037462346826499" at="19,43,19,43" />
+      <scope id="6268037462346826478" at="27,191,28,13" />
+      <scope id="6268037462346826455" at="19,0,21,0" />
+      <scope id="6268037462346826465" at="26,69,31,300">
+        <var name="indexOf" id="6268037462346826480" />
+      </scope>
+      <scope id="6268037462346826458" at="26,0,33,0">
+        <var name="child" id="6268037462346826463" />
+        <var name="chunk" id="6268037462346826461" />
+      </scope>
+      <unit id="6268037462346826453" at="34,0,37,0" name="org.iets3.variability.base.plugin.EmptyVariabilityContentHelper$CONCEPTS" />
+      <unit id="6268037462346826453" at="38,0,41,0" name="org.iets3.variability.base.plugin.EmptyVariabilityContentHelper$LINKS" />
+      <unit id="6268037462346826453" at="18,0,42,0" name="org.iets3.variability.base.plugin.EmptyVariabilityContentHelper" />
     </file>
   </root>
   <root nodeRef="r:aeef8772-8af4-45c3-a762-623d4009d953(org.iets3.variability.base.plugin)/6499139380144615169">
