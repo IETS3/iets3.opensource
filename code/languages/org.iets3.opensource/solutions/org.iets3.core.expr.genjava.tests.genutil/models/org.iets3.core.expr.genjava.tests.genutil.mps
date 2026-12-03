@@ -13,6 +13,7 @@
     <import index="zf81" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.net(JDK/)" />
     <import index="7x5y" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.nio.charset(JDK/)" />
     <import index="g3l6" ref="6ed54515-acc8-4d1e-a16c-9fd6cfe951ea/java:jetbrains.mps.extapi.model(MPS.Core/)" />
+    <import index="mhfm" ref="3f233e7f-b8a6-46d2-a57f-795d56775243/java:org.jetbrains.annotations(Annotations/)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
   </imports>
   <registry>
@@ -27,6 +28,12 @@
         <child id="8118189177080264854" name="alternative" index="nSUat" />
       </concept>
       <concept id="1465982738277781862" name="jetbrains.mps.baseLanguage.structure.PlaceholderMember" flags="nn" index="2tJIrI" />
+      <concept id="1188207840427" name="jetbrains.mps.baseLanguage.structure.AnnotationInstance" flags="nn" index="2AHcQZ">
+        <reference id="1188208074048" name="annotation" index="2AI5Lk" />
+      </concept>
+      <concept id="1188208481402" name="jetbrains.mps.baseLanguage.structure.HasAnnotation" flags="ngI" index="2AJDlI">
+        <child id="1188208488637" name="annotation" index="2AJF6D" />
+      </concept>
       <concept id="1197027756228" name="jetbrains.mps.baseLanguage.structure.DotExpression" flags="nn" index="2OqwBi">
         <child id="1197027771414" name="operand" index="2Oq$k0" />
         <child id="1197027833540" name="operation" index="2OqNvi" />
@@ -233,6 +240,9 @@
           </node>
         </node>
       </node>
+      <node concept="2AHcQZ" id="5JsbXPOefLm" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
     </node>
     <node concept="2tJIrI" id="1xfJekm$kYm" role="jymVt" />
     <node concept="2YIFZL" id="1xfJekm$kUs" role="jymVt">
@@ -293,6 +303,9 @@
           </node>
         </node>
       </node>
+      <node concept="2AHcQZ" id="5JsbXPOefLn" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
     </node>
     <node concept="2tJIrI" id="1xfJekm$kYn" role="jymVt" />
     <node concept="2YIFZL" id="1xfJekm$kUx" role="jymVt">
@@ -349,6 +362,9 @@
             <property role="1dT_AB" value="URL of a node reference, or null for null. The caller makes sure the reference points into a persisted model." />
           </node>
         </node>
+      </node>
+      <node concept="2AHcQZ" id="5JsbXPOefLo" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
       </node>
     </node>
     <node concept="2tJIrI" id="1xfJekm$kYo" role="jymVt" />
@@ -518,6 +534,9 @@
           </node>
         </node>
       </node>
+      <node concept="2AHcQZ" id="5JsbXPOefLp" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
+      </node>
     </node>
     <node concept="2tJIrI" id="1xfJekm$kYp" role="jymVt" />
     <node concept="2YIFZL" id="1xfJekm$kUF" role="jymVt">
@@ -644,6 +663,9 @@
             <property role="1dT_AB" value="Store it in intermediate nodes when lowering, so later generation steps can call forReferenceString." />
           </node>
         </node>
+      </node>
+      <node concept="2AHcQZ" id="5JsbXPOefLq" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
       </node>
     </node>
     <node concept="2tJIrI" id="1xfJekm$kYq" role="jymVt" />
@@ -940,6 +962,9 @@
             <property role="1dT_AB" value="For code that runs inside MPS and knows the port of its HTTP support, e.g. TestRunner." />
           </node>
         </node>
+      </node>
+      <node concept="2AHcQZ" id="5JsbXPOdxxV" role="2AJF6D">
+        <ref role="2AI5Lk" to="mhfm:~Nullable" resolve="Nullable" />
       </node>
     </node>
   </node>
