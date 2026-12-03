@@ -97,7 +97,6 @@
         <child id="5476670926298698900" name="outputNodes" index="2lJPY$" />
         <child id="6626913010124294914" name="migration" index="3ea0P7" />
       </concept>
-      <concept id="8578280453509464010" name="jetbrains.mps.lang.test.structure.NodeTypeSystemWarningCheckOperation" flags="ng" index="o5Tdl" />
       <concept id="7691029917083831655" name="jetbrains.mps.lang.test.structure.UnknownRuleReference" flags="ng" index="2u4KIi" />
       <concept id="7691029917083872157" name="jetbrains.mps.lang.test.structure.IRuleReference" flags="ngI" index="2u4UPC">
         <reference id="8333855927540250453" name="declaration" index="39XzEq" />
@@ -35827,7 +35826,7 @@
                   <ref role="39XzEq" to="n0yb:2ufoZQJ1aXv" />
                 </node>
               </node>
-              <node concept="o5Tdl" id="H70Sn$zDb1" role="7EUXB" />
+              <node concept="29bkU" id="4FoQ2oqxcjf" role="7EUXB" />
             </node>
           </node>
         </node>
