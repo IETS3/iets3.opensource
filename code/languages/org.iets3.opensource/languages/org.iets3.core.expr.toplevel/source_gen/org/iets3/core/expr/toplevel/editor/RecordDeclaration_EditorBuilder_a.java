@@ -19,30 +19,11 @@ import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuItem;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuContext;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
-import jetbrains.mps.lang.editor.menus.GroupMenuPart;
-import org.jetbrains.mps.openapi.language.SContainmentLink;
-import jetbrains.mps.lang.editor.menus.EditorMenuDescriptorBase;
-import jetbrains.mps.util.Computable;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
-import java.util.Arrays;
-import jetbrains.mps.lang.editor.menus.transformation.SubstituteItemsCollector;
-import jetbrains.mps.lang.editor.menus.substitute.DefaultSubstituteMenuLookup;
-import jetbrains.mps.smodel.language.LanguageRegistry;
-import jetbrains.mps.lang.editor.menus.SingleItemMenuPart;
-import org.jetbrains.annotations.Nullable;
-import jetbrains.mps.lang.editor.menus.transformation.ActionItemBase;
-import jetbrains.mps.nodeEditor.cellMenu.SideTransformCompletionActionItem;
-import com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil;
-import jetbrains.mps.smodel.action.SNodeFactoryOperations;
-import org.jetbrains.mps.openapi.language.SAbstractConcept;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
+import com.mbeddr.mpsutil.grammarcells.runtime.OptionalCellUtil;
 import jetbrains.mps.baseLanguage.closures.runtime._FunctionTypes;
-import jetbrains.mps.openapi.editor.cells.CellActionType;
-import com.mbeddr.mpsutil.grammarcells.runtime.CellActionWithReadAccess;
-import com.mbeddr.mpsutil.grammarcells.runtime.SavedCaretPosition;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
-import com.mbeddr.mpsutil.grammarcells.runtime.DelegateToParentCellAction;
 import jetbrains.mps.lang.editor.cellProviders.SingleRoleCellProvider;
+import org.jetbrains.mps.openapi.language.SContainmentLink;
+import jetbrains.mps.openapi.editor.cells.CellActionType;
 import jetbrains.mps.editor.runtime.impl.cellActions.CellAction_DeleteSmart;
 import jetbrains.mps.openapi.editor.cells.DefaultSubstituteInfo;
 import jetbrains.mps.nodeEditor.cellMenu.SEmptyContainmentSubstituteInfo;
@@ -57,12 +38,16 @@ import jetbrains.mps.nodeEditor.cellMenu.SubstituteInfoPartExt;
 import jetbrains.mps.nodeEditor.cellMenu.SChildSubstituteInfoPartEx;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Property;
 import jetbrains.mps.nodeEditor.cells.ModelAccessor;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.editor.runtime.cells.EmptyCellAction;
 import jetbrains.mps.editor.runtime.style.StyleAttributes;
 import jetbrains.mps.nodeEditor.MPSFonts;
 import jetbrains.mps.lang.editor.generator.internal.AbstractCellMenuPart_ReplaceNode_CustomNodeConcept;
+import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import jetbrains.mps.openapi.editor.menus.EditorMenuDescriptor;
 import jetbrains.mps.nodeEditor.cellMenu.CellContext;
+import jetbrains.mps.lang.editor.menus.EditorMenuDescriptorBase;
 import jetbrains.mps.smodel.SNodePointer;
 import org.jetbrains.mps.openapi.language.SProperty;
 import jetbrains.mps.openapi.editor.menus.transformation.SPropertyInfo;
@@ -86,12 +71,16 @@ import jetbrains.mps.nodeEditor.cellProviders.AbstractCellListHandler;
 import jetbrains.mps.lang.editor.cellProviders.RefNodeListHandler;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import jetbrains.mps.nodeEditor.cellActions.CellAction_DeleteNode;
+import com.mbeddr.mpsutil.grammarcells.runtime.CellActionWithReadAccess;
 import org.iets3.core.expr.base.editor.SingleEntrySelector;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Horizontal;
 import jetbrains.mps.lang.editor.cellProviders.RefNodeListHandlerElementKeyMap;
 import com.mbeddr.mpsutil.grammarcells.runtime.StringOrSequenceQuery;
 import org.iets3.core.expr.base.plugin.EditorCustomizationConfigHelper;
 import com.mbeddr.mpsutil.grammarcells.runtime.MultiTextActionItem;
+import jetbrains.mps.smodel.action.SNodeFactoryOperations;
+import org.jetbrains.annotations.Nullable;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import org.jetbrains.mps.openapi.language.SConcept;
 
@@ -140,7 +129,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     if (nodeCondition_jlbt41_a1a0a()) {
       editorCell.addEditorCell(createCustomFactory_1());
     }
-    editorCell.addEditorCell(createCustomFactory_5());
+    editorCell.addEditorCell(createCustomFactory_3());
     editorCell.addEditorCell(createProperty_0());
     editorCell.addEditorCell(createConstant_0());
     return editorCell;
@@ -152,79 +141,18 @@ import org.jetbrains.mps.openapi.language.SConcept;
     SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for RecordDeclaration.refFlag") {
       @Override
       public List<MenuPart<TransformationMenuItem, TransformationMenuContext>> createMenuParts() {
-        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new TMP_Group_jlbt41_a0a0a0());
+        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new GenericMenuPart_a0a0a0());
       }
     };
     editorCell.setCellId("SideTransformationSectionCell_jlbt41_a0a0");
     return editorCell;
   }
-  public class TMP_Group_jlbt41_a0a0a0 extends GroupMenuPart<TransformationMenuItem, TransformationMenuContext> {
-    private SContainmentLink link;
-    public TMP_Group_jlbt41_a0a0a0() {
-      super(new EditorMenuDescriptorBase("transformation menu group", null));
-    }
+  private class GenericMenuPart_a0a0a0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
+
+    @NotNull
     @Override
-    protected void initialize(TransformationMenuContext _context) {
-      super.initialize(_context);
-      link = new Computable<SContainmentLink>() {
-        public SContainmentLink compute() {
-          return LINKS.refFlag$OP7s;
-        }
-      }.compute();
-    }
-    @Override
-    protected boolean isApplicable(TransformationMenuContext _context) {
-      return ListSequence.fromList(SNodeOperations.getChildren(((SNode) _context.getNode()), link)).isEmpty();
-    }
-    @Override
-    protected List<MenuPart<TransformationMenuItem, TransformationMenuContext>> getParts() {
-      return Arrays.<MenuPart<TransformationMenuItem, TransformationMenuContext>>asList(new GenericMenuPart_a0a0a0a(), new TMP_Action_jlbt41_b0a0a0a());
-    }
-    private class GenericMenuPart_a0a0a0a implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
-
-      @NotNull
-      @Override
-      public List<TransformationMenuItem> createItems(final TransformationMenuContext ctx) {
-        return new SubstituteItemsCollector(ctx.getNode(), null, link, ctx.getEditorContext(), new DefaultSubstituteMenuLookup(LanguageRegistry.getInstance(ctx.getEditorContext().getRepository()), link.getTargetConcept())).collect();
-      }
-    }
-    private class TMP_Action_jlbt41_b0a0a0a extends SingleItemMenuPart<TransformationMenuItem, TransformationMenuContext> {
-      @Nullable
-      protected TransformationMenuItem createItem(TransformationMenuContext context) {
-        return new Item(context).resetTraceInfo();
-      }
-
-      private class Item extends ActionItemBase implements SideTransformCompletionActionItem {
-        /*package*/ Item(TransformationMenuContext context) {
-          super(context);
-        }
-        /*package*/ Item resetTraceInfo() {
-          updateTraceInfo("single item: " + getLabelText(""), null);
-          return this;
-        }
-        @Nullable
-        @Override
-        public String getLabelText(String pattern) {
-          return GrammarCellsUtil.INSERT_TRANSFORMATION_TEXT;
-        }
-
-        @Override
-        public void execute(@NotNull String pattern) {
-          SNodeFactoryOperations.addNewChild(((SNode) _context.getNode()), link, null);
-        }
-
-
-        @Override
-        public String getShortDescriptionText(@NotNull String pattern) {
-          return GrammarCellsUtil.getDescriptionForContainmentLink(link);
-        }
-        @Override
-        public SNode getActionType(@NotNull String pattern) {
-          SAbstractConcept targetConcept = link.getTargetConcept();
-          return SConceptOperations.createNewNode(SNodeOperations.asInstanceConcept(targetConcept));
-        }
-
-      }
+    public List<TransformationMenuItem> createItems(final TransformationMenuContext ctx) {
+      return OptionalCellUtil.createOptionalChildMenuItems(ctx, LINKS.refFlag$OP7s, true, true);
     }
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
@@ -237,26 +165,10 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
-    final EditorCell cell = createCustomFactory_3();
+    final EditorCell cell = createRefNode_0();
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
-      cell.setAction(CellActionType.BACKSPACE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-          caretPosition.save();
-          SNodeOperations.deleteNode(SLinkOperations.getTarget(node, LINKS.refFlag$OP7s));
-          editorContext.flushEvents();
-          caretPosition.restore(true);
-        }
-      });
-      cell.setAction(CellActionType.DELETE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-          caretPosition.save();
-          SNodeOperations.deleteNode(SLinkOperations.getTarget(node, LINKS.refFlag$OP7s));
-          editorContext.flushEvents();
-          caretPosition.restore(false);
-        }
-      });
+      OptionalCellUtil.delegateDeleteActionsToParent(cell, myNode);
+      OptionalCellUtil.setDeleteChildActions(cell, myNode, LINKS.refFlag$OP7s);
       return cell;
     }).invoke();
     return editorCell;
@@ -264,47 +176,15 @@ import org.jetbrains.mps.openapi.language.SConcept;
   private EditorCell createCustomFactory_1() {
     return createCustomFactory_0(getEditorContext(), getNode());
   }
-  private EditorCell createCustomFactory_2(final EditorContext editorContext, final SNode node) {
-
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return Sequence.fromIterable(AttributeOperations.getChildNodesAndAttributes(myNode, LINKS.refFlag$OP7s)).isNotEmpty();
-      }
-    }.showWrapped())) {
-      return EditorCell_Collection.createVertical(editorContext, node);
-    }
-
-    final EditorCell cell = createRefNode_0();
-    EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
-      new Object() {
-        public void removeDeleteAction(EditorCell descendantCell) {
-          if (descendantCell.getSNode() == myNode) {
-            descendantCell.setAction(CellActionType.DELETE, new DelegateToParentCellAction(descendantCell, CellActionType.DELETE));
-            descendantCell.setAction(CellActionType.BACKSPACE, new DelegateToParentCellAction(descendantCell, CellActionType.BACKSPACE));
-            if (descendantCell instanceof jetbrains.mps.openapi.editor.cells.EditorCell_Collection) {
-              for (EditorCell childCell : Sequence.fromIterable(((jetbrains.mps.openapi.editor.cells.EditorCell_Collection) descendantCell))) {
-                removeDeleteAction(childCell);
-              }
-            }
-          }
-        }
-      }.removeDeleteAction(cell);
-      return cell;
-    }).invoke();
-    return editorCell;
-  }
-  private EditorCell createCustomFactory_3() {
-    return createCustomFactory_2(getEditorContext(), getNode());
-  }
   private EditorCell createRefNode_0() {
-    SingleRoleCellProvider provider = new refFlagSingleRoleHandler_jlbt41_a0b0a0(myNode, LINKS.refFlag$OP7s, getEditorContext());
+    SingleRoleCellProvider provider = new refFlagSingleRoleHandler_jlbt41_a1a0a(myNode, LINKS.refFlag$OP7s, getEditorContext());
     return provider.createCell();
   }
-  private static class refFlagSingleRoleHandler_jlbt41_a0b0a0 extends SingleRoleCellProvider {
+  private static class refFlagSingleRoleHandler_jlbt41_a1a0a extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public refFlagSingleRoleHandler_jlbt41_a0b0a0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public refFlagSingleRoleHandler_jlbt41_a1a0a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
@@ -351,17 +231,17 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return "<no refFlag>";
     }
   }
-  private EditorCell createCustomFactory_4(final EditorContext editorContext, final SNode node) {
+  private EditorCell createCustomFactory_2(final EditorContext editorContext, final SNode node) {
 
 
-    final EditorCell cell = createCustomFactory_7();
+    final EditorCell cell = createCustomFactory_5();
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> cell).invoke();
     return editorCell;
   }
-  private EditorCell createCustomFactory_5() {
-    return createCustomFactory_4(getEditorContext(), getNode());
+  private EditorCell createCustomFactory_3() {
+    return createCustomFactory_2(getEditorContext(), getNode());
   }
-  private EditorCell createCustomFactory_6(final EditorContext editorContext, final SNode node) {
+  private EditorCell createCustomFactory_4(final EditorContext editorContext, final SNode node) {
 
 
     final EditorCell cell = createReadOnlyModelAccessor_0();
@@ -372,8 +252,8 @@ import org.jetbrains.mps.openapi.language.SConcept;
     editorCell.setSubstituteInfo(new CompositeSubstituteInfo(getEditorContext(), new BasicCellContext(myNode), new SubstituteInfoPartExt[]{new ReplaceWith_IToplevelExprContent_cellMenu_jlbt41_a0a2a0a(), new SChildSubstituteInfoPartEx(editorCell)}));
     return editorCell;
   }
-  private EditorCell createCustomFactory_7() {
-    return createCustomFactory_6(getEditorContext(), getNode());
+  private EditorCell createCustomFactory_5() {
+    return createCustomFactory_4(getEditorContext(), getNode());
   }
   private EditorCell createReadOnlyModelAccessor_0() {
     EditorCell_Property editorCell = EditorCell_Property.create(getEditorContext(), new ModelAccessor.ReadOnly() {
@@ -507,7 +387,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
       getCellFactory().setNodeLocation(new SNodeLocation.FromParentAndLink(membersListHandler_jlbt41_b1a.this.getNode(), LINKS.members$mJj1));
       try {
         EditorCell emptyCell = null;
-        emptyCell = createCustomFactory_9();
+        emptyCell = createCustomFactory_7();
         installElementCellActions(null, emptyCell, true);
         setCellContext(emptyCell);
         return emptyCell;
@@ -543,7 +423,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
         }
       }
     }
-    private EditorCell createCustomFactory_8(final EditorContext editorContext, final SNode node) {
+    private EditorCell createCustomFactory_6(final EditorContext editorContext, final SNode node) {
 
 
       final EditorCell cell = createConstant_1();
@@ -557,8 +437,8 @@ import org.jetbrains.mps.openapi.language.SConcept;
       }).invoke();
       return editorCell;
     }
-    private EditorCell createCustomFactory_9() {
-      return createCustomFactory_8(getEditorContext(), getNode());
+    private EditorCell createCustomFactory_7() {
+      return createCustomFactory_6(getEditorContext(), getNode());
     }
     private EditorCell createConstant_1() {
       EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "");
@@ -713,7 +593,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     alternationCondition = nodeCondition_jlbt41_a2a2a();
     EditorCell editorCell = null;
     if (alternationCondition) {
-      editorCell = createCustomFactory_11();
+      editorCell = createCustomFactory_9();
     } else {
       editorCell = createSideTransformationSectionCell_1();
     }
@@ -722,72 +602,30 @@ import org.jetbrains.mps.openapi.language.SConcept;
   private boolean nodeCondition_jlbt41_a2a2a() {
     return Sequence.fromIterable(AttributeOperations.getChildNodesAndAttributes(myNode, LINKS.contract$U1k2)).isNotEmpty();
   }
-  private EditorCell createCustomFactory_10(final EditorContext editorContext, final SNode node) {
-
-
-    final EditorCell cell = createCustomFactory_13();
-    EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
-      cell.setAction(CellActionType.BACKSPACE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-          caretPosition.save();
-          SNodeOperations.deleteNode(SLinkOperations.getTarget(node, LINKS.contract$U1k2));
-          editorContext.flushEvents();
-          caretPosition.restore(true);
-        }
-      });
-      cell.setAction(CellActionType.DELETE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-          caretPosition.save();
-          SNodeOperations.deleteNode(SLinkOperations.getTarget(node, LINKS.contract$U1k2));
-          editorContext.flushEvents();
-          caretPosition.restore(false);
-        }
-      });
-      return cell;
-    }).invoke();
-    return editorCell;
-  }
-  private EditorCell createCustomFactory_11() {
-    return createCustomFactory_10(getEditorContext(), getNode());
-  }
-  private EditorCell createCustomFactory_12(final EditorContext editorContext, final SNode node) {
+  private EditorCell createCustomFactory_8(final EditorContext editorContext, final SNode node) {
 
 
     final EditorCell cell = createRefNode_1();
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
       final SNode childNode = SLinkOperations.getTarget(myNode, LINKS.contract$U1k2);
-      new Object() {
-        public void removeDeleteAction(EditorCell descendantCell) {
-          if (descendantCell.getSNode() == childNode) {
-            descendantCell.setAction(CellActionType.DELETE, new DelegateToParentCellAction(descendantCell, CellActionType.DELETE));
-            descendantCell.setAction(CellActionType.BACKSPACE, new DelegateToParentCellAction(descendantCell, CellActionType.BACKSPACE));
-          } else {
-            if (descendantCell instanceof jetbrains.mps.openapi.editor.cells.EditorCell_Collection) {
-              for (EditorCell childCell : Sequence.fromIterable(((jetbrains.mps.openapi.editor.cells.EditorCell_Collection) descendantCell))) {
-                removeDeleteAction(childCell);
-              }
-            }
-          }
-        }
-      }.removeDeleteAction(cell);
+      OptionalCellUtil.delegateChildDeleteActionsToParent(cell, childNode);
+      OptionalCellUtil.setDeleteChildActions(cell, myNode, LINKS.contract$U1k2);
       return cell;
     }).invoke();
     return editorCell;
   }
-  private EditorCell createCustomFactory_13() {
-    return createCustomFactory_12(getEditorContext(), getNode());
+  private EditorCell createCustomFactory_9() {
+    return createCustomFactory_8(getEditorContext(), getNode());
   }
   private EditorCell createRefNode_1() {
-    SingleRoleCellProvider provider = new contractSingleRoleHandler_jlbt41_a0a2a2a(myNode, LINKS.contract$U1k2, getEditorContext());
+    SingleRoleCellProvider provider = new contractSingleRoleHandler_jlbt41_a0c0c0(myNode, LINKS.contract$U1k2, getEditorContext());
     return provider.createCell();
   }
-  private static class contractSingleRoleHandler_jlbt41_a0a2a2a extends SingleRoleCellProvider {
+  private static class contractSingleRoleHandler_jlbt41_a0c0c0 extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public contractSingleRoleHandler_jlbt41_a0a2a2a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public contractSingleRoleHandler_jlbt41_a0c0c0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
@@ -915,7 +753,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createSideTransformationSectionCell_2());
     if (nodeCondition_jlbt41_a1a0a_0()) {
-      editorCell.addEditorCell(createCustomFactory_15());
+      editorCell.addEditorCell(createCustomFactory_11());
     }
     editorCell.addEditorCell(createConstant_4());
     editorCell.addEditorCell(createProperty_1());
@@ -929,119 +767,21 @@ import org.jetbrains.mps.openapi.language.SConcept;
     SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for RecordDeclaration.refFlag") {
       @Override
       public List<MenuPart<TransformationMenuItem, TransformationMenuContext>> createMenuParts() {
-        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new TMP_Group_jlbt41_a0a0a0_0());
+        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new GenericMenuPart_a0a0a0_0());
       }
     };
     editorCell.setCellId("SideTransformationSectionCell_jlbt41_a0a0_0");
     return editorCell;
   }
-  public class TMP_Group_jlbt41_a0a0a0_0 extends GroupMenuPart<TransformationMenuItem, TransformationMenuContext> {
-    private SContainmentLink link;
-    public TMP_Group_jlbt41_a0a0a0_0() {
-      super(new EditorMenuDescriptorBase("transformation menu group", null));
-    }
+  private class GenericMenuPart_a0a0a0_0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
+
+    @NotNull
     @Override
-    protected void initialize(TransformationMenuContext _context) {
-      super.initialize(_context);
-      link = new Computable<SContainmentLink>() {
-        public SContainmentLink compute() {
-          return LINKS.refFlag$OP7s;
-        }
-      }.compute();
-    }
-    @Override
-    protected boolean isApplicable(TransformationMenuContext _context) {
-      return ListSequence.fromList(SNodeOperations.getChildren(((SNode) _context.getNode()), link)).isEmpty();
-    }
-    @Override
-    protected List<MenuPart<TransformationMenuItem, TransformationMenuContext>> getParts() {
-      return Arrays.<MenuPart<TransformationMenuItem, TransformationMenuContext>>asList(new GenericMenuPart_a0a0a0a_0(), new TMP_Action_jlbt41_b0a0a0a_0());
-    }
-    private class GenericMenuPart_a0a0a0a_0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
-
-      @NotNull
-      @Override
-      public List<TransformationMenuItem> createItems(final TransformationMenuContext ctx) {
-        return new SubstituteItemsCollector(ctx.getNode(), null, link, ctx.getEditorContext(), new DefaultSubstituteMenuLookup(LanguageRegistry.getInstance(ctx.getEditorContext().getRepository()), link.getTargetConcept())).collect();
-      }
-    }
-    private class TMP_Action_jlbt41_b0a0a0a_0 extends SingleItemMenuPart<TransformationMenuItem, TransformationMenuContext> {
-      @Nullable
-      protected TransformationMenuItem createItem(TransformationMenuContext context) {
-        return new Item(context).resetTraceInfo();
-      }
-
-      private class Item extends ActionItemBase implements SideTransformCompletionActionItem {
-        /*package*/ Item(TransformationMenuContext context) {
-          super(context);
-        }
-        /*package*/ Item resetTraceInfo() {
-          updateTraceInfo("single item: " + getLabelText(""), null);
-          return this;
-        }
-        @Nullable
-        @Override
-        public String getLabelText(String pattern) {
-          return GrammarCellsUtil.INSERT_TRANSFORMATION_TEXT;
-        }
-
-        @Override
-        public void execute(@NotNull String pattern) {
-          SNodeFactoryOperations.addNewChild(((SNode) _context.getNode()), link, null);
-        }
-
-
-        @Override
-        public String getShortDescriptionText(@NotNull String pattern) {
-          return GrammarCellsUtil.getDescriptionForContainmentLink(link);
-        }
-        @Override
-        public SNode getActionType(@NotNull String pattern) {
-          SAbstractConcept targetConcept = link.getTargetConcept();
-          return SConceptOperations.createNewNode(SNodeOperations.asInstanceConcept(targetConcept));
-        }
-
-      }
+    public List<TransformationMenuItem> createItems(final TransformationMenuContext ctx) {
+      return OptionalCellUtil.createOptionalChildMenuItems(ctx, LINKS.refFlag$OP7s, true, true);
     }
   }
-  private EditorCell createCustomFactory_14(final EditorContext editorContext, final SNode node) {
-
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return Sequence.fromIterable(AttributeOperations.getChildNodesAndAttributes(myNode, LINKS.refFlag$OP7s)).isNotEmpty();
-      }
-    }.showWrapped())) {
-      return EditorCell_Collection.createVertical(editorContext, node);
-    }
-
-    final EditorCell cell = createCustomFactory_17();
-    EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
-      cell.setAction(CellActionType.BACKSPACE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-          caretPosition.save();
-          SNodeOperations.deleteNode(SLinkOperations.getTarget(node, LINKS.refFlag$OP7s));
-          editorContext.flushEvents();
-          caretPosition.restore(true);
-        }
-      });
-      cell.setAction(CellActionType.DELETE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-          caretPosition.save();
-          SNodeOperations.deleteNode(SLinkOperations.getTarget(node, LINKS.refFlag$OP7s));
-          editorContext.flushEvents();
-          caretPosition.restore(false);
-        }
-      });
-      return cell;
-    }).invoke();
-    return editorCell;
-  }
-  private EditorCell createCustomFactory_15() {
-    return createCustomFactory_14(getEditorContext(), getNode());
-  }
-  private EditorCell createCustomFactory_16(final EditorContext editorContext, final SNode node) {
+  private EditorCell createCustomFactory_10(final EditorContext editorContext, final SNode node) {
 
     if (!(new Object() {
       public boolean showWrapped() {
@@ -1053,35 +793,24 @@ import org.jetbrains.mps.openapi.language.SConcept;
 
     final EditorCell cell = createRefNode_2();
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
-      new Object() {
-        public void removeDeleteAction(EditorCell descendantCell) {
-          if (descendantCell.getSNode() == myNode) {
-            descendantCell.setAction(CellActionType.DELETE, new DelegateToParentCellAction(descendantCell, CellActionType.DELETE));
-            descendantCell.setAction(CellActionType.BACKSPACE, new DelegateToParentCellAction(descendantCell, CellActionType.BACKSPACE));
-            if (descendantCell instanceof jetbrains.mps.openapi.editor.cells.EditorCell_Collection) {
-              for (EditorCell childCell : Sequence.fromIterable(((jetbrains.mps.openapi.editor.cells.EditorCell_Collection) descendantCell))) {
-                removeDeleteAction(childCell);
-              }
-            }
-          }
-        }
-      }.removeDeleteAction(cell);
+      OptionalCellUtil.delegateDeleteActionsToParent(cell, myNode);
+      OptionalCellUtil.setDeleteChildActions(cell, myNode, LINKS.refFlag$OP7s);
       return cell;
     }).invoke();
     return editorCell;
   }
-  private EditorCell createCustomFactory_17() {
-    return createCustomFactory_16(getEditorContext(), getNode());
+  private EditorCell createCustomFactory_11() {
+    return createCustomFactory_10(getEditorContext(), getNode());
   }
   private EditorCell createRefNode_2() {
-    SingleRoleCellProvider provider = new refFlagSingleRoleHandler_jlbt41_a0b0a0_0(myNode, LINKS.refFlag$OP7s, getEditorContext());
+    SingleRoleCellProvider provider = new refFlagSingleRoleHandler_jlbt41_a1a0a_0(myNode, LINKS.refFlag$OP7s, getEditorContext());
     return provider.createCell();
   }
-  private static class refFlagSingleRoleHandler_jlbt41_a0b0a0_0 extends SingleRoleCellProvider {
+  private static class refFlagSingleRoleHandler_jlbt41_a1a0a_0 extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public refFlagSingleRoleHandler_jlbt41_a0b0a0_0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public refFlagSingleRoleHandler_jlbt41_a1a0a_0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
