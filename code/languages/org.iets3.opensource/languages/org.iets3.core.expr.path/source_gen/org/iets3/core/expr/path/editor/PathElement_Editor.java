@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PathElement_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PathElement_EditorBuilder_a(editorContext, node).createCell();
+    return new PathElement_EditorBuilder(editorContext, node).createCell();
   }
 }

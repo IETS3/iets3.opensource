@@ -18,6 +18,6 @@ public class TestAttribute_tooltipHint_mb9os1_a_Editor extends DefaultNodeEditor
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TestAttribute_tooltipHint_mb9os1_a_EditorBuilder_a(editorContext, node).createCell();
+    return new TestAttribute_tooltipHint_mb9os1_a_EditorBuilder(editorContext, node).createCell();
   }
 }

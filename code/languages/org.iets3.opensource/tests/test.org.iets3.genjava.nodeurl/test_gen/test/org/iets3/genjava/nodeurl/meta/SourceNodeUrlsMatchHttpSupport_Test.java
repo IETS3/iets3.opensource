@@ -15,7 +15,7 @@ import org.jetbrains.mps.openapi.persistence.PersistenceFacade;
 import jetbrains.mps.ide.httpsupport.runtime.base.HttpSupportUtil;
 import org.junit.Assert;
 import org.iets3.core.expr.genjava.tests.genutil.SourceNodeUrls;
-import jetbrains.mps.ide.httpsupport.manager.plugin.MPSInternalPortManager;
+import jetbrains.mps.ide.httpsupport.manager.MPSInternalPort;
 
 @MPSLaunch
 public class SourceNodeUrlsMatchHttpSupport_Test extends BaseTransformationTest {
@@ -53,7 +53,7 @@ public class SourceNodeUrlsMatchHttpSupport_Test extends BaseTransformationTest 
           SNodeReference parsed = PersistenceFacade.getInstance().createNodeReference(reference);
           String expected = HttpSupportUtil.getURL(parsed);
           // TestRunner (MPS-side tests) replaces the fixed port by the port of the running IDE
-          Assert.assertEquals(expected, SourceNodeUrls.withPort(SourceNodeUrls.forReference(parsed), MPSInternalPortManager.getCurrentPort()));
+          Assert.assertEquals(expected, SourceNodeUrls.withPort(SourceNodeUrls.forReference(parsed), MPSInternalPort.getCurrentPort()));
           expected = expected.substring(expected.indexOf("/node?ref="));
           Assert.assertEquals("http://127.0.0.1:63320" + expected, SourceNodeUrls.forReferenceString(reference));
           Assert.assertEquals("http://127.0.0.1:63320" + expected, SourceNodeUrls.forReference(parsed));

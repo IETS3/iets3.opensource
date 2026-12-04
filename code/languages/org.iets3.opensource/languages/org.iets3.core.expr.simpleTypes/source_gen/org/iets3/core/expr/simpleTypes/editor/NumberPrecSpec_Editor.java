@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NumberPrecSpec_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NumberPrecSpec_EditorBuilder_a(editorContext, node).createCell();
+    return new NumberPrecSpec_EditorBuilder(editorContext, node).createCell();
   }
 }

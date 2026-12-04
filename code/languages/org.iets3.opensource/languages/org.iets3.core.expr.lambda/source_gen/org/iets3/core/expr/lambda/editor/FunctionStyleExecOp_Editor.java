@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FunctionStyleExecOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FunctionStyleExecOp_EditorBuilder_a(editorContext, node).createCell();
+    return new FunctionStyleExecOp_EditorBuilder(editorContext, node).createCell();
   }
 }

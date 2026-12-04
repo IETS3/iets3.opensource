@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EnumIndexOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EnumIndexOp_EditorBuilder_a(editorContext, node).createCell();
+    return new EnumIndexOp_EditorBuilder(editorContext, node).createCell();
   }
 }

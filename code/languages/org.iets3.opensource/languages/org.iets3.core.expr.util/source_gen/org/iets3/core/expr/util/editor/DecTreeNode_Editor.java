@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DecTreeNode_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DecTreeNode_EditorBuilder_a(editorContext, node).createCell();
+    return new DecTreeNode_EditorBuilder(editorContext, node).createCell();
   }
 }

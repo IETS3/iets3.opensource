@@ -18,9 +18,9 @@ public class Component_inlineComponent_Editor extends DefaultNodeEditor {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Component_inlineComponent_EditorBuilder_a(editorContext, node).createCell();
+    return new Component_inlineComponent_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new Component_inlineComponent_InspectorBuilder_a(editorContext, node).createCell();
+    return new Component_inlineComponent_InspectorBuilder(editorContext, node).createCell();
   }
 }

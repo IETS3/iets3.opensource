@@ -18,6 +18,6 @@ public class ParameterValue_wiringDiagram_Editor extends DefaultNodeEditor {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ParameterValue_wiringDiagram_EditorBuilder_a(editorContext, node).createCell();
+    return new ParameterValue_wiringDiagram_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class Guard_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Guard_EditorBuilder_a(editorContext, node).createCell();
+    return new Guard_EditorBuilder(editorContext, node).createCell();
   }
 }

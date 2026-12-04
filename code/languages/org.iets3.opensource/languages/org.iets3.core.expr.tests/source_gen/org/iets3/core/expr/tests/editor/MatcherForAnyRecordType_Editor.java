@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MatcherForAnyRecordType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MatcherForAnyRecordType_EditorBuilder_a(editorContext, node).createCell();
+    return new MatcherForAnyRecordType_EditorBuilder(editorContext, node).createCell();
   }
 }

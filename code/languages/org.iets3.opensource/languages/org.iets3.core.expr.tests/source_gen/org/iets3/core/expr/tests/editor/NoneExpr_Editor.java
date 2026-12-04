@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NoneExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NoneExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new NoneExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

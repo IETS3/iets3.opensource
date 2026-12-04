@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RangeTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RangeTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new RangeTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

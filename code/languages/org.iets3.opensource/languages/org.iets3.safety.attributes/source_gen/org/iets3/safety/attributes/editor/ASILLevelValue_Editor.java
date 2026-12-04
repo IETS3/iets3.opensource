@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ASILLevelValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ASILLevelValue_EditorBuilder_a(editorContext, node).createCell();
+    return new ASILLevelValue_EditorBuilder(editorContext, node).createCell();
   }
 }

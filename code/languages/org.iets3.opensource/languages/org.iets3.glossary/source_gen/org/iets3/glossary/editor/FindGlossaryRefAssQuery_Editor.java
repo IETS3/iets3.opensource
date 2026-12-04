@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FindGlossaryRefAssQuery_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FindGlossaryRefAssQuery_EditorBuilder_a(editorContext, node).createCell();
+    return new FindGlossaryRefAssQuery_EditorBuilder(editorContext, node).createCell();
   }
 }

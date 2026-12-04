@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:b8720f64-e52a-4351-9b7f-489963d6cfdc(org.iets3.components.req.editor)/229512757699402211">
     <file name="ComponentsParagraph_Editor.java">
-      <node id="229512757699402211" at="11,79,12,85" concept="6" />
+      <node id="229512757699402211" at="11,79,12,83" concept="6" />
       <node id="229512757699402211" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="229512757699402211" at="11,79,12,85" />
+      <scope id="229512757699402211" at="11,79,12,83" />
       <scope id="229512757699402211" at="11,0,14,0">
         <var name="editorContext" id="229512757699402211" />
         <var name="node" id="229512757699402211" />
       </scope>
       <unit id="229512757699402211" at="10,0,15,0" name="org.iets3.components.req.editor.ComponentsParagraph_Editor" />
     </file>
-    <file name="ComponentsParagraph_EditorBuilder_a.java">
-      <node id="229512757699402211" at="40,99,41,19" concept="8" />
+    <file name="ComponentsParagraph_EditorBuilder.java">
+      <node id="229512757699402211" at="40,97,41,19" concept="8" />
       <node id="229512757699402211" at="41,19,42,18" concept="1" />
       <node id="229512757699402211" at="47,26,48,18" concept="6" />
       <node id="229512757699402211" at="51,39,52,32" concept="6" />
@@ -104,7 +104,7 @@
       <node id="229512757699402211" at="110,0,113,0" concept="4" trace="createNodeToInsert#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="229512757699402211" at="114,0,117,0" concept="4" trace="nodeFactory#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="229512757699402211" at="157,96,160,9" concept="3" />
-      <node id="229512757699402211" at="40,0,44,0" concept="0" trace="ComponentsParagraph_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="229512757699402211" at="40,0,44,0" concept="0" trace="ComponentsParagraph_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="229512757699402211" at="95,0,99,0" concept="0" trace="contentsListHandler_zi8pd6_b1a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="229512757699402211" at="100,0,104,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="229512757699402211" at="139,97,143,9" concept="3" />
@@ -135,7 +135,7 @@
       <scope id="229512757699402344" at="114,73,115,207" />
       <scope id="229512757699402211" at="131,17,132,42" />
       <scope id="229512757699402211" at="158,34,159,91" />
-      <scope id="229512757699402211" at="40,99,42,18" />
+      <scope id="229512757699402211" at="40,97,42,18" />
       <scope id="229512757699402211" at="95,83,97,25" />
       <scope id="229512757699402211" at="140,122,142,146" />
       <scope id="229512757699402211" at="146,34,148,142" />
@@ -218,10 +218,10 @@
         <var name="elementNode" id="229512757699402211" />
         <var name="isEmptyCell" id="229512757699402211" />
       </scope>
-      <unit id="229512757699402211" at="180,0,183,0" name="org.iets3.components.req.editor.ComponentsParagraph_EditorBuilder_a$LINKS" />
-      <unit id="229512757699402211" at="184,0,187,0" name="org.iets3.components.req.editor.ComponentsParagraph_EditorBuilder_a$CONCEPTS" />
-      <unit id="229512757699402211" at="91,0,173,0" name="org.iets3.components.req.editor.ComponentsParagraph_EditorBuilder_a$contentsListHandler_zi8pd6_b1a" />
-      <unit id="229512757699402211" at="36,0,188,0" name="org.iets3.components.req.editor.ComponentsParagraph_EditorBuilder_a" />
+      <unit id="229512757699402211" at="180,0,183,0" name="org.iets3.components.req.editor.ComponentsParagraph_EditorBuilder$LINKS" />
+      <unit id="229512757699402211" at="184,0,187,0" name="org.iets3.components.req.editor.ComponentsParagraph_EditorBuilder$CONCEPTS" />
+      <unit id="229512757699402211" at="91,0,173,0" name="org.iets3.components.req.editor.ComponentsParagraph_EditorBuilder$contentsListHandler_zi8pd6_b1a" />
+      <unit id="229512757699402211" at="36,0,188,0" name="org.iets3.components.req.editor.ComponentsParagraph_EditorBuilder" />
     </file>
   </root>
 </debug-info>

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class BTGroupStageRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new BTGroupStageRef_EditorBuilder_a(editorContext, node).createCell();
+    return new BTGroupStageRef_EditorBuilder(editorContext, node).createCell();
   }
 }

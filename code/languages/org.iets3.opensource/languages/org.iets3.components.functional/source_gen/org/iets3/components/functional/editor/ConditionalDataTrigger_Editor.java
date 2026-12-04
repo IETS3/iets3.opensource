@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ConditionalDataTrigger_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ConditionalDataTrigger_EditorBuilder_a(editorContext, node).createCell();
+    return new ConditionalDataTrigger_EditorBuilder(editorContext, node).createCell();
   }
 }

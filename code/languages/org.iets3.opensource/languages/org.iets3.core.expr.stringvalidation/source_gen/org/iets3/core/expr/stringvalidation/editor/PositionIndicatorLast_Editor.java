@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PositionIndicatorLast_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PositionIndicatorLast_EditorBuilder_a(editorContext, node).createCell();
+    return new PositionIndicatorLast_EditorBuilder(editorContext, node).createCell();
   }
 }

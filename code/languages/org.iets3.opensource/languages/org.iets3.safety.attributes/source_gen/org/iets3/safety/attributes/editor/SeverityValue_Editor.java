@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SeverityValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SeverityValue_EditorBuilder_a(editorContext, node).createCell();
+    return new SeverityValue_EditorBuilder(editorContext, node).createCell();
   }
 }

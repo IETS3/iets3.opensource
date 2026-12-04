@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class GlossaryDocSection_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new GlossaryDocSection_EditorBuilder_a(editorContext, node).createCell();
+    return new GlossaryDocSection_EditorBuilder(editorContext, node).createCell();
   }
 }

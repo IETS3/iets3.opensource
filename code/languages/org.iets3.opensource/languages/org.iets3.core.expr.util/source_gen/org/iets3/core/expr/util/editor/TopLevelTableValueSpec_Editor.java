@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TopLevelTableValueSpec_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TopLevelTableValueSpec_EditorBuilder_a(editorContext, node).createCell();
+    return new TopLevelTableValueSpec_EditorBuilder(editorContext, node).createCell();
   }
 }

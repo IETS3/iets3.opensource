@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NumberMatch_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NumberMatch_EditorBuilder_a(editorContext, node).createCell();
+    return new NumberMatch_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CellLabel_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CellLabel_EditorBuilder_a(editorContext, node).createCell();
+    return new CellLabel_EditorBuilder(editorContext, node).createCell();
   }
 }

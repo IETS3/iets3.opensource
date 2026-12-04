@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TCPProtocol_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TCPProtocol_EditorBuilder_a(editorContext, node).createCell();
+    return new TCPProtocol_EditorBuilder(editorContext, node).createCell();
   }
 }

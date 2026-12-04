@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AbstractFunctionAdapter_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AbstractFunctionAdapter_EditorBuilder_a(editorContext, node).createCell();
+    return new AbstractFunctionAdapter_EditorBuilder(editorContext, node).createCell();
   }
 }

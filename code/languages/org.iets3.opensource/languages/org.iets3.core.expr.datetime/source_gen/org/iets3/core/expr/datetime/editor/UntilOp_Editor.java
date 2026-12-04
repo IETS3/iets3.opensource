@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class UntilOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new UntilOp_EditorBuilder_a(editorContext, node).createCell();
+    return new UntilOp_EditorBuilder(editorContext, node).createCell();
   }
 }

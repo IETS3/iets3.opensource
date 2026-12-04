@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ReferenceableFlag_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ReferenceableFlag_EditorBuilder_a(editorContext, node).createCell();
+    return new ReferenceableFlag_EditorBuilder(editorContext, node).createCell();
   }
 }

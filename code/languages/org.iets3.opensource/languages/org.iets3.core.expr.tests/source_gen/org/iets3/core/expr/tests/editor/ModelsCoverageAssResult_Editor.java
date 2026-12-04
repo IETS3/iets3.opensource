@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ModelsCoverageAssResult_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ModelsCoverageAssResult_EditorBuilder_a(editorContext, node).createCell();
+    return new ModelsCoverageAssResult_EditorBuilder(editorContext, node).createCell();
   }
 }

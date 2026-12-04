@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AlternateText_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AlternateText_EditorBuilder_a(editorContext, node).createCell();
+    return new AlternateText_EditorBuilder(editorContext, node).createCell();
   }
 }

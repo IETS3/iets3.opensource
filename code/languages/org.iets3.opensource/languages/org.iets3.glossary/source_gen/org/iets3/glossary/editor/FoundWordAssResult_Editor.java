@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FoundWordAssResult_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FoundWordAssResult_EditorBuilder_a(editorContext, node).createCell();
+    return new FoundWordAssResult_EditorBuilder(editorContext, node).createCell();
   }
 }

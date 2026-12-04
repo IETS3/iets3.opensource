@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FeatureAttributeDotTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureAttributeDotTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureAttributeDotTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

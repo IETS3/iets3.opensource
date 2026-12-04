@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FeatureDecTab_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureDecTab_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureDecTab_EditorBuilder(editorContext, node).createCell();
   }
 }

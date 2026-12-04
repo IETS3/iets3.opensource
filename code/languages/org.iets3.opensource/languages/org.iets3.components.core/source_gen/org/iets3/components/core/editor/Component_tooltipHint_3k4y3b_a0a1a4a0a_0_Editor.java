@@ -18,6 +18,6 @@ public class Component_tooltipHint_3k4y3b_a0a1a4a0a_0_Editor extends DefaultNode
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Component_tooltipHint_3k4y3b_a0a1a4a0a_0_EditorBuilder_a(editorContext, node).createCell();
+    return new Component_tooltipHint_3k4y3b_a0a1a4a0a_0_EditorBuilder(editorContext, node).createCell();
   }
 }

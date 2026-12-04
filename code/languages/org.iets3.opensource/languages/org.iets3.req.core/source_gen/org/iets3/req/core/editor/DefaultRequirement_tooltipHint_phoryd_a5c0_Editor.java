@@ -18,6 +18,6 @@ public class DefaultRequirement_tooltipHint_phoryd_a5c0_Editor extends DefaultNo
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder_a(editorContext, node).createCell();
+    return new DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder(editorContext, node).createCell();
   }
 }

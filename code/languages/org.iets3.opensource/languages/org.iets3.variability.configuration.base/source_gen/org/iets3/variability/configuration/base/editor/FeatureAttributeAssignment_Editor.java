@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FeatureAttributeAssignment_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureAttributeAssignment_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureAttributeAssignment_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new FeatureAttributeAssignment_InspectorBuilder_a(editorContext, node).createCell();
+    return new FeatureAttributeAssignment_InspectorBuilder(editorContext, node).createCell();
   }
 }

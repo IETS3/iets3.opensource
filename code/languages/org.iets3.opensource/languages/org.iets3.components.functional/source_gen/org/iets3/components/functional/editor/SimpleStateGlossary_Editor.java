@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SimpleStateGlossary_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SimpleStateGlossary_EditorBuilder_a(editorContext, node).createCell();
+    return new SimpleStateGlossary_EditorBuilder(editorContext, node).createCell();
   }
 }

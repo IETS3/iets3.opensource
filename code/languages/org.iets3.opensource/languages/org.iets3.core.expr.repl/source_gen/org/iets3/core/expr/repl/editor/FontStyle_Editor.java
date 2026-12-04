@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FontStyle_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FontStyle_EditorBuilder_a(editorContext, node).createCell();
+    return new FontStyle_EditorBuilder(editorContext, node).createCell();
   }
 }

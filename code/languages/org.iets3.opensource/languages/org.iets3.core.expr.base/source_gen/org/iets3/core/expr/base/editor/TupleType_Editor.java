@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TupleType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TupleType_EditorBuilder_a(editorContext, node).createCell();
+    return new TupleType_EditorBuilder(editorContext, node).createCell();
   }
 }

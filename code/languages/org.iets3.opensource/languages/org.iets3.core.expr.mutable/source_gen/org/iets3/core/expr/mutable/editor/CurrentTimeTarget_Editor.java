@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CurrentTimeTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CurrentTimeTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new CurrentTimeTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

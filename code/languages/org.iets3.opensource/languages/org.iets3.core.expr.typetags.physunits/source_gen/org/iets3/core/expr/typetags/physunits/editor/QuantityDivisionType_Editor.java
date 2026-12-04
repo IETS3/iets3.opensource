@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class QuantityDivisionType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new QuantityDivisionType_EditorBuilder_a(editorContext, node).createCell();
+    return new QuantityDivisionType_EditorBuilder(editorContext, node).createCell();
   }
 }

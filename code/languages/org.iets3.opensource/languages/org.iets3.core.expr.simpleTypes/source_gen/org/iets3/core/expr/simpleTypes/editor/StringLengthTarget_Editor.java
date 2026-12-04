@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class StringLengthTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new StringLengthTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new StringLengthTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

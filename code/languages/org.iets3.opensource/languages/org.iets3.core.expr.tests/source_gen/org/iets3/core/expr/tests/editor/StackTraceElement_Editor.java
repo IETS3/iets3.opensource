@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class StackTraceElement_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new StackTraceElement_EditorBuilder_a(editorContext, node).createCell();
+    return new StackTraceElement_EditorBuilder(editorContext, node).createCell();
   }
 }

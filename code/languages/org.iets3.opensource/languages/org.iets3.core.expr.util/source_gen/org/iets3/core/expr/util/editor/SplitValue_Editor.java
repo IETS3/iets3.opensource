@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SplitValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SplitValue_EditorBuilder_a(editorContext, node).createCell();
+    return new SplitValue_EditorBuilder(editorContext, node).createCell();
   }
 }

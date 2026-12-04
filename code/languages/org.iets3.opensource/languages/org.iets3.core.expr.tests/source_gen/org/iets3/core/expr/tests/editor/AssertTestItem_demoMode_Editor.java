@@ -18,6 +18,6 @@ public class AssertTestItem_demoMode_Editor extends DefaultNodeEditor {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AssertTestItem_demoMode_EditorBuilder_a(editorContext, node).createCell();
+    return new AssertTestItem_demoMode_EditorBuilder(editorContext, node).createCell();
   }
 }

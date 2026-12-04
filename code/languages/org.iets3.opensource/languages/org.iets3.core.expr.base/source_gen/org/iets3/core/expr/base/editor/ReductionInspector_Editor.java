@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ReductionInspector_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ReductionInspector_EditorBuilder_a(editorContext, node).createCell();
+    return new ReductionInspector_EditorBuilder(editorContext, node).createCell();
   }
 }

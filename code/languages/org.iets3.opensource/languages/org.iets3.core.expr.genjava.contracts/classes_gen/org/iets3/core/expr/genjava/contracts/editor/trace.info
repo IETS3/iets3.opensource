@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:abb2c993-361f-41c7-a4e5-cb4825425ee6(org.iets3.core.expr.genjava.contracts.editor)/391130746987872629">
     <file name="CheckClause_Editor.java">
-      <node id="391130746987872629" at="11,79,12,77" concept="6" />
+      <node id="391130746987872629" at="11,79,12,75" concept="6" />
       <node id="391130746987872629" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="391130746987872629" at="11,79,12,77" />
+      <scope id="391130746987872629" at="11,79,12,75" />
       <scope id="391130746987872629" at="11,0,14,0">
         <var name="editorContext" id="391130746987872629" />
         <var name="node" id="391130746987872629" />
       </scope>
       <unit id="391130746987872629" at="10,0,15,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_Editor" />
     </file>
-    <file name="CheckClause_EditorBuilder_a.java">
-      <node id="391130746987872629" at="46,91,47,19" concept="8" />
+    <file name="CheckClause_EditorBuilder.java">
+      <node id="391130746987872629" at="46,89,47,19" concept="8" />
       <node id="391130746987872629" at="47,19,48,18" concept="1" />
       <node id="391130746987872629" at="53,26,54,18" concept="6" />
       <node id="391130746987872629" at="57,39,58,32" concept="6" />
@@ -138,7 +138,7 @@
       <node id="391130746987872629" at="168,87,171,7" concept="3" />
       <node id="391130746987872629" at="171,7,174,7" concept="3" />
       <node id="391130746987872629" at="190,0,193,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="391130746987872629" at="46,0,50,0" concept="0" trace="CheckClause_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="391130746987872629" at="46,0,50,0" concept="0" trace="CheckClause_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="391130746987872629" at="75,0,79,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="391130746987872629" at="83,0,87,0" concept="0" trace="conditionSingleRoleHandler_sbvne2_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="391130746987872629" at="139,0,143,0" concept="4" trace="createRefNode_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -175,7 +175,7 @@
       <scope id="391130746987872629" at="186,17,187,42" />
       <scope id="391130746987872629" at="190,40,191,26" />
       <scope id="391130747002418907" at="226,15,227,40" />
-      <scope id="391130746987872629" at="46,91,48,18" />
+      <scope id="391130746987872629" at="46,89,48,18" />
       <scope id="391130746987872629" at="75,40,77,33">
         <var name="provider" id="391130746987872629" />
       </scope>
@@ -274,27 +274,27 @@
       </scope>
       <scope id="391130747002418907" at="209,41,228,5" />
       <scope id="391130747002418907" at="209,0,230,0" />
-      <unit id="391130746987872629" at="245,0,248,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder_a$PROPS" />
-      <unit id="391130746987872629" at="249,0,252,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder_a$CONCEPTS" />
-      <unit id="391130746987872629" at="240,0,244,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder_a$LINKS" />
-      <unit id="391130746987872629" at="79,0,130,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder_a$conditionSingleRoleHandler_sbvne2_a0" />
-      <unit id="391130746987872629" at="143,0,194,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder_a$errorSingleRoleHandler_sbvne2_c0" />
-      <unit id="391130746987872629" at="42,0,253,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder_a" />
+      <unit id="391130746987872629" at="245,0,248,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder$PROPS" />
+      <unit id="391130746987872629" at="249,0,252,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder$CONCEPTS" />
+      <unit id="391130746987872629" at="240,0,244,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder$LINKS" />
+      <unit id="391130746987872629" at="79,0,130,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder$conditionSingleRoleHandler_sbvne2_a0" />
+      <unit id="391130746987872629" at="143,0,194,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder$errorSingleRoleHandler_sbvne2_c0" />
+      <unit id="391130746987872629" at="42,0,253,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckClause_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:abb2c993-361f-41c7-a4e5-cb4825425ee6(org.iets3.core.expr.genjava.contracts.editor)/391130746987872684">
     <file name="CheckStatement_Editor.java">
-      <node id="391130746987872684" at="11,79,12,80" concept="6" />
+      <node id="391130746987872684" at="11,79,12,78" concept="6" />
       <node id="391130746987872684" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="391130746987872684" at="11,79,12,80" />
+      <scope id="391130746987872684" at="11,79,12,78" />
       <scope id="391130746987872684" at="11,0,14,0">
         <var name="editorContext" id="391130746987872684" />
         <var name="node" id="391130746987872684" />
       </scope>
       <unit id="391130746987872684" at="10,0,15,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_Editor" />
     </file>
-    <file name="CheckStatement_EditorBuilder_a.java">
-      <node id="391130746987872684" at="37,94,38,19" concept="8" />
+    <file name="CheckStatement_EditorBuilder.java">
+      <node id="391130746987872684" at="37,92,38,19" concept="8" />
       <node id="391130746987872684" at="38,19,39,18" concept="1" />
       <node id="391130746987872684" at="44,26,45,18" concept="6" />
       <node id="391130746987872684" at="48,39,49,32" concept="6" />
@@ -394,7 +394,7 @@
       <node id="391130746987872684" at="158,0,161,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="391130746987872684" at="161,0,164,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="391130746987872684" at="205,96,208,9" concept="3" />
-      <node id="391130746987872684" at="37,0,41,0" concept="0" trace="CheckStatement_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="391130746987872684" at="37,0,41,0" concept="0" trace="CheckStatement_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="391130746987872696" at="64,0,68,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="391130746987872684" at="68,0,72,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="391130746987872684" at="76,0,80,0" concept="0" trace="valueSingleRoleHandler_h3rfsi_b0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -433,7 +433,7 @@
       <scope id="391130746987872684" at="161,48,162,37" />
       <scope id="391130746987872684" at="179,17,180,42" />
       <scope id="391130746987872684" at="206,34,207,91" />
-      <scope id="391130746987872684" at="37,94,39,18" />
+      <scope id="391130746987872684" at="37,92,39,18" />
       <scope id="391130746987872696" at="64,42,66,22">
         <var name="editorCell" id="391130746987872696" />
       </scope>
@@ -525,11 +525,11 @@
         <var name="elementNode" id="391130746987872684" />
         <var name="isEmptyCell" id="391130746987872684" />
       </scope>
-      <unit id="391130746987872684" at="228,0,231,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder_a$CONCEPTS" />
-      <unit id="391130746987872684" at="223,0,227,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder_a$LINKS" />
-      <unit id="391130746987872684" at="72,0,123,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder_a$valueSingleRoleHandler_h3rfsi_b0" />
-      <unit id="391130746987872684" at="145,0,212,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder_a$clausesListHandler_h3rfsi_d0" />
-      <unit id="391130746987872684" at="33,0,232,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder_a" />
+      <unit id="391130746987872684" at="228,0,231,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder$CONCEPTS" />
+      <unit id="391130746987872684" at="223,0,227,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder$LINKS" />
+      <unit id="391130746987872684" at="72,0,123,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder$valueSingleRoleHandler_h3rfsi_b0" />
+      <unit id="391130746987872684" at="145,0,212,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder$clausesListHandler_h3rfsi_d0" />
+      <unit id="391130746987872684" at="33,0,232,0" name="org.iets3.core.expr.genjava.contracts.editor.CheckStatement_EditorBuilder" />
     </file>
   </root>
 </debug-info>

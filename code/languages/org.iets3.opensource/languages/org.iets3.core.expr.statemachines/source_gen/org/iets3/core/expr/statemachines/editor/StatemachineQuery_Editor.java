@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class StatemachineQuery_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new StatemachineQuery_EditorBuilder_a(editorContext, node).createCell();
+    return new StatemachineQuery_EditorBuilder(editorContext, node).createCell();
   }
 }

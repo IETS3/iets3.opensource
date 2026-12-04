@@ -18,6 +18,6 @@ public class SimpleStateGlossary_tooltipHint_dmp46v_c0a0_Editor extends DefaultN
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SimpleStateGlossary_tooltipHint_dmp46v_c0a0_EditorBuilder_a(editorContext, node).createCell();
+    return new SimpleStateGlossary_tooltipHint_dmp46v_c0a0_EditorBuilder(editorContext, node).createCell();
   }
 }

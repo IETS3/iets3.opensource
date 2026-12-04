@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RequestReplyMessage_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RequestReplyMessage_EditorBuilder_a(editorContext, node).createCell();
+    return new RequestReplyMessage_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new RequestReplyMessage_InspectorBuilder_a(editorContext, node).createCell();
+    return new RequestReplyMessage_InspectorBuilder(editorContext, node).createCell();
   }
 }

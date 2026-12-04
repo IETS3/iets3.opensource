@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class InterpreterTestRunnerAspect_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new InterpreterTestRunnerAspect_EditorBuilder_a(editorContext, node).createCell();
+    return new InterpreterTestRunnerAspect_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new InterpreterTestRunnerAspect_InspectorBuilder_a(editorContext, node).createCell();
+    return new InterpreterTestRunnerAspect_InspectorBuilder(editorContext, node).createCell();
   }
 }

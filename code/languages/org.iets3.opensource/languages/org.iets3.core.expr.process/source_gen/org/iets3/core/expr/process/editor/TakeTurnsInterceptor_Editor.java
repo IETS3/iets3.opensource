@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TakeTurnsInterceptor_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TakeTurnsInterceptor_EditorBuilder_a(editorContext, node).createCell();
+    return new TakeTurnsInterceptor_EditorBuilder(editorContext, node).createCell();
   }
 }

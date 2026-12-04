@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class InterpreterValueSummary_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new InterpreterValueSummary_EditorBuilder_a(editorContext, node).createCell();
+    return new InterpreterValueSummary_EditorBuilder(editorContext, node).createCell();
   }
 }

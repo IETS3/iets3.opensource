@@ -18,6 +18,6 @@ public class ProtocolMap_tooltipHint_eipcus_d0a0_Editor extends DefaultNodeEdito
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder_a(editorContext, node).createCell();
+    return new ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder(editorContext, node).createCell();
   }
 }

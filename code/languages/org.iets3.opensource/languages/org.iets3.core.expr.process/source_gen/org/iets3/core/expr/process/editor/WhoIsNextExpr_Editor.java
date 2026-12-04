@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class WhoIsNextExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new WhoIsNextExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new WhoIsNextExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

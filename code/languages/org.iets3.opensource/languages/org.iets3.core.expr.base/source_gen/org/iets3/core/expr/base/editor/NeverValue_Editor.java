@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NeverValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NeverValue_EditorBuilder_a(editorContext, node).createCell();
+    return new NeverValue_EditorBuilder(editorContext, node).createCell();
   }
 }

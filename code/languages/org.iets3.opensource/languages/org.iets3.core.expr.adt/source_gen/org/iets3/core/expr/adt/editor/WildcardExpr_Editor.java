@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class WildcardExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new WildcardExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new WildcardExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

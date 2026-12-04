@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MuteEffect_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MuteEffect_EditorBuilder_a(editorContext, node).createCell();
+    return new MuteEffect_EditorBuilder(editorContext, node).createCell();
   }
 }

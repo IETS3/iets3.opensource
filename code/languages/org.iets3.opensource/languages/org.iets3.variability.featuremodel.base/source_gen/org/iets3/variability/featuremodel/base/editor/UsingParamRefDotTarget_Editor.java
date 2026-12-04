@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class UsingParamRefDotTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new UsingParamRefDotTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new UsingParamRefDotTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

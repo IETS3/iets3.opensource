@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RecordChangeTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RecordChangeTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new RecordChangeTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

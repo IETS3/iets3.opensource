@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class QuotedTermType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new QuotedTermType_EditorBuilder_a(editorContext, node).createCell();
+    return new QuotedTermType_EditorBuilder(editorContext, node).createCell();
   }
 }

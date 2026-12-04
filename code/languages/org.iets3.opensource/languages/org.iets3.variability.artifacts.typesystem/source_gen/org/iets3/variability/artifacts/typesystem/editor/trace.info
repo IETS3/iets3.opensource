@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:70715b6e-1412-479c-865f-8e6c1ff9c7ba(org.iets3.variability.artifacts.typesystem.editor)/4776228038280223431">
     <file name="ForAllVariantsCheck_Editor.java">
-      <node id="4776228038280223431" at="11,79,12,85" concept="6" />
+      <node id="4776228038280223431" at="11,79,12,83" concept="6" />
       <node id="4776228038280223431" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4776228038280223431" at="11,79,12,85" />
+      <scope id="4776228038280223431" at="11,79,12,83" />
       <scope id="4776228038280223431" at="11,0,14,0">
         <var name="editorContext" id="4776228038280223431" />
         <var name="node" id="4776228038280223431" />
       </scope>
       <unit id="4776228038280223431" at="10,0,15,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_Editor" />
     </file>
-    <file name="ForAllVariantsCheck_EditorBuilder_a.java">
-      <node id="4776228038280223431" at="51,99,52,19" concept="8" />
+    <file name="ForAllVariantsCheck_EditorBuilder.java">
+      <node id="4776228038280223431" at="51,97,52,19" concept="8" />
       <node id="4776228038280223431" at="52,19,53,18" concept="1" />
       <node id="4776228038280223431" at="58,26,59,18" concept="6" />
       <node id="4776228038280223431" at="62,39,63,32" concept="6" />
@@ -132,7 +132,7 @@
       <node id="4776228038280223431" at="179,87,182,7" concept="3" />
       <node id="4776228038280223431" at="182,7,185,7" concept="3" />
       <node id="4776228038280223431" at="201,0,204,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="4776228038280223431" at="51,0,55,0" concept="0" trace="ForAllVariantsCheck_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4776228038280223431" at="51,0,55,0" concept="0" trace="ForAllVariantsCheck_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1217335705708" at="146,0,150,0" concept="4" trace="createIndentCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4776228038280223431" at="150,0,154,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4776228038280223431" at="158,0,162,0" concept="0" trace="bodySingleRoleHandler_mbmgyd_b1a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -161,7 +161,7 @@
       <scope id="4776228038280223431" at="183,42,184,45" />
       <scope id="4776228038280223431" at="197,17,198,42" />
       <scope id="4776228038280223431" at="201,40,202,25" />
-      <scope id="4776228038280223431" at="51,99,53,18" />
+      <scope id="4776228038280223431" at="51,97,53,18" />
       <scope id="7423451592119160012" at="119,74,121,145">
         <var name="manager" id="7423451592119160012" />
       </scope>
@@ -246,11 +246,11 @@
       </scope>
       <scope id="7423451592119160012" at="103,41,126,5" />
       <scope id="7423451592119160012" at="103,0,128,0" />
-      <unit id="4776228038280223431" at="217,0,220,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder_a$PROPS" />
-      <unit id="4776228038280223431" at="221,0,224,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder_a$CONCEPTS" />
-      <unit id="4776228038280223431" at="225,0,228,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder_a$LINKS" />
-      <unit id="4776228038280223431" at="154,0,205,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder_a$bodySingleRoleHandler_mbmgyd_b1a" />
-      <unit id="4776228038280223431" at="47,0,229,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder_a" />
+      <unit id="4776228038280223431" at="217,0,220,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder$PROPS" />
+      <unit id="4776228038280223431" at="221,0,224,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder$CONCEPTS" />
+      <unit id="4776228038280223431" at="225,0,228,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder$LINKS" />
+      <unit id="4776228038280223431" at="154,0,205,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder$bodySingleRoleHandler_mbmgyd_b1a" />
+      <unit id="4776228038280223431" at="47,0,229,0" name="org.iets3.variability.artifacts.typesystem.editor.ForAllVariantsCheck_EditorBuilder" />
     </file>
   </root>
 </debug-info>

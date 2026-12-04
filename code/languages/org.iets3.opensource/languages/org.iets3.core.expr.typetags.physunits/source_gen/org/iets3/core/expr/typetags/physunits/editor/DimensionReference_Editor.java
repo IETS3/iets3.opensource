@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DimensionReference_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DimensionReference_EditorBuilder_a(editorContext, node).createCell();
+    return new DimensionReference_EditorBuilder(editorContext, node).createCell();
   }
 }

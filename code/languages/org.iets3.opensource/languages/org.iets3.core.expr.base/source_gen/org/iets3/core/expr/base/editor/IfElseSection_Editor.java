@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class IfElseSection_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new IfElseSection_EditorBuilder_a(editorContext, node).createCell();
+    return new IfElseSection_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:2a89654b-939b-4c0d-9b7d-5aaf41cd4a38(org.iets3.variability.artifacts.baseline.editor)/5678173081850879182">
     <file name="VariantBaselineConfig_Editor.java">
-      <node id="5678173081850879182" at="11,79,12,87" concept="6" />
+      <node id="5678173081850879182" at="11,79,12,85" concept="6" />
       <node id="5678173081850879182" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5678173081850879182" at="11,79,12,87" />
+      <scope id="5678173081850879182" at="11,79,12,85" />
       <scope id="5678173081850879182" at="11,0,14,0">
         <var name="editorContext" id="5678173081850879182" />
         <var name="node" id="5678173081850879182" />
       </scope>
       <unit id="5678173081850879182" at="10,0,15,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_Editor" />
     </file>
-    <file name="VariantBaselineConfig_EditorBuilder_a.java">
-      <node id="5678173081850879182" at="49,101,50,19" concept="8" />
+    <file name="VariantBaselineConfig_EditorBuilder.java">
+      <node id="5678173081850879182" at="49,99,50,19" concept="8" />
       <node id="5678173081850879182" at="50,19,51,18" concept="1" />
       <node id="5678173081850879182" at="56,26,57,18" concept="6" />
       <node id="5678173081850879182" at="60,39,61,32" concept="6" />
@@ -115,7 +115,7 @@
       <node id="5678173081850879182" at="146,0,149,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="5678173081850879182" at="149,0,152,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="5678173081850879182" at="193,96,196,9" concept="3" />
-      <node id="5678173081850879182" at="49,0,53,0" concept="0" trace="VariantBaselineConfig_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5678173081850879182" at="49,0,53,0" concept="0" trace="VariantBaselineConfig_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5678173081850879182" at="137,0,141,0" concept="0" trace="itemsListHandler_zg9fb4_a1a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5678173081850879182" at="142,0,146,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5678173081850879182" at="175,97,179,9" concept="3" />
@@ -147,7 +147,7 @@
       <scope id="5678173081850879182" at="149,48,150,52" />
       <scope id="5678173081850879182" at="167,17,168,42" />
       <scope id="5678173081850879182" at="194,34,195,91" />
-      <scope id="5678173081850879182" at="49,101,51,18" />
+      <scope id="5678173081850879182" at="49,99,51,18" />
       <scope id="6096544150947577381" at="108,74,110,145">
         <var name="manager" id="6096544150947577381" />
       </scope>
@@ -224,11 +224,11 @@
         <var name="elementNode" id="5678173081850879182" />
         <var name="isEmptyCell" id="5678173081850879182" />
       </scope>
-      <unit id="5678173081850879182" at="201,0,204,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder_a$PROPS" />
-      <unit id="5678173081850879182" at="210,0,213,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder_a$LINKS" />
-      <unit id="5678173081850879182" at="205,0,209,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder_a$CONCEPTS" />
-      <unit id="5678173081850879182" at="133,0,200,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder_a$itemsListHandler_zg9fb4_a1a" />
-      <unit id="5678173081850879182" at="45,0,214,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder_a" />
+      <unit id="5678173081850879182" at="201,0,204,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder$PROPS" />
+      <unit id="5678173081850879182" at="210,0,213,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder$LINKS" />
+      <unit id="5678173081850879182" at="205,0,209,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder$CONCEPTS" />
+      <unit id="5678173081850879182" at="133,0,200,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder$itemsListHandler_zg9fb4_a1a" />
+      <unit id="5678173081850879182" at="45,0,214,0" name="org.iets3.variability.artifacts.baseline.editor.VariantBaselineConfig_EditorBuilder" />
     </file>
   </root>
 </debug-info>

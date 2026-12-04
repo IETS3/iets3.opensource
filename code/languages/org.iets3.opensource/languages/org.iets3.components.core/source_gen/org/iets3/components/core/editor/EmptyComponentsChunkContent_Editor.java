@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EmptyComponentsChunkContent_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EmptyComponentsChunkContent_EditorBuilder_a(editorContext, node).createCell();
+    return new EmptyComponentsChunkContent_EditorBuilder(editorContext, node).createCell();
   }
 }

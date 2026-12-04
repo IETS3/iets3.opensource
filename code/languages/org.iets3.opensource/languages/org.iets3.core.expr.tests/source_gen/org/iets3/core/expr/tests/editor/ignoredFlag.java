@@ -16,6 +16,6 @@ public class ignoredFlag implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ignoredFlag_ComponentBuilder_a(editorContext, node).createCell();
+    return new ignoredFlag_ComponentBuilder(editorContext, node).createCell();
   }
 }

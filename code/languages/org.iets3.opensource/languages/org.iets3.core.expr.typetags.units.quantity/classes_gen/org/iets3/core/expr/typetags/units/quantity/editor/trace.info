@@ -362,11 +362,11 @@
   <root nodeRef="r:85056832-a96c-4a4b-b48c-209c9011ef06(org.iets3.core.expr.typetags.units.quantity.editor)/7168989441348625660">
     <file name="DummyForGrammarCells.java">
       <node id="7168989441348625660" at="15,47,16,35" concept="8" />
-      <node id="7168989441348625660" at="18,79,19,89" concept="8" />
+      <node id="7168989441348625660" at="18,79,19,87" concept="8" />
       <node id="7168989441348625660" at="18,0,21,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7168989441348625660" at="14,0,18,0" concept="6" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="7168989441348625660" at="15,47,16,35" />
-      <scope id="7168989441348625660" at="18,79,19,89" />
+      <scope id="7168989441348625660" at="18,79,19,87" />
       <scope id="7168989441348625660" at="18,0,21,0">
         <var name="editorContext" id="7168989441348625660" />
         <var name="node" id="7168989441348625660" />
@@ -374,8 +374,8 @@
       <scope id="7168989441348625660" at="14,0,18,0" />
       <unit id="7168989441348625660" at="13,0,22,0" name="org.iets3.core.expr.typetags.units.quantity.editor.DummyForGrammarCells" />
     </file>
-    <file name="DummyForGrammarCells_ComponentBuilder_a.java">
-      <node id="7168989441348625660" at="16,103,17,19" concept="13" />
+    <file name="DummyForGrammarCells_ComponentBuilder.java">
+      <node id="7168989441348625660" at="16,101,17,19" concept="13" />
       <node id="7168989441348625660" at="17,19,18,18" concept="2" />
       <node id="7168989441348625660" at="23,26,24,18" concept="8" />
       <node id="7168989441348625660" at="27,39,28,30" concept="8" />
@@ -385,12 +385,12 @@
       <node id="7168989441348625661" at="34,34,35,22" concept="8" />
       <node id="7168989441348625660" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="7168989441348625660" at="27,0,30,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7168989441348625660" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7168989441348625660" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7168989441348625660" at="21,0,26,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7168989441348625661" at="31,0,37,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7168989441348625660" at="23,26,24,18" />
       <scope id="7168989441348625660" at="27,39,28,30" />
-      <scope id="7168989441348625660" at="16,103,18,18" />
+      <scope id="7168989441348625660" at="16,101,18,18" />
       <scope id="7168989441348625660" at="27,0,30,0" />
       <scope id="7168989441348625660" at="16,0,20,0">
         <var name="context" id="7168989441348625660" />
@@ -401,7 +401,7 @@
       </scope>
       <scope id="7168989441348625660" at="21,0,26,0" />
       <scope id="7168989441348625661" at="31,0,37,0" />
-      <unit id="7168989441348625660" at="12,0,38,0" name="org.iets3.core.expr.typetags.units.quantity.editor.DummyForGrammarCells_ComponentBuilder_a" />
+      <unit id="7168989441348625660" at="12,0,38,0" name="org.iets3.core.expr.typetags.units.quantity.editor.DummyForGrammarCells_ComponentBuilder" />
     </file>
   </root>
   <root nodeRef="r:85056832-a96c-4a4b-b48c-209c9011ef06(org.iets3.core.expr.typetags.units.quantity.editor)/8106283910405673957">
@@ -566,17 +566,17 @@
       <node id="8297803270193781718" at="11,0,12,0" concept="11" trace="PRESENTATION_w9n8iu_a0a0a0" />
     </file>
     <file name="QuantityReference_Editor.java">
-      <node id="8106283910405691880" at="11,79,12,83" concept="8" />
+      <node id="8106283910405691880" at="11,79,12,81" concept="8" />
       <node id="8106283910405691880" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8106283910405691880" at="11,79,12,83" />
+      <scope id="8106283910405691880" at="11,79,12,81" />
       <scope id="8106283910405691880" at="11,0,14,0">
         <var name="editorContext" id="8106283910405691880" />
         <var name="node" id="8106283910405691880" />
       </scope>
       <unit id="8106283910405691880" at="10,0,15,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_Editor" />
     </file>
-    <file name="QuantityReference_EditorBuilder_a.java">
-      <node id="8106283910405691880" at="70,97,71,19" concept="13" />
+    <file name="QuantityReference_EditorBuilder.java">
+      <node id="8106283910405691880" at="70,95,71,19" concept="13" />
       <node id="8106283910405691880" at="71,19,72,18" concept="2" />
       <node id="8106283910405691880" at="77,26,78,18" concept="8" />
       <node id="8106283910405691880" at="81,39,82,30" concept="8" />
@@ -726,7 +726,7 @@
       <node id="8106283910405691880" at="293,87,296,7" concept="5" />
       <node id="8106283910405691880" at="296,7,299,7" concept="5" />
       <node id="7718893141588946884" at="326,0,329,0" concept="6" trace="_StyleParameter_QueryFunction_w9n8iu_a0a0b0#()I" />
-      <node id="8106283910405691880" at="70,0,74,0" concept="1" trace="QuantityReference_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8106283910405691880" at="70,0,74,0" concept="1" trace="QuantityReference_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8106283910405691880" at="94,198,98,9" concept="5" />
       <node id="8106283910405691880" at="101,0,105,0" concept="6" trace="getCenterY#(Lde/itemis/mps/editor/math/runtime/MathLayoutableCell;Ljava/util/List;Ljava/util/List;)I" />
       <node id="8106283910405691880" at="183,0,187,5" concept="5" />
@@ -777,7 +777,7 @@
       <scope id="8106283910405691880" at="297,42,298,49" />
       <scope id="8106283910405691880" at="314,17,315,42" />
       <scope id="7718893141588946885" at="326,63,327,70" />
-      <scope id="8106283910405691880" at="70,97,72,18" />
+      <scope id="8106283910405691880" at="70,95,72,18" />
       <scope id="8106283910405691880" at="95,73,97,66" />
       <scope id="8106283910405691880" at="184,40,186,46" />
       <scope id="8106283910405691880" at="192,73,194,145">
@@ -924,16 +924,16 @@
         <var name="editorContext" id="8106283910405691880" />
         <var name="node" id="8106283910405691880" />
       </scope>
-      <unit id="8106283910405691880" at="341,0,344,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$PROPS" />
-      <unit id="8106283910405691880" at="331,0,335,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$LINKS" />
-      <unit id="8106283910405691880" at="336,0,340,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$CONCEPTS" />
-      <unit id="8297803270193781716" at="244,0,258,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$QuantityReference_quantity_cellMenu_w9n8iu_a0a0a" />
-      <unit id="8106283910405691880" at="164,42,179,5" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$3" />
-      <unit id="8106283910405691880" at="88,32,105,5" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$1" />
-      <unit id="8106283910405691880" at="106,41,143,5" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$2" />
-      <unit id="3802033421899471505" at="198,0,244,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$Inline_Builder0" />
-      <unit id="8106283910405691880" at="268,0,330,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a$exponentSingleRoleHandler_w9n8iu_a0b0" />
-      <unit id="8106283910405691880" at="66,0,345,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder_a" />
+      <unit id="8106283910405691880" at="341,0,344,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$PROPS" />
+      <unit id="8106283910405691880" at="331,0,335,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$LINKS" />
+      <unit id="8106283910405691880" at="336,0,340,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$CONCEPTS" />
+      <unit id="8297803270193781716" at="244,0,258,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$QuantityReference_quantity_cellMenu_w9n8iu_a0a0a" />
+      <unit id="8106283910405691880" at="164,42,179,5" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$3" />
+      <unit id="8106283910405691880" at="88,32,105,5" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$1" />
+      <unit id="8106283910405691880" at="106,41,143,5" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$2" />
+      <unit id="3802033421899471505" at="198,0,244,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$Inline_Builder0" />
+      <unit id="8106283910405691880" at="268,0,330,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder$exponentSingleRoleHandler_w9n8iu_a0b0" />
+      <unit id="8106283910405691880" at="66,0,345,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantityReference_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:85056832-a96c-4a4b-b48c-209c9011ef06(org.iets3.core.expr.typetags.units.quantity.editor)/8106283910405698247">
@@ -1060,17 +1060,17 @@
   </root>
   <root nodeRef="r:85056832-a96c-4a4b-b48c-209c9011ef06(org.iets3.core.expr.typetags.units.quantity.editor)/8106283910406138009">
     <file name="QuantitySpecification_Editor.java">
-      <node id="8106283910406138009" at="11,79,12,87" concept="8" />
+      <node id="8106283910406138009" at="11,79,12,85" concept="8" />
       <node id="8106283910406138009" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8106283910406138009" at="11,79,12,87" />
+      <scope id="8106283910406138009" at="11,79,12,85" />
       <scope id="8106283910406138009" at="11,0,14,0">
         <var name="editorContext" id="8106283910406138009" />
         <var name="node" id="8106283910406138009" />
       </scope>
       <unit id="8106283910406138009" at="10,0,15,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_Editor" />
     </file>
-    <file name="QuantitySpecification_EditorBuilder_a.java">
-      <node id="8106283910406138009" at="35,101,36,19" concept="13" />
+    <file name="QuantitySpecification_EditorBuilder.java">
+      <node id="8106283910406138009" at="35,99,36,19" concept="13" />
       <node id="8106283910406138009" at="36,19,37,18" concept="2" />
       <node id="8106283910406138009" at="42,26,43,18" concept="8" />
       <node id="8106283910406138009" at="46,39,47,32" concept="8" />
@@ -1128,7 +1128,7 @@
       <node id="8106283910406138009" at="46,0,49,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8106283910406138009" at="78,0,81,0" concept="6" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="8106283910406138009" at="81,0,84,0" concept="6" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="8106283910406138009" at="35,0,39,0" concept="1" trace="QuantitySpecification_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8106283910406138009" at="35,0,39,0" concept="1" trace="QuantitySpecification_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8106283910406138009" at="69,0,73,0" concept="1" trace="componentsListHandler_26n7pm_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="8106283910406138009" at="74,0,78,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="8106283910406138009" at="107,97,111,9" concept="5" />
@@ -1153,7 +1153,7 @@
       <scope id="8106283910406138009" at="78,40,79,34" />
       <scope id="8106283910406138009" at="81,48,82,42" />
       <scope id="8106283910406138009" at="99,17,100,42" />
-      <scope id="8106283910406138009" at="35,101,37,18" />
+      <scope id="8106283910406138009" at="35,99,37,18" />
       <scope id="8106283910406138009" at="69,84,71,25" />
       <scope id="8106283910406138009" at="108,122,110,146" />
       <scope id="8106283910406138009" at="114,34,116,142" />
@@ -1210,10 +1210,10 @@
         <var name="elementNode" id="8106283910406138009" />
         <var name="isEmptyCell" id="8106283910406138009" />
       </scope>
-      <unit id="8106283910406138009" at="148,0,151,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_EditorBuilder_a$LINKS" />
-      <unit id="8106283910406138009" at="152,0,155,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_EditorBuilder_a$CONCEPTS" />
-      <unit id="8106283910406138009" at="65,0,147,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_EditorBuilder_a$componentsListHandler_26n7pm_a0" />
-      <unit id="8106283910406138009" at="31,0,156,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_EditorBuilder_a" />
+      <unit id="8106283910406138009" at="148,0,151,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_EditorBuilder$LINKS" />
+      <unit id="8106283910406138009" at="152,0,155,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_EditorBuilder$CONCEPTS" />
+      <unit id="8106283910406138009" at="65,0,147,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_EditorBuilder$componentsListHandler_26n7pm_a0" />
+      <unit id="8106283910406138009" at="31,0,156,0" name="org.iets3.core.expr.typetags.units.quantity.editor.QuantitySpecification_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:85056832-a96c-4a4b-b48c-209c9011ef06(org.iets3.core.expr.typetags.units.quantity.editor)/8106283910406243778">

@@ -16,6 +16,6 @@ public class table implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new table_ComponentBuilder_a(editorContext, node).createCell();
+    return new table_ComponentBuilder(editorContext, node).createCell();
   }
 }

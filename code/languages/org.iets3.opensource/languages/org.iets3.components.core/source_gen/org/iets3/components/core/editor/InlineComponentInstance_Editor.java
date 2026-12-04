@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class InlineComponentInstance_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new InlineComponentInstance_EditorBuilder_a(editorContext, node).createCell();
+    return new InlineComponentInstance_EditorBuilder(editorContext, node).createCell();
   }
 }

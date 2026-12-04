@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AllLitList_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AllLitList_EditorBuilder_a(editorContext, node).createCell();
+    return new AllLitList_EditorBuilder(editorContext, node).createCell();
   }
 }

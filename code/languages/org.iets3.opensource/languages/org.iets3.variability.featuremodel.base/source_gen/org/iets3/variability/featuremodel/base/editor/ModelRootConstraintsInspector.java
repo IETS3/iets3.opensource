@@ -17,6 +17,6 @@ public class ModelRootConstraintsInspector implements ConceptEditorComponent {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ModelRootConstraintsInspector_ComponentBuilder_a(editorContext, node).createCell();
+    return new ModelRootConstraintsInspector_ComponentBuilder(editorContext, node).createCell();
   }
 }

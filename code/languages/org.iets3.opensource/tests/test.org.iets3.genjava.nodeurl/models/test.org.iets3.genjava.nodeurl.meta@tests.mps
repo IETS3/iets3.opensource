@@ -21,7 +21,7 @@
     <import index="dush" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.persistence(MPS.OpenAPI/)" />
     <import index="ciba" ref="r:11b7cdb2-cc58-456e-bb9a-ce45b78edd2f(jetbrains.mps.ide.httpsupport.runtime.base)" />
     <import index="zmjn" ref="r:37ada7c3-2030-4316-b30e-07f9ebf097cf(org.iets3.core.expr.genjava.tests.genutil)" />
-    <import index="4h87" ref="r:05ff02e5-9836-4ae9-a454-eab43fa58c8f(jetbrains.mps.ide.httpsupport.manager.plugin)" />
+    <import index="bipv" ref="r:4f311e3a-83a9-4138-8c56-4228082416a9(jetbrains.mps.ide.httpsupport.manager)" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
   </imports>
   <registry>
@@ -1912,8 +1912,8 @@
                   </node>
                 </node>
                 <node concept="2YIFZM" id="76QD0emjh08" role="37wK5m">
-                  <ref role="37wK5l" to="4h87:3BwRxVwW$fn" resolve="getCurrentPort" />
-                  <ref role="1Pybhc" to="4h87:3PMO5H7WIrG" resolve="MPSInternalPortManager" />
+                  <ref role="37wK5l" to="bipv:3BwRxVwW$fn" resolve="getCurrentPort" />
+                  <ref role="1Pybhc" to="bipv:37EBbA_INx3" resolve="MPSInternalPort" />
                 </node>
               </node>
             </node>

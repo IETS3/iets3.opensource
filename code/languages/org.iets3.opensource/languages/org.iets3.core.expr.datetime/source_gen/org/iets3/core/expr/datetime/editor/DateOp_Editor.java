@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DateOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DateOp_EditorBuilder_a(editorContext, node).createCell();
+    return new DateOp_EditorBuilder(editorContext, node).createCell();
   }
 }

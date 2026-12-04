@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PeriodType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PeriodType_EditorBuilder_a(editorContext, node).createCell();
+    return new PeriodType_EditorBuilder(editorContext, node).createCell();
   }
 }

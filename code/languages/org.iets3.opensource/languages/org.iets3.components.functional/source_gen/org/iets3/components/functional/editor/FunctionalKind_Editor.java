@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FunctionalKind_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FunctionalKind_EditorBuilder_a(editorContext, node).createCell();
+    return new FunctionalKind_EditorBuilder(editorContext, node).createCell();
   }
 }

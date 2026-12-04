@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PiExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PiExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new PiExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

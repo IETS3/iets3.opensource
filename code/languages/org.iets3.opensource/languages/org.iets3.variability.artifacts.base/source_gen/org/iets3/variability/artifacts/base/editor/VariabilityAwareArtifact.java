@@ -16,6 +16,6 @@ public class VariabilityAwareArtifact implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new VariabilityAwareArtifact_ComponentBuilder_a(editorContext, node).createCell();
+    return new VariabilityAwareArtifact_ComponentBuilder(editorContext, node).createCell();
   }
 }

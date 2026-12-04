@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ConditionalCollectionElement_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ConditionalCollectionElement_EditorBuilder_a(editorContext, node).createCell();
+    return new ConditionalCollectionElement_EditorBuilder(editorContext, node).createCell();
   }
 }

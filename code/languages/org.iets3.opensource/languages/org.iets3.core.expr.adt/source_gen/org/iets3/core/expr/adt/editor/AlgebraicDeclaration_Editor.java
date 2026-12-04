@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AlgebraicDeclaration_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AlgebraicDeclaration_EditorBuilder_a(editorContext, node).createCell();
+    return new AlgebraicDeclaration_EditorBuilder(editorContext, node).createCell();
   }
 }

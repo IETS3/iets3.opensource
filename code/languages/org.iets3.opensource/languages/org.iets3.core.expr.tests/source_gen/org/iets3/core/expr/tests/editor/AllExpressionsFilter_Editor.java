@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AllExpressionsFilter_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AllExpressionsFilter_EditorBuilder_a(editorContext, node).createCell();
+    return new AllExpressionsFilter_EditorBuilder(editorContext, node).createCell();
   }
 }

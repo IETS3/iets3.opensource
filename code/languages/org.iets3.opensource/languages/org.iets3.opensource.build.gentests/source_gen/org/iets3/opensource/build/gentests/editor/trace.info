@@ -32,17 +32,17 @@
   </root>
   <root nodeRef="r:7c1375c5-bb74-4e92-8e0f-780afc160344(org.iets3.opensource.build.gentests.editor)/1269312529424570156">
     <file name="GeneratedTestsDependency_Module_Editor.java">
-      <node id="1269312529424570156" at="11,79,12,97" concept="6" />
+      <node id="1269312529424570156" at="11,79,12,95" concept="6" />
       <node id="1269312529424570156" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1269312529424570156" at="11,79,12,97" />
+      <scope id="1269312529424570156" at="11,79,12,95" />
       <scope id="1269312529424570156" at="11,0,14,0">
         <var name="editorContext" id="1269312529424570156" />
         <var name="node" id="1269312529424570156" />
       </scope>
       <unit id="1269312529424570156" at="10,0,15,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_Editor" />
     </file>
-    <file name="GeneratedTestsDependency_Module_EditorBuilder_a.java">
-      <node id="1269312529424570156" at="43,111,44,19" concept="9" />
+    <file name="GeneratedTestsDependency_Module_EditorBuilder.java">
+      <node id="1269312529424570156" at="43,109,44,19" concept="9" />
       <node id="1269312529424570156" at="44,19,45,18" concept="1" />
       <node id="1269312529424570156" at="50,26,51,18" concept="6" />
       <node id="1269312529424570156" at="54,39,55,32" concept="6" />
@@ -105,7 +105,7 @@
       <node id="1269312529424570160" at="102,0,104,0" concept="2" trace="myNode" />
       <node id="1269312529424570156" at="54,0,57,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1269312529424570160" at="112,0,115,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1269312529424570156" at="43,0,47,0" concept="0" trace="GeneratedTestsDependency_Module_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1269312529424570156" at="43,0,47,0" concept="0" trace="GeneratedTestsDependency_Module_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1269312529424570156" at="87,0,91,5" concept="3" />
       <node id="1269312529424570156" at="48,0,53,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1269312529424570156" at="94,205,99,22" concept="3" />
@@ -124,7 +124,7 @@
       <scope id="1269312529424570160" at="112,41,113,32" />
       <scope id="1269312529424570160" at="118,28,119,20" />
       <scope id="1269312529424570170" at="142,17,143,42" />
-      <scope id="1269312529424570156" at="43,111,45,18" />
+      <scope id="1269312529424570156" at="43,109,45,18" />
       <scope id="1269312529424570156" at="88,40,90,45" />
       <scope id="1269312529424570156" at="95,73,97,145">
         <var name="manager" id="1269312529424570156" />
@@ -179,27 +179,27 @@
         <var name="referenceLink" id="1269312529424570156" />
       </scope>
       <scope id="1269312529424570156" at="66,0,101,0" />
-      <unit id="1269312529424570156" at="148,0,151,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder_a$LINKS" />
-      <unit id="1269312529424570156" at="157,0,160,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder_a$PROPS" />
-      <unit id="1269312529424570156" at="152,0,156,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder_a$CONCEPTS" />
-      <unit id="1269312529424570156" at="68,42,83,5" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder_a$1" />
-      <unit id="1269312529424570160" at="101,0,147,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder_a$Inline_Builder0" />
-      <unit id="1269312529424570156" at="39,0,161,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder_a" />
+      <unit id="1269312529424570156" at="148,0,151,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder$LINKS" />
+      <unit id="1269312529424570156" at="157,0,160,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder$PROPS" />
+      <unit id="1269312529424570156" at="152,0,156,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder$CONCEPTS" />
+      <unit id="1269312529424570156" at="68,42,83,5" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder$1" />
+      <unit id="1269312529424570160" at="101,0,147,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder$Inline_Builder0" />
+      <unit id="1269312529424570156" at="39,0,161,0" name="org.iets3.opensource.build.gentests.editor.GeneratedTestsDependency_Module_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:7c1375c5-bb74-4e92-8e0f-780afc160344(org.iets3.opensource.build.gentests.editor)/4604852045247358232">
     <file name="RunKernelFGeneratedTests_Editor.java">
-      <node id="4604852045247358232" at="11,79,12,90" concept="6" />
+      <node id="4604852045247358232" at="11,79,12,88" concept="6" />
       <node id="4604852045247358232" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="4604852045247358232" at="11,79,12,90" />
+      <scope id="4604852045247358232" at="11,79,12,88" />
       <scope id="4604852045247358232" at="11,0,14,0">
         <var name="editorContext" id="4604852045247358232" />
         <var name="node" id="4604852045247358232" />
       </scope>
       <unit id="4604852045247358232" at="10,0,15,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_Editor" />
     </file>
-    <file name="RunKernelFGeneratedTests_EditorBuilder_a.java">
-      <node id="4604852045247358232" at="37,104,38,19" concept="9" />
+    <file name="RunKernelFGeneratedTests_EditorBuilder.java">
+      <node id="4604852045247358232" at="37,102,38,19" concept="9" />
       <node id="4604852045247358232" at="38,19,39,18" concept="1" />
       <node id="4604852045247358232" at="44,26,45,18" concept="6" />
       <node id="4604852045247358232" at="48,39,49,32" concept="6" />
@@ -260,7 +260,7 @@
       <node id="4604852045247358241" at="96,0,98,0" concept="2" trace="myNode" />
       <node id="4604852045247358232" at="48,0,51,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4604852045247358241" at="106,0,109,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="4604852045247358232" at="37,0,41,0" concept="0" trace="RunKernelFGeneratedTests_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4604852045247358232" at="37,0,41,0" concept="0" trace="RunKernelFGeneratedTests_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4604852045247358232" at="81,0,85,5" concept="3" />
       <node id="4604852045247358232" at="42,0,47,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="4604852045247358232" at="88,205,93,22" concept="3" />
@@ -279,7 +279,7 @@
       <scope id="4604852045247358241" at="106,41,107,32" />
       <scope id="4604852045247358241" at="112,28,113,20" />
       <scope id="4604852045247358243" at="133,17,134,42" />
-      <scope id="4604852045247358232" at="37,104,39,18" />
+      <scope id="4604852045247358232" at="37,102,39,18" />
       <scope id="4604852045247358232" at="82,40,84,50" />
       <scope id="4604852045247358232" at="89,73,91,145">
         <var name="manager" id="4604852045247358232" />
@@ -331,27 +331,27 @@
         <var name="referenceLink" id="4604852045247358232" />
       </scope>
       <scope id="4604852045247358232" at="67,0,95,0" />
-      <unit id="4604852045247358232" at="139,0,142,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder_a$LINKS" />
-      <unit id="4604852045247358232" at="148,0,151,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder_a$PROPS" />
-      <unit id="4604852045247358232" at="143,0,147,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder_a$CONCEPTS" />
-      <unit id="4604852045247358232" at="69,42,77,5" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder_a$1" />
-      <unit id="4604852045247358241" at="95,0,138,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder_a$Inline_Builder0" />
-      <unit id="4604852045247358232" at="33,0,152,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder_a" />
+      <unit id="4604852045247358232" at="139,0,142,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder$LINKS" />
+      <unit id="4604852045247358232" at="148,0,151,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder$PROPS" />
+      <unit id="4604852045247358232" at="143,0,147,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder$CONCEPTS" />
+      <unit id="4604852045247358232" at="69,42,77,5" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder$1" />
+      <unit id="4604852045247358241" at="95,0,138,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder$Inline_Builder0" />
+      <unit id="4604852045247358232" at="33,0,152,0" name="org.iets3.opensource.build.gentests.editor.RunKernelFGeneratedTests_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:7c1375c5-bb74-4e92-8e0f-780afc160344(org.iets3.opensource.build.gentests.editor)/6030121483520684366">
     <file name="BuildMacroRef_Editor.java">
-      <node id="6030121483520684366" at="11,79,12,79" concept="6" />
+      <node id="6030121483520684366" at="11,79,12,77" concept="6" />
       <node id="6030121483520684366" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="6030121483520684366" at="11,79,12,79" />
+      <scope id="6030121483520684366" at="11,79,12,77" />
       <scope id="6030121483520684366" at="11,0,14,0">
         <var name="editorContext" id="6030121483520684366" />
         <var name="node" id="6030121483520684366" />
       </scope>
       <unit id="6030121483520684366" at="10,0,15,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_Editor" />
     </file>
-    <file name="BuildMacroRef_EditorBuilder_a.java">
-      <node id="6030121483520684366" at="44,93,45,19" concept="9" />
+    <file name="BuildMacroRef_EditorBuilder.java">
+      <node id="6030121483520684366" at="44,91,45,19" concept="9" />
       <node id="6030121483520684366" at="45,19,46,18" concept="1" />
       <node id="6030121483520684366" at="51,26,52,18" concept="6" />
       <node id="6030121483520684366" at="55,39,56,32" concept="6" />
@@ -417,7 +417,7 @@
       <node id="6030121483520684374" at="106,0,108,0" concept="2" trace="myNode" />
       <node id="6030121483520684366" at="55,0,58,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6030121483520684374" at="116,0,119,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6030121483520684366" at="44,0,48,0" concept="0" trace="BuildMacroRef_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6030121483520684366" at="44,0,48,0" concept="0" trace="BuildMacroRef_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6030121483520684366" at="88,0,92,5" concept="3" />
       <node id="6030121483520684366" at="49,0,54,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="6030121483520684366" at="98,205,103,22" concept="3" />
@@ -436,7 +436,7 @@
       <scope id="6030121483520684374" at="116,41,117,32" />
       <scope id="6030121483520684374" at="122,28,123,20" />
       <scope id="6030121483520739487" at="146,17,147,42" />
-      <scope id="6030121483520684366" at="44,93,46,18" />
+      <scope id="6030121483520684366" at="44,91,46,18" />
       <scope id="6030121483520684366" at="89,40,91,42" />
       <scope id="6030121483520684366" at="99,73,101,145">
         <var name="manager" id="6030121483520684366" />
@@ -492,22 +492,22 @@
         <var name="style" id="6030121483520684366" />
       </scope>
       <scope id="6030121483520684366" at="67,0,105,0" />
-      <unit id="6030121483520684366" at="152,0,155,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder_a$LINKS" />
-      <unit id="6030121483520684366" at="161,0,164,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder_a$PROPS" />
-      <unit id="6030121483520684366" at="156,0,160,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder_a$CONCEPTS" />
-      <unit id="6030121483520684366" at="69,42,84,5" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder_a$1" />
-      <unit id="6030121483520684374" at="105,0,151,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder_a$Inline_Builder0" />
-      <unit id="6030121483520684366" at="40,0,165,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder_a" />
+      <unit id="6030121483520684366" at="152,0,155,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder$LINKS" />
+      <unit id="6030121483520684366" at="161,0,164,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder$PROPS" />
+      <unit id="6030121483520684366" at="156,0,160,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder$CONCEPTS" />
+      <unit id="6030121483520684366" at="69,42,84,5" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder$1" />
+      <unit id="6030121483520684374" at="105,0,151,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder$Inline_Builder0" />
+      <unit id="6030121483520684366" at="40,0,165,0" name="org.iets3.opensource.build.gentests.editor.BuildMacroRef_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:7c1375c5-bb74-4e92-8e0f-780afc160344(org.iets3.opensource.build.gentests.editor)/8961448726281517743">
     <file name="InterpreterTestRunnerAspect_Editor.java">
-      <node id="8961448726281517743" at="11,79,12,93" concept="6" />
-      <node id="8961448726281517743" at="14,82,15,96" concept="6" />
+      <node id="8961448726281517743" at="11,79,12,91" concept="6" />
+      <node id="8961448726281517743" at="14,82,15,94" concept="6" />
       <node id="8961448726281517743" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8961448726281517743" at="14,0,17,0" concept="4" trace="createInspectedCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8961448726281517743" at="11,79,12,93" />
-      <scope id="8961448726281517743" at="14,82,15,96" />
+      <scope id="8961448726281517743" at="11,79,12,91" />
+      <scope id="8961448726281517743" at="14,82,15,94" />
       <scope id="8961448726281517743" at="11,0,14,0">
         <var name="editorContext" id="8961448726281517743" />
         <var name="node" id="8961448726281517743" />
@@ -518,8 +518,8 @@
       </scope>
       <unit id="8961448726281517743" at="10,0,18,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_Editor" />
     </file>
-    <file name="InterpreterTestRunnerAspect_EditorBuilder_a.java">
-      <node id="8961448726281517743" at="59,107,60,19" concept="9" />
+    <file name="InterpreterTestRunnerAspect_EditorBuilder.java">
+      <node id="8961448726281517743" at="59,105,60,19" concept="9" />
       <node id="8961448726281517743" at="60,19,61,18" concept="1" />
       <node id="8961448726281517743" at="66,26,67,18" concept="6" />
       <node id="8961448726281517743" at="70,39,71,32" concept="6" />
@@ -847,7 +847,7 @@
       <node id="8961448726281517743" at="497,0,500,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
       <node id="8961448726281517743" at="542,0,545,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="8961448726281517743" at="545,0,548,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="8961448726281517743" at="59,0,63,0" concept="0" trace="InterpreterTestRunnerAspect_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8961448726281517743" at="59,0,63,0" concept="0" trace="InterpreterTestRunnerAspect_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="222380692413505544" at="116,0,120,0" concept="4" trace="createIndentCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8961448726281517743" at="150,0,154,5" concept="3" />
       <node id="8961448726281529413" at="253,0,257,0" concept="4" trace="createIndentCell_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -952,7 +952,7 @@
       <scope id="8961448726281517743" at="542,40,543,39" />
       <scope id="8961448726281517743" at="545,48,546,40" />
       <scope id="8961448726281517743" at="563,17,564,42" />
-      <scope id="8961448726281517743" at="59,107,61,18" />
+      <scope id="8961448726281517743" at="59,105,61,18" />
       <scope id="222380692413505544" at="116,43,118,22">
         <var name="editorCell" id="222380692413505544" />
       </scope>
@@ -1247,19 +1247,19 @@
         <var name="isEmptyCell" id="8961448726281517743" />
       </scope>
       <scope id="8961448726281517743" at="136,0,164,0" />
-      <unit id="7415565752188585891" at="213,88,217,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$2" />
-      <unit id="8961448726281517743" at="624,0,629,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$CONCEPTS" />
-      <unit id="8961448726281517743" at="616,0,623,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$LINKS" />
-      <unit id="8961448726281517743" at="138,42,146,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$1" />
-      <unit id="6102524510011687131" at="164,0,191,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$Inline_Builder0" />
-      <unit id="8961448726281517743" at="368,0,419,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$outputPathSingleRoleHandler_bkiv58_c3b0" />
-      <unit id="8961448726281517743" at="450,0,501,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$jvmArgsSingleRoleHandler_bkiv58_c5b0" />
-      <unit id="8961448726281517743" at="273,0,340,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$pathListHandler_bkiv58_c2b0" />
-      <unit id="8961448726281517743" at="529,0,609,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a$requiredPluginListHandler_bkiv58_c6b0" />
-      <unit id="8961448726281517743" at="55,0,630,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder_a" />
+      <unit id="7415565752188585891" at="213,88,217,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$2" />
+      <unit id="8961448726281517743" at="624,0,629,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$CONCEPTS" />
+      <unit id="8961448726281517743" at="616,0,623,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$LINKS" />
+      <unit id="8961448726281517743" at="138,42,146,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$1" />
+      <unit id="6102524510011687131" at="164,0,191,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$Inline_Builder0" />
+      <unit id="8961448726281517743" at="368,0,419,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$outputPathSingleRoleHandler_bkiv58_c3b0" />
+      <unit id="8961448726281517743" at="450,0,501,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$jvmArgsSingleRoleHandler_bkiv58_c5b0" />
+      <unit id="8961448726281517743" at="273,0,340,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$pathListHandler_bkiv58_c2b0" />
+      <unit id="8961448726281517743" at="529,0,609,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder$requiredPluginListHandler_bkiv58_c6b0" />
+      <unit id="8961448726281517743" at="55,0,630,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_EditorBuilder" />
     </file>
-    <file name="InterpreterTestRunnerAspect_InspectorBuilder_a.java">
-      <node id="8961448726281517743" at="48,110,49,19" concept="9" />
+    <file name="InterpreterTestRunnerAspect_InspectorBuilder.java">
+      <node id="8961448726281517743" at="48,108,49,19" concept="9" />
       <node id="8961448726281517743" at="49,19,50,18" concept="1" />
       <node id="8961448726281517743" at="55,26,56,18" concept="6" />
       <node id="8961448726281517743" at="59,39,60,32" concept="6" />
@@ -1414,7 +1414,7 @@
       <node id="7415565752189773683" at="113,0,116,0" concept="4" trace="getText#()Ljava/lang/String;" />
       <node id="6102524510011687182" at="170,0,173,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6102524510011687225" at="247,0,250,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="8961448726281517743" at="48,0,52,0" concept="0" trace="InterpreterTestRunnerAspect_InspectorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8961448726281517743" at="48,0,52,0" concept="0" trace="InterpreterTestRunnerAspect_InspectorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8961448726281517743" at="145,0,149,5" concept="3" />
       <node id="8961448726281517743" at="222,0,226,5" concept="3" />
       <node id="8961448726281517743" at="53,0,58,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -1459,7 +1459,7 @@
       <scope id="6102524510011687225" at="247,41,248,45" />
       <scope id="6102524510011687225" at="253,28,254,20" />
       <scope id="2265409456634488873" at="293,15,294,40" />
-      <scope id="8961448726281517743" at="48,110,50,18" />
+      <scope id="8961448726281517743" at="48,108,50,18" />
       <scope id="8961448726281517743" at="146,40,148,47" />
       <scope id="8961448726281517743" at="153,73,155,145">
         <var name="manager" id="8961448726281517743" />
@@ -1588,16 +1588,16 @@
       </scope>
       <scope id="8961448726281517743" at="131,0,159,0" />
       <scope id="8961448726281517743" at="208,0,236,0" />
-      <unit id="8961448726281517743" at="298,0,301,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$LINKS" />
-      <unit id="7415565752189770481" at="92,88,96,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$1" />
-      <unit id="7415565752189773683" at="112,88,116,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$2" />
-      <unit id="8961448726281517743" at="302,0,306,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$CONCEPTS" />
-      <unit id="8961448726281517743" at="307,0,311,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$PROPS" />
-      <unit id="8961448726281517743" at="133,42,141,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$3" />
-      <unit id="8961448726281517743" at="210,42,218,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$4" />
-      <unit id="6102524510011687225" at="236,0,263,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$Inline_Builder1" />
-      <unit id="6102524510011687182" at="159,0,202,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a$Inline_Builder0" />
-      <unit id="8961448726281517743" at="44,0,312,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder_a" />
+      <unit id="8961448726281517743" at="298,0,301,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$LINKS" />
+      <unit id="7415565752189770481" at="92,88,96,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$1" />
+      <unit id="7415565752189773683" at="112,88,116,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$2" />
+      <unit id="8961448726281517743" at="302,0,306,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$CONCEPTS" />
+      <unit id="8961448726281517743" at="307,0,311,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$PROPS" />
+      <unit id="8961448726281517743" at="133,42,141,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$3" />
+      <unit id="8961448726281517743" at="210,42,218,5" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$4" />
+      <unit id="6102524510011687225" at="236,0,263,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$Inline_Builder1" />
+      <unit id="6102524510011687182" at="159,0,202,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder$Inline_Builder0" />
+      <unit id="8961448726281517743" at="44,0,312,0" name="org.iets3.opensource.build.gentests.editor.InterpreterTestRunnerAspect_InspectorBuilder" />
     </file>
   </root>
 </debug-info>

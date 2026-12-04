@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CaseCondition_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CaseCondition_EditorBuilder_a(editorContext, node).createCell();
+    return new CaseCondition_EditorBuilder(editorContext, node).createCell();
   }
 }

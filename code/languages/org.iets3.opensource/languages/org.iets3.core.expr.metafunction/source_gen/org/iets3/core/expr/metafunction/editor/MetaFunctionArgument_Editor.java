@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MetaFunctionArgument_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MetaFunctionArgument_EditorBuilder_a(editorContext, node).createCell();
+    return new MetaFunctionArgument_EditorBuilder(editorContext, node).createCell();
   }
 }
