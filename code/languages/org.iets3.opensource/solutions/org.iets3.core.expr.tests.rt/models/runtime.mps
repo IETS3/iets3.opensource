@@ -15,6 +15,9 @@
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
   </imports>
   <registry>
+    <language id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior">
+      <concept id="3235159848334022093" name="jetbrains.mps.lang.behavior.structure.Node_ConceptMethodCall" flags="nn" index="3zqWPK" />
+    </language>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
       <concept id="1202948039474" name="jetbrains.mps.baseLanguage.structure.InstanceMethodCallOperation" flags="nn" index="liA8E" />
       <concept id="8118189177080264853" name="jetbrains.mps.baseLanguage.structure.AlternativeType" flags="ig" index="nSUau">
@@ -122,15 +125,9 @@
       <concept id="1146644623116" name="jetbrains.mps.baseLanguage.structure.PrivateVisibility" flags="nn" index="3Tm6S6" />
     </language>
     <language id="f2801650-65d5-424e-bb1b-463a8781b786" name="jetbrains.mps.baseLanguage.javadoc">
-      <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
-      </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
       </concept>
     </language>
     <language id="f61473f9-130f-42f6-b98d-6c438812c2f6" name="jetbrains.mps.baseLanguage.unitTest">
@@ -146,7 +143,6 @@
       </concept>
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
-      <concept id="1179409122411" name="jetbrains.mps.lang.smodel.structure.Node_ConceptMethodCall" flags="nn" index="2qgKlT" />
       <concept id="1138055754698" name="jetbrains.mps.lang.smodel.structure.SNodeType" flags="in" index="3Tqbb2">
         <reference id="1138405853777" name="concept" index="ehGHo" />
       </concept>
@@ -157,6 +153,14 @@
       </concept>
       <concept id="1169194658468" name="jetbrains.mps.lang.core.structure.INamedConcept" flags="ngI" index="TrEIO">
         <property id="1169194664001" name="name" index="TrG5h" />
+      </concept>
+    </language>
+    <language id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text">
+      <concept id="155656958578482948" name="jetbrains.mps.lang.text.structure.Word" flags="nn" index="3oM_SD">
+        <property id="155656958578482949" name="value" index="3oM_SC" />
+      </concept>
+      <concept id="2535923850359271782" name="jetbrains.mps.lang.text.structure.Line" flags="nn" index="1PaTwC">
+        <child id="2535923850359271783" name="elements" index="1PaTwD" />
       </concept>
     </language>
   </registry>
@@ -184,7 +188,7 @@
               <node concept="37vLTw" id="7wjZwvOaSeV" role="2Oq$k0">
                 <ref role="3cqZAo" node="7wjZwvOaQXL" resolve="ti" />
               </node>
-              <node concept="2qgKlT" id="4KZjPKUftq_" role="2OqNvi">
+              <node concept="3zqWPK" id="5DJjBfj0bUC" role="2OqNvi">
                 <ref role="37wK5l" to="xk6s:4KZjPKUdEYm" resolve="executeTest" />
               </node>
             </node>
@@ -338,19 +342,145 @@
         </node>
       </node>
       <node concept="P$JXv" id="76QD0elM2XG" role="lGtFl">
-        <node concept="TZ5HA" id="76QD0elM2XH" role="TZ5H$">
-          <node concept="1dT_AC" id="76QD0elM2XI" role="1dT_Ay">
-            <property role="1dT_AB" value="Port of the HTTP support of the running MPS (Registry key ide.httpsupport.internalPort), so the URL opens the node" />
+        <node concept="1PaTwC" id="1daRvsOfsFs" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOfsFt" role="1PaTwD">
+            <property role="3oM_SC" value="Port" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFu" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFv" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFw" role="1PaTwD">
+            <property role="3oM_SC" value="HTTP" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFx" role="1PaTwD">
+            <property role="3oM_SC" value="support" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFy" role="1PaTwD">
+            <property role="3oM_SC" value="of" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFz" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsF$" role="1PaTwD">
+            <property role="3oM_SC" value="running" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsF_" role="1PaTwD">
+            <property role="3oM_SC" value="MPS" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFA" role="1PaTwD">
+            <property role="3oM_SC" value="(Registry" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFB" role="1PaTwD">
+            <property role="3oM_SC" value="key" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFC" role="1PaTwD">
+            <property role="3oM_SC" value="ide.httpsupport.internalPort)," />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFD" role="1PaTwD">
+            <property role="3oM_SC" value="so" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFE" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFF" role="1PaTwD">
+            <property role="3oM_SC" value="URL" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFG" role="1PaTwD">
+            <property role="3oM_SC" value="opens" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFH" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFI" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
           </node>
         </node>
-        <node concept="TZ5HA" id="76QD0elM2XJ" role="TZ5H$">
-          <node concept="1dT_AC" id="76QD0elM2XK" role="1dT_Ay">
-            <property role="1dT_AB" value="in the MPS instance that runs the test. 63320 if MPS has no application (e.g. generation without IDE platform)" />
+        <node concept="1PaTwC" id="1daRvsOfsFJ" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOfsFK" role="1PaTwD">
+            <property role="3oM_SC" value="in" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFL" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFM" role="1PaTwD">
+            <property role="3oM_SC" value="MPS" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFN" role="1PaTwD">
+            <property role="3oM_SC" value="instance" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFO" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFP" role="1PaTwD">
+            <property role="3oM_SC" value="runs" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFQ" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFR" role="1PaTwD">
+            <property role="3oM_SC" value="test." />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFS" role="1PaTwD">
+            <property role="3oM_SC" value="63320" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFT" role="1PaTwD">
+            <property role="3oM_SC" value="if" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFU" role="1PaTwD">
+            <property role="3oM_SC" value="MPS" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFV" role="1PaTwD">
+            <property role="3oM_SC" value="has" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFW" role="1PaTwD">
+            <property role="3oM_SC" value="no" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFX" role="1PaTwD">
+            <property role="3oM_SC" value="application" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFY" role="1PaTwD">
+            <property role="3oM_SC" value="(e.g." />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsFZ" role="1PaTwD">
+            <property role="3oM_SC" value="generation" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsG0" role="1PaTwD">
+            <property role="3oM_SC" value="without" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsG1" role="1PaTwD">
+            <property role="3oM_SC" value="IDE" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsG2" role="1PaTwD">
+            <property role="3oM_SC" value="platform)" />
           </node>
         </node>
-        <node concept="TZ5HA" id="76QD0elM2XL" role="TZ5H$">
-          <node concept="1dT_AC" id="76QD0elM2XM" role="1dT_Ay">
-            <property role="1dT_AB" value="or the HTTP support classes are not available." />
+        <node concept="1PaTwC" id="1daRvsOfsG3" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOfsG4" role="1PaTwD">
+            <property role="3oM_SC" value="or" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsG5" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsG6" role="1PaTwD">
+            <property role="3oM_SC" value="HTTP" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsG7" role="1PaTwD">
+            <property role="3oM_SC" value="support" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsG8" role="1PaTwD">
+            <property role="3oM_SC" value="classes" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsG9" role="1PaTwD">
+            <property role="3oM_SC" value="are" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsGa" role="1PaTwD">
+            <property role="3oM_SC" value="not" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOfsGb" role="1PaTwD">
+            <property role="3oM_SC" value="available." />
           </node>
         </node>
       </node>
