@@ -245,7 +245,7 @@
         <reference id="2644386474300074837" name="conceptDeclaration" index="35c_gD" />
       </concept>
       <concept id="6677504323281689838" name="jetbrains.mps.lang.smodel.structure.SConceptType" flags="in" index="3bZ5Sz">
-        <reference id="6677504323281689839" name="conceptDeclaraton" index="3bZ5Sy" />
+        <reference id="6677504323281689839" name="conceptDeclaration" index="3bZ5Sy" />
       </concept>
       <concept id="1139621453865" name="jetbrains.mps.lang.smodel.structure.Node_IsInstanceOfOperation" flags="nn" index="1mIQ4w">
         <child id="1177027386292" name="conceptArgument" index="cj9EA" />
@@ -785,11 +785,25 @@
             </node>
           </node>
         </node>
+        <node concept="3clFbH" id="75qazh8pYfs" role="3cqZAp" />
         <node concept="3clFbF" id="3FexrMiQSnA" role="3cqZAp">
           <node concept="2OqwBi" id="3FexrMiQSnB" role="3clFbG">
             <node concept="2YIFZM" id="3FexrMiQSnC" role="2Oq$k0">
-              <ref role="37wK5l" to="kz9k:~NavigationSupport.getInstance()" resolve="getInstance" />
+              <ref role="37wK5l" to="kz9k:~NavigationSupport.getInstance(jetbrains.mps.project.Project)" resolve="getInstance" />
               <ref role="1Pybhc" to="kz9k:~NavigationSupport" resolve="NavigationSupport" />
+              <node concept="2OqwBi" id="75qazh8nzPR" role="37wK5m">
+                <node concept="2OqwBi" id="75qazh8nzPS" role="2Oq$k0">
+                  <node concept="37vLTw" id="75qazh8nzPT" role="2Oq$k0">
+                    <ref role="3cqZAo" node="3a2FJuC70jn" resolve="editorCtx" />
+                  </node>
+                  <node concept="liA8E" id="75qazh8nzPU" role="2OqNvi">
+                    <ref role="37wK5l" to="cj4x:~EditorContext.getOperationContext()" resolve="getOperationContext" />
+                  </node>
+                </node>
+                <node concept="liA8E" id="75qazh8nzPV" role="2OqNvi">
+                  <ref role="37wK5l" to="w1kc:~IOperationContext.getProject()" resolve="getProject" />
+                </node>
+              </node>
             </node>
             <node concept="liA8E" id="3FexrMiQSnD" role="2OqNvi">
               <ref role="37wK5l" to="kz9k:~NavigationSupport.openNode(jetbrains.mps.project.Project,org.jetbrains.mps.openapi.model.SNode,boolean,boolean)" resolve="openNode" />
