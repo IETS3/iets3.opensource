@@ -44,10 +44,10 @@ BREAKING CHANGE: QualifierRef was removed. Run the migration "Replace QualifierR
 | `kernelf` | `org.iets3.core.expr.*` incl. genjava |
 | `interpreter` | KernelF interpreter, test execution, CLI interpreter runner |
 | `variability` | `org.iets3.variability.*` |
-| `physunits` | `core.expr.typetags.physunits` |
+| `units` | `core.expr.typetags.physunits` |
 | `analysis` | solver, `analysis.*` |
 | `components`, `req` | components, requirements |
-| `base` | `core.base`, attributes, users, mapping, comments |
+| `core` | base, attributes, users, mapping, comments |
 | `trace` | tracing (`core.trace`, `core.expr.tracing`) |
 | `migration` | language migration scripts, `migrate` / `remigrate` runs, "Force save all" |
 | `build`, `ci`, `docs` | Gradle and build solution, CI workflows, documentation |
