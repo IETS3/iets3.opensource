@@ -1,0 +1,4 @@
+# Python packages of the PR check (CI), pinned with hashes in commitizen.txt; regenerate it after a change:
+#   pip-compile --generate-hashes --strip-extras commitizen.in
+# Keep the version in sync with .pre-commit-config.yaml (checked by `cc_check.py selftest`).
+commitizen==4.20.1
