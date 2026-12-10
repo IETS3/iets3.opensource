@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 Format of the log is _loosely_ based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 The project does _not_ follow Semantic Versioning and the changes are documented in reverse chronological order, grouped by calendar month.
 
+## December 2026
+
+### Changed
+
+- KernelF: long expressions break where a pretty printer would. A binary expression breaks before each operator of the same priority, a dot chain before each `.`, an `if` before `then` and each `else`, and function calls, record literals and list literals after the opening bracket and each `,`, with the closing bracket on its own line. Continuation lines are indented by one level. Lines that fit stay on one line. Record literals are no longer laid out vertically when the line isn't too long; list literals still are when `Switch To Vertical Layout` is used or an element is a big expression or carries a documentation comment, but no longer because the list is longer than 80 characters. This needs the line break groups of the mps-extensions indent layout.
+
 ## November 2026
 
 ### Added

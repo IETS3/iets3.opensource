@@ -38389,18 +38389,18 @@
             </node>
           </node>
         </node>
-        <node concept="3vwNmj" id="2X9_X20cWk_" role="3cqZAp">
-          <node concept="2OqwBi" id="2X9_X20cWkB" role="3vwVQn">
-            <node concept="3xONca" id="2X9_X20cWkC" role="2Oq$k0">
+        <node concept="3vFxKo" id="2jwXzmfFHQQ" role="3cqZAp">
+          <node concept="2OqwBi" id="2jwXzmfFHQS" role="3vFALc">
+            <node concept="3xONca" id="2jwXzmfFHQV" role="2Oq$k0">
               <ref role="3xOPvv" node="2X9_X20cWjW" resolve="longList" />
             </node>
-            <node concept="2qgKlT" id="2X9_X20cWkA" role="2OqNvi">
+            <node concept="2qgKlT" id="2jwXzmfFHQW" role="2OqNvi">
               <ref role="37wK5l" to="8q4f:1wpDbQfWl5W" resolve="isVerticalLayout" />
             </node>
           </node>
-          <node concept="3_1$Yv" id="2X9_X20cWkD" role="3_9lra">
-            <node concept="Xl_RD" id="2X9_X20cWkE" role="3_1BAH">
-              <property role="Xl_RC" value="longer than 80 characters" />
+          <node concept="3_1$Yv" id="2jwXzmfFHQX" role="3_9lra">
+            <node concept="Xl_RD" id="2jwXzmfFHQY" role="3_1BAH">
+              <property role="Xl_RC" value="a long list is broken by the indent layout" />
             </node>
           </node>
         </node>
