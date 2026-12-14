@@ -11,6 +11,7 @@
     <import index="tpco" ref="r:00000000-0000-4000-0000-011c89590284(jetbrains.mps.lang.core.editor)" />
     <import index="lzb2" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.ui(MPS.IDEA/)" />
     <import index="oq0c" ref="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)" />
+    <import index="z0fb" ref="r:0b928dd6-dd7e-45a8-b309-a2e315b7877a(de.itemis.mps.editor.celllayout.styles.editor)" />
     <import index="mi3w" ref="r:9ec53fca-e669-4a18-ba8b-6c9f4f1cb361(org.iets3.core.expr.datetime.structure)" implicit="true" />
     <import index="itrz" ref="r:80fb0853-eb3b-4e84-aebd-cc7fdb011d97(org.iets3.core.base.editor)" implicit="true" />
     <import index="buwp" ref="r:8405f486-53b5-4fe6-af3e-7f68358bd631(org.iets3.core.expr.base.editor)" implicit="true" />
@@ -25,8 +26,11 @@
         <property id="1140524450557" name="separatorText" index="2czwfO" />
         <child id="1140524464360" name="cellLayout" index="2czzBx" />
         <child id="1140524464359" name="emptyCellModel" index="2czzBI" />
+        <child id="1233141163694" name="separatorStyle" index="sWeuL" />
       </concept>
       <concept id="1237303669825" name="jetbrains.mps.lang.editor.structure.CellLayout_Indent" flags="nn" index="l2Vlx" />
+      <concept id="1142886811589" name="jetbrains.mps.lang.editor.structure.ConceptFunctionParameter_node" flags="nn" index="pncrf" />
+      <concept id="1233148810477" name="jetbrains.mps.lang.editor.structure.InlineStyleDeclaration" flags="ng" index="tppnM" />
       <concept id="1080736578640" name="jetbrains.mps.lang.editor.structure.BaseEditorComponent" flags="ig" index="2wURMF">
         <child id="1080736633877" name="cellModel" index="2wV5jI" />
       </concept>
@@ -50,6 +54,11 @@
       <concept id="3383245079137382180" name="jetbrains.mps.lang.editor.structure.StyleClass" flags="ig" index="14StLt" />
       <concept id="1381004262292414836" name="jetbrains.mps.lang.editor.structure.ICellStyle" flags="ngI" index="1k5N5V">
         <reference id="1381004262292426837" name="parentStyleClass" index="1k5W1q" />
+      </concept>
+      <concept id="3982520150125052579" name="jetbrains.mps.lang.editor.structure.QueryFunction_AttributeStyleParameter" flags="ig" index="3sjG9q" />
+      <concept id="3982520150122341378" name="jetbrains.mps.lang.editor.structure.AttributeStyleClassItem" flags="lg" index="3tD6jV">
+        <reference id="3982520150122346707" name="attribute" index="3tD7wE" />
+        <child id="3982520150122341379" name="query" index="3tD6jU" />
       </concept>
       <concept id="1139848536355" name="jetbrains.mps.lang.editor.structure.CellModel_WithRole" flags="ng" index="1$h60E">
         <reference id="1140103550593" name="relationDeclaration" index="1NtTu8" />
@@ -756,6 +765,16 @@
         <node concept="11LMrY" id="1RwPUjzgk2l" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
+        <node concept="3tD6jV" id="2jwXzmjih0x" role="3F10Kt">
+          <ref role="3tD7wE" to="z0fb:2Z1i4cz3n6i" resolve="_line-break-after-group" />
+          <node concept="3sjG9q" id="2jwXzmjih0y" role="3tD6jU">
+            <node concept="3clFbS" id="2jwXzmjih0z" role="2VODD2">
+              <node concept="3clFbF" id="2jwXzmjih0$" role="3cqZAp">
+                <node concept="pncrf" id="2jwXzmjih0_" role="3clFbG" />
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="3F2HdR" id="1RwPUjzgk1_" role="3EZMnx">
         <property role="2czwfO" value="," />
@@ -767,11 +786,33 @@
             <property role="VOm3f" value="true" />
           </node>
         </node>
+        <node concept="tppnM" id="2jwXzmjih0A" role="sWeuL">
+          <node concept="3tD6jV" id="2jwXzmjih0B" role="3F10Kt">
+            <ref role="3tD7wE" to="z0fb:2Z1i4cz3n6i" resolve="_line-break-after-group" />
+            <node concept="3sjG9q" id="2jwXzmjih0C" role="3tD6jU">
+              <node concept="3clFbS" id="2jwXzmjih0D" role="2VODD2">
+                <node concept="3clFbF" id="2jwXzmjih0E" role="3cqZAp">
+                  <node concept="pncrf" id="2jwXzmjih0F" role="3clFbG" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="3F0ifn" id="1RwPUjzgk1Z" role="3EZMnx">
         <property role="3F0ifm" value=")" />
         <node concept="11L4FC" id="1RwPUjzgk2d" role="3F10Kt">
           <property role="VOm3f" value="true" />
+        </node>
+        <node concept="3tD6jV" id="2jwXzmjih0G" role="3F10Kt">
+          <ref role="3tD7wE" to="z0fb:2Z1i4c$Pkbu" resolve="_line-break-closing-group" />
+          <node concept="3sjG9q" id="2jwXzmjih0H" role="3tD6jU">
+            <node concept="3clFbS" id="2jwXzmjih0I" role="2VODD2">
+              <node concept="3clFbF" id="2jwXzmjih0J" role="3cqZAp">
+                <node concept="pncrf" id="2jwXzmjih0K" role="3clFbG" />
+              </node>
+            </node>
+          </node>
         </node>
       </node>
       <node concept="l2Vlx" id="1ASK_HedIy9" role="2iSdaV" />
