@@ -18,6 +18,6 @@ public class ReqRef_tooltipHint_eb1otn_a_Editor extends DefaultNodeEditor {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a(editorContext, node).createCell();
+    return new ReqRef_tooltipHint_eb1otn_a_EditorBuilder(editorContext, node).createCell();
   }
 }

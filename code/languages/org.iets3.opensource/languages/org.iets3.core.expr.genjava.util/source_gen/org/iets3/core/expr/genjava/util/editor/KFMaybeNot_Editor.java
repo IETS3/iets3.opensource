@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class KFMaybeNot_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new KFMaybeNot_EditorBuilder_a(editorContext, node).createCell();
+    return new KFMaybeNot_EditorBuilder(editorContext, node).createCell();
   }
 }

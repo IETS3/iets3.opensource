@@ -18,6 +18,6 @@ public class Feature_tooltipHint_f5vgr_a0a_Editor extends DefaultNodeEditor {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Feature_tooltipHint_f5vgr_a0a_EditorBuilder_a(editorContext, node).createCell();
+    return new Feature_tooltipHint_f5vgr_a0a_EditorBuilder(editorContext, node).createCell();
   }
 }

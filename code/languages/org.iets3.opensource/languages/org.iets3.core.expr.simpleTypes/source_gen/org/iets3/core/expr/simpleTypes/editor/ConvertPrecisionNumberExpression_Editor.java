@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ConvertPrecisionNumberExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ConvertPrecisionNumberExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new ConvertPrecisionNumberExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

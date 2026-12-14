@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FunResExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FunResExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new FunResExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

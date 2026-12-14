@@ -16,6 +16,6 @@ public class ITopLevelExprContentAlias implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ITopLevelExprContentAlias_ComponentBuilder_a(editorContext, node).createCell();
+    return new ITopLevelExprContentAlias_ComponentBuilder(editorContext, node).createCell();
   }
 }

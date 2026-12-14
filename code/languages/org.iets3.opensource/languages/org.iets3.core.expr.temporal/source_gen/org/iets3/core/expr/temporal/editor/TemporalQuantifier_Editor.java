@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TemporalQuantifier_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TemporalQuantifier_EditorBuilder_a(editorContext, node).createCell();
+    return new TemporalQuantifier_EditorBuilder(editorContext, node).createCell();
   }
 }

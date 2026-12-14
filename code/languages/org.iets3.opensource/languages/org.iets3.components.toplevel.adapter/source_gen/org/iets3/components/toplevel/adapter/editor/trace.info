@@ -260,17 +260,17 @@
       <unit id="1640459239007265851" at="100,74,203,7" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$2" />
     </file>
     <file name="TopLevelAdapter_Editor.java">
-      <node id="1640459239003434304" at="11,79,12,81" concept="8" />
+      <node id="1640459239003434304" at="11,79,12,79" concept="8" />
       <node id="1640459239003434304" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1640459239003434304" at="11,79,12,81" />
+      <scope id="1640459239003434304" at="11,79,12,79" />
       <scope id="1640459239003434304" at="11,0,14,0">
         <var name="editorContext" id="1640459239003434304" />
         <var name="node" id="1640459239003434304" />
       </scope>
       <unit id="1640459239003434304" at="10,0,15,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_Editor" />
     </file>
-    <file name="TopLevelAdapter_EditorBuilder_a.java">
-      <node id="1640459239003434304" at="48,95,49,19" concept="13" />
+    <file name="TopLevelAdapter_EditorBuilder.java">
+      <node id="1640459239003434304" at="48,93,49,19" concept="13" />
       <node id="1640459239003434304" at="49,19,50,18" concept="2" />
       <node id="1640459239003434304" at="55,26,56,18" concept="8" />
       <node id="1640459239003434304" at="59,39,60,55" concept="8" />
@@ -294,12 +294,12 @@
       <node id="1640459239003434304" at="86,40,87,22" concept="8" />
       <node id="1640459239003434304" at="89,46,90,64" concept="8" />
       <node id="1640459239003434304" at="92,44,93,40" concept="7" />
-      <node id="1640459239003434304" at="93,40,94,56" concept="2" />
-      <node id="1640459239003434304" at="94,56,95,33" concept="7" />
+      <node id="1640459239003434304" at="93,40,94,44" concept="2" />
+      <node id="1640459239003434304" at="94,44,95,33" concept="7" />
       <node id="1640459239003434304" at="96,31,97,43" concept="2" />
       <node id="1640459239003434304" at="98,12,99,59" concept="2" />
       <node id="1640459239003434304" at="100,5,101,22" concept="8" />
-      <node id="1640459239003434304" at="103,48,104,76" concept="7" />
+      <node id="1640459239003434304" at="103,36,104,76" concept="7" />
       <node id="1640459239003434304" at="105,33,106,19" concept="8" />
       <node id="1640459239003434304" at="107,5,108,0" concept="10" />
       <node id="1640459239003434304" at="108,0,109,16" concept="8" />
@@ -317,98 +317,98 @@
       <node id="1640459239003434304" at="128,67,129,40" concept="2" />
       <node id="1640459239003434304" at="129,40,130,34" concept="2" />
       <node id="1640459239003434304" at="130,34,131,22" concept="8" />
-      <node id="1640459239003434304" at="133,62,134,159" concept="7" />
-      <node id="1640459239003434304" at="134,159,135,49" concept="2" />
-      <node id="1640459239003434304" at="135,49,136,141" concept="7" />
-      <node id="1640459239003434304" at="136,141,137,71" concept="2" />
-      <node id="1640459239003434304" at="137,71,138,22" concept="8" />
-      <node id="1640459239003434304" at="144,90,145,78" concept="7" />
-      <node id="1640459239003434304" at="145,78,146,57" concept="7" />
-      <node id="1640459239003434304" at="146,57,147,67" concept="2" />
-      <node id="1640459239003434304" at="147,67,148,80" concept="2" />
-      <node id="1640459239003434304" at="152,63,153,37" concept="7" />
-      <node id="1640459239003434304" at="153,37,154,71" concept="7" />
-      <node id="1640459239003434304" at="154,71,155,63" concept="7" />
-      <node id="6932702030790831810" at="155,63,156,230" concept="7" />
-      <node id="6932702030790831821" at="156,230,157,110" concept="8" />
-      <node id="1640459239003434304" at="162,97,163,0" concept="10" />
-      <node id="1640459239003434304" at="163,0,164,0" concept="10" />
-      <node id="1640459239003434304" at="164,0,165,52" concept="7" />
-      <node id="1640459239003434304" at="165,52,166,93" concept="7" />
-      <node id="1640459239003434304" at="166,93,167,22" concept="8" />
-      <node id="1640459239003434304" at="169,46,170,64" concept="8" />
-      <node id="1640459239003434304" at="172,97,173,0" concept="10" />
-      <node id="1640459239003434304" at="173,0,174,0" concept="10" />
-      <node id="1640459239003434304" at="174,0,175,46" concept="7" />
-      <node id="1640459239003434304" at="175,46,176,93" concept="7" />
-      <node id="1640459239003434304" at="176,93,177,22" concept="8" />
-      <node id="1640459239003434304" at="179,46,180,64" concept="8" />
-      <node id="1640459239003434304" at="182,40,183,128" concept="7" />
-      <node id="1640459239003434304" at="183,128,184,33" concept="8" />
-      <node id="1640459239003434304" at="190,124,191,38" concept="13" />
-      <node id="1640459239003434304" at="191,38,192,25" concept="2" />
-      <node id="1640459239003434304" at="197,28,198,20" concept="8" />
-      <node id="1640459239003434304" at="201,55,202,76" concept="7" />
-      <node id="1640459239003434304" at="202,76,203,116" concept="2" />
-      <node id="1640459239003434304" at="203,116,204,119" concept="2" />
-      <node id="1640459239003434304" at="204,119,205,48" concept="2" />
-      <node id="1640459239003434304" at="205,48,206,24" concept="8" />
-      <node id="1640459239003434304" at="212,118,213,137" concept="2" />
-      <node id="1640459239003434304" at="215,42,216,48" concept="2" />
-      <node id="1640459239003434304" at="220,44,221,41" concept="2" />
-      <node id="1640459239003434304" at="221,41,222,107" concept="2" />
-      <node id="1640459239003434304" at="223,11,224,56" concept="7" />
-      <node id="1640459239003434304" at="224,56,225,46" concept="2" />
-      <node id="1640459239003434304" at="225,46,226,48" concept="2" />
-      <node id="1640459239003434304" at="226,48,227,35" concept="2" />
-      <node id="1640459239003434304" at="227,35,228,26" concept="8" />
-      <node id="1640459239003434304" at="229,17,230,42" concept="2" />
-      <node id="1640459239003434304" at="233,40,234,28" concept="8" />
-      <node id="1640459239003434304" at="237,105,238,37" concept="7" />
-      <node id="1640459239003434304" at="238,37,239,67" concept="7" />
-      <node id="1640459239003434304" at="239,67,240,57" concept="7" />
-      <node id="6932702030781150874" at="240,57,241,221" concept="8" />
-      <node id="1640459239003434304" at="245,0,246,0" concept="11" trace="public$9JFf" />
-      <node id="1640459239003434304" at="249,0,250,0" concept="11" trace="TopLevelAdapter$F9" />
-      <node id="1640459239003434304" at="253,0,254,0" concept="11" trace="adapted$2EX5" />
+      <node id="1640459239003434304" at="136,98,137,154" concept="8" />
+      <node id="1640459239003434304" at="139,6,140,71" concept="2" />
+      <node id="1640459239003434304" at="140,71,141,22" concept="8" />
+      <node id="1640459239003434304" at="147,90,148,78" concept="7" />
+      <node id="1640459239003434304" at="148,78,149,57" concept="7" />
+      <node id="1640459239003434304" at="149,57,150,67" concept="2" />
+      <node id="1640459239003434304" at="150,67,151,80" concept="2" />
+      <node id="1640459239003434304" at="155,63,156,37" concept="7" />
+      <node id="1640459239003434304" at="156,37,157,71" concept="7" />
+      <node id="1640459239003434304" at="157,71,158,63" concept="7" />
+      <node id="6932702030790831810" at="158,63,159,230" concept="7" />
+      <node id="6932702030790831821" at="159,230,160,110" concept="8" />
+      <node id="1640459239003434304" at="165,97,166,0" concept="10" />
+      <node id="1640459239003434304" at="166,0,167,0" concept="10" />
+      <node id="1640459239003434304" at="167,0,168,52" concept="7" />
+      <node id="1640459239003434304" at="168,52,169,93" concept="7" />
+      <node id="1640459239003434304" at="169,93,170,22" concept="8" />
+      <node id="1640459239003434304" at="172,46,173,64" concept="8" />
+      <node id="1640459239003434304" at="175,97,176,0" concept="10" />
+      <node id="1640459239003434304" at="176,0,177,0" concept="10" />
+      <node id="1640459239003434304" at="177,0,178,46" concept="7" />
+      <node id="1640459239003434304" at="178,46,179,93" concept="7" />
+      <node id="1640459239003434304" at="179,93,180,22" concept="8" />
+      <node id="1640459239003434304" at="182,46,183,64" concept="8" />
+      <node id="1640459239003434304" at="185,40,186,128" concept="7" />
+      <node id="1640459239003434304" at="186,128,187,33" concept="8" />
+      <node id="1640459239003434304" at="193,124,194,38" concept="13" />
+      <node id="1640459239003434304" at="194,38,195,25" concept="2" />
+      <node id="1640459239003434304" at="200,28,201,20" concept="8" />
+      <node id="1640459239003434304" at="204,55,205,76" concept="7" />
+      <node id="1640459239003434304" at="205,76,206,116" concept="2" />
+      <node id="1640459239003434304" at="206,116,207,119" concept="2" />
+      <node id="1640459239003434304" at="207,119,208,48" concept="2" />
+      <node id="1640459239003434304" at="208,48,209,24" concept="8" />
+      <node id="1640459239003434304" at="215,118,216,137" concept="2" />
+      <node id="1640459239003434304" at="218,42,219,48" concept="2" />
+      <node id="1640459239003434304" at="223,44,224,41" concept="2" />
+      <node id="1640459239003434304" at="224,41,225,107" concept="2" />
+      <node id="1640459239003434304" at="226,11,227,56" concept="7" />
+      <node id="1640459239003434304" at="227,56,228,46" concept="2" />
+      <node id="1640459239003434304" at="228,46,229,48" concept="2" />
+      <node id="1640459239003434304" at="229,48,230,35" concept="2" />
+      <node id="1640459239003434304" at="230,35,231,26" concept="8" />
+      <node id="1640459239003434304" at="232,17,233,42" concept="2" />
+      <node id="1640459239003434304" at="236,40,237,28" concept="8" />
+      <node id="1640459239003434304" at="240,105,241,37" concept="7" />
+      <node id="1640459239003434304" at="241,37,242,67" concept="7" />
+      <node id="1640459239003434304" at="242,67,243,57" concept="7" />
+      <node id="6932702030781150874" at="243,57,244,221" concept="8" />
+      <node id="1640459239003434304" at="248,0,249,0" concept="11" trace="public$9JFf" />
+      <node id="1640459239003434304" at="252,0,253,0" concept="11" trace="TopLevelAdapter$F9" />
+      <node id="1640459239003434304" at="256,0,257,0" concept="11" trace="adapted$2EX5" />
       <node id="1640459239003434304" at="45,0,47,0" concept="3" trace="myNode" />
       <node id="1640459239003434304" at="98,10,100,5" concept="0" />
-      <node id="1640459239003434304" at="187,0,189,0" concept="3" trace="myNode" />
+      <node id="1640459239003434304" at="190,0,192,0" concept="3" trace="myNode" />
       <node id="1640459239003434304" at="59,0,62,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1640459239003434304" at="64,55,67,5" concept="5" />
       <node id="1640459239003434304" at="89,0,92,0" concept="6" trace="createCustomFactory_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1640459239003434304" at="104,76,107,5" concept="5" />
       <node id="1640459239003434304" at="121,0,124,0" concept="6" trace="createCustomFactory_3#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="169,0,172,0" concept="6" trace="createCustomFactory_5#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="179,0,182,0" concept="6" trace="createCustomFactory_7#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="211,87,214,7" concept="5" />
-      <node id="1640459239003434304" at="214,7,217,7" concept="5" />
-      <node id="1640459239003434304" at="233,0,236,0" concept="6" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="1640459239003434304" at="48,0,52,0" concept="1" trace="TopLevelAdapter_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1640459239003434304" at="172,0,175,0" concept="6" trace="createCustomFactory_5#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1640459239003434304" at="182,0,185,0" concept="6" trace="createCustomFactory_7#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1640459239003434304" at="214,87,217,7" concept="5" />
+      <node id="1640459239003434304" at="217,7,220,7" concept="5" />
+      <node id="1640459239003434304" at="236,0,239,0" concept="6" trace="getNoTargetText#()Ljava/lang/String;" />
+      <node id="1640459239003434304" at="48,0,52,0" concept="1" trace="TopLevelAdapter_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1640459239003434304" at="114,47,118,16" concept="7" />
-      <node id="1640459239003434304" at="182,0,186,0" concept="6" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="190,0,194,0" concept="1" trace="adaptedSingleRoleHandler_rb4nva_a0b0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
+      <node id="1640459239003434304" at="135,0,139,0" concept="6" trace="createMenuParts#()Ljava/util/List;" />
+      <node id="1640459239003434304" at="185,0,189,0" concept="6" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1640459239003434304" at="193,0,197,0" concept="1" trace="adaptedSingleRoleHandler_rb4nva_a0b0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="1640459239003434304" at="53,0,58,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1640459239003434304" at="95,33,100,5" concept="5" />
-      <node id="1640459239003434304" at="195,0,200,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="1640459239003434304" at="237,0,243,0" concept="12" trace="flagSideTransformCondition_rcer08_a0a2a1s#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Z" />
+      <node id="1640459239003434304" at="198,0,203,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="1640459239003434304" at="133,62,139,6" concept="7" />
+      <node id="1640459239003434304" at="240,0,246,0" concept="12" trace="flagSideTransformCondition_y1163r_a0a2a1s#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Z" />
       <node id="1640459239003434304" at="72,0,79,0" concept="6" trace="createCollection_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="133,0,140,0" concept="6" trace="createSideTransformationSectionCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="162,0,169,0" concept="6" trace="createCustomFactory_4#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="172,0,179,0" concept="6" trace="createCustomFactory_6#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="201,0,208,0" concept="6" trace="createChildCell#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="103,0,111,0" concept="6" trace="nodeCondition_rb4nva_a0a0a#()Z" />
-      <node id="1640459239003434304" at="211,0,219,0" concept="6" trace="installCellInfo#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/cells/EditorCell;Z)V" />
+      <node id="1640459239003434304" at="165,0,172,0" concept="6" trace="createCustomFactory_4#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1640459239003434304" at="175,0,182,0" concept="6" trace="createCustomFactory_6#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1640459239003434304" at="204,0,211,0" concept="6" trace="createChildCell#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1640459239003434304" at="103,0,111,0" concept="6" trace="nodeCondition0#()Z" />
+      <node id="1640459239003434304" at="214,0,222,0" concept="6" trace="installCellInfo#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/cells/EditorCell;Z)V" />
       <node id="1640459239003434304" at="63,0,72,0" concept="6" trace="createSideTransformationHolderProcessor_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1640459239003434304" at="124,0,133,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="150,0,159,0" concept="6" trace="getShortDescriptionText#(Ljava/lang/String;)Ljava/lang/String;" />
-      <node id="1640459239003434304" at="222,107,231,7" concept="14" />
+      <node id="1640459239003434304" at="153,0,162,0" concept="6" trace="getShortDescriptionText#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="1640459239003434304" at="225,107,234,7" concept="14" />
       <node id="1640459239003434304" at="79,0,89,0" concept="6" trace="createCustomFactory_0#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1640459239003434304" at="111,0,121,0" concept="6" trace="createCustomFactory_2#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1640459239003434304" at="133,0,143,0" concept="6" trace="createSideTransformationSectionCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1640459239003434304" at="92,0,103,0" concept="6" trace="createAlternation_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="148,80,159,75" concept="8" />
-      <node id="1640459239003434304" at="219,0,233,0" concept="6" trace="createEmptyCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1640459239003434304" at="142,0,161,0" concept="6" trace="createItems#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljava/util/List;" />
+      <node id="1640459239003434304" at="151,80,162,75" concept="8" />
+      <node id="1640459239003434304" at="222,0,236,0" concept="6" trace="createEmptyCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="1640459239003434304" at="145,0,164,0" concept="6" trace="createItems#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Ljava/util/List;" />
       <scope id="1640459239003434304" at="55,26,56,18" />
       <scope id="1640459239003434304" at="59,39,60,55" />
       <scope id="1640459239003434304" at="65,54,66,95" />
@@ -417,36 +417,38 @@
       <scope id="1640459239003434304" at="98,12,99,59" />
       <scope id="1640459239003434304" at="105,33,106,19" />
       <scope id="1640459239003434304" at="121,46,122,64" />
-      <scope id="1640459239003434304" at="169,46,170,64" />
-      <scope id="1640459239003434304" at="179,46,180,64" />
-      <scope id="1640459239003434304" at="197,28,198,20" />
-      <scope id="1640459239003434304" at="212,118,213,137" />
-      <scope id="1640459239003434304" at="215,42,216,48" />
-      <scope id="1640459239003434304" at="229,17,230,42" />
-      <scope id="1640459239003434304" at="233,40,234,28" />
-      <scope id="1640459239003434304" at="48,95,50,18" />
+      <scope id="1640459239003434304" at="136,98,137,154" />
+      <scope id="1640459239003434304" at="172,46,173,64" />
+      <scope id="1640459239003434304" at="182,46,183,64" />
+      <scope id="1640459239003434304" at="200,28,201,20" />
+      <scope id="1640459239003434304" at="215,118,216,137" />
+      <scope id="1640459239003434304" at="218,42,219,48" />
+      <scope id="1640459239003434304" at="232,17,233,42" />
+      <scope id="1640459239003434304" at="236,40,237,28" />
+      <scope id="1640459239003434304" at="48,93,50,18" />
       <scope id="1640459239003434304" at="115,79,117,18" />
-      <scope id="1640459239003434304" at="182,40,184,33">
+      <scope id="1640459239003434304" at="185,40,187,33">
         <var name="provider" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="190,124,192,25" />
+      <scope id="1640459239003434304" at="193,124,195,25" />
       <scope id="1640459239003434304" at="59,0,62,0" />
       <scope id="1640459239003434304" at="89,0,92,0" />
       <scope id="1640459239003434304" at="121,0,124,0" />
-      <scope id="1640459239003434304" at="169,0,172,0" />
-      <scope id="1640459239003434304" at="179,0,182,0" />
-      <scope id="1640459239003434304" at="233,0,236,0" />
+      <scope id="1640459239003434304" at="172,0,175,0" />
+      <scope id="1640459239003434304" at="182,0,185,0" />
+      <scope id="1640459239003434304" at="236,0,239,0" />
       <scope id="1640459239003434304" at="48,0,52,0">
         <var name="context" id="1640459239003434304" />
         <var name="node" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="182,0,186,0" />
-      <scope id="1640459239003434304" at="190,0,194,0">
+      <scope id="1640459239003434304" at="135,0,139,0" />
+      <scope id="1640459239003434304" at="185,0,189,0" />
+      <scope id="1640459239003434304" at="193,0,197,0">
         <var name="containmentLink" id="1640459239003434304" />
         <var name="context" id="1640459239003434304" />
         <var name="ownerNode" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="237,105,241,221">
+      <scope id="1640459239003434304" at="240,105,244,221">
         <var name="editorContext" id="1640459239003434304" />
         <var name="node" id="1640459239003434304" />
         <var name="subconcept" id="1640459239003434304" />
@@ -455,36 +457,32 @@
       <scope id="1640459239003434304" at="72,43,77,22">
         <var name="editorCell" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="133,62,138,22">
-        <var name="editorCell" id="1640459239003434304" />
-        <var name="menuParts" id="1640459239003434304" />
-      </scope>
-      <scope id="1640459239003434304" at="152,63,157,110">
+      <scope id="1640459239003434304" at="155,63,160,110">
         <var name="descriptiontext" id="6932702030790831811" />
         <var name="editorContext" id="1640459239003434304" />
         <var name="node" id="1640459239003434304" />
         <var name="originalText" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="162,97,167,22">
+      <scope id="1640459239003434304" at="165,97,170,22">
         <var name="cell" id="1640459239003434304" />
         <var name="editorCell" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="172,97,177,22">
+      <scope id="1640459239003434304" at="175,97,180,22">
         <var name="cell" id="1640459239003434304" />
         <var name="editorCell" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="195,0,200,0" />
-      <scope id="1640459239003434304" at="201,55,206,24">
+      <scope id="1640459239003434304" at="198,0,203,0" />
+      <scope id="1640459239003434304" at="204,55,209,24">
         <var name="editorCell" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="223,11,228,26">
+      <scope id="1640459239003434304" at="226,11,231,26">
         <var name="editorCell" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="103,48,109,16">
+      <scope id="1640459239003434304" at="103,36,109,16">
         <var name="access" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="211,87,217,7" />
-      <scope id="1640459239003434304" at="237,0,243,0">
+      <scope id="1640459239003434304" at="214,87,220,7" />
+      <scope id="1640459239003434304" at="240,0,246,0">
         <var name="ctx" id="1640459239003434304" />
       </scope>
       <scope id="1640459239003434304" at="63,66,70,22">
@@ -495,16 +493,15 @@
         <var name="editorCell" id="1640459239003434304" />
         <var name="style" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="133,0,140,0" />
-      <scope id="1640459239003434304" at="162,0,169,0">
+      <scope id="1640459239003434304" at="165,0,172,0">
         <var name="editorContext" id="1640459239003434304" />
         <var name="node" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="172,0,179,0">
+      <scope id="1640459239003434304" at="175,0,182,0">
         <var name="editorContext" id="1640459239003434304" />
         <var name="node" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="201,0,208,0">
+      <scope id="1640459239003434304" at="204,0,211,0">
         <var name="child" id="1640459239003434304" />
       </scope>
       <scope id="1640459239003434304" at="79,97,87,22">
@@ -517,7 +514,10 @@
         <var name="cell" id="1640459239003434304" />
         <var name="editorCell" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="211,0,219,0">
+      <scope id="1640459239003434304" at="133,62,141,22">
+        <var name="editorCell" id="1640459239003434304" />
+      </scope>
+      <scope id="1640459239003434304" at="214,0,222,0">
         <var name="child" id="1640459239003434304" />
         <var name="editorCell" id="1640459239003434304" />
         <var name="isEmpty" id="1640459239003434304" />
@@ -528,7 +528,7 @@
         <var name="editorCell" id="1640459239003434304" />
       </scope>
       <scope id="1640459239003434304" at="124,0,133,0" />
-      <scope id="1640459239003434304" at="150,0,159,0">
+      <scope id="1640459239003434304" at="153,0,162,0">
         <var name="pattern" id="1640459239003434304" />
       </scope>
       <scope id="1640459239003434304" at="79,0,89,0">
@@ -539,33 +539,35 @@
         <var name="editorContext" id="1640459239003434304" />
         <var name="node" id="1640459239003434304" />
       </scope>
+      <scope id="1640459239003434304" at="133,0,143,0" />
       <scope id="1640459239003434304" at="92,0,103,0" />
-      <scope id="1640459239003434304" at="220,44,231,7" />
-      <scope id="1640459239003434304" at="219,0,233,0" />
-      <scope id="1640459239003434304" at="144,90,159,75">
+      <scope id="1640459239003434304" at="223,44,234,7" />
+      <scope id="1640459239003434304" at="222,0,236,0" />
+      <scope id="1640459239003434304" at="147,90,162,75">
         <var name="access" id="1640459239003434304" />
         <var name="applicable" id="1640459239003434304" />
       </scope>
-      <scope id="1640459239003434304" at="142,0,161,0">
+      <scope id="1640459239003434304" at="145,0,164,0">
         <var name="ctx" id="1640459239003434304" />
       </scope>
-      <unit id="1640459239003434304" at="244,0,247,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder_a$PROPS" />
-      <unit id="1640459239003434304" at="248,0,251,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder_a$CONCEPTS" />
-      <unit id="1640459239003434304" at="252,0,255,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder_a$LINKS" />
-      <unit id="1640459239003434304" at="149,102,159,7" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder_a$GenericMenuPart_a0a0a0a$1" />
-      <unit id="1640459239003434304" at="140,0,162,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder_a$GenericMenuPart_a0a0a0a" />
-      <unit id="1640459239003434304" at="186,0,237,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder_a$adaptedSingleRoleHandler_rb4nva_a0b0a" />
-      <unit id="1640459239003434304" at="44,0,256,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder_a" />
+      <unit id="1640459239003434304" at="247,0,250,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder$PROPS" />
+      <unit id="1640459239003434304" at="251,0,254,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder$CONCEPTS" />
+      <unit id="1640459239003434304" at="255,0,258,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder$LINKS" />
+      <unit id="1640459239003434304" at="134,50,139,5" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder$1" />
+      <unit id="1640459239003434304" at="152,102,162,7" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder$GenericMenuPart_a0a0a0a$1" />
+      <unit id="1640459239003434304" at="143,0,165,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder$GenericMenuPart_a0a0a0a" />
+      <unit id="1640459239003434304" at="189,0,240,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder$adaptedSingleRoleHandler_rb4nva_a0b0a" />
+      <unit id="1640459239003434304" at="44,0,259,0" name="org.iets3.components.toplevel.adapter.editor.TopLevelAdapter_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:14c807f6-6b92-4402-be28-40cdda5ef8aa(org.iets3.components.toplevel.adapter.editor)/3644223135361832925">
     <file name="DummyForGrammarCells.java">
       <node id="3644223135361832925" at="15,47,16,35" concept="8" />
-      <node id="3644223135361832925" at="18,79,19,89" concept="8" />
+      <node id="3644223135361832925" at="18,79,19,87" concept="8" />
       <node id="3644223135361832925" at="18,0,21,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3644223135361832925" at="14,0,18,0" concept="6" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="3644223135361832925" at="15,47,16,35" />
-      <scope id="3644223135361832925" at="18,79,19,89" />
+      <scope id="3644223135361832925" at="18,79,19,87" />
       <scope id="3644223135361832925" at="18,0,21,0">
         <var name="editorContext" id="3644223135361832925" />
         <var name="node" id="3644223135361832925" />
@@ -573,8 +575,8 @@
       <scope id="3644223135361832925" at="14,0,18,0" />
       <unit id="3644223135361832925" at="13,0,22,0" name="org.iets3.components.toplevel.adapter.editor.DummyForGrammarCells" />
     </file>
-    <file name="DummyForGrammarCells_ComponentBuilder_a.java">
-      <node id="3644223135361832925" at="16,103,17,19" concept="13" />
+    <file name="DummyForGrammarCells_ComponentBuilder.java">
+      <node id="3644223135361832925" at="16,101,17,19" concept="13" />
       <node id="3644223135361832925" at="17,19,18,18" concept="2" />
       <node id="3644223135361832925" at="23,26,24,18" concept="8" />
       <node id="3644223135361832925" at="27,39,28,30" concept="8" />
@@ -584,12 +586,12 @@
       <node id="3644223135361832926" at="34,34,35,22" concept="8" />
       <node id="3644223135361832925" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="3644223135361832925" at="27,0,30,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="3644223135361832925" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3644223135361832925" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3644223135361832925" at="21,0,26,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3644223135361832926" at="31,0,37,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="3644223135361832925" at="23,26,24,18" />
       <scope id="3644223135361832925" at="27,39,28,30" />
-      <scope id="3644223135361832925" at="16,103,18,18" />
+      <scope id="3644223135361832925" at="16,101,18,18" />
       <scope id="3644223135361832925" at="27,0,30,0" />
       <scope id="3644223135361832925" at="16,0,20,0">
         <var name="context" id="3644223135361832925" />
@@ -600,7 +602,7 @@
       </scope>
       <scope id="3644223135361832925" at="21,0,26,0" />
       <scope id="3644223135361832926" at="31,0,37,0" />
-      <unit id="3644223135361832925" at="12,0,38,0" name="org.iets3.components.toplevel.adapter.editor.DummyForGrammarCells_ComponentBuilder_a" />
+      <unit id="3644223135361832925" at="12,0,38,0" name="org.iets3.components.toplevel.adapter.editor.DummyForGrammarCells_ComponentBuilder" />
     </file>
   </root>
 </debug-info>

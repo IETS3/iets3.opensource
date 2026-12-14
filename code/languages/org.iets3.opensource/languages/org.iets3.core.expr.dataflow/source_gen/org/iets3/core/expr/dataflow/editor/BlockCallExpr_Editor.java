@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class BlockCallExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new BlockCallExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new BlockCallExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

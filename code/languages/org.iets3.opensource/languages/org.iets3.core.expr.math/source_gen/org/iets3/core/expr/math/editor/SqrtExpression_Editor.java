@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SqrtExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SqrtExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new SqrtExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

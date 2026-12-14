@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class VariantBaselineConfig_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new VariantBaselineConfig_EditorBuilder_a(editorContext, node).createCell();
+    return new VariantBaselineConfig_EditorBuilder(editorContext, node).createCell();
   }
 }

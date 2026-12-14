@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ValidateStringResultErrorsOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ValidateStringResultErrorsOp_EditorBuilder_a(editorContext, node).createCell();
+    return new ValidateStringResultErrorsOp_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FeatureModelInclude_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureModelInclude_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureModelInclude_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new FeatureModelInclude_InspectorBuilder_a(editorContext, node).createCell();
+    return new FeatureModelInclude_InspectorBuilder(editorContext, node).createCell();
   }
 }

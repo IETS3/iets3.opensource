@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class UnitDivision_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new UnitDivision_EditorBuilder_a(editorContext, node).createCell();
+    return new UnitDivision_EditorBuilder(editorContext, node).createCell();
   }
 }

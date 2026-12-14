@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RootConstraintGrouping_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RootConstraintGrouping_EditorBuilder_a(editorContext, node).createCell();
+    return new RootConstraintGrouping_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -16,6 +16,6 @@ public class testStatus implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new testStatus_ComponentBuilder_a(editorContext, node).createCell();
+    return new testStatus_ComponentBuilder(editorContext, node).createCell();
   }
 }

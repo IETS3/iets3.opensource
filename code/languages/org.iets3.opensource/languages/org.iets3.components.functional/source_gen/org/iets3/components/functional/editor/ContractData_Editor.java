@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ContractData_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ContractData_EditorBuilder_a(editorContext, node).createCell();
+    return new ContractData_EditorBuilder(editorContext, node).createCell();
   }
 }

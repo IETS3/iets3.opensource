@@ -95,7 +95,7 @@
   <uses module="9b66c5c9-38bf-4315-a96f-9f4e212c69cb(org.iets3.variability.base)" kind="dp" />
   <uses module="71226ee2-bbc4-45d2-a41d-20b97237156c(org.iets3.variability.configuration.base)" kind="dp" />
   <uses module="165f1d05-2506-4544-895e-1424f54166ec(org.iets3.variability.featuremodel.base)" kind="dp" />
-  <uses module="63b449db-0918-4a4a-a891-2c430ab133e4(org.junit.junit5)" kind="rt+dp" />
+  <uses module="63b449db-0918-4a4a-a891-2c430ab133e4(org.junit.junit5)" kind="rt" />
   <uses module="c1fcd3e0-0603-4035-834f-14c6337eec24(test.org.iets3.common.base)" kind="dp" />
   <uses module="69c0c18f-9200-46ca-96d1-e564692dce0c(test.org.iets3.variability.configuration.base)" kind="dp" />
   <uses module="964a5657-7374-4fbd-970e-fec8637b6a01(test.org.iets3.variability.configuration.base.ext)" kind="dp" />

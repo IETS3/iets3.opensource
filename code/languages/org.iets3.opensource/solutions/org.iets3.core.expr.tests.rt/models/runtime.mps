@@ -9,7 +9,7 @@
     <import index="av4b" ref="r:ba7faab6-2b80-43d5-8b95-0c440665312c(org.iets3.core.expr.tests.structure)" />
     <import index="xk6s" ref="r:7961970e-5737-42e2-b144-9bef3ad8d077(org.iets3.core.expr.tests.behavior)" />
     <import index="zmjn" ref="r:37ada7c3-2030-4316-b30e-07f9ebf097cf(org.iets3.core.expr.genjava.tests.genutil)" />
-    <import index="4h87" ref="r:05ff02e5-9836-4ae9-a454-eab43fa58c8f(jetbrains.mps.ide.httpsupport.manager.plugin)" />
+    <import index="bipv" ref="r:4f311e3a-83a9-4138-8c56-4228082416a9(jetbrains.mps.ide.httpsupport.manager)" />
     <import index="oq0c" ref="r:6c6155f0-4bbe-4af5-8c26-244d570e21e4(org.iets3.core.expr.base.plugin)" implicit="true" />
     <import index="gdgh" ref="r:e4d9478b-ae0e-416e-be60-73d136571015(org.iets3.core.base.behavior)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
@@ -314,8 +314,8 @@
           <node concept="3clFbS" id="76QD0elM2Xx" role="1zxBo7">
             <node concept="3cpWs6" id="76QD0elM2Xy" role="3cqZAp">
               <node concept="2YIFZM" id="76QD0elM2Xz" role="3cqZAk">
-                <ref role="37wK5l" to="4h87:3BwRxVwW$fn" resolve="getCurrentPort" />
-                <ref role="1Pybhc" to="4h87:3PMO5H7WIrG" resolve="MPSInternalPortManager" />
+                <ref role="37wK5l" to="bipv:3BwRxVwW$fn" resolve="getCurrentPort" />
+                <ref role="1Pybhc" to="bipv:37EBbA_INx3" resolve="MPSInternalPort" />
               </node>
             </node>
           </node>
