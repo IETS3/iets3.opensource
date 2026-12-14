@@ -188,17 +188,13 @@
       </concept>
       <concept id="6832197706140896242" name="jetbrains.mps.baseLanguage.javadoc.structure.FieldDocComment" flags="ng" index="z59LJ" />
       <concept id="5349172909345501395" name="jetbrains.mps.baseLanguage.javadoc.structure.BaseDocComment" flags="ng" index="P$AiS">
-        <child id="8465538089690331502" name="body" index="TZ5H$" />
         <child id="5383422241790532083" name="tags" index="3nqlJM" />
       </concept>
       <concept id="5349172909345532724" name="jetbrains.mps.baseLanguage.javadoc.structure.MethodDocComment" flags="ng" index="P$JXv" />
-      <concept id="8465538089690331500" name="jetbrains.mps.baseLanguage.javadoc.structure.CommentLine" flags="ng" index="TZ5HA">
-        <child id="8970989240999019149" name="part" index="1dT_Ay" />
-      </concept>
-      <concept id="8970989240999019143" name="jetbrains.mps.baseLanguage.javadoc.structure.TextCommentLinePart" flags="ng" index="1dT_AC">
-        <property id="8970989240999019144" name="text" index="1dT_AB" />
-      </concept>
       <concept id="2068944020170241612" name="jetbrains.mps.baseLanguage.javadoc.structure.ClassifierDocComment" flags="ng" index="3UR2Jj" />
+      <concept id="5085607816302529296" name="jetbrains.mps.baseLanguage.javadoc.structure.IHoldCommentLines" flags="ngI" index="1VezTd">
+        <child id="5085607816302529587" name="commentBody" index="1Vez_I" />
+      </concept>
     </language>
     <language id="ceab5195-25ea-4f22-9b92-103b95ca8c0c" name="jetbrains.mps.lang.core">
       <concept id="1133920641626" name="jetbrains.mps.lang.core.structure.BaseConcept" flags="ng" index="2VYdi">
@@ -954,24 +950,185 @@
       </node>
       <node concept="P$JXv" id="1xfJekm$8gj" role="lGtFl">
         <node concept="x79VA" id="1xfJekm$8gk" role="3nqlJM">
-          <property role="x79VB" value="the URL of the source test node, as appended to the message" />
+          <property role="x79VB" value="" />
+          <node concept="1PaTwC" id="1daRvsOewhh" role="1Vez_I">
+            <node concept="3oM_SD" id="1daRvsOewhi" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhj" role="1PaTwD">
+              <property role="3oM_SC" value="URL" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhk" role="1PaTwD">
+              <property role="3oM_SC" value="of" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhl" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhm" role="1PaTwD">
+              <property role="3oM_SC" value="source" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhn" role="1PaTwD">
+              <property role="3oM_SC" value="test" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewho" role="1PaTwD">
+              <property role="3oM_SC" value="node," />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhp" role="1PaTwD">
+              <property role="3oM_SC" value="as" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhq" role="1PaTwD">
+              <property role="3oM_SC" value="appended" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhr" role="1PaTwD">
+              <property role="3oM_SC" value="to" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewhs" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="1daRvsOewht" role="1PaTwD">
+              <property role="3oM_SC" value="message" />
+            </node>
+          </node>
         </node>
       </node>
     </node>
     <node concept="3UR2Jj" id="1xfJekm$8gc" role="lGtFl">
-      <node concept="TZ5HA" id="1xfJekm$8gd" role="TZ5H$">
-        <node concept="1dT_AC" id="1xfJekm$8ge" role="1dT_Ay">
-          <property role="1dT_AB" value="Error of a generated test that is not an assertion failure, carrying the URL of the source test node." />
+      <node concept="1PaTwC" id="1daRvsOewfs" role="1Vez_I">
+        <node concept="3oM_SD" id="1daRvsOewft" role="1PaTwD">
+          <property role="3oM_SC" value="Error" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfu" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfv" role="1PaTwD">
+          <property role="3oM_SC" value="a" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfw" role="1PaTwD">
+          <property role="3oM_SC" value="generated" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfx" role="1PaTwD">
+          <property role="3oM_SC" value="test" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfy" role="1PaTwD">
+          <property role="3oM_SC" value="that" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfz" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewf$" role="1PaTwD">
+          <property role="3oM_SC" value="not" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewf_" role="1PaTwD">
+          <property role="3oM_SC" value="an" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfA" role="1PaTwD">
+          <property role="3oM_SC" value="assertion" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfB" role="1PaTwD">
+          <property role="3oM_SC" value="failure," />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfC" role="1PaTwD">
+          <property role="3oM_SC" value="carrying" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfD" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfE" role="1PaTwD">
+          <property role="3oM_SC" value="URL" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfF" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfG" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfH" role="1PaTwD">
+          <property role="3oM_SC" value="source" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfI" role="1PaTwD">
+          <property role="3oM_SC" value="test" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfJ" role="1PaTwD">
+          <property role="3oM_SC" value="node." />
         </node>
       </node>
-      <node concept="TZ5HA" id="1xfJekm$8gf" role="TZ5H$">
-        <node concept="1dT_AC" id="1xfJekm$8gg" role="1dT_Ay">
-          <property role="1dT_AB" value="The message is &quot;&lt;original exception class&gt;: &lt;original message&gt; [&lt;url&gt;]&quot;, the original exception is the cause." />
+      <node concept="1PaTwC" id="1daRvsOewfK" role="1Vez_I">
+        <node concept="3oM_SD" id="1daRvsOewfL" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfM" role="1PaTwD">
+          <property role="3oM_SC" value="message" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfN" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfO" role="1PaTwD">
+          <property role="3oM_SC" value="&quot;&lt;original" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfP" role="1PaTwD">
+          <property role="3oM_SC" value="exception" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfQ" role="1PaTwD">
+          <property role="3oM_SC" value="class&gt;:" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfR" role="1PaTwD">
+          <property role="3oM_SC" value="&lt;original" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfS" role="1PaTwD">
+          <property role="3oM_SC" value="message&gt;" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfT" role="1PaTwD">
+          <property role="3oM_SC" value="[&lt;url&gt;]&quot;," />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfU" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfV" role="1PaTwD">
+          <property role="3oM_SC" value="original" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfW" role="1PaTwD">
+          <property role="3oM_SC" value="exception" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfX" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfY" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewfZ" role="1PaTwD">
+          <property role="3oM_SC" value="cause." />
         </node>
       </node>
-      <node concept="TZ5HA" id="1xfJekm$8gh" role="TZ5H$">
-        <node concept="1dT_AC" id="1xfJekm$8gi" role="1dT_Ay">
-          <property role="1dT_AB" value="JUnit reports it as an error, like the original exception." />
+      <node concept="1PaTwC" id="1daRvsOewg0" role="1Vez_I">
+        <node concept="3oM_SD" id="1daRvsOewg1" role="1PaTwD">
+          <property role="3oM_SC" value="JUnit" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg2" role="1PaTwD">
+          <property role="3oM_SC" value="reports" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg3" role="1PaTwD">
+          <property role="3oM_SC" value="it" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg4" role="1PaTwD">
+          <property role="3oM_SC" value="as" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg5" role="1PaTwD">
+          <property role="3oM_SC" value="an" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg6" role="1PaTwD">
+          <property role="3oM_SC" value="error," />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg7" role="1PaTwD">
+          <property role="3oM_SC" value="like" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg8" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg9" role="1PaTwD">
+          <property role="3oM_SC" value="original" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewga" role="1PaTwD">
+          <property role="3oM_SC" value="exception." />
         </node>
       </node>
     </node>
@@ -988,9 +1145,48 @@
         <property role="Xl_RC" value="/node?ref=" />
       </node>
       <node concept="z59LJ" id="1xfJekm$afb" role="lGtFl">
-        <node concept="TZ5HA" id="1xfJekm$afc" role="TZ5H$">
-          <node concept="1dT_AC" id="1xfJekm$afd" role="1dT_Ay">
-            <property role="1dT_AB" value="Text every node URL contains; a message containing it already carries a node URL." />
+        <node concept="1PaTwC" id="1daRvsOewh2" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOewh3" role="1PaTwD">
+            <property role="3oM_SC" value="Text" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewh4" role="1PaTwD">
+            <property role="3oM_SC" value="every" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewh5" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewh6" role="1PaTwD">
+            <property role="3oM_SC" value="URL" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewh7" role="1PaTwD">
+            <property role="3oM_SC" value="contains;" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewh8" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewh9" role="1PaTwD">
+            <property role="3oM_SC" value="message" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewha" role="1PaTwD">
+            <property role="3oM_SC" value="containing" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhb" role="1PaTwD">
+            <property role="3oM_SC" value="it" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhc" role="1PaTwD">
+            <property role="3oM_SC" value="already" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhd" role="1PaTwD">
+            <property role="3oM_SC" value="carries" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhe" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhf" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhg" role="1PaTwD">
+            <property role="3oM_SC" value="URL." />
           </node>
         </node>
       </node>
@@ -1344,34 +1540,214 @@
         </node>
       </node>
       <node concept="P$JXv" id="1xfJekm$afe" role="lGtFl">
-        <node concept="TZ5HA" id="1xfJekm$aff" role="TZ5H$">
-          <node concept="1dT_AC" id="1xfJekm$afg" role="1dT_Ay">
-            <property role="1dT_AB" value="Returns the throwable to rethrow, with &quot; [url]&quot; appended to its message." />
+        <node concept="1PaTwC" id="1daRvsOewhu" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOewhv" role="1PaTwD">
+            <property role="3oM_SC" value="Returns" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhw" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhx" role="1PaTwD">
+            <property role="3oM_SC" value="throwable" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhy" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhz" role="1PaTwD">
+            <property role="3oM_SC" value="rethrow," />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewh$" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewh_" role="1PaTwD">
+            <property role="3oM_SC" value="&quot;" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhA" role="1PaTwD">
+            <property role="3oM_SC" value="[url]&quot;" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhB" role="1PaTwD">
+            <property role="3oM_SC" value="appended" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhC" role="1PaTwD">
+            <property role="3oM_SC" value="to" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhD" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhE" role="1PaTwD">
+            <property role="3oM_SC" value="message." />
           </node>
         </node>
-        <node concept="TZ5HA" id="1xfJekm$afh" role="TZ5H$">
-          <node concept="1dT_AC" id="1xfJekm$afi" role="1dT_Ay">
-            <property role="1dT_AB" value="An AssertionError stays an AssertionError (JUnit failure), any other throwable becomes a" />
+        <node concept="1PaTwC" id="1daRvsOewhF" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOewhG" role="1PaTwD">
+            <property role="3oM_SC" value="An" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhH" role="1PaTwD">
+            <property role="3oM_SC" value="AssertionError" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhI" role="1PaTwD">
+            <property role="3oM_SC" value="stays" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhJ" role="1PaTwD">
+            <property role="3oM_SC" value="an" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhK" role="1PaTwD">
+            <property role="3oM_SC" value="AssertionError" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhL" role="1PaTwD">
+            <property role="3oM_SC" value="(JUnit" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhM" role="1PaTwD">
+            <property role="3oM_SC" value="failure)," />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhN" role="1PaTwD">
+            <property role="3oM_SC" value="any" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhO" role="1PaTwD">
+            <property role="3oM_SC" value="other" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhP" role="1PaTwD">
+            <property role="3oM_SC" value="throwable" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhQ" role="1PaTwD">
+            <property role="3oM_SC" value="becomes" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhR" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
           </node>
         </node>
-        <node concept="TZ5HA" id="1xfJekm$afj" role="TZ5H$">
-          <node concept="1dT_AC" id="1xfJekm$afk" role="1dT_Ay">
-            <property role="1dT_AB" value="SourceNodeTestException (JUnit error) whose message starts with the original class name." />
+        <node concept="1PaTwC" id="1daRvsOewhS" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOewhT" role="1PaTwD">
+            <property role="3oM_SC" value="SourceNodeTestException" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhU" role="1PaTwD">
+            <property role="3oM_SC" value="(JUnit" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhV" role="1PaTwD">
+            <property role="3oM_SC" value="error)" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhW" role="1PaTwD">
+            <property role="3oM_SC" value="whose" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhX" role="1PaTwD">
+            <property role="3oM_SC" value="message" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhY" role="1PaTwD">
+            <property role="3oM_SC" value="starts" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewhZ" role="1PaTwD">
+            <property role="3oM_SC" value="with" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi0" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi1" role="1PaTwD">
+            <property role="3oM_SC" value="original" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi2" role="1PaTwD">
+            <property role="3oM_SC" value="class" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi3" role="1PaTwD">
+            <property role="3oM_SC" value="name." />
           </node>
         </node>
-        <node concept="TZ5HA" id="1xfJekm$afl" role="TZ5H$">
-          <node concept="1dT_AC" id="1xfJekm$afm" role="1dT_Ay">
-            <property role="1dT_AB" value="The original throwable is the cause and its stack trace is kept." />
+        <node concept="1PaTwC" id="1daRvsOewi4" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOewi5" role="1PaTwD">
+            <property role="3oM_SC" value="The" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi6" role="1PaTwD">
+            <property role="3oM_SC" value="original" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi7" role="1PaTwD">
+            <property role="3oM_SC" value="throwable" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi8" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi9" role="1PaTwD">
+            <property role="3oM_SC" value="the" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewia" role="1PaTwD">
+            <property role="3oM_SC" value="cause" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewib" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewic" role="1PaTwD">
+            <property role="3oM_SC" value="its" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewid" role="1PaTwD">
+            <property role="3oM_SC" value="stack" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewie" role="1PaTwD">
+            <property role="3oM_SC" value="trace" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewif" role="1PaTwD">
+            <property role="3oM_SC" value="is" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewig" role="1PaTwD">
+            <property role="3oM_SC" value="kept." />
           </node>
         </node>
-        <node concept="TZ5HA" id="1xfJekm$afn" role="TZ5H$">
-          <node concept="1dT_AC" id="1xfJekm$afo" role="1dT_Ay">
-            <property role="1dT_AB" value="Returned unchanged: null url, messages that already contain a node URL, assumption violations" />
+        <node concept="1PaTwC" id="1daRvsOewih" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOewii" role="1PaTwD">
+            <property role="3oM_SC" value="Returned" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewij" role="1PaTwD">
+            <property role="3oM_SC" value="unchanged:" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewik" role="1PaTwD">
+            <property role="3oM_SC" value="null" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewil" role="1PaTwD">
+            <property role="3oM_SC" value="url," />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewim" role="1PaTwD">
+            <property role="3oM_SC" value="messages" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewin" role="1PaTwD">
+            <property role="3oM_SC" value="that" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewio" role="1PaTwD">
+            <property role="3oM_SC" value="already" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewip" role="1PaTwD">
+            <property role="3oM_SC" value="contain" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewiq" role="1PaTwD">
+            <property role="3oM_SC" value="a" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewir" role="1PaTwD">
+            <property role="3oM_SC" value="node" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewis" role="1PaTwD">
+            <property role="3oM_SC" value="URL," />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewit" role="1PaTwD">
+            <property role="3oM_SC" value="assumption" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewiu" role="1PaTwD">
+            <property role="3oM_SC" value="violations" />
           </node>
         </node>
-        <node concept="TZ5HA" id="1xfJekm$afp" role="TZ5H$">
-          <node concept="1dT_AC" id="1xfJekm$afq" role="1dT_Ay">
-            <property role="1dT_AB" value="(skipped tests stay skipped) and VirtualMachineErrors." />
+        <node concept="1PaTwC" id="1daRvsOewiv" role="1Vez_I">
+          <node concept="3oM_SD" id="1daRvsOewiw" role="1PaTwD">
+            <property role="3oM_SC" value="(skipped" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewix" role="1PaTwD">
+            <property role="3oM_SC" value="tests" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewiy" role="1PaTwD">
+            <property role="3oM_SC" value="stay" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewiz" role="1PaTwD">
+            <property role="3oM_SC" value="skipped)" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi$" role="1PaTwD">
+            <property role="3oM_SC" value="and" />
+          </node>
+          <node concept="3oM_SD" id="1daRvsOewi_" role="1PaTwD">
+            <property role="3oM_SC" value="VirtualMachineErrors." />
           </node>
         </node>
       </node>
@@ -1533,19 +1909,166 @@
       </node>
     </node>
     <node concept="3UR2Jj" id="1xfJekm$af4" role="lGtFl">
-      <node concept="TZ5HA" id="1xfJekm$af5" role="TZ5H$">
-        <node concept="1dT_AC" id="1xfJekm$af6" role="1dT_Ay">
-          <property role="1dT_AB" value="Adds the URL of the source test node to failures of generated tests, so JUnit reports link back to MPS." />
+      <node concept="1PaTwC" id="1daRvsOewgb" role="1Vez_I">
+        <node concept="3oM_SD" id="1daRvsOewgc" role="1PaTwD">
+          <property role="3oM_SC" value="Adds" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgd" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewge" role="1PaTwD">
+          <property role="3oM_SC" value="URL" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgf" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgg" role="1PaTwD">
+          <property role="3oM_SC" value="the" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgh" role="1PaTwD">
+          <property role="3oM_SC" value="source" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgi" role="1PaTwD">
+          <property role="3oM_SC" value="test" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgj" role="1PaTwD">
+          <property role="3oM_SC" value="node" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgk" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgl" role="1PaTwD">
+          <property role="3oM_SC" value="failures" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgm" role="1PaTwD">
+          <property role="3oM_SC" value="of" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgn" role="1PaTwD">
+          <property role="3oM_SC" value="generated" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgo" role="1PaTwD">
+          <property role="3oM_SC" value="tests," />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgp" role="1PaTwD">
+          <property role="3oM_SC" value="so" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgq" role="1PaTwD">
+          <property role="3oM_SC" value="JUnit" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgr" role="1PaTwD">
+          <property role="3oM_SC" value="reports" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgs" role="1PaTwD">
+          <property role="3oM_SC" value="link" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgt" role="1PaTwD">
+          <property role="3oM_SC" value="back" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgu" role="1PaTwD">
+          <property role="3oM_SC" value="to" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgv" role="1PaTwD">
+          <property role="3oM_SC" value="MPS." />
         </node>
       </node>
-      <node concept="TZ5HA" id="1xfJekm$af7" role="TZ5H$">
-        <node concept="1dT_AC" id="1xfJekm$af8" role="1dT_Ay">
-          <property role="1dT_AB" value="Generated test methods wrap their body: try { ... } catch (Throwable t) { throw SourceNodeFailures.attach(t, url); }" />
+      <node concept="1PaTwC" id="1daRvsOewgw" role="1Vez_I">
+        <node concept="3oM_SD" id="1daRvsOewgx" role="1PaTwD">
+          <property role="3oM_SC" value="Generated" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgy" role="1PaTwD">
+          <property role="3oM_SC" value="test" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgz" role="1PaTwD">
+          <property role="3oM_SC" value="methods" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg$" role="1PaTwD">
+          <property role="3oM_SC" value="wrap" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewg_" role="1PaTwD">
+          <property role="3oM_SC" value="their" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgA" role="1PaTwD">
+          <property role="3oM_SC" value="body:" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgB" role="1PaTwD">
+          <property role="3oM_SC" value="try" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgC" role="1PaTwD">
+          <property role="3oM_SC" value="{" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgD" role="1PaTwD">
+          <property role="3oM_SC" value="..." />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgE" role="1PaTwD">
+          <property role="3oM_SC" value="}" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgF" role="1PaTwD">
+          <property role="3oM_SC" value="catch" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgG" role="1PaTwD">
+          <property role="3oM_SC" value="(Throwable" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgH" role="1PaTwD">
+          <property role="3oM_SC" value="t)" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgI" role="1PaTwD">
+          <property role="3oM_SC" value="{" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgJ" role="1PaTwD">
+          <property role="3oM_SC" value="throw" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgK" role="1PaTwD">
+          <property role="3oM_SC" value="SourceNodeFailures.attach(t," />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgL" role="1PaTwD">
+          <property role="3oM_SC" value="url);" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgM" role="1PaTwD">
+          <property role="3oM_SC" value="}" />
         </node>
       </node>
-      <node concept="TZ5HA" id="1xfJekm$af9" role="TZ5H$">
-        <node concept="1dT_AC" id="1xfJekm$afa" role="1dT_Ay">
-          <property role="1dT_AB" value="Plain Java, no MPS dependency at test runtime. The URL is computed during generation." />
+      <node concept="1PaTwC" id="1daRvsOewgN" role="1Vez_I">
+        <node concept="3oM_SD" id="1daRvsOewgO" role="1PaTwD">
+          <property role="3oM_SC" value="Plain" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgP" role="1PaTwD">
+          <property role="3oM_SC" value="Java," />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgQ" role="1PaTwD">
+          <property role="3oM_SC" value="no" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgR" role="1PaTwD">
+          <property role="3oM_SC" value="MPS" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgS" role="1PaTwD">
+          <property role="3oM_SC" value="dependency" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgT" role="1PaTwD">
+          <property role="3oM_SC" value="at" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgU" role="1PaTwD">
+          <property role="3oM_SC" value="test" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgV" role="1PaTwD">
+          <property role="3oM_SC" value="runtime." />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgW" role="1PaTwD">
+          <property role="3oM_SC" value="The" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgX" role="1PaTwD">
+          <property role="3oM_SC" value="URL" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgY" role="1PaTwD">
+          <property role="3oM_SC" value="is" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewgZ" role="1PaTwD">
+          <property role="3oM_SC" value="computed" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewh0" role="1PaTwD">
+          <property role="3oM_SC" value="during" />
+        </node>
+        <node concept="3oM_SD" id="1daRvsOewh1" role="1PaTwD">
+          <property role="3oM_SC" value="generation." />
         </node>
       </node>
     </node>
