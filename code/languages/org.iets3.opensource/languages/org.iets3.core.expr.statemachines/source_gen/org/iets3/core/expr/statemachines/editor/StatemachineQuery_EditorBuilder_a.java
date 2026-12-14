@@ -16,28 +16,23 @@ import jetbrains.mps.editor.runtime.style.StyleImpl;
 import org.iets3.core.base.editor.IETS3Styles_StyleSheet.iets3KeywordStyleClass;
 import com.mbeddr.mpsutil.grammarcells.runtime.IFlagModelAccess;
 import com.mbeddr.mpsutil.grammarcells.runtime.DefaultFlagModelAccess;
-import jetbrains.mps.openapi.editor.cells.CellActionType;
-import com.mbeddr.mpsutil.grammarcells.runtime.CellActionWithReadAccess;
 import com.mbeddr.mpsutil.grammarcells.runtime.GrammarCellsUtil;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Constant;
 import java.util.List;
 import jetbrains.mps.lang.editor.menus.MenuPart;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuItem;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuContext;
-import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
-import org.jetbrains.mps.openapi.language.SAbstractConcept;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
-import org.iets3.core.expr.base.plugin.EditorCustomizationConfigHelper;
-import jetbrains.mps.lang.editor.menus.transformation.MenuLocations;
-import com.mbeddr.mpsutil.grammarcells.runtime.menu.GrammarCellsSideTransformTransformationMenuItem;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
+import com.mbeddr.mpsutil.grammarcells.runtime.FlagSideTransformMenuItem;
 import org.jetbrains.annotations.Nullable;
-import jetbrains.mps.editor.runtime.selection.SelectionUtil;
+import org.iets3.core.expr.base.plugin.EditorCustomizationConfigHelper;
 import jetbrains.mps.nodeEditor.cellMenu.CompositeSubstituteInfo;
 import jetbrains.mps.nodeEditor.cellMenu.BasicCellContext;
 import jetbrains.mps.nodeEditor.cellMenu.SubstituteInfoPartExt;
 import jetbrains.mps.nodeEditor.cellMenu.SChildSubstituteInfoPartEx;
 import jetbrains.mps.lang.editor.generator.internal.AbstractCellMenuPart_ReplaceNode_CustomNodeConcept;
+import org.jetbrains.mps.openapi.language.SAbstractConcept;
 import jetbrains.mps.openapi.editor.menus.EditorMenuDescriptor;
 import jetbrains.mps.nodeEditor.cellMenu.CellContext;
 import jetbrains.mps.lang.editor.menus.EditorMenuDescriptorBase;
@@ -50,6 +45,7 @@ import org.iets3.core.base.editor.IETS3Styles_StyleSheet.iets3IdentifierStyleCla
 import jetbrains.mps.editor.runtime.style.StyleAttributes;
 import jetbrains.mps.nodeEditor.MPSFonts;
 import jetbrains.mps.nodeEditor.cellMenu.SPropertySubstituteInfo;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.IAttributeDescriptor;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import java.util.Objects;
@@ -58,6 +54,7 @@ import jetbrains.mps.nodeEditor.EditorManager;
 import jetbrains.mps.openapi.editor.update.AttributeKind;
 import jetbrains.mps.lang.editor.cellProviders.SingleRoleCellProvider;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
+import jetbrains.mps.openapi.editor.cells.CellActionType;
 import jetbrains.mps.editor.runtime.impl.cellActions.CellAction_DeleteSmart;
 import jetbrains.mps.openapi.editor.cells.DefaultSubstituteInfo;
 import jetbrains.mps.nodeEditor.cellMenu.SEmptyContainmentSubstituteInfo;
@@ -116,7 +113,7 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     return editorCell;
   }
   private EditorCell createCustomFactory_1() {
-    return createCustomFactory_0(getEditorContext(), myNode);
+    return createCustomFactory_0(getEditorContext(), getNode());
   }
   private EditorCell createAlternation_0() {
     boolean alternationCondition = true;
@@ -142,26 +139,13 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 
     final EditorCell cell = createConstant_0();
     EditorCell editorCell = ((_FunctionTypes._return_P0_E0<EditorCell>) () -> {
-      cell.setAction(CellActionType.DELETE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          IFlagModelAccess access = new DefaultFlagModelAccess(PROPS.observable$4F$u);
-          access.write(node, false);
-          GrammarCellsUtil.selectPrevNextOnSameLine(editorContext, true);
-        }
-      });
-      cell.setAction(CellActionType.BACKSPACE, new CellActionWithReadAccess() {
-        public void execute(EditorContext editorContext) {
-          IFlagModelAccess access = new DefaultFlagModelAccess(PROPS.observable$4F$u);
-          access.write(node, false);
-          GrammarCellsUtil.selectPrevNextOnSameLine(editorContext, false);
-        }
-      });
+      GrammarCellsUtil.setFlagDeleteActions(cell, myNode, new DefaultFlagModelAccess(PROPS.observable$4F$u));
       return cell;
     }).invoke();
     return editorCell;
   }
   private EditorCell createCustomFactory_3() {
-    return createCustomFactory_2(getEditorContext(), myNode);
+    return createCustomFactory_2(getEditorContext(), getNode());
   }
   private EditorCell createConstant_0() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "observable");
@@ -173,12 +157,9 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     return editorCell;
   }
   private EditorCell createSideTransformationSectionCell_0() {
-    SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "flag 'observable'") {
-      @Override
-      public List<MenuPart<TransformationMenuItem, TransformationMenuContext>> createMenuParts() {
-        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new GenericMenuPart_a0a0a0a_1());
-      }
-    };
+    List<MenuPart<TransformationMenuItem, TransformationMenuContext>> menuParts = new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>();
+    menuParts.add(new GenericMenuPart_a0a0a0a_1());
+    SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "flag 'observable'", menuParts);
     editorCell.setCellId("SideTransformationSectionCell_dgqmot_a0a0a");
     return editorCell;
   }
@@ -187,57 +168,21 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     @NotNull
     @Override
     public List<TransformationMenuItem> createItems(final TransformationMenuContext ctx) {
-      List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
-      final boolean isApplicable = new Object() {
-        public boolean query() {
-          final SNode node = ctx.getNode();
-          SAbstractConcept subconcept = SNodeOperations.getConcept(node);
+      IFlagModelAccess access = new DefaultFlagModelAccess(PROPS.observable$4F$u);
+      boolean applicable = !(access.read(ctx.getNode()));
+      applicable &= flagSideTransformCondition_mahzf5_a0a2a1s(ctx);
+      applicable &= GrammarCellsUtil.isFlagSideTransformLocationApplicable(ctx);
+      return (applicable ? ListSequence.fromListAndArray(new ArrayList<TransformationMenuItem>(), new FlagSideTransformMenuItem(ctx, CONCEPTS.StatemachineQuery$4e, "observable", "flag_observable", access) {
+        @Nullable
+        @Override
+        public String getShortDescriptionText(String pattern) {
+          SNode node = ctx.getNode();
+          String originalText = super.getShortDescriptionText(pattern);
           EditorContext editorContext = ctx.getEditorContext();
-          IFlagModelAccess access = new DefaultFlagModelAccess(PROPS.observable$4F$u);
-          boolean applicable = !(access.read(node));
-          applicable &= new Object() {
-            public boolean query() {
-              return EditorCustomizationConfigHelper.getConfig().isFlagCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.StatemachineQuery$4e, PROPS.observable$4F$u), subconcept, node, editorContext);
-            }
-          }.query();
-          applicable &= !(GrammarCellsUtil.isProperty(ctx.getEditorContext().getSelectedCell())) || ctx.getMenuLocation() != MenuLocations.RIGHT_SIDE_TRANSFORM;
-          return applicable;
+          String descriptiontext = EditorCustomizationConfigHelper.getConfig().getFlagCellDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.StatemachineQuery$4e, PROPS.observable$4F$u), originalText, editorContext);
+          return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : originalText);
         }
-      }.query();
-      if (isApplicable) {
-        GrammarCellsSideTransformTransformationMenuItem item = new GrammarCellsSideTransformTransformationMenuItem(ctx) {
-
-          @Nullable
-          @Override
-          public String getShortDescriptionText(String pattern) {
-            SNode node = ctx.getNode();
-            String originalText = super.getShortDescriptionText(pattern);
-            EditorContext editorContext = ctx.getEditorContext();
-            String descriptiontext = EditorCustomizationConfigHelper.getConfig().getFlagCellDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.StatemachineQuery$4e, PROPS.observable$4F$u), originalText, editorContext);
-            return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : originalText);
-          }
-          public String getMatchingText(String pattern) {
-            return "observable";
-          }
-
-          @Override
-          public void execute(@NotNull String pattern) {
-            doSubstitute(pattern);
-          }
-          public SNode doSubstitute(String pattern) {
-            SNode node = SNodeOperations.cast(ctx.getNode(), CONCEPTS.StatemachineQuery$4e);
-            IFlagModelAccess access = new DefaultFlagModelAccess(PROPS.observable$4F$u);
-            access.write(node, true);
-            SelectionUtil.selectLabelCellAnSetCaret(ctx.getEditorContext(), node, "flag_observable", -1);
-            return null;
-          }
-          public SAbstractConcept getOutputConcept() {
-            return CONCEPTS.StatemachineQuery$4e;
-          }
-        };
-        ListSequence.fromList(result).addElement(item);
-      }
-      return result;
+      }) : ListSequence.fromList(new ArrayList<TransformationMenuItem>()));
     }
   }
   private EditorCell createConstant_1() {
@@ -347,6 +292,12 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     protected String getNoTargetText() {
       return "<no expr>";
     }
+  }
+  private static boolean flagSideTransformCondition_mahzf5_a0a2a1s(final TransformationMenuContext ctx) {
+    final SNode node = ctx.getNode();
+    SAbstractConcept subconcept = SNodeOperations.getConcept(node);
+    EditorContext editorContext = ctx.getEditorContext();
+    return EditorCustomizationConfigHelper.getConfig().isFlagCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.StatemachineQuery$4e, PROPS.observable$4F$u), subconcept, node, editorContext);
   }
 
   private static final class PROPS {

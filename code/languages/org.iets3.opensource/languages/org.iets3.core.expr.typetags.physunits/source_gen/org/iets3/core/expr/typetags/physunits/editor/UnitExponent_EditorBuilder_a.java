@@ -135,7 +135,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     return editorCell;
   }
   private EditorCell createMathBase_1() {
-    return createMathBase_0(getEditorContext(), myNode);
+    return createMathBase_0(getEditorContext(), getNode());
   }
   private boolean _StyleParameter_QueryFunction_2n2r8s_a0a() {
     return false;
@@ -160,11 +160,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return !(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(myNode, LINKS.base$z8ie), CONCEPTS.UnitReference$Zo));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -220,8 +216,11 @@ import org.jetbrains.mps.openapi.language.SConcept;
     }).invoke();
     return editorCell;
   }
+  private boolean showWrapped_0() {
+    return !(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(myNode, LINKS.base$z8ie), CONCEPTS.UnitReference$Zo));
+  }
   private EditorCell createCustomFactory_1() {
-    return createCustomFactory_0(getEditorContext(), myNode);
+    return createCustomFactory_0(getEditorContext(), getNode());
   }
   private EditorCell createConstant_0() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "(");
@@ -240,7 +239,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     return editorCell;
   }
   private EditorCell createCustomFactory_3() {
-    return createCustomFactory_2(getEditorContext(), myNode);
+    return createCustomFactory_2(getEditorContext(), getNode());
   }
   private EditorCell createCustomFactory_4(final EditorContext editorContext, final SNode node) {
 
@@ -250,7 +249,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     return editorCell;
   }
   private EditorCell createCustomFactory_5() {
-    return createCustomFactory_4(getEditorContext(), myNode);
+    return createCustomFactory_4(getEditorContext(), getNode());
   }
   private EditorCell createRefNode_0() {
     SingleRoleCellProvider provider = new baseSingleRoleHandler_2n2r8s_a0b0a0(myNode, LINKS.base$z8ie, getEditorContext());
@@ -309,11 +308,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_6(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return !(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(myNode, LINKS.base$z8ie), CONCEPTS.UnitReference$Zo));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_1())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -369,8 +364,11 @@ import org.jetbrains.mps.openapi.language.SConcept;
     }).invoke();
     return editorCell;
   }
+  private boolean showWrapped_1() {
+    return !(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(myNode, LINKS.base$z8ie), CONCEPTS.UnitReference$Zo));
+  }
   private EditorCell createCustomFactory_7() {
-    return createCustomFactory_6(getEditorContext(), myNode);
+    return createCustomFactory_6(getEditorContext(), getNode());
   }
   private EditorCell createConstant_1() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, ")");
@@ -401,7 +399,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     return editorCell;
   }
   private EditorCell createCustomFactory_9() {
-    return createCustomFactory_8(getEditorContext(), myNode);
+    return createCustomFactory_8(getEditorContext(), getNode());
   }
   private EditorCell createRefNode_1() {
     SingleRoleCellProvider provider = new exponentSingleRoleHandler_2n2r8s_a0b0(myNode, LINKS.exponent$z83d, getEditorContext());
