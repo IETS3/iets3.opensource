@@ -449,81 +449,84 @@
   </root>
   <root nodeRef="r:dfaa2422-aef5-456d-a8cd-942c81b870e6(org.iets3.variability.configuration.base.intentions)/4259522020692665876">
     <file name="IntentionUtilConfiguration.java">
-      <node id="3078037810217113514" at="18,67,19,96" concept="9" />
-      <node id="3078037810217113532" at="19,96,20,233" concept="8" />
-      <node id="4668214249421809339" at="23,78,24,328" concept="8" />
-      <node id="4668214249421808342" at="27,79,28,332" concept="8" />
-      <node id="3078037810217113593" at="31,68,32,241" concept="8" />
-      <node id="5993062729027500328" at="35,67,36,76" concept="8" />
-      <node id="2052546787536290143" at="40,5,41,77" concept="7" />
-      <node id="2052546787536290148" at="42,89,43,55" concept="9" />
-      <node id="2052546787536290158" at="43,55,44,98" concept="7" />
-      <node id="2052546787536290166" at="44,98,45,130" concept="2" />
-      <node id="2052546787536290170" at="45,130,46,27" concept="9" />
-      <node id="2052546787536290175" at="46,27,47,113" concept="2" />
-      <node id="2052546787536290186" at="50,5,51,77" concept="7" />
-      <node id="2052546787536290191" at="52,90,53,155" concept="7" />
-      <node id="2052546787536290199" at="53,155,54,94" concept="7" />
-      <node id="2052546787536290204" at="54,94,55,69" concept="2" />
-      <node id="4259522020692665876" at="61,0,62,0" concept="11" trace="content$Wdfq" />
-      <node id="4259522020692665876" at="62,0,63,0" concept="11" trace="targetFeature$16lA" />
-      <node id="4259522020692665876" at="63,0,64,0" concept="11" trace="extendedFMC$tFbw" />
-      <node id="4259522020692665876" at="64,0,65,0" concept="11" trace="config$VWuN" />
-      <node id="4259522020692665876" at="65,0,66,0" concept="11" trace="root$XEj1" />
-      <node id="4259522020692665876" at="69,0,70,0" concept="11" trace="FeatureModelConfigurationBase$y8" />
-      <node id="4259522020692665876" at="70,0,71,0" concept="11" trace="FeatureModelInclude$Iq" />
-      <node id="4259522020692665876" at="71,0,72,0" concept="11" trace="FeatureModelConfigurationRef$kq" />
-      <node id="4259522020692665876" at="72,0,73,0" concept="11" trace="InlineFeatureConfigurationContent$P5" />
-      <node id="3078037810217113540" at="23,0,26,0" concept="12" trace="isApplicableReplaceWithUnspecifiedConfig#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="3078037810217113565" at="27,0,30,0" concept="12" trace="isApplicableInlineReferencedConfiguration#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="3078037810217113591" at="31,0,34,0" concept="12" trace="inheritancePreventsInlining#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="5993062729027500323" at="35,0,38,0" concept="12" trace="isApplicableAdaptToExtendedFMC#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="3078037810217113512" at="18,0,22,0" concept="12" trace="includeNotBoundByInheritance#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
-      <node id="2052546787536290186" at="51,77,56,7" concept="5" />
-      <node id="2052546787536290143" at="41,77,48,7" concept="5" />
-      <node id="2052546787536290186" at="49,5,57,5" concept="0" />
-      <node id="2052546787536290143" at="39,45,49,5" concept="0" />
-      <node id="2052546787536290221" at="39,0,59,0" concept="12" trace="doInlining#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <scope id="3078037810217113541" at="23,78,24,328" />
-      <scope id="3078037810217113566" at="27,79,28,332" />
-      <scope id="3078037810217113592" at="31,68,32,241" />
-      <scope id="5993062729027500327" at="35,67,36,76" />
-      <scope id="3078037810217113513" at="18,67,20,233" />
-      <scope id="3078037810217113540" at="23,0,26,0">
+      <node id="3078037810217113514" at="19,67,20,96" concept="9" />
+      <node id="3078037810217113532" at="20,96,21,233" concept="8" />
+      <node id="4668214249421809339" at="24,78,25,328" concept="8" />
+      <node id="4668214249421808342" at="28,79,29,332" concept="8" />
+      <node id="3078037810217113593" at="32,68,33,241" concept="8" />
+      <node id="5993062729027500328" at="36,67,37,76" concept="8" />
+      <node id="2052546787536290143" at="41,5,42,77" concept="7" />
+      <node id="2052546787536290148" at="43,89,44,55" concept="9" />
+      <node id="2052546787536290158" at="44,55,45,98" concept="7" />
+      <node id="2052546787536290166" at="45,98,46,130" concept="2" />
+      <node id="2052546787536290170" at="46,130,47,27" concept="9" />
+      <node id="2052546787536290175" at="47,27,48,113" concept="2" />
+      <node id="2052546787536290186" at="51,5,52,77" concept="7" />
+      <node id="2052546787536290191" at="53,90,54,155" concept="7" />
+      <node id="2052546787536290199" at="54,155,55,94" concept="7" />
+      <node id="2052546787536290204" at="55,94,56,69" concept="2" />
+      <node id="2324144008938445441" at="58,5,59,68" concept="9" />
+      <node id="2324144008938445454" at="59,68,60,141" concept="2" />
+      <node id="4259522020692665876" at="64,0,65,0" concept="11" trace="content$Wdfq" />
+      <node id="4259522020692665876" at="65,0,66,0" concept="11" trace="targetFeature$16lA" />
+      <node id="4259522020692665876" at="66,0,67,0" concept="11" trace="extendedFMC$tFbw" />
+      <node id="4259522020692665876" at="67,0,68,0" concept="11" trace="config$VWuN" />
+      <node id="4259522020692665876" at="68,0,69,0" concept="11" trace="root$XEj1" />
+      <node id="4259522020692665876" at="72,0,73,0" concept="11" trace="FeatureModelConfigurationBase$y8" />
+      <node id="4259522020692665876" at="73,0,74,0" concept="11" trace="FeatureModelInclude$Iq" />
+      <node id="4259522020692665876" at="74,0,75,0" concept="11" trace="FeatureModelConfigurationRef$kq" />
+      <node id="4259522020692665876" at="75,0,76,0" concept="11" trace="InlineFeatureConfigurationContent$P5" />
+      <node id="4259522020692665876" at="76,0,77,0" concept="11" trace="FeatureModelConfiguration$nE" />
+      <node id="3078037810217113540" at="24,0,27,0" concept="12" trace="isApplicableReplaceWithUnspecifiedConfig#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="3078037810217113565" at="28,0,31,0" concept="12" trace="isApplicableInlineReferencedConfiguration#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="3078037810217113591" at="32,0,35,0" concept="12" trace="inheritancePreventsInlining#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="5993062729027500323" at="36,0,39,0" concept="12" trace="isApplicableAdaptToExtendedFMC#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="3078037810217113512" at="19,0,23,0" concept="12" trace="includeNotBoundByInheritance#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="2052546787536290186" at="52,77,57,7" concept="5" />
+      <node id="2052546787536290143" at="42,77,49,7" concept="5" />
+      <node id="2052546787536290186" at="50,5,58,5" concept="0" />
+      <node id="2052546787536290143" at="40,45,50,5" concept="0" />
+      <node id="2052546787536290221" at="40,0,62,0" concept="12" trace="doInlining#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <scope id="3078037810217113541" at="24,78,25,328" />
+      <scope id="3078037810217113566" at="28,79,29,332" />
+      <scope id="3078037810217113592" at="32,68,33,241" />
+      <scope id="5993062729027500327" at="36,67,37,76" />
+      <scope id="3078037810217113513" at="19,67,21,233" />
+      <scope id="3078037810217113540" at="24,0,27,0">
         <var name="node" id="3078037810217113561" />
       </scope>
-      <scope id="3078037810217113565" at="27,0,30,0">
+      <scope id="3078037810217113565" at="28,0,31,0">
         <var name="node" id="3078037810217113587" />
       </scope>
-      <scope id="3078037810217113591" at="31,0,34,0">
+      <scope id="3078037810217113591" at="32,0,35,0">
         <var name="config" id="3078037810217113613" />
       </scope>
-      <scope id="5993062729027500323" at="35,0,38,0">
+      <scope id="5993062729027500323" at="36,0,39,0">
         <var name="fmc" id="5993062729027500334" />
       </scope>
-      <scope id="2052546787536290190" at="52,90,55,69">
+      <scope id="2052546787536290190" at="53,90,56,69">
         <var name="content" id="2052546787536290200" />
         <var name="root" id="2052546787536290192" />
       </scope>
-      <scope id="3078037810217113512" at="18,0,22,0">
+      <scope id="3078037810217113512" at="19,0,23,0">
         <var name="node" id="3078037810217113536" />
       </scope>
-      <scope id="2052546787536290147" at="42,89,47,113">
+      <scope id="2052546787536290147" at="43,89,48,113">
         <var name="copy" id="2052546787536290159" />
       </scope>
-      <scope id="2052546787536290186" at="50,5,56,7">
+      <scope id="2052546787536290186" at="51,5,57,7">
         <var name="fmcb" id="2052546787536290186" />
       </scope>
-      <scope id="2052546787536290143" at="40,5,48,7">
+      <scope id="2052546787536290143" at="41,5,49,7">
         <var name="fmcr" id="2052546787536290143" />
       </scope>
-      <scope id="2052546787536290142" at="39,45,57,5" />
-      <scope id="2052546787536290221" at="39,0,59,0">
+      <scope id="2052546787536290142" at="40,45,60,141" />
+      <scope id="2052546787536290221" at="40,0,62,0">
         <var name="node" id="2052546787536290213" />
       </scope>
-      <unit id="4259522020692665876" at="68,0,74,0" name="org.iets3.variability.configuration.base.intentions.IntentionUtilConfiguration$CONCEPTS" />
-      <unit id="4259522020692665876" at="60,0,67,0" name="org.iets3.variability.configuration.base.intentions.IntentionUtilConfiguration$LINKS" />
-      <unit id="4259522020692665876" at="17,0,75,0" name="org.iets3.variability.configuration.base.intentions.IntentionUtilConfiguration" />
+      <unit id="4259522020692665876" at="63,0,70,0" name="org.iets3.variability.configuration.base.intentions.IntentionUtilConfiguration$LINKS" />
+      <unit id="4259522020692665876" at="71,0,78,0" name="org.iets3.variability.configuration.base.intentions.IntentionUtilConfiguration$CONCEPTS" />
+      <unit id="4259522020692665876" at="18,0,79,0" name="org.iets3.variability.configuration.base.intentions.IntentionUtilConfiguration" />
     </file>
   </root>
   <root nodeRef="r:dfaa2422-aef5-456d-a8cd-942c81b870e6(org.iets3.variability.configuration.base.intentions)/4298344867142719863">

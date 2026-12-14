@@ -9,6 +9,7 @@ import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import org.iets3.variability.configuration.base.behavior.FeatureModelConfiguration__BehaviorDescriptor;
 import org.iets3.variability.configuration.base.behavior.FeatureModelConfigurationBase__BehaviorDescriptor;
 import org.iets3.variability.configuration.base.plugin.FeatureModelConfigurationConstraintsUtil;
+import org.iets3.variability.configuration.base.behavior.ConfigUpdateHelper;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SReferenceLink;
@@ -55,6 +56,8 @@ public class IntentionUtilConfiguration {
         SLinkOperations.setTarget(node, LINKS.content$Wdfq, content);
       }
     }
+    // the inlined content has to be evaluated by the solver (#2111)
+    ConfigUpdateHelper.runSolverSyncIfNotIgnored(SNodeOperations.getNodeAncestor(node, CONCEPTS.FeatureModelConfiguration$nE, false, false));
   }
 
   private static final class LINKS {
@@ -70,5 +73,6 @@ public class IntentionUtilConfiguration {
     /*package*/ static final SConcept FeatureModelInclude$Iq = MetaAdapterFactory.getConcept(0x165f1d0525064544L, 0x895e1424f54166ecL, 0x375cadc475172168L, "org.iets3.variability.featuremodel.base.structure.FeatureModelInclude");
     /*package*/ static final SConcept FeatureModelConfigurationRef$kq = MetaAdapterFactory.getConcept(0x71226ee2bbc445d2L, 0xa41d20b97237156cL, 0x5cf5c0d0479eed6aL, "org.iets3.variability.configuration.base.structure.FeatureModelConfigurationRef");
     /*package*/ static final SConcept InlineFeatureConfigurationContent$P5 = MetaAdapterFactory.getConcept(0x71226ee2bbc445d2L, 0xa41d20b97237156cL, 0x5cf5c0d0479f4bfcL, "org.iets3.variability.configuration.base.structure.InlineFeatureConfigurationContent");
+    /*package*/ static final SConcept FeatureModelConfiguration$nE = MetaAdapterFactory.getConcept(0x71226ee2bbc445d2L, 0xa41d20b97237156cL, 0x5cf5c0d0479ec915L, "org.iets3.variability.configuration.base.structure.FeatureModelConfiguration");
   }
 }
