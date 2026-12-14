@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 Format of the log is _loosely_ based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 The project does _not_ follow Semantic Versioning and the changes are documented in reverse chronological order, grouped by calendar month.
 
+## December 2026
+
+### Fixed
+- Variability: Intention "Inline referenced configuration" now triggers a solver run on the including configuration, so the inlined content is evaluated right away (#2111).
+
+
 ## November 2026
 
 ### Added
