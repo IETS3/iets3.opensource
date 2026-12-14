@@ -8,6 +8,9 @@
   <registry>
     <language id="2f7e2e35-6e74-4c43-9fa5-2465d68f5996" name="org.iets3.core.expr.collections">
       <concept id="5585772046594451299" name="org.iets3.core.expr.collections.structure.SumOp" flags="ng" index="2$5g5R" />
+      <concept id="8872269265520081293" name="org.iets3.core.expr.collections.structure.SetLiteral" flags="ng" index="2TO1xI">
+        <child id="8872269265520081294" name="elements" index="2TO1xH" />
+      </concept>
       <concept id="7554398283340640412" name="org.iets3.core.expr.collections.structure.MapOp" flags="ng" index="3iw6QE" />
       <concept id="7554398283340715406" name="org.iets3.core.expr.collections.structure.WhereOp" flags="ng" index="3izCyS" />
       <concept id="7554398283339850572" name="org.iets3.core.expr.collections.structure.FirstOp" flags="ng" index="3iB7TU" />
@@ -18,6 +21,13 @@
         <child id="7554398283339759320" name="elements" index="3iBYfI" />
       </concept>
       <concept id="7554398283339757344" name="org.iets3.core.expr.collections.structure.ListType" flags="ng" index="3iBYCm" />
+      <concept id="8448265401163111273" name="org.iets3.core.expr.collections.structure.KeyValuePair" flags="ng" index="1DGDZQ">
+        <child id="8448265401163111276" name="val" index="1DGDZN" />
+        <child id="8448265401163111274" name="key" index="1DGDZP" />
+      </concept>
+      <concept id="8448265401163111272" name="org.iets3.core.expr.collections.structure.MapLiteral" flags="ng" index="1DGDZR">
+        <child id="8448265401163120790" name="elements" index="1DGOg9" />
+      </concept>
     </language>
     <language id="cfaa4966-b7d5-4b69-b66a-309a6e1a7290" name="org.iets3.core.expr.base">
       <concept id="7971844778466793051" name="org.iets3.core.expr.base.structure.AltOption" flags="ng" index="2fGnzd">
@@ -2564,6 +2574,1145 @@
         </node>
         <node concept="30bdrP" id="2Z1i4cyBcW9" role="2S399l">
           <property role="30bdrQ" value="basement ventilation shaft next to the boiler room" />
+        </node>
+      </node>
+    </node>
+    <node concept="1aga60" id="2jwXzmhzprH" role="_iOnC">
+      <property role="TrG5h" value="adjustedThreshold" />
+      <node concept="1ahQXy" id="2jwXzmhzprJ" role="1ahQWs">
+        <property role="TrG5h" value="value" />
+        <node concept="mLuIC" id="2jwXzmhzprK" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzprL" role="1ahQWs">
+        <property role="TrG5h" value="offset" />
+        <node concept="mLuIC" id="2jwXzmhzprM" role="3ix9CU" />
+      </node>
+      <node concept="30dDZf" id="2jwXzmhzprN" role="1ahQXP">
+        <node concept="1afdae" id="2jwXzmhzprQ" role="30dEsF">
+          <ref role="1afue_" node="2jwXzmhzprJ" resolve="value" />
+        </node>
+        <node concept="1afdae" id="2jwXzmhzprR" role="30dEs_">
+          <ref role="1afue_" node="2jwXzmhzprL" resolve="offset" />
+        </node>
+      </node>
+    </node>
+    <node concept="1aga60" id="2jwXzmhzprS" role="_iOnC">
+      <property role="TrG5h" value="weightedSum" />
+      <node concept="1ahQXy" id="2jwXzmhzprU" role="1ahQWs">
+        <property role="TrG5h" value="w1" />
+        <node concept="mLuIC" id="2jwXzmhzprV" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzprW" role="1ahQWs">
+        <property role="TrG5h" value="w2" />
+        <node concept="mLuIC" id="2jwXzmhzprX" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzprY" role="1ahQWs">
+        <property role="TrG5h" value="w3" />
+        <node concept="mLuIC" id="2jwXzmhzprZ" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzps0" role="1ahQWs">
+        <property role="TrG5h" value="w4" />
+        <node concept="mLuIC" id="2jwXzmhzps1" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzps2" role="1ahQWs">
+        <property role="TrG5h" value="w5" />
+        <node concept="mLuIC" id="2jwXzmhzps3" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzps4" role="1ahQWs">
+        <property role="TrG5h" value="w6" />
+        <node concept="mLuIC" id="2jwXzmhzps5" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzps6" role="1ahQWs">
+        <property role="TrG5h" value="w7" />
+        <node concept="mLuIC" id="2jwXzmhzps7" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzps8" role="1ahQWs">
+        <property role="TrG5h" value="w8" />
+        <node concept="mLuIC" id="2jwXzmhzps9" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzpsa" role="1ahQWs">
+        <property role="TrG5h" value="w9" />
+        <node concept="mLuIC" id="2jwXzmhzpsb" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzpsc" role="1ahQWs">
+        <property role="TrG5h" value="w10" />
+        <node concept="mLuIC" id="2jwXzmhzpsd" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzpse" role="1ahQWs">
+        <property role="TrG5h" value="w11" />
+        <node concept="mLuIC" id="2jwXzmhzpsf" role="3ix9CU" />
+      </node>
+      <node concept="1ahQXy" id="2jwXzmhzpsg" role="1ahQWs">
+        <property role="TrG5h" value="w12" />
+        <node concept="mLuIC" id="2jwXzmhzpsh" role="3ix9CU" />
+      </node>
+      <node concept="30dDZf" id="2jwXzmhzpsi" role="1ahQXP">
+        <node concept="30dDZf" id="2jwXzmhzpsl" role="30dEsF">
+          <node concept="30dDZf" id="2jwXzmhzpso" role="30dEsF">
+            <node concept="30dDZf" id="2jwXzmhzpsr" role="30dEsF">
+              <node concept="30dDZf" id="2jwXzmhzpsu" role="30dEsF">
+                <node concept="30dDZf" id="2jwXzmhzpsx" role="30dEsF">
+                  <node concept="30dDZf" id="2jwXzmhzps$" role="30dEsF">
+                    <node concept="30dDZf" id="2jwXzmhzpsB" role="30dEsF">
+                      <node concept="30dDZf" id="2jwXzmhzpsE" role="30dEsF">
+                        <node concept="30dDZf" id="2jwXzmhzpsH" role="30dEsF">
+                          <node concept="30dDZf" id="2jwXzmhzpsK" role="30dEsF">
+                            <node concept="1afdae" id="2jwXzmhzpsN" role="30dEsF">
+                              <ref role="1afue_" node="2jwXzmhzprU" resolve="w1" />
+                            </node>
+                            <node concept="1afdae" id="2jwXzmhzpsO" role="30dEs_">
+                              <ref role="1afue_" node="2jwXzmhzprW" resolve="w2" />
+                            </node>
+                          </node>
+                          <node concept="1afdae" id="2jwXzmhzpsP" role="30dEs_">
+                            <ref role="1afue_" node="2jwXzmhzprY" resolve="w3" />
+                          </node>
+                        </node>
+                        <node concept="1afdae" id="2jwXzmhzpsQ" role="30dEs_">
+                          <ref role="1afue_" node="2jwXzmhzps0" resolve="w4" />
+                        </node>
+                      </node>
+                      <node concept="1afdae" id="2jwXzmhzpsR" role="30dEs_">
+                        <ref role="1afue_" node="2jwXzmhzps2" resolve="w5" />
+                      </node>
+                    </node>
+                    <node concept="1afdae" id="2jwXzmhzpsS" role="30dEs_">
+                      <ref role="1afue_" node="2jwXzmhzps4" resolve="w6" />
+                    </node>
+                  </node>
+                  <node concept="1afdae" id="2jwXzmhzpsT" role="30dEs_">
+                    <ref role="1afue_" node="2jwXzmhzps6" resolve="w7" />
+                  </node>
+                </node>
+                <node concept="1afdae" id="2jwXzmhzpsU" role="30dEs_">
+                  <ref role="1afue_" node="2jwXzmhzps8" resolve="w8" />
+                </node>
+              </node>
+              <node concept="1afdae" id="2jwXzmhzpsV" role="30dEs_">
+                <ref role="1afue_" node="2jwXzmhzpsa" resolve="w9" />
+              </node>
+            </node>
+            <node concept="1afdae" id="2jwXzmhzpsW" role="30dEs_">
+              <ref role="1afue_" node="2jwXzmhzpsc" resolve="w10" />
+            </node>
+          </node>
+          <node concept="1afdae" id="2jwXzmhzpsX" role="30dEs_">
+            <ref role="1afue_" node="2jwXzmhzpse" resolve="w11" />
+          </node>
+        </node>
+        <node concept="1afdae" id="2jwXzmhzpsY" role="30dEs_">
+          <ref role="1afue_" node="2jwXzmhzpsg" resolve="w12" />
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpsZ" role="_iOnC">
+      <property role="TrG5h" value="productInSum" />
+      <node concept="30dDZf" id="2jwXzmhzpt1" role="2lDidJ">
+        <node concept="30dDTi" id="2jwXzmhzpt4" role="30dEsF">
+          <node concept="30dDTi" id="2jwXzmhzpt7" role="30dEsF">
+            <node concept="30dDTi" id="2jwXzmhzpta" role="30dEsF">
+              <node concept="30dDTi" id="2jwXzmhzptd" role="30dEsF">
+                <node concept="30dDTi" id="2jwXzmhzptg" role="30dEsF">
+                  <node concept="_emDc" id="2jwXzmhzptj" role="30dEsF">
+                    <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                  </node>
+                  <node concept="_emDc" id="2jwXzmhzptk" role="30dEs_">
+                    <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                  </node>
+                </node>
+                <node concept="_emDc" id="2jwXzmhzptl" role="30dEs_">
+                  <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                </node>
+              </node>
+              <node concept="_emDc" id="2jwXzmhzptm" role="30dEs_">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+            </node>
+            <node concept="_emDc" id="2jwXzmhzptn" role="30dEs_">
+              <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+            </node>
+          </node>
+          <node concept="_emDc" id="2jwXzmhzpto" role="30dEs_">
+            <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+          </node>
+        </node>
+        <node concept="30dDTi" id="2jwXzmhzptp" role="30dEs_">
+          <node concept="_emDc" id="2jwXzmhzpts" role="30dEsF">
+            <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+          </node>
+          <node concept="_emDc" id="2jwXzmhzptt" role="30dEs_">
+            <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzptu" role="_iOnC">
+      <property role="TrG5h" value="comparisonOfSums" />
+      <node concept="30d7iD" id="2jwXzmhzptw" role="2lDidJ">
+        <node concept="30dDZf" id="2jwXzmhzptz" role="30dEsF">
+          <node concept="30dDZf" id="2jwXzmhzptA" role="30dEsF">
+            <node concept="30dDZf" id="2jwXzmhzptD" role="30dEsF">
+              <node concept="_emDc" id="2jwXzmhzptG" role="30dEsF">
+                <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+              </node>
+              <node concept="_emDc" id="2jwXzmhzptH" role="30dEs_">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+            </node>
+            <node concept="_emDc" id="2jwXzmhzptI" role="30dEs_">
+              <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+            </node>
+          </node>
+          <node concept="_emDc" id="2jwXzmhzptJ" role="30dEs_">
+            <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+          </node>
+        </node>
+        <node concept="30dDZf" id="2jwXzmhzptK" role="30dEs_">
+          <node concept="30dDZf" id="2jwXzmhzptN" role="30dEsF">
+            <node concept="30dDZf" id="2jwXzmhzptQ" role="30dEsF">
+              <node concept="_emDc" id="2jwXzmhzptT" role="30dEsF">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+              <node concept="_emDc" id="2jwXzmhzptU" role="30dEs_">
+                <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+              </node>
+            </node>
+            <node concept="_emDc" id="2jwXzmhzptV" role="30dEs_">
+              <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+            </node>
+          </node>
+          <node concept="_emDc" id="2jwXzmhzptW" role="30dEs_">
+            <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzptX" role="_iOnC">
+      <property role="TrG5h" value="negatedParenthesizedChain" />
+      <node concept="30deu6" id="2jwXzmhzptZ" role="2lDidJ">
+        <node concept="30czhn" id="2jwXzmhzpu2" role="30dEsF">
+          <node concept="30bsCy" id="2jwXzmhzpu4" role="2lDidJ">
+            <node concept="30deo4" id="2jwXzmhzpu6" role="2lDidJ">
+              <node concept="30deo4" id="2jwXzmhzpu9" role="30dEsF">
+                <node concept="30deo4" id="2jwXzmhzpuc" role="30dEsF">
+                  <node concept="30d7iD" id="2jwXzmhzpuf" role="30dEsF">
+                    <node concept="_emDc" id="2jwXzmhzpui" role="30dEsF">
+                      <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                    </node>
+                    <node concept="30bXRB" id="2jwXzmhzpuj" role="30dEs_">
+                      <property role="30bXRw" value="10" />
+                    </node>
+                  </node>
+                  <node concept="30d6GJ" id="2jwXzmhzpuk" role="30dEs_">
+                    <node concept="_emDc" id="2jwXzmhzpun" role="30dEsF">
+                      <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                    </node>
+                    <node concept="30bXRB" id="2jwXzmhzpuo" role="30dEs_">
+                      <property role="30bXRw" value="95" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="30cPrR" id="2jwXzmhzpup" role="30dEs_">
+                  <node concept="_emDc" id="2jwXzmhzpus" role="30dEsF">
+                    <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                  </node>
+                  <node concept="_emDc" id="2jwXzmhzput" role="30dEs_">
+                    <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                  </node>
+                </node>
+              </node>
+              <node concept="30d7iD" id="2jwXzmhzpuu" role="30dEs_">
+                <node concept="30dDZf" id="2jwXzmhzpux" role="30dEsF">
+                  <node concept="_emDc" id="2jwXzmhzpu$" role="30dEsF">
+                    <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                  </node>
+                  <node concept="_emDc" id="2jwXzmhzpu_" role="30dEs_">
+                    <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                  </node>
+                </node>
+                <node concept="30bXRB" id="2jwXzmhzpuA" role="30dEs_">
+                  <property role="30bXRw" value="100" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="30d6GJ" id="2jwXzmhzpuB" role="30dEs_">
+          <node concept="_emDc" id="2jwXzmhzpuE" role="30dEsF">
+            <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpuF" role="30dEs_">
+            <property role="30bXRw" value="40" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpuG" role="_iOnC">
+      <property role="TrG5h" value="sumsAsFunctionArguments" />
+      <node concept="1af_rf" id="2jwXzmhzpuI" role="2lDidJ">
+        <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+        <node concept="30dDZf" id="2jwXzmhzpuJ" role="1afhQ5">
+          <node concept="30dDZf" id="2jwXzmhzpuM" role="30dEsF">
+            <node concept="30dDZf" id="2jwXzmhzpuP" role="30dEsF">
+              <node concept="30dDTi" id="2jwXzmhzpuS" role="30dEsF">
+                <node concept="_emDc" id="2jwXzmhzpuV" role="30dEsF">
+                  <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                </node>
+                <node concept="30bXRB" id="2jwXzmhzpuW" role="30dEs_">
+                  <property role="30bXRw" value="1000" />
+                </node>
+              </node>
+              <node concept="30dDTi" id="2jwXzmhzpuX" role="30dEs_">
+                <node concept="_emDc" id="2jwXzmhzpv0" role="30dEsF">
+                  <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                </node>
+                <node concept="30bXRB" id="2jwXzmhzpv1" role="30dEs_">
+                  <property role="30bXRw" value="2000" />
+                </node>
+              </node>
+            </node>
+            <node concept="30bsCy" id="2jwXzmhzpv2" role="30dEs_">
+              <node concept="30dvUo" id="2jwXzmhzpv4" role="2lDidJ">
+                <node concept="_emDc" id="2jwXzmhzpv7" role="30dEsF">
+                  <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                </node>
+                <node concept="_emDc" id="2jwXzmhzpv8" role="30dEs_">
+                  <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="30dDTi" id="2jwXzmhzpv9" role="30dEs_">
+            <node concept="_emDc" id="2jwXzmhzpvc" role="30dEsF">
+              <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+            </node>
+            <node concept="_emDc" id="2jwXzmhzpvd" role="30dEs_">
+              <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+            </node>
+          </node>
+        </node>
+        <node concept="30dDZf" id="2jwXzmhzpve" role="1afhQ5">
+          <node concept="30dDZf" id="2jwXzmhzpvh" role="30dEsF">
+            <node concept="30dvUo" id="2jwXzmhzpvk" role="30dEsF">
+              <node concept="_emDc" id="2jwXzmhzpvn" role="30dEsF">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+              <node concept="_emDc" id="2jwXzmhzpvo" role="30dEs_">
+                <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+              </node>
+            </node>
+            <node concept="30dDTi" id="2jwXzmhzpvp" role="30dEs_">
+              <node concept="_emDc" id="2jwXzmhzpvs" role="30dEsF">
+                <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+              </node>
+              <node concept="30bXRB" id="2jwXzmhzpvt" role="30dEs_">
+                <property role="30bXRw" value="3" />
+              </node>
+            </node>
+          </node>
+          <node concept="30dDTi" id="2jwXzmhzpvu" role="30dEs_">
+            <node concept="_emDc" id="2jwXzmhzpvx" role="30dEsF">
+              <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+            </node>
+            <node concept="30bXRB" id="2jwXzmhzpvy" role="30dEs_">
+              <property role="30bXRw" value="4" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpvz" role="_iOnC">
+      <property role="TrG5h" value="nestedFunctionCalls" />
+      <node concept="1af_rf" id="2jwXzmhzpv_" role="2lDidJ">
+        <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+        <node concept="1af_rf" id="2jwXzmhzpvA" role="1afhQ5">
+          <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+          <node concept="1af_rf" id="2jwXzmhzpvB" role="1afhQ5">
+            <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+            <node concept="_emDc" id="2jwXzmhzpvC" role="1afhQ5">
+              <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+            </node>
+            <node concept="_emDc" id="2jwXzmhzpvD" role="1afhQ5">
+              <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+            </node>
+          </node>
+          <node concept="1af_rf" id="2jwXzmhzpvE" role="1afhQ5">
+            <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+            <node concept="_emDc" id="2jwXzmhzpvF" role="1afhQ5">
+              <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+            </node>
+            <node concept="_emDc" id="2jwXzmhzpvG" role="1afhQ5">
+              <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+            </node>
+          </node>
+        </node>
+        <node concept="1af_rf" id="2jwXzmhzpvH" role="1afhQ5">
+          <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+          <node concept="1af_rf" id="2jwXzmhzpvI" role="1afhQ5">
+            <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+            <node concept="30dDTi" id="2jwXzmhzpvJ" role="1afhQ5">
+              <node concept="_emDc" id="2jwXzmhzpvM" role="30dEsF">
+                <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+              </node>
+              <node concept="30bXRB" id="2jwXzmhzpvN" role="30dEs_">
+                <property role="30bXRw" value="2" />
+              </node>
+            </node>
+            <node concept="30dDTi" id="2jwXzmhzpvO" role="1afhQ5">
+              <node concept="_emDc" id="2jwXzmhzpvR" role="30dEsF">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+              <node concept="30bXRB" id="2jwXzmhzpvS" role="30dEs_">
+                <property role="30bXRw" value="3" />
+              </node>
+            </node>
+          </node>
+          <node concept="1af_rf" id="2jwXzmhzpvT" role="1afhQ5">
+            <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+            <node concept="30dDTi" id="2jwXzmhzpvU" role="1afhQ5">
+              <node concept="_emDc" id="2jwXzmhzpvX" role="30dEsF">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+              <node concept="30bXRB" id="2jwXzmhzpvY" role="30dEs_">
+                <property role="30bXRw" value="4" />
+              </node>
+            </node>
+            <node concept="30dDTi" id="2jwXzmhzpvZ" role="1afhQ5">
+              <node concept="_emDc" id="2jwXzmhzpw2" role="30dEsF">
+                <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+              </node>
+              <node concept="30bXRB" id="2jwXzmhzpw3" role="30dEs_">
+                <property role="30bXRw" value="5" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpw4" role="_iOnC">
+      <property role="TrG5h" value="callWithShortArguments" />
+      <node concept="1af_rf" id="2jwXzmhzpw6" role="2lDidJ">
+        <ref role="1afhQb" node="2jwXzmhzprS" resolve="weightedSum" />
+        <node concept="30bXRB" id="2jwXzmhzpw7" role="1afhQ5">
+          <property role="30bXRw" value="100000001" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpw8" role="1afhQ5">
+          <property role="30bXRw" value="100000002" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpw9" role="1afhQ5">
+          <property role="30bXRw" value="100000003" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwa" role="1afhQ5">
+          <property role="30bXRw" value="100000004" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwb" role="1afhQ5">
+          <property role="30bXRw" value="100000005" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwc" role="1afhQ5">
+          <property role="30bXRw" value="100000006" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwd" role="1afhQ5">
+          <property role="30bXRw" value="100000007" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwe" role="1afhQ5">
+          <property role="30bXRw" value="100000008" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwf" role="1afhQ5">
+          <property role="30bXRw" value="100000009" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwg" role="1afhQ5">
+          <property role="30bXRw" value="100000010" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwh" role="1afhQ5">
+          <property role="30bXRw" value="100000011" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwi" role="1afhQ5">
+          <property role="30bXRw" value="100000012" />
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpwj" role="_iOnC">
+      <property role="TrG5h" value="shortStringList" />
+      <node concept="3iBYfx" id="2jwXzmhzpwl" role="2lDidJ">
+        <node concept="30bdrP" id="2jwXzmhzpwm" role="3iBYfI">
+          <property role="30bdrQ" value="north" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwn" role="3iBYfI">
+          <property role="30bdrQ" value="south" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwo" role="3iBYfI">
+          <property role="30bdrQ" value="east" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwp" role="3iBYfI">
+          <property role="30bdrQ" value="west" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwq" role="3iBYfI">
+          <property role="30bdrQ" value="up" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwr" role="3iBYfI">
+          <property role="30bdrQ" value="down" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpws" role="3iBYfI">
+          <property role="30bdrQ" value="left" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwt" role="3iBYfI">
+          <property role="30bdrQ" value="right" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwu" role="3iBYfI">
+          <property role="30bdrQ" value="front" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwv" role="3iBYfI">
+          <property role="30bdrQ" value="back" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpww" role="3iBYfI">
+          <property role="30bdrQ" value="inside" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwx" role="3iBYfI">
+          <property role="30bdrQ" value="outside" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwy" role="3iBYfI">
+          <property role="30bdrQ" value="above" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwz" role="3iBYfI">
+          <property role="30bdrQ" value="below" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpw$" role="3iBYfI">
+          <property role="30bdrQ" value="near" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpw_" role="3iBYfI">
+          <property role="30bdrQ" value="far" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwA" role="3iBYfI">
+          <property role="30bdrQ" value="top" />
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpwB" role="3iBYfI">
+          <property role="30bdrQ" value="bottom" />
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpwC" role="_iOnC">
+      <property role="TrG5h" value="listWithOneComplexElement" />
+      <node concept="3iBYfx" id="2jwXzmhzpwE" role="2lDidJ">
+        <node concept="30bXRB" id="2jwXzmhzpwF" role="3iBYfI">
+          <property role="30bXRw" value="1001" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwG" role="3iBYfI">
+          <property role="30bXRw" value="1002" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwH" role="3iBYfI">
+          <property role="30bXRw" value="1003" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwI" role="3iBYfI">
+          <property role="30bXRw" value="1004" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwJ" role="3iBYfI">
+          <property role="30bXRw" value="1005" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwK" role="3iBYfI">
+          <property role="30bXRw" value="1006" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwL" role="3iBYfI">
+          <property role="30bXRw" value="1007" />
+        </node>
+        <node concept="30dDZf" id="2jwXzmhzpwM" role="3iBYfI">
+          <node concept="_emDc" id="2jwXzmhzpwP" role="30dEsF">
+            <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpwQ" role="30dEs_">
+            <property role="30bXRw" value="1" />
+          </node>
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwR" role="3iBYfI">
+          <property role="30bXRw" value="1008" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwS" role="3iBYfI">
+          <property role="30bXRw" value="1009" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwT" role="3iBYfI">
+          <property role="30bXRw" value="1010" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwU" role="3iBYfI">
+          <property role="30bXRw" value="1011" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwV" role="3iBYfI">
+          <property role="30bXRw" value="1012" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwW" role="3iBYfI">
+          <property role="30bXRw" value="1013" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpwX" role="3iBYfI">
+          <property role="30bXRw" value="1014" />
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpwY" role="_iOnC">
+      <property role="TrG5h" value="listOfLists" />
+      <node concept="3iBYfx" id="2jwXzmhzpx0" role="2lDidJ">
+        <node concept="3iBYfx" id="2jwXzmhzpx1" role="3iBYfI">
+          <node concept="30bXRB" id="2jwXzmhzpx2" role="3iBYfI">
+            <property role="30bXRw" value="1" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx3" role="3iBYfI">
+            <property role="30bXRw" value="2" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx4" role="3iBYfI">
+            <property role="30bXRw" value="3" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx5" role="3iBYfI">
+            <property role="30bXRw" value="4" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx6" role="3iBYfI">
+            <property role="30bXRw" value="5" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx7" role="3iBYfI">
+            <property role="30bXRw" value="6" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx8" role="3iBYfI">
+            <property role="30bXRw" value="7" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx9" role="3iBYfI">
+            <property role="30bXRw" value="8" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxa" role="3iBYfI">
+            <property role="30bXRw" value="9" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxb" role="3iBYfI">
+            <property role="30bXRw" value="10" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxc" role="3iBYfI">
+            <property role="30bXRw" value="11" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxd" role="3iBYfI">
+            <property role="30bXRw" value="12" />
+          </node>
+        </node>
+        <node concept="3iBYfx" id="2jwXzmhzpxe" role="3iBYfI">
+          <node concept="30bXRB" id="2jwXzmhzpxf" role="3iBYfI">
+            <property role="30bXRw" value="13" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxg" role="3iBYfI">
+            <property role="30bXRw" value="14" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxh" role="3iBYfI">
+            <property role="30bXRw" value="15" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxi" role="3iBYfI">
+            <property role="30bXRw" value="16" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxj" role="3iBYfI">
+            <property role="30bXRw" value="17" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxk" role="3iBYfI">
+            <property role="30bXRw" value="18" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxl" role="3iBYfI">
+            <property role="30bXRw" value="19" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxm" role="3iBYfI">
+            <property role="30bXRw" value="20" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxn" role="3iBYfI">
+            <property role="30bXRw" value="21" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxo" role="3iBYfI">
+            <property role="30bXRw" value="22" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxp" role="3iBYfI">
+            <property role="30bXRw" value="23" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxq" role="3iBYfI">
+            <property role="30bXRw" value="24" />
+          </node>
+        </node>
+        <node concept="3iBYfx" id="2jwXzmhzpxr" role="3iBYfI">
+          <node concept="30bXRB" id="2jwXzmhzpxs" role="3iBYfI">
+            <property role="30bXRw" value="25" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxt" role="3iBYfI">
+            <property role="30bXRw" value="26" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxu" role="3iBYfI">
+            <property role="30bXRw" value="27" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxv" role="3iBYfI">
+            <property role="30bXRw" value="28" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxw" role="3iBYfI">
+            <property role="30bXRw" value="29" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxx" role="3iBYfI">
+            <property role="30bXRw" value="30" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxy" role="3iBYfI">
+            <property role="30bXRw" value="31" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxz" role="3iBYfI">
+            <property role="30bXRw" value="32" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx$" role="3iBYfI">
+            <property role="30bXRw" value="33" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpx_" role="3iBYfI">
+            <property role="30bXRw" value="34" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxA" role="3iBYfI">
+            <property role="30bXRw" value="35" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpxB" role="3iBYfI">
+            <property role="30bXRw" value="36" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpxC" role="_iOnC">
+      <property role="TrG5h" value="longSetLiteral" />
+      <node concept="2TO1xI" id="2jwXzmhzpxE" role="2lDidJ">
+        <node concept="30bXRB" id="2jwXzmhzpxF" role="2TO1xH">
+          <property role="30bXRw" value="2001" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxG" role="2TO1xH">
+          <property role="30bXRw" value="2002" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxH" role="2TO1xH">
+          <property role="30bXRw" value="2003" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxI" role="2TO1xH">
+          <property role="30bXRw" value="2004" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxJ" role="2TO1xH">
+          <property role="30bXRw" value="2005" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxK" role="2TO1xH">
+          <property role="30bXRw" value="2006" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxL" role="2TO1xH">
+          <property role="30bXRw" value="2007" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxM" role="2TO1xH">
+          <property role="30bXRw" value="2008" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxN" role="2TO1xH">
+          <property role="30bXRw" value="2009" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxO" role="2TO1xH">
+          <property role="30bXRw" value="2010" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxP" role="2TO1xH">
+          <property role="30bXRw" value="2011" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxQ" role="2TO1xH">
+          <property role="30bXRw" value="2012" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxR" role="2TO1xH">
+          <property role="30bXRw" value="2013" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxS" role="2TO1xH">
+          <property role="30bXRw" value="2014" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxT" role="2TO1xH">
+          <property role="30bXRw" value="2015" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxU" role="2TO1xH">
+          <property role="30bXRw" value="2016" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxV" role="2TO1xH">
+          <property role="30bXRw" value="2017" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxW" role="2TO1xH">
+          <property role="30bXRw" value="2018" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxX" role="2TO1xH">
+          <property role="30bXRw" value="2019" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxY" role="2TO1xH">
+          <property role="30bXRw" value="2020" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpxZ" role="2TO1xH">
+          <property role="30bXRw" value="2021" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpy0" role="2TO1xH">
+          <property role="30bXRw" value="2022" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpy1" role="2TO1xH">
+          <property role="30bXRw" value="2023" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpy2" role="2TO1xH">
+          <property role="30bXRw" value="2024" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpy3" role="2TO1xH">
+          <property role="30bXRw" value="2025" />
+        </node>
+        <node concept="30bXRB" id="2jwXzmhzpy4" role="2TO1xH">
+          <property role="30bXRw" value="2026" />
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpy5" role="_iOnC">
+      <property role="TrG5h" value="longMapLiteral" />
+      <node concept="1DGDZR" id="2jwXzmhzpy7" role="2lDidJ">
+        <node concept="1DGDZQ" id="2jwXzmhzpy8" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyb" role="1DGDZP">
+            <property role="30bdrQ" value="north" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpyc" role="1DGDZN">
+            <property role="30bXRw" value="3000" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpyd" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyg" role="1DGDZP">
+            <property role="30bdrQ" value="south" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpyh" role="1DGDZN">
+            <property role="30bXRw" value="3001" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpyi" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyl" role="1DGDZP">
+            <property role="30bdrQ" value="east" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpym" role="1DGDZN">
+            <property role="30bXRw" value="3002" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpyn" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyq" role="1DGDZP">
+            <property role="30bdrQ" value="west" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpyr" role="1DGDZN">
+            <property role="30bXRw" value="3003" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpys" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyv" role="1DGDZP">
+            <property role="30bdrQ" value="up" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpyw" role="1DGDZN">
+            <property role="30bXRw" value="3004" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpyx" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpy$" role="1DGDZP">
+            <property role="30bdrQ" value="down" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpy_" role="1DGDZN">
+            <property role="30bXRw" value="3005" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpyA" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyD" role="1DGDZP">
+            <property role="30bdrQ" value="left" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpyE" role="1DGDZN">
+            <property role="30bXRw" value="3006" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpyF" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyI" role="1DGDZP">
+            <property role="30bdrQ" value="right" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpyJ" role="1DGDZN">
+            <property role="30bXRw" value="3007" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpyK" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyN" role="1DGDZP">
+            <property role="30bdrQ" value="front" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpyO" role="1DGDZN">
+            <property role="30bXRw" value="3008" />
+          </node>
+        </node>
+        <node concept="1DGDZQ" id="2jwXzmhzpyP" role="1DGOg9">
+          <node concept="30bdrP" id="2jwXzmhzpyS" role="1DGDZP">
+            <property role="30bdrQ" value="back" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzpyT" role="1DGDZN">
+            <property role="30bXRw" value="3009" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpyU" role="_iOnC">
+      <property role="TrG5h" value="unbreakableStringLiteral" />
+      <node concept="30bdrP" id="2jwXzmhzpyW" role="2lDidJ">
+        <property role="30bdrQ" value="This string literal is longer than the line, and as a single cell it has no place where a line break could be inserted, so it has to overflow" />
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzpyX" role="_iOnC">
+      <property role="TrG5h" value="longLambdaBodies" />
+      <node concept="1QScDb" id="2jwXzmhzpyZ" role="2lDidJ">
+        <node concept="2$5g5R" id="2jwXzmhzpz2" role="1QScD9" />
+        <node concept="1QScDb" id="2jwXzmhzpz3" role="2lDidJ">
+          <node concept="3iw6QE" id="2jwXzmhzpz6" role="1QScD9">
+            <node concept="3izI60" id="2jwXzmhzpza" role="2lDidJ">
+              <node concept="30dDZf" id="2jwXzmhzpzc" role="2lDidJ">
+                <node concept="30dDZf" id="2jwXzmhzpzf" role="30dEsF">
+                  <node concept="30dDZf" id="2jwXzmhzpzi" role="30dEsF">
+                    <node concept="30dDZf" id="2jwXzmh$7sA" role="30dEsF">
+                      <node concept="30dDZf" id="2jwXzmh$7sD" role="30dEsF">
+                        <node concept="30dDTi" id="2jwXzmh$7sG" role="30dEsF">
+                          <node concept="3izPEI" id="2jwXzmh$7sJ" role="30dEsF" />
+                          <node concept="_emDc" id="2jwXzmh$7sK" role="30dEs_">
+                            <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                          </node>
+                        </node>
+                        <node concept="30dDTi" id="2jwXzmh$7sL" role="30dEs_">
+                          <node concept="_emDc" id="2jwXzmh$7sO" role="30dEsF">
+                            <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                          </node>
+                          <node concept="_emDc" id="2jwXzmh$7sP" role="30dEs_">
+                            <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                          </node>
+                        </node>
+                      </node>
+                      <node concept="30dDTi" id="2jwXzmh$7sQ" role="30dEs_">
+                        <node concept="3izPEI" id="2jwXzmh$7sT" role="30dEsF" />
+                        <node concept="_emDc" id="2jwXzmh$7sU" role="30dEs_">
+                          <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="_emDc" id="2jwXzmh$7sV" role="30dEs_">
+                      <ref role="_emDf" node="2Z1i4cyBcSm" resolve="longArithmeticSum" />
+                    </node>
+                  </node>
+                  <node concept="30dDTi" id="2jwXzmhzpzv" role="30dEs_">
+                    <node concept="_emDc" id="2jwXzmh$7sW" role="30dEsF">
+                      <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                    </node>
+                    <node concept="30bXRB" id="2jwXzmh$7sX" role="30dEs_">
+                      <property role="30bXRw" value="3" />
+                    </node>
+                  </node>
+                </node>
+                <node concept="30dDTi" id="2jwXzmh$7sY" role="30dEs_">
+                  <node concept="_emDc" id="2jwXzmh$7t1" role="30dEsF">
+                    <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                  </node>
+                  <node concept="30bXRB" id="2jwXzmh$7t2" role="30dEs_">
+                    <property role="30bXRw" value="4" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="1QScDb" id="2jwXzmhzpz_" role="2lDidJ">
+            <node concept="3izCyS" id="2jwXzmhzpzC" role="1QScD9">
+              <node concept="3izI60" id="2jwXzmhzpzG" role="2lDidJ">
+                <node concept="30deo4" id="2jwXzmhzpzI" role="2lDidJ">
+                  <node concept="30deo4" id="2jwXzmhzpzL" role="30dEsF">
+                    <node concept="30deo4" id="2jwXzmhzpzO" role="30dEsF">
+                      <node concept="30d7iD" id="2jwXzmhzpzR" role="30dEsF">
+                        <node concept="3izPEI" id="2jwXzmhzpzU" role="30dEsF" />
+                        <node concept="_emDc" id="2jwXzmhzpzV" role="30dEs_">
+                          <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                        </node>
+                      </node>
+                      <node concept="30d6GJ" id="2jwXzmhzpzW" role="30dEs_">
+                        <node concept="3izPEI" id="2jwXzmhzpzZ" role="30dEsF" />
+                        <node concept="_emDc" id="2jwXzmhzp$0" role="30dEs_">
+                          <ref role="_emDf" node="2Z1i4cyBcSm" resolve="longArithmeticSum" />
+                        </node>
+                      </node>
+                    </node>
+                    <node concept="30cPrR" id="2jwXzmhzp$1" role="30dEs_">
+                      <node concept="3izPEI" id="2jwXzmhzp$4" role="30dEsF" />
+                      <node concept="30dDZf" id="2jwXzmhzp$5" role="30dEs_">
+                        <node concept="_emDc" id="2jwXzmhzp$8" role="30dEsF">
+                          <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                        </node>
+                        <node concept="_emDc" id="2jwXzmhzp$9" role="30dEs_">
+                          <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                        </node>
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="30d6GJ" id="2jwXzmhzp$a" role="30dEs_">
+                    <node concept="30dDTi" id="2jwXzmhzp$d" role="30dEsF">
+                      <node concept="3izPEI" id="2jwXzmhzp$g" role="30dEsF" />
+                      <node concept="30bXRB" id="2jwXzmhzp$h" role="30dEs_">
+                        <property role="30bXRw" value="2" />
+                      </node>
+                    </node>
+                    <node concept="30dDTi" id="2jwXzmhzp$i" role="30dEs_">
+                      <node concept="_emDc" id="2jwXzmhzp$l" role="30dEsF">
+                        <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                      </node>
+                      <node concept="_emDc" id="2jwXzmhzp$m" role="30dEs_">
+                        <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                      </node>
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="_emDc" id="2jwXzmhzp$n" role="2lDidJ">
+              <ref role="_emDf" node="2Z1i4cyBcTT" resolve="longListLiteral" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1aga60" id="2jwXzmhzp$o" role="_iOnC">
+      <property role="TrG5h" value="blockWithLongLines" />
+      <node concept="1ahQXy" id="2jwXzmhzp$q" role="1ahQWs">
+        <property role="TrG5h" value="measuredValue" />
+        <node concept="mLuIC" id="2jwXzmhzp$r" role="3ix9CU" />
+      </node>
+      <node concept="1aduha" id="2jwXzmhzp$s" role="1ahQXP">
+        <node concept="1adJid" id="2jwXzmhzp$t" role="1aduh9">
+          <property role="TrG5h" value="scaledMeasurement" />
+          <node concept="30dDZf" id="2jwXzmhzp$v" role="2lDidJ">
+            <node concept="30dDZf" id="2jwXzmhzp$y" role="30dEsF">
+              <node concept="30dDZf" id="2jwXzmhzp$_" role="30dEsF">
+                <node concept="30dDTi" id="2jwXzmhzp$C" role="30dEsF">
+                  <node concept="1afdae" id="2jwXzmhzp$F" role="30dEsF">
+                    <ref role="1afue_" node="2jwXzmhzp$q" resolve="measuredValue" />
+                  </node>
+                  <node concept="_emDc" id="2jwXzmhzp$G" role="30dEs_">
+                    <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                  </node>
+                </node>
+                <node concept="30dDTi" id="2jwXzmhzp$H" role="30dEs_">
+                  <node concept="1afdae" id="2jwXzmhzp$K" role="30dEsF">
+                    <ref role="1afue_" node="2jwXzmhzp$q" resolve="measuredValue" />
+                  </node>
+                  <node concept="_emDc" id="2jwXzmhzp$L" role="30dEs_">
+                    <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                  </node>
+                </node>
+              </node>
+              <node concept="30dDTi" id="2jwXzmhzp$M" role="30dEs_">
+                <node concept="_emDc" id="2jwXzmhzp$P" role="30dEsF">
+                  <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                </node>
+                <node concept="_emDc" id="2jwXzmhzp$Q" role="30dEs_">
+                  <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                </node>
+              </node>
+            </node>
+            <node concept="_emDc" id="2jwXzmhzp$R" role="30dEs_">
+              <ref role="_emDf" node="2Z1i4cyBcSm" resolve="longArithmeticSum" />
+            </node>
+          </node>
+        </node>
+        <node concept="1adJid" id="2jwXzmhzp$S" role="1aduh9">
+          <property role="TrG5h" value="shiftedMeasurement" />
+          <node concept="30dvUo" id="2jwXzmhzp$U" role="2lDidJ">
+            <node concept="30dvUo" id="2jwXzmhzp$X" role="30dEsF">
+              <node concept="30dvUo" id="2jwXzmhzp_0" role="30dEsF">
+                <node concept="1adzI2" id="2jwXzmhzp_3" role="30dEsF">
+                  <ref role="1adwt6" node="2jwXzmhzp$t" resolve="scaledMeasurement" />
+                </node>
+                <node concept="_emDc" id="2jwXzmhzp_4" role="30dEs_">
+                  <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                </node>
+              </node>
+              <node concept="_emDc" id="2jwXzmhzp_5" role="30dEs_">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+            </node>
+            <node concept="1af_rf" id="2jwXzmhzp_6" role="30dEs_">
+              <ref role="1afhQb" node="2jwXzmhzprH" resolve="adjustedThreshold" />
+              <node concept="_emDc" id="2jwXzmhzp_7" role="1afhQ5">
+                <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+              </node>
+              <node concept="_emDc" id="2jwXzmhzp_8" role="1afhQ5">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="30dDTi" id="2jwXzmhzp_9" role="1aduh9">
+          <node concept="1adzI2" id="2jwXzmhzp_c" role="30dEsF">
+            <ref role="1adwt6" node="2jwXzmhzp$S" resolve="shiftedMeasurement" />
+          </node>
+          <node concept="30bXRB" id="2jwXzmhzp_d" role="30dEs_">
+            <property role="30bXRw" value="2" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="1aga60" id="2jwXzmhzp_e" role="_iOnC">
+      <property role="TrG5h" value="describeHumidity" />
+      <node concept="1ahQXy" id="2jwXzmhzp_g" role="1ahQWs">
+        <property role="TrG5h" value="relativeHumidity" />
+        <node concept="mLuIC" id="2jwXzmhzp_h" role="3ix9CU" />
+      </node>
+      <node concept="39w5ZF" id="2jwXzmhzp_i" role="1ahQXP">
+        <node concept="30d7iD" id="2jwXzmhzp_m" role="39w5ZE">
+          <node concept="1afdae" id="2jwXzmhzp_p" role="30dEsF">
+            <ref role="1afue_" node="2jwXzmhzp_g" resolve="relativeHumidity" />
+          </node>
+          <node concept="_emDc" id="2jwXzmhzp_q" role="30dEs_">
+            <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+          </node>
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzp_r" role="39w5ZG">
+          <property role="30bdrQ" value="too humid" />
+        </node>
+        <node concept="pf3Wd" id="2jwXzmhzp_s" role="pf3W8">
+          <node concept="39w5ZF" id="2jwXzmhzp_u" role="2lDidJ">
+            <node concept="30d7iD" id="2jwXzmhzp_y" role="39w5ZE">
+              <node concept="1afdae" id="2jwXzmhzp__" role="30dEsF">
+                <ref role="1afue_" node="2jwXzmhzp_g" resolve="relativeHumidity" />
+              </node>
+              <node concept="30dvUo" id="2jwXzmhzp_A" role="30dEs_">
+                <node concept="_emDc" id="2jwXzmhzp_D" role="30dEsF">
+                  <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                </node>
+                <node concept="30bXRB" id="2jwXzmhzp_E" role="30dEs_">
+                  <property role="30bXRw" value="20" />
+                </node>
+              </node>
+            </node>
+            <node concept="30dDZf" id="2jwXzmhzp_F" role="39w5ZG">
+              <node concept="30bdrP" id="2jwXzmhzp_I" role="30dEsF">
+                <property role="30bdrQ" value="humid, but still below the configured maximum humidity threshold of " />
+              </node>
+              <node concept="_emDc" id="2jwXzmhzp_J" role="30dEs_">
+                <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+              </node>
+            </node>
+            <node concept="pf3Wd" id="2jwXzmhzp_K" role="pf3W8">
+              <node concept="30bdrP" id="2jwXzmhzp_M" role="2lDidJ">
+                <property role="30bdrQ" value="comfortable" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="2zPypq" id="2jwXzmhzp_N" role="_iOnC">
+      <property role="TrG5h" value="ifAsOperand" />
+      <node concept="30dDZf" id="2jwXzmhzp_P" role="2lDidJ">
+        <node concept="30dDZf" id="2jwXzmhzp_S" role="30dEsF">
+          <node concept="30bdrP" id="2jwXzmhzp_V" role="30dEsF">
+            <property role="30bdrQ" value="The current temperature is " />
+          </node>
+          <node concept="30bsCy" id="2jwXzmhzp_W" role="30dEs_">
+            <node concept="39w5ZF" id="2jwXzmhzp_Y" role="2lDidJ">
+              <node concept="30d7iD" id="2jwXzmhzpA2" role="39w5ZE">
+                <node concept="_emDc" id="2jwXzmhzpA5" role="30dEsF">
+                  <ref role="_emDf" node="2Z1i4cyBcSg" resolve="baseTemperatureThreshold" />
+                </node>
+                <node concept="_emDc" id="2jwXzmhzpA6" role="30dEs_">
+                  <ref role="_emDf" node="2Z1i4cyBcSj" resolve="maximumHumidityThreshold" />
+                </node>
+              </node>
+              <node concept="30bdrP" id="2jwXzmhzpA7" role="39w5ZG">
+                <property role="30bdrQ" value="above the humidity threshold" />
+              </node>
+              <node concept="pf3Wd" id="2jwXzmhzpA8" role="pf3W8">
+                <node concept="30bdrP" id="2jwXzmhzpAa" role="2lDidJ">
+                  <property role="30bdrQ" value="below the humidity threshold" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="30bdrP" id="2jwXzmhzpAb" role="30dEs_">
+          <property role="30bdrQ" value=" according to the configured thresholds" />
         </node>
       </node>
     </node>
