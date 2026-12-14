@@ -4,7 +4,7 @@ mpsQaVersion = "2025.1.1486.22468db"
 # if you want to build against a specific mbeddr branch, prepend it here with a dot.
 # NOTE: instances of '/' in the branch name need to be replaced by '-'
 # example: mbeddrVersion="feature-my_new_feature.2023.2.+"
-mbeddrVersion = "2025.1.27027.ccc9744"
+mbeddrVersion = "2025.1.27033.0dbbd90"
 
 jbr = "21.0.6-b895.109"
 
