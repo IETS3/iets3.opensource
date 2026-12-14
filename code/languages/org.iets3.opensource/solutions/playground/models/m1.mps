@@ -3432,12 +3432,6 @@
         </node>
       </node>
     </node>
-    <node concept="2zPypq" id="2jwXzmhzpyU" role="_iOnC">
-      <property role="TrG5h" value="unbreakableStringLiteral" />
-      <node concept="30bdrP" id="2jwXzmhzpyW" role="2lDidJ">
-        <property role="30bdrQ" value="This string literal is longer than the line, and as a single cell it has no place where a line break could be inserted, so it has to overflow" />
-      </node>
-    </node>
     <node concept="2zPypq" id="2jwXzmhzpyX" role="_iOnC">
       <property role="TrG5h" value="longLambdaBodies" />
       <node concept="1QScDb" id="2jwXzmhzpyZ" role="2lDidJ">
@@ -3714,6 +3708,15 @@
         <node concept="30bdrP" id="2jwXzmhzpAb" role="30dEs_">
           <property role="30bdrQ" value=" according to the configured thresholds" />
         </node>
+      </node>
+    </node>
+  </node>
+  <node concept="_iOnV" id="2jwXzmhTQMs">
+    <property role="TrG5h" value="LongLinesOverflow" />
+    <node concept="2zPypq" id="2jwXzmhTQMt" role="_iOnC">
+      <property role="TrG5h" value="unbreakableStringLiteral" />
+      <node concept="30bdrP" id="2jwXzmhTQMv" role="2lDidJ">
+        <property role="30bdrQ" value="This string literal is longer than the line, and as a single cell it has no place where a line break could be inserted, so it has to overflow" />
       </node>
     </node>
   </node>
