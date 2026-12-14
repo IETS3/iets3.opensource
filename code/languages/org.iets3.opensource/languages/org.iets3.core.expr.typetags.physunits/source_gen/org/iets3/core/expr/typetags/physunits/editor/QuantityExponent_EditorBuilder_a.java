@@ -160,11 +160,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return !(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(myNode, LINKS.base$4f1J), CONCEPTS.QuantityReference$ba));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -219,6 +215,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_0() {
+    return !(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(myNode, LINKS.base$4f1J), CONCEPTS.QuantityReference$ba));
   }
   private EditorCell createCustomFactory_1() {
     return createCustomFactory_0(getEditorContext(), getNode());
@@ -309,11 +308,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_6(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return !(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(myNode, LINKS.base$4f1J), CONCEPTS.QuantityReference$ba));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_1())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -368,6 +363,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_1() {
+    return !(SNodeOperations.isInstanceOf(SLinkOperations.getTarget(myNode, LINKS.base$4f1J), CONCEPTS.QuantityReference$ba));
   }
   private EditorCell createCustomFactory_7() {
     return createCustomFactory_6(getEditorContext(), getNode());

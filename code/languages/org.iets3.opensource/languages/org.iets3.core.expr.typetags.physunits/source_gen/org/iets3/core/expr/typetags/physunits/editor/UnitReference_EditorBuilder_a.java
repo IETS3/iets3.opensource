@@ -93,11 +93,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
-    if (!(new Object() {
-      public boolean showWrapped() {
-        return (boolean) Unit__BehaviorDescriptor.hasScaling_id2hbaSyAVW8s.invoke(SNodeOperations.as(SLinkOperations.getTarget(myNode, LINKS.unit$nTeG), CONCEPTS.Unit$Gq)) && isNotEmptyString(SPropertyOperations.getString(myNode, PROPS.prefix$AtV));
-      }
-    }.showWrapped())) {
+    if (!(showWrapped_0())) {
       return EditorCell_Collection.createVertical(editorContext, node);
     }
 
@@ -124,6 +120,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
       return cell;
     }).invoke();
     return editorCell;
+  }
+  private boolean showWrapped_0() {
+    return (boolean) Unit__BehaviorDescriptor.hasScaling_id2hbaSyAVW8s.invoke(SNodeOperations.as(SLinkOperations.getTarget(myNode, LINKS.unit$nTeG), CONCEPTS.Unit$Gq)) && isNotEmptyString(SPropertyOperations.getString(myNode, PROPS.prefix$AtV));
   }
   private EditorCell createCustomFactory_1() {
     return createCustomFactory_0(getEditorContext(), getNode());
