@@ -4224,7 +4224,7 @@
         <node concept="1lsf3H" id="2jwXzmjfbTI" role="1lsf3C">
           <ref role="1lsf3R" node="2Z1i4cyBcS8" resolve="sensorIdentifier" />
           <node concept="30bdrP" id="2jwXzmjfbTK" role="1lsf3T">
-            <property role="30bdrQ" value="sensor-0042-basement-ventilation-shaft-next-to-the-boiler-room-behind-the-emergency-exit" />
+            <property role="30bdrQ" value="sensor-0042-basement-ventilation-shaft" />
           </node>
         </node>
         <node concept="1lsf3H" id="2jwXzmjfbTL" role="1lsf3C">
