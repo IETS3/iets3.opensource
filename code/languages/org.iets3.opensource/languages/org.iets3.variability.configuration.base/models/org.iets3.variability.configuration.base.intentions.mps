@@ -3497,6 +3497,61 @@
             <node concept="2jxLKc" id="1LW76QFY46$" role="1tU5fm" />
           </node>
         </node>
+        <node concept="3SKdUt" id="2111aAbCdE1" role="3cqZAp">
+          <node concept="1PaTwC" id="2111aAbCdE2" role="1aUNEU">
+            <node concept="3oM_SD" id="2111aAbCdE3" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdE4" role="1PaTwD">
+              <property role="3oM_SC" value="inlined" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdE5" role="1PaTwD">
+              <property role="3oM_SC" value="content" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdE6" role="1PaTwD">
+              <property role="3oM_SC" value="has" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdE7" role="1PaTwD">
+              <property role="3oM_SC" value="to" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdE8" role="1PaTwD">
+              <property role="3oM_SC" value="be" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdE9" role="1PaTwD">
+              <property role="3oM_SC" value="evaluated" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdEa" role="1PaTwD">
+              <property role="3oM_SC" value="by" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdEb" role="1PaTwD">
+              <property role="3oM_SC" value="the" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdEc" role="1PaTwD">
+              <property role="3oM_SC" value="solver" />
+            </node>
+            <node concept="3oM_SD" id="2111aAbCdEd" role="1PaTwD">
+              <property role="3oM_SC" value="(#2111)" />
+            </node>
+          </node>
+        </node>
+        <node concept="3clFbF" id="2111aAbCdEe" role="3cqZAp">
+          <node concept="2YIFZM" id="2111aAbCdEf" role="3clFbG">
+            <ref role="37wK5l" to="lte6:4AbM3h6ezTj" resolve="runSolverSyncIfNotIgnored" />
+            <ref role="1Pybhc" to="lte6:5LYvV_xuyl9" resolve="ConfigUpdateHelper" />
+            <node concept="2OqwBi" id="2111aAbCdEg" role="37wK5m">
+              <node concept="37vLTw" id="2111aAbCdEh" role="2Oq$k0">
+                <ref role="3cqZAo" node="1LW76QFY46_" resolve="node" />
+              </node>
+              <node concept="2Xjw5R" id="2111aAbCdEi" role="2OqNvi">
+                <node concept="1xMEDy" id="2111aAbCdEj" role="1xVPHs">
+                  <node concept="chp4Y" id="2111aAbCdEk" role="ri$Ld">
+                    <ref role="cht4Q" to="4ndm:5NPKd17BG$l" resolve="FeatureModelConfiguration" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
     </node>
   </node>
