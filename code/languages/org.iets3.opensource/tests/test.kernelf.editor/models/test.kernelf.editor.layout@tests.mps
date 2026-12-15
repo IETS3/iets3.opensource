@@ -4466,7 +4466,7 @@
   </node>
   <node concept="LiM7Y" id="2jwXzmjvgny">
     <property role="TrG5h" value="layoutAlternativesCondition" />
-    <property role="3YCmrE" value="A condition of an alternatives expression that is too long breaks within its column" />
+    <property role="3YCmrE" value="A condition of an alternatives expression that is too long breaks within its column, and the alternatives stay right of the =" />
     <node concept="1qefOq" id="2jwXzmjvgnz" role="25YQCW">
       <node concept="2zPypq" id="2jwXzmjvgn_" role="1qenE9">
         <property role="TrG5h" value="text" />
@@ -4527,19 +4527,16 @@
             <property role="3cmrfH" value="60" />
           </node>
           <node concept="Xl_RD" id="2jwXzmjvgof" role="37wK5m">
-            <property role="Xl_RC" value="val text =" />
+            <property role="Xl_RC" value="val text = alt [1000000 &gt; 2000000   =&gt;  \&quot;first\&quot; ]" />
           </node>
           <node concept="Xl_RD" id="2jwXzmjvgog" role="37wK5m">
-            <property role="Xl_RC" value="    alt [1000000 &gt; 2000000   =&gt;  \&quot;first\&quot; ]" />
+            <property role="Xl_RC" value="                &amp;&amp; 3000000 &gt; 4000000" />
           </node>
           <node concept="Xl_RD" id="2jwXzmjvgoh" role="37wK5m">
-            <property role="Xl_RC" value="         &amp;&amp; 3000000 &gt; 4000000" />
+            <property role="Xl_RC" value="                &amp;&amp; 5000000 &gt; 6000000" />
           </node>
           <node concept="Xl_RD" id="2jwXzmjvgoi" role="37wK5m">
-            <property role="Xl_RC" value="         &amp;&amp; 5000000 &gt; 6000000" />
-          </node>
-          <node concept="Xl_RD" id="2jwXzmjvgoj" role="37wK5m">
-            <property role="Xl_RC" value="         otherwise           =&gt;  \&quot;second\&quot;" />
+            <property role="Xl_RC" value="                otherwise           =&gt;  \&quot;second\&quot;" />
           </node>
         </node>
       </node>
