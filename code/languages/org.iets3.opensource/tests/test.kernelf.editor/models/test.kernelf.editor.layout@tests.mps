@@ -3051,7 +3051,7 @@
   </node>
   <node concept="LiM7Y" id="2jwXzmiR8k9">
     <property role="TrG5h" value="layoutFunctionParameters" />
-    <property role="3YCmrE" value="The parameters of a function declaration that is too long each start a line" />
+    <property role="3YCmrE" value="The parameters of a function declaration that is too long each start a line, with their : aligned" />
     <node concept="1qefOq" id="2jwXzmiR8ka" role="25YQCW">
       <node concept="1aga60" id="2jwXzmiR8kc" role="1qenE9">
         <property role="TrG5h" value="volume" />
@@ -3113,16 +3113,16 @@
             <property role="Xl_RC" value="fun volume(" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR8kB" role="37wK5m">
-            <property role="Xl_RC" value="  width: number," />
+            <property role="Xl_RC" value="  width : number," />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR8kC" role="37wK5m">
             <property role="Xl_RC" value="  height: number," />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR8kD" role="37wK5m">
-            <property role="Xl_RC" value="  depth: number," />
+            <property role="Xl_RC" value="  depth : number," />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR8kE" role="37wK5m">
-            <property role="Xl_RC" value="  scale: number" />
+            <property role="Xl_RC" value="  scale : number" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR8kF" role="37wK5m">
             <property role="Xl_RC" value=") = width * height * depth * scale * 2" />
