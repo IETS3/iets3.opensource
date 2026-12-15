@@ -5339,5 +5339,98 @@
       </node>
     </node>
   </node>
+  <node concept="LiM7Y" id="zmSkOOyfyY">
+    <property role="TrG5h" value="layoutDotAfterBrokenBrackets" />
+    <property role="3YCmrE" value="A single . after brackets that are broken over several lines follows the closing bracket" />
+    <node concept="1qefOq" id="zmSkOOyfyZ" role="25YQCW">
+      <node concept="_iOnU" id="zmSkOOyfz0" role="1qenE9">
+        <property role="TrG5h" value="sums" />
+        <node concept="2zPypq" id="zmSkOOyfz1" role="_iOnB">
+          <property role="TrG5h" value="total" />
+          <node concept="1QScDb" id="zmSkOOygE2" role="2lDidJ">
+            <node concept="2$5g5R" id="zmSkOOygE5" role="1QScD9" />
+            <node concept="3iBYfx" id="zmSkOOygE6" role="2lDidJ">
+              <node concept="30bXRB" id="zmSkOOygE7" role="3iBYfI">
+                <property role="30bXRw" value="1001" />
+                <node concept="LIFWc" id="zmSkOOygE8" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="LIFWa" value="0" />
+                </node>
+              </node>
+              <node concept="30bXRB" id="zmSkOOygE9" role="3iBYfI">
+                <property role="30bXRw" value="1002" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEa" role="3iBYfI">
+                <property role="30bXRw" value="1003" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEb" role="3iBYfI">
+                <property role="30bXRw" value="1004" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEc" role="3iBYfI">
+                <property role="30bXRw" value="1005" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEd" role="3iBYfI">
+                <property role="30bXRw" value="1006" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEe" role="3iBYfI">
+                <property role="30bXRw" value="1007" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEf" role="3iBYfI">
+                <property role="30bXRw" value="1008" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEg" role="3iBYfI">
+                <property role="30bXRw" value="1009" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEh" role="3iBYfI">
+                <property role="30bXRw" value="1010" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEi" role="3iBYfI">
+                <property role="30bXRw" value="1011" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEj" role="3iBYfI">
+                <property role="30bXRw" value="1012" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEk" role="3iBYfI">
+                <property role="30bXRw" value="1013" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEl" role="3iBYfI">
+                <property role="30bXRw" value="1014" />
+              </node>
+              <node concept="30bXRB" id="zmSkOOygEm" role="3iBYfI">
+                <property role="30bXRw" value="1015" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="zmSkOOyfzo" role="LjaKd">
+      <node concept="3clFbF" id="zmSkOOyfzp" role="3cqZAp">
+        <node concept="2YIFZM" id="zmSkOOyfzq" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiSz0U" resolve="assertLayoutOf" />
+          <node concept="369mXd" id="zmSkOOyfzr" role="37wK5m" />
+          <node concept="Xl_RD" id="zmSkOOyfzs" role="37wK5m">
+            <property role="Xl_RC" value="total" />
+          </node>
+          <node concept="3cmrfG" id="zmSkOOyfzt" role="37wK5m">
+            <property role="3cmrfH" value="60" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOOyfzu" role="37wK5m">
+            <property role="Xl_RC" value="val total = list(" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOOyraK" role="37wK5m">
+            <property role="Xl_RC" value="  1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009," />
+          </node>
+          <node concept="Xl_RD" id="zmSkOOyraL" role="37wK5m">
+            <property role="Xl_RC" value="  1010, 1011, 1012, 1013, 1014, 1015" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOOyraM" role="37wK5m">
+            <property role="Xl_RC" value=").sum" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
