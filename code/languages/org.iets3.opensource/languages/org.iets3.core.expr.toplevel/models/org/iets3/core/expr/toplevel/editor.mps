@@ -1756,6 +1756,18 @@
       </node>
       <node concept="3F0ifn" id="69zaTr1HgTo" role="3EZMnx">
         <property role="3F0ifm" value="=" />
+        <node concept="3tD6jV" id="2jwXzmm3e4$" role="3F10Kt">
+          <ref role="3tD7wE" to="z0fb:2jwXzmkrDqU" resolve="_align-group" />
+          <node concept="3sjG9q" id="2jwXzmm3e4_" role="3tD6jU">
+            <node concept="3clFbS" id="2jwXzmm3e4A" role="2VODD2">
+              <node concept="3clFbF" id="2jwXzmm3e4G" role="3cqZAp">
+                <node concept="Xl_RD" id="2jwXzmm3e4F" role="3clFbG">
+                  <property role="Xl_RC" value="=" />
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="3F1sOY" id="69zaTr1HgTI" role="3EZMnx">
         <ref role="1NtTu8" to="yv47:69zaTr1HgRN" resolve="value" />
