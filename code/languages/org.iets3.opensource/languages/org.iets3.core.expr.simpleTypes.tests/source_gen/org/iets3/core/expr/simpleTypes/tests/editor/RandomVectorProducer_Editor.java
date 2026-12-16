@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RandomVectorProducer_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RandomVectorProducer_EditorBuilder_a(editorContext, node).createCell();
+    return new RandomVectorProducer_EditorBuilder(editorContext, node).createCell();
   }
 }

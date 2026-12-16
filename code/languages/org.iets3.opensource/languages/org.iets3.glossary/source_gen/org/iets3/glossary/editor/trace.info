@@ -96,17 +96,17 @@
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/385356062733094893">
     <file name="AliasAttribute_Editor.java">
-      <node id="385356062733094893" at="11,79,12,80" concept="7" />
+      <node id="385356062733094893" at="11,79,12,78" concept="7" />
       <node id="385356062733094893" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="385356062733094893" at="11,79,12,80" />
+      <scope id="385356062733094893" at="11,79,12,78" />
       <scope id="385356062733094893" at="11,0,14,0">
         <var name="editorContext" id="385356062733094893" />
         <var name="node" id="385356062733094893" />
       </scope>
       <unit id="385356062733094893" at="10,0,15,0" name="org.iets3.glossary.editor.AliasAttribute_Editor" />
     </file>
-    <file name="AliasAttribute_EditorBuilder_a.java">
-      <node id="385356062733094893" at="45,94,46,19" concept="11" />
+    <file name="AliasAttribute_EditorBuilder.java">
+      <node id="385356062733094893" at="45,92,46,19" concept="11" />
       <node id="385356062733094893" at="46,19,47,18" concept="2" />
       <node id="385356062733094893" at="52,26,53,18" concept="7" />
       <node id="385356062733094893" at="56,39,57,32" concept="7" />
@@ -148,7 +148,7 @@
       <node id="418755881660050719" at="80,0,82,0" concept="1" trace="ReplaceWith_TermAttribute_cellMenu_m01a40_a0a0#()V" />
       <node id="385356062733094893" at="56,0,59,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="418755881660050719" at="82,0,85,0" concept="5" trace="getReplacementConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="385356062733094893" at="45,0,49,0" concept="1" trace="AliasAttribute_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="385356062733094893" at="45,0,49,0" concept="1" trace="AliasAttribute_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="418755881660050719" at="85,0,89,0" concept="5" trace="createEditorMenuDescriptor#(Ljetbrains/mps/nodeEditor/cellMenu/CellContext;Ljetbrains/mps/openapi/editor/EditorContext;)Ljetbrains/mps/openapi/editor/menus/EditorMenuDescriptor;" />
       <node id="385356062733094893" at="50,0,55,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="385356062733094908" at="101,208,106,24" concept="4" />
@@ -162,7 +162,7 @@
       <scope id="418755881660050719" at="82,53,83,38" />
       <scope id="418755881660050719" at="86,117,87,214" />
       <scope id="385356062733094908" at="107,15,108,40" />
-      <scope id="385356062733094893" at="45,94,47,18" />
+      <scope id="385356062733094893" at="45,92,47,18" />
       <scope id="418755881660050719" at="80,0,82,0" />
       <scope id="385356062733094908" at="102,74,104,145">
         <var name="manager" id="385356062733094908" />
@@ -195,20 +195,20 @@
       </scope>
       <scope id="385356062733094908" at="90,41,109,5" />
       <scope id="385356062733094908" at="90,0,111,0" />
-      <unit id="385356062733094893" at="117,0,120,0" name="org.iets3.glossary.editor.AliasAttribute_EditorBuilder_a$PROPS" />
-      <unit id="385356062733094893" at="112,0,116,0" name="org.iets3.glossary.editor.AliasAttribute_EditorBuilder_a$CONCEPTS" />
-      <unit id="418755881660050719" at="79,0,90,0" name="org.iets3.glossary.editor.AliasAttribute_EditorBuilder_a$ReplaceWith_TermAttribute_cellMenu_m01a40_a0a0" />
-      <unit id="385356062733094893" at="41,0,121,0" name="org.iets3.glossary.editor.AliasAttribute_EditorBuilder_a" />
+      <unit id="385356062733094893" at="117,0,120,0" name="org.iets3.glossary.editor.AliasAttribute_EditorBuilder$PROPS" />
+      <unit id="385356062733094893" at="112,0,116,0" name="org.iets3.glossary.editor.AliasAttribute_EditorBuilder$CONCEPTS" />
+      <unit id="418755881660050719" at="79,0,90,0" name="org.iets3.glossary.editor.AliasAttribute_EditorBuilder$ReplaceWith_TermAttribute_cellMenu_m01a40_a0a0" />
+      <unit id="385356062733094893" at="41,0,121,0" name="org.iets3.glossary.editor.AliasAttribute_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7168989441348625666">
     <file name="DummyForGrammarCells.java">
       <node id="7168989441348625666" at="15,47,16,35" concept="7" />
-      <node id="7168989441348625666" at="18,79,19,89" concept="7" />
+      <node id="7168989441348625666" at="18,79,19,87" concept="7" />
       <node id="7168989441348625666" at="18,0,21,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7168989441348625666" at="14,0,18,0" concept="5" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="7168989441348625666" at="15,47,16,35" />
-      <scope id="7168989441348625666" at="18,79,19,89" />
+      <scope id="7168989441348625666" at="18,79,19,87" />
       <scope id="7168989441348625666" at="18,0,21,0">
         <var name="editorContext" id="7168989441348625666" />
         <var name="node" id="7168989441348625666" />
@@ -216,8 +216,8 @@
       <scope id="7168989441348625666" at="14,0,18,0" />
       <unit id="7168989441348625666" at="13,0,22,0" name="org.iets3.glossary.editor.DummyForGrammarCells" />
     </file>
-    <file name="DummyForGrammarCells_ComponentBuilder_a.java">
-      <node id="7168989441348625666" at="16,103,17,19" concept="11" />
+    <file name="DummyForGrammarCells_ComponentBuilder.java">
+      <node id="7168989441348625666" at="16,101,17,19" concept="11" />
       <node id="7168989441348625666" at="17,19,18,18" concept="2" />
       <node id="7168989441348625666" at="23,26,24,18" concept="7" />
       <node id="7168989441348625666" at="27,39,28,30" concept="7" />
@@ -227,12 +227,12 @@
       <node id="7168989441348625667" at="34,34,35,22" concept="7" />
       <node id="7168989441348625666" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="7168989441348625666" at="27,0,30,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7168989441348625666" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7168989441348625666" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7168989441348625666" at="21,0,26,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7168989441348625667" at="31,0,37,0" concept="5" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7168989441348625666" at="23,26,24,18" />
       <scope id="7168989441348625666" at="27,39,28,30" />
-      <scope id="7168989441348625666" at="16,103,18,18" />
+      <scope id="7168989441348625666" at="16,101,18,18" />
       <scope id="7168989441348625666" at="27,0,30,0" />
       <scope id="7168989441348625666" at="16,0,20,0">
         <var name="context" id="7168989441348625666" />
@@ -243,22 +243,22 @@
       </scope>
       <scope id="7168989441348625666" at="21,0,26,0" />
       <scope id="7168989441348625667" at="31,0,37,0" />
-      <unit id="7168989441348625666" at="12,0,38,0" name="org.iets3.glossary.editor.DummyForGrammarCells_ComponentBuilder_a" />
+      <unit id="7168989441348625666" at="12,0,38,0" name="org.iets3.glossary.editor.DummyForGrammarCells_ComponentBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536067188">
     <file name="GlossaryChunk_Editor.java">
-      <node id="7551038907536067188" at="11,79,12,79" concept="7" />
+      <node id="7551038907536067188" at="11,79,12,77" concept="7" />
       <node id="7551038907536067188" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7551038907536067188" at="11,79,12,79" />
+      <scope id="7551038907536067188" at="11,79,12,77" />
       <scope id="7551038907536067188" at="11,0,14,0">
         <var name="editorContext" id="7551038907536067188" />
         <var name="node" id="7551038907536067188" />
       </scope>
       <unit id="7551038907536067188" at="10,0,15,0" name="org.iets3.glossary.editor.GlossaryChunk_Editor" />
     </file>
-    <file name="GlossaryChunk_EditorBuilder_a.java">
-      <node id="7551038907536067188" at="48,93,49,19" concept="11" />
+    <file name="GlossaryChunk_EditorBuilder.java">
+      <node id="7551038907536067188" at="48,91,49,19" concept="11" />
       <node id="7551038907536067188" at="49,19,50,18" concept="2" />
       <node id="7551038907536067188" at="55,26,56,18" concept="7" />
       <node id="7551038907536067188" at="59,39,60,32" concept="7" />
@@ -348,7 +348,7 @@
       <node id="7551038907536067188" at="147,0,150,0" concept="5" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="7551038907536067188" at="150,0,153,0" concept="5" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="7551038907536067188" at="194,96,197,9" concept="4" />
-      <node id="7551038907536067188" at="48,0,52,0" concept="1" trace="GlossaryChunk_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536067188" at="48,0,52,0" concept="1" trace="GlossaryChunk_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536067188" at="138,0,142,0" concept="1" trace="termsListHandler_jpgjni_d0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="7551038907536067188" at="143,0,147,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7551038907536067188" at="176,97,180,9" concept="4" />
@@ -380,7 +380,7 @@
       <scope id="7551038907536067188" at="150,48,151,38" />
       <scope id="7551038907536067188" at="168,17,169,42" />
       <scope id="7551038907536067188" at="195,34,196,91" />
-      <scope id="7551038907536067188" at="48,93,50,18" />
+      <scope id="7551038907536067188" at="48,91,50,18" />
       <scope id="7551038907536067203" at="102,74,104,145">
         <var name="manager" id="7551038907536067203" />
       </scope>
@@ -457,26 +457,26 @@
         <var name="elementNode" id="7551038907536067188" />
         <var name="isEmptyCell" id="7551038907536067188" />
       </scope>
-      <unit id="7551038907536067188" at="202,0,205,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536067188" at="211,0,214,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536067188" at="206,0,210,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder_a$CONCEPTS" />
-      <unit id="7551038907536067188" at="134,0,201,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder_a$termsListHandler_jpgjni_d0" />
-      <unit id="7551038907536067188" at="44,0,215,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder_a" />
+      <unit id="7551038907536067188" at="202,0,205,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder$PROPS" />
+      <unit id="7551038907536067188" at="211,0,214,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder$LINKS" />
+      <unit id="7551038907536067188" at="206,0,210,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder$CONCEPTS" />
+      <unit id="7551038907536067188" at="134,0,201,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder$termsListHandler_jpgjni_d0" />
+      <unit id="7551038907536067188" at="44,0,215,0" name="org.iets3.glossary.editor.GlossaryChunk_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536073101">
     <file name="GlossaryDocSection_Editor.java">
-      <node id="7551038907536073101" at="11,79,12,84" concept="7" />
+      <node id="7551038907536073101" at="11,79,12,82" concept="7" />
       <node id="7551038907536073101" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7551038907536073101" at="11,79,12,84" />
+      <scope id="7551038907536073101" at="11,79,12,82" />
       <scope id="7551038907536073101" at="11,0,14,0">
         <var name="editorContext" id="7551038907536073101" />
         <var name="node" id="7551038907536073101" />
       </scope>
       <unit id="7551038907536073101" at="10,0,15,0" name="org.iets3.glossary.editor.GlossaryDocSection_Editor" />
     </file>
-    <file name="GlossaryDocSection_EditorBuilder_a.java">
-      <node id="7551038907536073101" at="44,98,45,19" concept="11" />
+    <file name="GlossaryDocSection_EditorBuilder.java">
+      <node id="7551038907536073101" at="44,96,45,19" concept="11" />
       <node id="7551038907536073101" at="45,19,46,18" concept="2" />
       <node id="7551038907536073101" at="51,26,52,18" concept="7" />
       <node id="7551038907536073101" at="55,39,56,32" concept="7" />
@@ -554,7 +554,7 @@
       <node id="7551038907536073101" at="99,0,102,0" concept="5" trace="nodeFactory#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7551038907536073101" at="142,96,145,9" concept="4" />
       <node id="3350625596580064269" at="168,0,171,0" concept="5" trace="getText#()Ljava/lang/String;" />
-      <node id="7551038907536073101" at="44,0,48,0" concept="1" trace="GlossaryDocSection_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536073101" at="44,0,48,0" concept="1" trace="GlossaryDocSection_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536073101" at="80,0,84,0" concept="1" trace="contentsListHandler_h7nckw_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="7551038907536073101" at="85,0,89,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7551038907536073101" at="124,97,128,9" concept="4" />
@@ -585,7 +585,7 @@
       <scope id="7551038907536073101" at="116,17,117,42" />
       <scope id="7551038907536073101" at="143,34,144,91" />
       <scope id="3350625596580064272" at="168,31,169,210" />
-      <scope id="7551038907536073101" at="44,98,46,18" />
+      <scope id="7551038907536073101" at="44,96,46,18" />
       <scope id="7551038907536073101" at="80,82,82,25" />
       <scope id="7551038907536073101" at="125,122,127,146" />
       <scope id="7551038907536073101" at="131,34,133,142" />
@@ -660,27 +660,27 @@
         <var name="elementNode" id="7551038907536073101" />
         <var name="isEmptyCell" id="7551038907536073101" />
       </scope>
-      <unit id="7551038907536073101" at="182,0,185,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536073101" at="186,0,189,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder_a$CONCEPTS" />
-      <unit id="3350625596580064269" at="167,88,171,5" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder_a$1" />
-      <unit id="7551038907536073101" at="190,0,194,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536073101" at="76,0,158,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder_a$contentsListHandler_h7nckw_a0" />
-      <unit id="7551038907536073101" at="40,0,195,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder_a" />
+      <unit id="7551038907536073101" at="182,0,185,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder$LINKS" />
+      <unit id="7551038907536073101" at="186,0,189,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder$CONCEPTS" />
+      <unit id="3350625596580064269" at="167,88,171,5" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder$1" />
+      <unit id="7551038907536073101" at="190,0,194,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder$PROPS" />
+      <unit id="7551038907536073101" at="76,0,158,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder$contentsListHandler_h7nckw_a0" />
+      <unit id="7551038907536073101" at="40,0,195,0" name="org.iets3.glossary.editor.GlossaryDocSection_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536074484">
     <file name="GlossaryTerm_Editor.java">
-      <node id="7551038907536074484" at="11,79,12,78" concept="7" />
+      <node id="7551038907536074484" at="11,79,12,76" concept="7" />
       <node id="7551038907536074484" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7551038907536074484" at="11,79,12,78" />
+      <scope id="7551038907536074484" at="11,79,12,76" />
       <scope id="7551038907536074484" at="11,0,14,0">
         <var name="editorContext" id="7551038907536074484" />
         <var name="node" id="7551038907536074484" />
       </scope>
       <unit id="7551038907536074484" at="10,0,15,0" name="org.iets3.glossary.editor.GlossaryTerm_Editor" />
     </file>
-    <file name="GlossaryTerm_EditorBuilder_a.java">
-      <node id="7551038907536074484" at="60,92,61,19" concept="11" />
+    <file name="GlossaryTerm_EditorBuilder.java">
+      <node id="7551038907536074484" at="60,90,61,19" concept="11" />
       <node id="7551038907536074484" at="61,19,62,18" concept="2" />
       <node id="7551038907536074484" at="67,26,68,18" concept="7" />
       <node id="7551038907536074484" at="71,39,72,32" concept="7" />
@@ -829,7 +829,7 @@
       <node id="7551038907536074484" at="197,0,200,0" concept="5" trace="getNoTargetText#()Ljava/lang/String;" />
       <node id="7551038907536074484" at="221,0,224,0" concept="5" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="7551038907536074484" at="224,0,227,0" concept="5" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="7551038907536074484" at="60,0,64,0" concept="1" trace="GlossaryTerm_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536074484" at="60,0,64,0" concept="1" trace="GlossaryTerm_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536074484" at="143,0,147,0" concept="5" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536074484" at="151,0,155,0" concept="1" trace="docSingleRoleHandler_nvq029_a1a1a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="7551038907536074484" at="212,0,216,0" concept="1" trace="attrsListHandler_nvq029_b1a1a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -877,7 +877,7 @@
       <scope id="7551038907536074484" at="221,40,222,30" />
       <scope id="7551038907536074484" at="224,48,225,38" />
       <scope id="7551038907536074484" at="242,17,243,42" />
-      <scope id="7551038907536074484" at="60,92,62,18" />
+      <scope id="7551038907536074484" at="60,90,62,18" />
       <scope id="7551038907536074503" at="100,74,102,145">
         <var name="manager" id="7551038907536074503" />
       </scope>
@@ -1011,12 +1011,12 @@
         <var name="elementNode" id="7551038907536074484" />
         <var name="isEmptyCell" id="7551038907536074484" />
       </scope>
-      <unit id="7551038907536074484" at="312,0,315,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536074484" at="316,0,320,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder_a$CONCEPTS" />
-      <unit id="7551038907536074484" at="321,0,325,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536074484" at="147,0,201,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder_a$docSingleRoleHandler_nvq029_a1a1a" />
-      <unit id="7551038907536074484" at="208,0,297,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder_a$attrsListHandler_nvq029_b1a1a" />
-      <unit id="7551038907536074484" at="56,0,326,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder_a" />
+      <unit id="7551038907536074484" at="312,0,315,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder$PROPS" />
+      <unit id="7551038907536074484" at="316,0,320,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder$CONCEPTS" />
+      <unit id="7551038907536074484" at="321,0,325,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder$LINKS" />
+      <unit id="7551038907536074484" at="147,0,201,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder$docSingleRoleHandler_nvq029_a1a1a" />
+      <unit id="7551038907536074484" at="208,0,297,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder$attrsListHandler_nvq029_b1a1a" />
+      <unit id="7551038907536074484" at="56,0,326,0" name="org.iets3.glossary.editor.GlossaryTerm_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536074506">
@@ -1055,17 +1055,17 @@
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536172582">
     <file name="TermRefWord_Editor.java">
-      <node id="7551038907536172582" at="11,79,12,77" concept="7" />
+      <node id="7551038907536172582" at="11,79,12,75" concept="7" />
       <node id="7551038907536172582" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7551038907536172582" at="11,79,12,77" />
+      <scope id="7551038907536172582" at="11,79,12,75" />
       <scope id="7551038907536172582" at="11,0,14,0">
         <var name="editorContext" id="7551038907536172582" />
         <var name="node" id="7551038907536172582" />
       </scope>
       <unit id="7551038907536172582" at="10,0,15,0" name="org.iets3.glossary.editor.TermRefWord_Editor" />
     </file>
-    <file name="TermRefWord_EditorBuilder_a.java">
-      <node id="7551038907536172582" at="66,91,67,19" concept="11" />
+    <file name="TermRefWord_EditorBuilder.java">
+      <node id="7551038907536172582" at="66,89,67,19" concept="11" />
       <node id="7551038907536172582" at="67,19,68,18" concept="2" />
       <node id="7551038907536172582" at="73,26,74,18" concept="7" />
       <node id="7551038907536172582" at="77,39,78,55" concept="7" />
@@ -1130,12 +1130,12 @@
       <node id="7551038907536172621" at="175,14,176,26" concept="7" />
       <node id="7551038907536172621" at="177,17,178,42" concept="2" />
       <node id="7551038907536172582" at="182,44,183,40" concept="6" />
-      <node id="7551038907536172582" at="183,40,184,55" concept="2" />
-      <node id="7551038907536172582" at="184,55,185,33" concept="6" />
+      <node id="7551038907536172582" at="183,40,184,44" concept="2" />
+      <node id="7551038907536172582" at="184,44,185,33" concept="6" />
       <node id="7551038907536172582" at="186,31,187,43" concept="2" />
       <node id="7551038907536172582" at="188,12,189,59" concept="2" />
       <node id="7551038907536172582" at="190,5,191,22" concept="7" />
-      <node id="7551038907536172582" at="193,47,194,124" concept="7" />
+      <node id="7551038907536172582" at="193,36,194,124" concept="7" />
       <node id="7551038907536172582" at="196,97,197,0" concept="8" />
       <node id="7551038907536172582" at="197,0,198,0" concept="8" />
       <node id="7551038907536172582" at="198,0,199,46" concept="6" />
@@ -1208,13 +1208,13 @@
       <node id="7551038907536172582" at="77,0,80,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536172582" at="82,55,85,5" concept="4" />
       <node id="7551038907536172609" at="150,0,153,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7551038907536172582" at="193,0,196,0" concept="5" trace="nodeCondition_ru5upp_a2a0#()Z" />
+      <node id="7551038907536172582" at="193,0,196,0" concept="5" trace="nodeCondition0#()Z" />
       <node id="7551038907536172582" at="208,0,211,0" concept="5" trace="createCustomFactory_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536172582" at="240,87,243,7" concept="4" />
       <node id="7551038907536172582" at="243,7,246,7" concept="4" />
       <node id="7551038907536172582" at="262,0,265,0" concept="5" trace="getNoTargetText#()Ljava/lang/String;" />
       <node id="7551038907536172582" at="305,0,308,0" concept="5" trace="postprocess#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="7551038907536172582" at="66,0,70,0" concept="1" trace="TermRefWord_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536172582" at="66,0,70,0" concept="1" trace="TermRefWord_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536172582" at="125,0,129,5" concept="4" />
       <node id="7551038907536172582" at="211,0,215,0" concept="5" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536172582" at="219,0,223,0" concept="1" trace="alternateSingleRoleHandler_ru5upp_a0c0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -1263,7 +1263,7 @@
       <scope id="7551038907536172621" at="177,17,178,42" />
       <scope id="7551038907536172582" at="186,31,187,43" />
       <scope id="7551038907536172582" at="188,12,189,59" />
-      <scope id="7551038907536172582" at="193,47,194,124" />
+      <scope id="7551038907536172582" at="193,36,194,124" />
       <scope id="7551038907536172582" at="208,46,209,64" />
       <scope id="7551038907536172582" at="226,28,227,20" />
       <scope id="7551038907536172582" at="241,118,242,137" />
@@ -1272,7 +1272,7 @@
       <scope id="7551038907536172582" at="262,40,263,30" />
       <scope id="7551038907536172582" at="305,51,306,199" />
       <scope id="7551038907536172582" at="311,54,312,43" />
-      <scope id="7551038907536172582" at="66,91,68,18" />
+      <scope id="7551038907536172582" at="66,89,68,18" />
       <scope id="7551038907536172582" at="126,40,128,43" />
       <scope id="7551038907536172582" at="133,73,135,145">
         <var name="manager" id="7551038907536172582" />
@@ -1428,34 +1428,34 @@
       <scope id="7551038907536172582" at="275,0,328,0">
         <var name="ctx" id="7551038907536172582" />
       </scope>
-      <unit id="7551038907536172582" at="350,0,353,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536172582" at="304,16,308,13" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$GenericMenuPart_a0a2a0$2$1" />
-      <unit id="7551038907536172582" at="339,0,343,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536172582" at="285,25,290,15" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$GenericMenuPart_a0a2a0$1$1$1" />
-      <unit id="7551038907536172582" at="344,0,349,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$CONCEPTS" />
-      <unit id="7551038907536172582" at="113,42,121,5" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$1" />
-      <unit id="7551038907536172582" at="283,21,293,11" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$GenericMenuPart_a0a2a0$1$1" />
-      <unit id="7551038907536172582" at="281,49,295,7" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$GenericMenuPart_a0a2a0$1" />
-      <unit id="7551038907536172582" at="298,53,324,9" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$GenericMenuPart_a0a2a0$2" />
-      <unit id="7551038907536172609" at="139,0,182,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$Inline_Builder0" />
-      <unit id="7551038907536172582" at="215,0,266,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$alternateSingleRoleHandler_ru5upp_a0c0a" />
-      <unit id="7551038907536172582" at="273,0,329,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a$GenericMenuPart_a0a2a0" />
-      <unit id="7551038907536172582" at="62,0,354,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder_a" />
+      <unit id="7551038907536172582" at="350,0,353,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$PROPS" />
+      <unit id="7551038907536172582" at="304,16,308,13" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$GenericMenuPart_a0a2a0$2$1" />
+      <unit id="7551038907536172582" at="339,0,343,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$LINKS" />
+      <unit id="7551038907536172582" at="285,25,290,15" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$GenericMenuPart_a0a2a0$1$1$1" />
+      <unit id="7551038907536172582" at="344,0,349,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$CONCEPTS" />
+      <unit id="7551038907536172582" at="113,42,121,5" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$1" />
+      <unit id="7551038907536172582" at="283,21,293,11" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$GenericMenuPart_a0a2a0$1$1" />
+      <unit id="7551038907536172582" at="281,49,295,7" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$GenericMenuPart_a0a2a0$1" />
+      <unit id="7551038907536172582" at="298,53,324,9" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$GenericMenuPart_a0a2a0$2" />
+      <unit id="7551038907536172609" at="139,0,182,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$Inline_Builder0" />
+      <unit id="7551038907536172582" at="215,0,266,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$alternateSingleRoleHandler_ru5upp_a0c0a" />
+      <unit id="7551038907536172582" at="273,0,329,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder$GenericMenuPart_a0a2a0" />
+      <unit id="7551038907536172582" at="62,0,354,0" name="org.iets3.glossary.editor.TermRefWord_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536176853">
     <file name="AlternateText_Editor.java">
-      <node id="7551038907536176853" at="11,79,12,79" concept="7" />
+      <node id="7551038907536176853" at="11,79,12,77" concept="7" />
       <node id="7551038907536176853" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7551038907536176853" at="11,79,12,79" />
+      <scope id="7551038907536176853" at="11,79,12,77" />
       <scope id="7551038907536176853" at="11,0,14,0">
         <var name="editorContext" id="7551038907536176853" />
         <var name="node" id="7551038907536176853" />
       </scope>
       <unit id="7551038907536176853" at="10,0,15,0" name="org.iets3.glossary.editor.AlternateText_Editor" />
     </file>
-    <file name="AlternateText_EditorBuilder_a.java">
-      <node id="7551038907536176853" at="37,93,38,19" concept="11" />
+    <file name="AlternateText_EditorBuilder.java">
+      <node id="7551038907536176853" at="37,91,38,19" concept="11" />
       <node id="7551038907536176853" at="38,19,39,18" concept="2" />
       <node id="7551038907536176853" at="44,26,45,18" concept="7" />
       <node id="7551038907536176853" at="48,39,49,32" concept="7" />
@@ -1498,7 +1498,7 @@
       <node id="7551038907536176853" at="34,0,36,0" concept="3" trace="myNode" />
       <node id="7551038907536176853" at="48,0,51,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536249670" at="94,0,97,0" concept="5" trace="_StyleParameter_QueryFunction_53xwk2_a0b0#()Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="7551038907536176853" at="37,0,41,0" concept="1" trace="AlternateText_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536176853" at="37,0,41,0" concept="1" trace="AlternateText_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536176853" at="42,0,47,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7551038907536176853" at="84,208,89,24" concept="4" />
       <node id="7551038907536176853" at="52,0,61,0" concept="5" trace="createCollection_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -1509,7 +1509,7 @@
       <scope id="7551038907536176853" at="48,39,49,32" />
       <scope id="7551038907536176853" at="90,15,91,40" />
       <scope id="7551038907536249671" at="94,61,95,139" />
-      <scope id="7551038907536176853" at="37,93,39,18" />
+      <scope id="7551038907536176853" at="37,91,39,18" />
       <scope id="7551038907536176853" at="85,74,87,145">
         <var name="manager" id="7551038907536176853" />
       </scope>
@@ -1538,21 +1538,21 @@
       </scope>
       <scope id="7551038907536176853" at="70,41,92,5" />
       <scope id="7551038907536176853" at="70,0,94,0" />
-      <unit id="7551038907536176853" at="98,0,101,0" name="org.iets3.glossary.editor.AlternateText_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536176853" at="107,0,110,0" name="org.iets3.glossary.editor.AlternateText_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536176853" at="102,0,106,0" name="org.iets3.glossary.editor.AlternateText_EditorBuilder_a$CONCEPTS" />
-      <unit id="7551038907536176853" at="33,0,111,0" name="org.iets3.glossary.editor.AlternateText_EditorBuilder_a" />
+      <unit id="7551038907536176853" at="98,0,101,0" name="org.iets3.glossary.editor.AlternateText_EditorBuilder$PROPS" />
+      <unit id="7551038907536176853" at="107,0,110,0" name="org.iets3.glossary.editor.AlternateText_EditorBuilder$LINKS" />
+      <unit id="7551038907536176853" at="102,0,106,0" name="org.iets3.glossary.editor.AlternateText_EditorBuilder$CONCEPTS" />
+      <unit id="7551038907536176853" at="33,0,111,0" name="org.iets3.glossary.editor.AlternateText_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536510462">
     <file name="TermRefWord_presentationMode_Editor.java">
       <node id="7551038907536510462" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="7551038907536510462" at="17,47,18,26" concept="7" />
-      <node id="7551038907536510462" at="20,79,21,94" concept="7" />
+      <node id="7551038907536510462" at="20,79,21,92" concept="7" />
       <node id="7551038907536510462" at="20,0,23,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536510462" at="15,0,20,0" concept="5" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="7551038907536510462" at="17,47,18,26" />
-      <scope id="7551038907536510462" at="20,79,21,94" />
+      <scope id="7551038907536510462" at="20,79,21,92" />
       <scope id="7551038907536510462" at="20,0,23,0">
         <var name="editorContext" id="7551038907536510462" />
         <var name="node" id="7551038907536510462" />
@@ -1560,8 +1560,8 @@
       <scope id="7551038907536510462" at="15,0,20,0" />
       <unit id="7551038907536510462" at="13,0,24,0" name="org.iets3.glossary.editor.TermRefWord_presentationMode_Editor" />
     </file>
-    <file name="TermRefWord_presentationMode_EditorBuilder_a.java">
-      <node id="7551038907536510462" at="29,108,30,19" concept="11" />
+    <file name="TermRefWord_presentationMode_EditorBuilder.java">
+      <node id="7551038907536510462" at="29,106,30,19" concept="11" />
       <node id="7551038907536510462" at="30,19,31,18" concept="2" />
       <node id="7551038907536510462" at="36,26,37,18" concept="7" />
       <node id="7551038907536510462" at="40,39,41,43" concept="7" />
@@ -1587,7 +1587,7 @@
       <node id="7551038907536513566" at="49,14,51,9" concept="0" />
       <node id="7551038907536510462" at="40,0,43,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536517569" at="66,0,69,0" concept="5" trace="_StyleParameter_QueryFunction_s74oao_a1a#()Lorg/jetbrains/mps/openapi/model/SNode;" />
-      <node id="7551038907536510462" at="29,0,33,0" concept="1" trace="TermRefWord_presentationMode_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536510462" at="29,0,33,0" concept="1" trace="TermRefWord_presentationMode_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536510462" at="34,0,39,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7551038907536510901" at="46,31,51,9" concept="4" />
       <node id="7551038907536510462" at="46,0,53,0" concept="5" trace="getText#()Ljava/lang/String;" />
@@ -1598,7 +1598,7 @@
       <scope id="7551038907536510902" at="47,78,48,121" />
       <scope id="7551038907536513567" at="49,16,50,116" />
       <scope id="7551038907536517570" at="66,60,67,65" />
-      <scope id="7551038907536510462" at="29,108,31,18" />
+      <scope id="7551038907536510462" at="29,106,31,18" />
       <scope id="7551038907536510462" at="40,0,43,0" />
       <scope id="7551038907536517569" at="66,0,69,0" />
       <scope id="7551038907536510462" at="29,0,33,0">
@@ -1613,21 +1613,21 @@
         <var name="style" id="7551038907536510462" />
       </scope>
       <scope id="7551038907536510462" at="44,0,66,0" />
-      <unit id="7551038907536510462" at="70,0,74,0" name="org.iets3.glossary.editor.TermRefWord_presentationMode_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536510462" at="75,0,79,0" name="org.iets3.glossary.editor.TermRefWord_presentationMode_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536510462" at="45,88,53,5" name="org.iets3.glossary.editor.TermRefWord_presentationMode_EditorBuilder_a$1" />
-      <unit id="7551038907536510462" at="25,0,80,0" name="org.iets3.glossary.editor.TermRefWord_presentationMode_EditorBuilder_a" />
+      <unit id="7551038907536510462" at="70,0,74,0" name="org.iets3.glossary.editor.TermRefWord_presentationMode_EditorBuilder$LINKS" />
+      <unit id="7551038907536510462" at="75,0,79,0" name="org.iets3.glossary.editor.TermRefWord_presentationMode_EditorBuilder$PROPS" />
+      <unit id="7551038907536510462" at="45,88,53,5" name="org.iets3.glossary.editor.TermRefWord_presentationMode_EditorBuilder$1" />
+      <unit id="7551038907536510462" at="25,0,80,0" name="org.iets3.glossary.editor.TermRefWord_presentationMode_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536544096">
     <file name="GlossaryTerm_presentationMode_Editor.java">
       <node id="7551038907536544096" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="7551038907536544096" at="17,47,18,26" concept="7" />
-      <node id="7551038907536544096" at="20,79,21,95" concept="7" />
+      <node id="7551038907536544096" at="20,79,21,93" concept="7" />
       <node id="7551038907536544096" at="20,0,23,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536544096" at="15,0,20,0" concept="5" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="7551038907536544096" at="17,47,18,26" />
-      <scope id="7551038907536544096" at="20,79,21,95" />
+      <scope id="7551038907536544096" at="20,79,21,93" />
       <scope id="7551038907536544096" at="20,0,23,0">
         <var name="editorContext" id="7551038907536544096" />
         <var name="node" id="7551038907536544096" />
@@ -1635,8 +1635,8 @@
       <scope id="7551038907536544096" at="15,0,20,0" />
       <unit id="7551038907536544096" at="13,0,24,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_Editor" />
     </file>
-    <file name="GlossaryTerm_presentationMode_EditorBuilder_a.java">
-      <node id="7551038907536544096" at="60,109,61,19" concept="11" />
+    <file name="GlossaryTerm_presentationMode_EditorBuilder.java">
+      <node id="7551038907536544096" at="60,107,61,19" concept="11" />
       <node id="7551038907536544096" at="61,19,62,18" concept="2" />
       <node id="7551038907536544096" at="67,26,68,18" concept="7" />
       <node id="7551038907536544096" at="71,39,72,32" concept="7" />
@@ -1676,10 +1676,10 @@
       <node id="7551038907536544119" at="119,34,120,49" concept="2" />
       <node id="7551038907536544096" at="120,49,121,40" concept="2" />
       <node id="7551038907536544120" at="121,40,122,48" concept="2" />
-      <node id="7551038907536544122" at="123,39,124,54" concept="2" />
+      <node id="7551038907536544122" at="123,27,124,54" concept="2" />
       <node id="5516590086053583239" at="125,5,126,59" concept="2" />
       <node id="7551038907536544096" at="126,59,127,22" concept="7" />
-      <node id="7551038907536569579" at="129,48,130,101" concept="7" />
+      <node id="7551038907536569579" at="129,36,130,101" concept="7" />
       <node id="7551038907536544096" at="132,40,133,119" concept="6" />
       <node id="7551038907536544096" at="133,119,134,33" concept="7" />
       <node id="7551038907536544096" at="140,119,141,38" concept="11" />
@@ -1770,13 +1770,13 @@
       <node id="7551038907536544096" at="198,0,200,0" concept="3" trace="myNode" />
       <node id="7551038907536544096" at="71,0,74,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536544122" at="122,48,125,5" concept="4" />
-      <node id="7551038907536569539" at="129,0,132,0" concept="5" trace="nodeCondition_nerhi5_a1a1a#()Z" />
+      <node id="7551038907536569539" at="129,0,132,0" concept="5" trace="nodeCondition0#()Z" />
       <node id="7551038907536544096" at="161,87,164,7" concept="4" />
       <node id="7551038907536544096" at="164,7,167,7" concept="4" />
       <node id="7551038907536544096" at="186,0,189,0" concept="5" trace="getNoTargetText#()Ljava/lang/String;" />
       <node id="7551038907536544096" at="210,0,213,0" concept="5" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="7551038907536544096" at="213,0,216,0" concept="5" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="7551038907536544096" at="60,0,64,0" concept="1" trace="GlossaryTerm_presentationMode_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536544096" at="60,0,64,0" concept="1" trace="GlossaryTerm_presentationMode_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536544096" at="132,0,136,0" concept="5" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536544096" at="140,0,144,0" concept="1" trace="docSingleRoleHandler_nerhi5_a0b0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="7551038907536544096" at="201,0,205,0" concept="1" trace="attrsListHandler_nerhi5_b0b0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -1813,8 +1813,8 @@
       <scope id="7551038907536544096" at="67,26,68,18" />
       <scope id="7551038907536544096" at="71,39,72,32" />
       <scope id="7551038907536544098" at="105,15,106,40" />
-      <scope id="7551038907536544122" at="123,39,124,54" />
-      <scope id="7551038907536569540" at="129,48,130,101" />
+      <scope id="7551038907536544122" at="123,27,124,54" />
+      <scope id="7551038907536569540" at="129,36,130,101" />
       <scope id="7551038907536544096" at="147,28,148,20" />
       <scope id="7551038907536544096" at="162,118,163,137" />
       <scope id="7551038907536544096" at="165,42,166,44" />
@@ -1824,7 +1824,7 @@
       <scope id="7551038907536544096" at="210,40,211,30" />
       <scope id="7551038907536544096" at="213,48,214,38" />
       <scope id="7551038907536544096" at="231,17,232,42" />
-      <scope id="7551038907536544096" at="60,109,62,18" />
+      <scope id="7551038907536544096" at="60,107,62,18" />
       <scope id="7551038907536544098" at="100,74,102,145">
         <var name="manager" id="7551038907536544098" />
       </scope>
@@ -1949,27 +1949,27 @@
         <var name="elementNode" id="7551038907536544096" />
         <var name="isEmptyCell" id="7551038907536544096" />
       </scope>
-      <unit id="7551038907536544096" at="301,0,304,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536544096" at="305,0,309,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder_a$CONCEPTS" />
-      <unit id="7551038907536544096" at="310,0,314,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536544096" at="136,0,190,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder_a$docSingleRoleHandler_nerhi5_a0b0" />
-      <unit id="7551038907536544096" at="197,0,286,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder_a$attrsListHandler_nerhi5_b0b0" />
-      <unit id="7551038907536544096" at="56,0,315,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder_a" />
+      <unit id="7551038907536544096" at="301,0,304,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder$PROPS" />
+      <unit id="7551038907536544096" at="305,0,309,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder$CONCEPTS" />
+      <unit id="7551038907536544096" at="310,0,314,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder$LINKS" />
+      <unit id="7551038907536544096" at="136,0,190,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder$docSingleRoleHandler_nerhi5_a0b0" />
+      <unit id="7551038907536544096" at="197,0,286,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder$attrsListHandler_nerhi5_b0b0" />
+      <unit id="7551038907536544096" at="56,0,315,0" name="org.iets3.glossary.editor.GlossaryTerm_presentationMode_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536661396">
     <file name="TermRefTermAttribute_Editor.java">
-      <node id="7551038907536661396" at="11,79,12,86" concept="7" />
+      <node id="7551038907536661396" at="11,79,12,84" concept="7" />
       <node id="7551038907536661396" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7551038907536661396" at="11,79,12,86" />
+      <scope id="7551038907536661396" at="11,79,12,84" />
       <scope id="7551038907536661396" at="11,0,14,0">
         <var name="editorContext" id="7551038907536661396" />
         <var name="node" id="7551038907536661396" />
       </scope>
       <unit id="7551038907536661396" at="10,0,15,0" name="org.iets3.glossary.editor.TermRefTermAttribute_Editor" />
     </file>
-    <file name="TermRefTermAttribute_EditorBuilder_a.java">
-      <node id="7551038907536661396" at="49,100,50,19" concept="11" />
+    <file name="TermRefTermAttribute_EditorBuilder.java">
+      <node id="7551038907536661396" at="49,98,50,19" concept="11" />
       <node id="7551038907536661396" at="50,19,51,18" concept="2" />
       <node id="7551038907536661396" at="56,26,57,18" concept="7" />
       <node id="7551038907536661396" at="60,39,61,32" concept="7" />
@@ -2037,7 +2037,7 @@
       <node id="7551038907536661396" at="60,0,63,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="418755881660052486" at="84,0,87,0" concept="5" trace="getReplacementConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="7551038907536661411" at="131,0,134,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7551038907536661396" at="49,0,53,0" concept="1" trace="TermRefTermAttribute_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536661396" at="49,0,53,0" concept="1" trace="TermRefTermAttribute_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="418755881660052486" at="87,0,91,0" concept="5" trace="createEditorMenuDescriptor#(Ljetbrains/mps/nodeEditor/cellMenu/CellContext;Ljetbrains/mps/openapi/editor/EditorContext;)Ljetbrains/mps/openapi/editor/menus/EditorMenuDescriptor;" />
       <node id="7551038907536661396" at="106,0,110,5" concept="4" />
       <node id="7551038907536661396" at="54,0,59,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -2060,7 +2060,7 @@
       <scope id="7551038907536661411" at="131,41,132,32" />
       <scope id="7551038907536661411" at="137,28,138,20" />
       <scope id="7551038907536661422" at="158,17,159,42" />
-      <scope id="7551038907536661396" at="49,100,51,18" />
+      <scope id="7551038907536661396" at="49,98,51,18" />
       <scope id="418755881660052486" at="82,0,84,0" />
       <scope id="7551038907536661396" at="107,40,109,43" />
       <scope id="7551038907536661396" at="114,73,116,145">
@@ -2119,28 +2119,28 @@
         <var name="referenceLink" id="7551038907536661396" />
       </scope>
       <scope id="7551038907536661396" at="92,0,120,0" />
-      <unit id="7551038907536661396" at="170,0,173,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536661396" at="174,0,177,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536661396" at="164,0,169,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder_a$CONCEPTS" />
-      <unit id="7551038907536661396" at="94,42,102,5" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder_a$1" />
-      <unit id="418755881660052486" at="81,0,92,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder_a$ReplaceWith_TermAttribute_cellMenu_7lbjf5_a0a0" />
-      <unit id="7551038907536661411" at="120,0,163,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder_a$Inline_Builder0" />
-      <unit id="7551038907536661396" at="45,0,178,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder_a" />
+      <unit id="7551038907536661396" at="170,0,173,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder$LINKS" />
+      <unit id="7551038907536661396" at="174,0,177,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder$PROPS" />
+      <unit id="7551038907536661396" at="164,0,169,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder$CONCEPTS" />
+      <unit id="7551038907536661396" at="94,42,102,5" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder$1" />
+      <unit id="418755881660052486" at="81,0,92,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder$ReplaceWith_TermAttribute_cellMenu_7lbjf5_a0a0" />
+      <unit id="7551038907536661411" at="120,0,163,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder$Inline_Builder0" />
+      <unit id="7551038907536661396" at="45,0,178,0" name="org.iets3.glossary.editor.TermRefTermAttribute_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536790236">
     <file name="FindGlossaryRefAssQuery_Editor.java">
-      <node id="7551038907536790236" at="11,79,12,89" concept="7" />
+      <node id="7551038907536790236" at="11,79,12,87" concept="7" />
       <node id="7551038907536790236" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7551038907536790236" at="11,79,12,89" />
+      <scope id="7551038907536790236" at="11,79,12,87" />
       <scope id="7551038907536790236" at="11,0,14,0">
         <var name="editorContext" id="7551038907536790236" />
         <var name="node" id="7551038907536790236" />
       </scope>
       <unit id="7551038907536790236" at="10,0,15,0" name="org.iets3.glossary.editor.FindGlossaryRefAssQuery_Editor" />
     </file>
-    <file name="FindGlossaryRefAssQuery_EditorBuilder_a.java">
-      <node id="7551038907536790236" at="16,103,17,19" concept="11" />
+    <file name="FindGlossaryRefAssQuery_EditorBuilder.java">
+      <node id="7551038907536790236" at="16,101,17,19" concept="11" />
       <node id="7551038907536790236" at="17,19,18,18" concept="2" />
       <node id="7551038907536790236" at="23,26,24,18" concept="7" />
       <node id="7551038907536790236" at="27,39,28,30" concept="7" />
@@ -2152,12 +2152,12 @@
       <node id="7551038907536790238" at="36,34,37,22" concept="7" />
       <node id="7551038907536790236" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="7551038907536790236" at="27,0,30,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7551038907536790236" at="16,0,20,0" concept="1" trace="FindGlossaryRefAssQuery_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536790236" at="16,0,20,0" concept="1" trace="FindGlossaryRefAssQuery_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536790236" at="21,0,26,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7551038907536790238" at="31,0,39,0" concept="5" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7551038907536790236" at="23,26,24,18" />
       <scope id="7551038907536790236" at="27,39,28,30" />
-      <scope id="7551038907536790236" at="16,103,18,18" />
+      <scope id="7551038907536790236" at="16,101,18,18" />
       <scope id="7551038907536790236" at="27,0,30,0" />
       <scope id="7551038907536790236" at="16,0,20,0">
         <var name="context" id="7551038907536790236" />
@@ -2168,22 +2168,22 @@
         <var name="editorCell" id="7551038907536790238" />
       </scope>
       <scope id="7551038907536790238" at="31,0,39,0" />
-      <unit id="7551038907536790236" at="12,0,40,0" name="org.iets3.glossary.editor.FindGlossaryRefAssQuery_EditorBuilder_a" />
+      <unit id="7551038907536790236" at="12,0,40,0" name="org.iets3.glossary.editor.FindGlossaryRefAssQuery_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:8247c703-9501-4a4d-86f0-7f3db2c2b643(org.iets3.glossary.editor)/7551038907536790269">
     <file name="FoundWordAssResult_Editor.java">
-      <node id="7551038907536790269" at="11,79,12,84" concept="7" />
+      <node id="7551038907536790269" at="11,79,12,82" concept="7" />
       <node id="7551038907536790269" at="11,0,14,0" concept="5" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7551038907536790269" at="11,79,12,84" />
+      <scope id="7551038907536790269" at="11,79,12,82" />
       <scope id="7551038907536790269" at="11,0,14,0">
         <var name="editorContext" id="7551038907536790269" />
         <var name="node" id="7551038907536790269" />
       </scope>
       <unit id="7551038907536790269" at="10,0,15,0" name="org.iets3.glossary.editor.FoundWordAssResult_Editor" />
     </file>
-    <file name="FoundWordAssResult_EditorBuilder_a.java">
-      <node id="7551038907536790269" at="52,98,53,19" concept="11" />
+    <file name="FoundWordAssResult_EditorBuilder.java">
+      <node id="7551038907536790269" at="52,96,53,19" concept="11" />
       <node id="7551038907536790269" at="53,19,54,18" concept="2" />
       <node id="7551038907536790269" at="59,26,60,18" concept="7" />
       <node id="7551038907536790269" at="63,39,64,32" concept="7" />
@@ -2193,11 +2193,11 @@
       <node id="7551038907536790269" at="70,28,71,31" concept="2" />
       <node id="7551038907537010237" at="71,31,72,51" concept="2" />
       <node id="7551038907536798047" at="72,51,73,48" concept="2" />
-      <node id="385356062733158930" at="74,37,75,53" concept="2" />
+      <node id="385356062733158930" at="74,27,75,53" concept="2" />
       <node id="7551038907536799358" at="76,5,77,49" concept="2" />
       <node id="7551038907536790281" at="77,49,78,62" concept="2" />
       <node id="7551038907536790269" at="78,62,79,22" concept="7" />
-      <node id="385356062733159807" at="81,46,82,90" concept="7" />
+      <node id="385356062733159807" at="81,36,82,90" concept="7" />
       <node id="7551038907536790269" at="84,43,85,161" concept="6" />
       <node id="7551038907536790269" at="85,161,86,51" concept="2" />
       <node id="7551038907536790269" at="86,51,87,22" concept="7" />
@@ -2303,15 +2303,15 @@
       <node id="7551038907536798049" at="125,0,127,0" concept="3" trace="myNode" />
       <node id="7551038907536790269" at="63,0,66,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="385356062733158930" at="73,48,76,5" concept="4" />
-      <node id="385356062733159799" at="81,0,84,0" concept="5" trace="nodeCondition_rxi5ot_a2a#()Z" />
+      <node id="385356062733159799" at="81,0,84,0" concept="5" trace="nodeCondition0#()Z" />
       <node id="3969129843279934151" at="91,0,94,0" concept="5" trace="perform#(Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536798049" at="135,0,138,0" concept="5" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7551038907536876947" at="218,81,221,9" concept="4" />
       <node id="7551038907536879716" at="221,9,224,9" concept="4" />
       <node id="7551038907536792303" at="237,0,240,0" concept="5" trace="_StyleParameter_QueryFunction_rxi5ot_a0e0#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="385356062733162321" at="240,0,243,0" concept="10" trace="isNotEmptyString#(Ljava/lang/String;)Z" />
-      <node id="7551038907536952893" at="243,0,246,0" concept="10" trace="trim_3vxzfl_a0f0a0a1a0a0s#(Ljava/lang/String;)Ljava/lang/String;" />
-      <node id="7551038907536790269" at="52,0,56,0" concept="1" trace="FoundWordAssResult_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7551038907536952893" at="243,0,246,0" concept="10" trace="trim_6qab4g_a0f0a0a1a0a0s#(Ljava/lang/String;)Ljava/lang/String;" />
+      <node id="7551038907536790269" at="52,0,56,0" concept="1" trace="FoundWordAssResult_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7551038907536790269" at="110,0,114,5" concept="4" />
       <node id="7551038907536790269" at="57,0,62,0" concept="5" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7551038907536790269" at="84,0,89,0" concept="5" trace="createJComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -2338,8 +2338,8 @@
       <node id="7551038907536790269" at="96,0,124,0" concept="5" trace="createRefCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7551038907536790269" at="59,26,60,18" />
       <scope id="7551038907536790269" at="63,39,64,32" />
-      <scope id="385356062733158930" at="74,37,75,53" />
-      <scope id="385356062733159800" at="81,46,82,90" />
+      <scope id="385356062733158930" at="74,27,75,53" />
+      <scope id="385356062733159800" at="81,36,82,90" />
       <scope id="3969129843279934154" at="91,37,92,134" />
       <scope id="7551038907536798049" at="135,41,136,32" />
       <scope id="7551038907536798049" at="141,28,142,20" />
@@ -2350,7 +2350,7 @@
       <scope id="7551038907536792304" at="237,61,238,132" />
       <scope id="385356062733162321" at="240,55,241,43" />
       <scope id="7551038907536952893" at="243,62,244,45" />
-      <scope id="7551038907536790269" at="52,98,54,18" />
+      <scope id="7551038907536790269" at="52,96,54,18" />
       <scope id="7551038907536790269" at="111,40,113,43" />
       <scope id="7551038907536790269" at="118,73,120,145">
         <var name="manager" id="7551038907536790269" />
@@ -2451,14 +2451,14 @@
         <var name="referenceLink" id="7551038907536790269" />
       </scope>
       <scope id="7551038907536790269" at="96,0,124,0" />
-      <unit id="3969129843279934149" at="90,15,94,5" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder_a$1" />
-      <unit id="7551038907536790269" at="260,0,264,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder_a$LINKS" />
-      <unit id="7551038907536790269" at="247,0,252,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder_a$PROPS" />
-      <unit id="7551038907536790269" at="253,0,259,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder_a$CONCEPTS" />
-      <unit id="7551038907536790269" at="98,42,106,5" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder_a$2" />
-      <unit id="7551038907536790269" at="214,88,227,5" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder_a$3" />
-      <unit id="7551038907536798049" at="124,0,170,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder_a$Inline_Builder0" />
-      <unit id="7551038907536790269" at="48,0,265,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder_a" />
+      <unit id="3969129843279934149" at="90,15,94,5" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder$1" />
+      <unit id="7551038907536790269" at="260,0,264,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder$LINKS" />
+      <unit id="7551038907536790269" at="247,0,252,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder$PROPS" />
+      <unit id="7551038907536790269" at="253,0,259,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder$CONCEPTS" />
+      <unit id="7551038907536790269" at="98,42,106,5" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder$2" />
+      <unit id="7551038907536790269" at="214,88,227,5" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder$3" />
+      <unit id="7551038907536798049" at="124,0,170,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder$Inline_Builder0" />
+      <unit id="7551038907536790269" at="48,0,265,0" name="org.iets3.glossary.editor.FoundWordAssResult_EditorBuilder" />
     </file>
   </root>
 </debug-info>

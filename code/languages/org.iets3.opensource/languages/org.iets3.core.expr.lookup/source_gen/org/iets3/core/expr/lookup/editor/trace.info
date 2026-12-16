@@ -355,17 +355,17 @@
   </root>
   <root nodeRef="r:569d9f63-2448-42f2-8386-30da19f70f46(org.iets3.core.expr.lookup.editor)/5860825012162808221">
     <file name="LookupTable_Editor.java">
-      <node id="5860825012162808221" at="11,79,12,77" concept="9" />
+      <node id="5860825012162808221" at="11,79,12,75" concept="9" />
       <node id="5860825012162808221" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5860825012162808221" at="11,79,12,77" />
+      <scope id="5860825012162808221" at="11,79,12,75" />
       <scope id="5860825012162808221" at="11,0,14,0">
         <var name="editorContext" id="5860825012162808221" />
         <var name="node" id="5860825012162808221" />
       </scope>
       <unit id="5860825012162808221" at="10,0,15,0" name="org.iets3.core.expr.lookup.editor.LookupTable_Editor" />
     </file>
-    <file name="LookupTable_EditorBuilder_a.java">
-      <node id="5860825012162808221" at="110,91,111,19" concept="14" />
+    <file name="LookupTable_EditorBuilder.java">
+      <node id="5860825012162808221" at="110,89,111,19" concept="14" />
       <node id="5860825012162808221" at="111,19,112,18" concept="2" />
       <node id="5860825012162808221" at="117,26,118,18" concept="9" />
       <node id="5860825012162808221" at="121,39,122,55" concept="9" />
@@ -424,12 +424,12 @@
       <node id="5860825012162810528" at="209,12,210,24" concept="9" />
       <node id="5860825012162810528" at="211,15,212,40" concept="2" />
       <node id="5860825012162808221" at="215,44,216,40" concept="8" />
-      <node id="5860825012162808221" at="216,40,217,55" concept="2" />
-      <node id="5860825012162808221" at="217,55,218,33" concept="8" />
+      <node id="5860825012162808221" at="216,40,217,44" concept="2" />
+      <node id="5860825012162808221" at="217,44,218,33" concept="8" />
       <node id="5860825012162808221" at="219,31,220,43" concept="2" />
       <node id="5860825012162808221" at="221,12,222,59" concept="2" />
       <node id="5860825012162808221" at="223,5,224,22" concept="9" />
-      <node id="5860825012162808221" at="226,47,227,125" concept="9" />
+      <node id="5860825012162808221" at="226,36,227,125" concept="9" />
       <node id="5860825012162808221" at="229,97,230,0" concept="11" />
       <node id="5860825012162808221" at="230,0,231,0" concept="11" />
       <node id="5860825012162808221" at="231,0,232,49" concept="8" />
@@ -812,7 +812,7 @@
       <node id="5860825012162808221" at="165,0,168,0" concept="7" trace="createCustomFactory_3#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012162808221" at="170,0,173,0" concept="7" trace="getText#()Ljava/lang/String;" />
       <node id="5860825012162808221" at="186,0,189,0" concept="7" trace="getReplacementConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="5860825012162808221" at="226,0,229,0" concept="7" trace="nodeCondition_dcq2gc_a2a0#()Z" />
+      <node id="5860825012162808221" at="226,0,229,0" concept="7" trace="nodeCondition0#()Z" />
       <node id="5860825012162808221" at="241,0,244,0" concept="7" trace="createCustomFactory_5#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012162808221" at="289,87,292,7" concept="6" />
       <node id="5860825012162808221" at="292,7,295,7" concept="6" />
@@ -863,7 +863,7 @@
       <node id="8156363746478913851" at="939,89,942,9" concept="6" />
       <node id="8156363746478913851" at="942,9,945,9" concept="6" />
       <node id="8156363746478913851" at="961,0,964,0" concept="7" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="5860825012162808221" at="110,0,114,0" concept="1" trace="LookupTable_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5860825012162808221" at="110,0,114,0" concept="1" trace="LookupTable_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5860825012162808221" at="189,0,193,0" concept="7" trace="createEditorMenuDescriptor#(Ljetbrains/mps/nodeEditor/cellMenu/CellContext;Ljetbrains/mps/openapi/editor/EditorContext;)Ljetbrains/mps/openapi/editor/menus/EditorMenuDescriptor;" />
       <node id="5860825012162808221" at="260,0,264,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012162808221" at="268,0,272,0" concept="1" trace="resultTypeSingleRoleHandler_dcq2gc_b0a2a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -1008,7 +1008,7 @@
       <scope id="5860825012162810528" at="211,15,212,40" />
       <scope id="5860825012162808221" at="219,31,220,43" />
       <scope id="5860825012162808221" at="221,12,222,59" />
-      <scope id="5860825012162808221" at="226,47,227,125" />
+      <scope id="5860825012162808221" at="226,36,227,125" />
       <scope id="5860825012162808221" at="241,46,242,64" />
       <scope id="5860825012162808221" at="275,28,276,20" />
       <scope id="5860825012162808221" at="290,118,291,137" />
@@ -1070,7 +1070,7 @@
       <scope id="8156363746478913851" at="943,44,944,50" />
       <scope id="8156363746478913851" at="957,19,958,44" />
       <scope id="8156363746478913851" at="961,42,962,30" />
-      <scope id="5860825012162808221" at="110,91,112,18" />
+      <scope id="5860825012162808221" at="110,89,112,18" />
       <scope id="5860825012162808221" at="184,0,186,0" />
       <scope id="5860825012162810528" at="206,74,208,145">
         <var name="manager" id="5860825012162810528" />
@@ -1683,56 +1683,56 @@
         <var name="editorContext" id="5860825012162833476" />
         <var name="node" id="5860825012162833476" />
       </scope>
-      <unit id="5860825012162808221" at="996,0,999,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$PROPS" />
-      <unit id="5860825012162808221" at="169,88,173,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$1" />
-      <unit id="5860825012162808221" at="330,49,334,7" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$GenericMenuPart_a0a2a0$1" />
-      <unit id="5860825012162808221" at="343,16,347,13" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$GenericMenuPart_a0a2a0$2$1" />
-      <unit id="5860825012162808221" at="421,76,425,11" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$2" />
-      <unit id="5860825012162855052" at="580,29,584,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$6" />
-      <unit id="5860825012162853498" at="659,29,663,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$11" />
-      <unit id="5860825012162833476" at="751,54,755,21" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$15$1" />
-      <unit id="5860825012162833476" at="758,60,762,23" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$15$2" />
-      <unit id="5860825012162833476" at="765,54,769,23" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$15$3" />
-      <unit id="5860825012162833476" at="775,56,779,17" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$15$4" />
-      <unit id="5860825012162833476" at="783,48,787,19" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$15$5" />
-      <unit id="5860825012162808221" at="428,43,434,11" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$3" />
-      <unit id="5860825012162808221" at="472,28,478,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$4" />
-      <unit id="5860825012162808221" at="502,28,508,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$5" />
-      <unit id="5860825012162855052" at="593,53,599,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$8" />
-      <unit id="5860825012162855052" at="601,153,607,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$9" />
-      <unit id="5860825012162808221" at="648,28,654,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$10" />
-      <unit id="5860825012162853498" at="673,53,679,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$13" />
-      <unit id="5860825012162853498" at="681,154,687,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$14" />
-      <unit id="5860825012162833476" at="830,49,836,15" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$15$7" />
-      <unit id="5860825012162855052" at="585,53,592,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$7" />
-      <unit id="5860825012162808221" at="988,0,995,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$CONCEPTS" />
-      <unit id="5860825012162853498" at="664,53,672,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$12" />
-      <unit id="5860825012162808221" at="183,0,194,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$ReplaceWith_IToplevelExprContent_cellMenu_dcq2gc_a0a0a0" />
-      <unit id="5860825012162808221" at="1000,0,1011,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$LINKS" />
-      <unit id="5860825012162808221" at="337,53,363,9" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$GenericMenuPart_a0a2a0$2" />
-      <unit id="5860825012162833476" at="790,56,823,19" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$15$6" />
-      <unit id="5860825012162808221" at="322,0,368,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$GenericMenuPart_a0a2a0" />
-      <unit id="5860825012162808221" at="264,0,315,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$resultTypeSingleRoleHandler_dcq2gc_b0a2a0" />
-      <unit id="5860825012162808221" at="519,0,570,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$colTypeSingleRoleHandler_dcq2gc_a0a0a4a0" />
-      <unit id="8156363746478913851" at="914,0,965,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$CellCreateOperation_c0a0a0a4a0$rowTypeSingleRoleHandler_dcq2gc_a0a0c0a0a0a4a0" />
-      <unit id="8156363746478913851" at="887,0,966,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$CellCreateOperation_c0a0a0a4a0" />
-      <unit id="5860825012162833476" at="718,10,878,7" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a$15" />
-      <unit id="5860825012162808221" at="106,0,1012,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder_a" />
+      <unit id="5860825012162808221" at="996,0,999,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$PROPS" />
+      <unit id="5860825012162808221" at="169,88,173,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$1" />
+      <unit id="5860825012162808221" at="330,49,334,7" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$GenericMenuPart_a0a2a0$1" />
+      <unit id="5860825012162808221" at="343,16,347,13" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$GenericMenuPart_a0a2a0$2$1" />
+      <unit id="5860825012162808221" at="421,76,425,11" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$2" />
+      <unit id="5860825012162855052" at="580,29,584,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$6" />
+      <unit id="5860825012162853498" at="659,29,663,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$11" />
+      <unit id="5860825012162833476" at="751,54,755,21" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$15$1" />
+      <unit id="5860825012162833476" at="758,60,762,23" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$15$2" />
+      <unit id="5860825012162833476" at="765,54,769,23" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$15$3" />
+      <unit id="5860825012162833476" at="775,56,779,17" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$15$4" />
+      <unit id="5860825012162833476" at="783,48,787,19" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$15$5" />
+      <unit id="5860825012162808221" at="428,43,434,11" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$3" />
+      <unit id="5860825012162808221" at="472,28,478,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$4" />
+      <unit id="5860825012162808221" at="502,28,508,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$5" />
+      <unit id="5860825012162855052" at="593,53,599,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$8" />
+      <unit id="5860825012162855052" at="601,153,607,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$9" />
+      <unit id="5860825012162808221" at="648,28,654,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$10" />
+      <unit id="5860825012162853498" at="673,53,679,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$13" />
+      <unit id="5860825012162853498" at="681,154,687,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$14" />
+      <unit id="5860825012162833476" at="830,49,836,15" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$15$7" />
+      <unit id="5860825012162855052" at="585,53,592,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$7" />
+      <unit id="5860825012162808221" at="988,0,995,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$CONCEPTS" />
+      <unit id="5860825012162853498" at="664,53,672,5" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$12" />
+      <unit id="5860825012162808221" at="183,0,194,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$ReplaceWith_IToplevelExprContent_cellMenu_dcq2gc_a0a0a0" />
+      <unit id="5860825012162808221" at="1000,0,1011,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$LINKS" />
+      <unit id="5860825012162808221" at="337,53,363,9" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$GenericMenuPart_a0a2a0$2" />
+      <unit id="5860825012162833476" at="790,56,823,19" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$15$6" />
+      <unit id="5860825012162808221" at="322,0,368,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$GenericMenuPart_a0a2a0" />
+      <unit id="5860825012162808221" at="264,0,315,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$resultTypeSingleRoleHandler_dcq2gc_b0a2a0" />
+      <unit id="5860825012162808221" at="519,0,570,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$colTypeSingleRoleHandler_dcq2gc_a0a0a4a0" />
+      <unit id="8156363746478913851" at="914,0,965,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$CellCreateOperation_c0a0a0a4a0$rowTypeSingleRoleHandler_dcq2gc_a0a0c0a0a0a4a0" />
+      <unit id="8156363746478913851" at="887,0,966,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$CellCreateOperation_c0a0a0a4a0" />
+      <unit id="5860825012162833476" at="718,10,878,7" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder$15" />
+      <unit id="5860825012162808221" at="106,0,1012,0" name="org.iets3.core.expr.lookup.editor.LookupTable_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:569d9f63-2448-42f2-8386-30da19f70f46(org.iets3.core.expr.lookup.editor)/5860825012163962243">
     <file name="LookupTableCell_Editor.java">
-      <node id="5860825012163962243" at="11,79,12,81" concept="9" />
+      <node id="5860825012163962243" at="11,79,12,79" concept="9" />
       <node id="5860825012163962243" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5860825012163962243" at="11,79,12,81" />
+      <scope id="5860825012163962243" at="11,79,12,79" />
       <scope id="5860825012163962243" at="11,0,14,0">
         <var name="editorContext" id="5860825012163962243" />
         <var name="node" id="5860825012163962243" />
       </scope>
       <unit id="5860825012163962243" at="10,0,15,0" name="org.iets3.core.expr.lookup.editor.LookupTableCell_Editor" />
     </file>
-    <file name="LookupTableCell_EditorBuilder_a.java">
-      <node id="5860825012163962243" at="29,95,30,19" concept="14" />
+    <file name="LookupTableCell_EditorBuilder.java">
+      <node id="5860825012163962243" at="29,93,30,19" concept="14" />
       <node id="5860825012163962243" at="30,19,31,18" concept="2" />
       <node id="5860825012163962243" at="36,26,37,18" concept="9" />
       <node id="5860825012163962243" at="40,39,41,32" concept="9" />
@@ -1773,7 +1773,7 @@
       <node id="5860825012163962243" at="84,87,87,7" concept="6" />
       <node id="5860825012163962243" at="87,7,90,7" concept="6" />
       <node id="5860825012163962243" at="106,0,109,0" concept="7" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="5860825012163962243" at="29,0,33,0" concept="1" trace="LookupTableCell_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5860825012163962243" at="29,0,33,0" concept="1" trace="LookupTableCell_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5860825012163962243" at="55,0,59,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012163962243" at="63,0,67,0" concept="1" trace="valSingleRoleHandler_xgubkb_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5860825012163962243" at="34,0,39,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -1790,7 +1790,7 @@
       <scope id="5860825012163962243" at="88,42,89,44" />
       <scope id="5860825012163962243" at="102,17,103,42" />
       <scope id="5860825012163962243" at="106,40,107,24" />
-      <scope id="5860825012163962243" at="29,95,31,18" />
+      <scope id="5860825012163962243" at="29,93,31,18" />
       <scope id="5860825012163962243" at="55,40,57,33">
         <var name="provider" id="5860825012163962243" />
       </scope>
@@ -1831,24 +1831,24 @@
       <scope id="5860825012163962243" at="44,0,55,0" />
       <scope id="5860825012163962243" at="93,44,104,7" />
       <scope id="5860825012163962243" at="92,0,106,0" />
-      <unit id="5860825012163962243" at="111,0,114,0" name="org.iets3.core.expr.lookup.editor.LookupTableCell_EditorBuilder_a$LINKS" />
-      <unit id="5860825012163962243" at="59,0,110,0" name="org.iets3.core.expr.lookup.editor.LookupTableCell_EditorBuilder_a$valSingleRoleHandler_xgubkb_a0" />
-      <unit id="5860825012163962243" at="25,0,115,0" name="org.iets3.core.expr.lookup.editor.LookupTableCell_EditorBuilder_a" />
+      <unit id="5860825012163962243" at="111,0,114,0" name="org.iets3.core.expr.lookup.editor.LookupTableCell_EditorBuilder$LINKS" />
+      <unit id="5860825012163962243" at="59,0,110,0" name="org.iets3.core.expr.lookup.editor.LookupTableCell_EditorBuilder$valSingleRoleHandler_xgubkb_a0" />
+      <unit id="5860825012163962243" at="25,0,115,0" name="org.iets3.core.expr.lookup.editor.LookupTableCell_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:569d9f63-2448-42f2-8386-30da19f70f46(org.iets3.core.expr.lookup.editor)/5860825012164260528">
     <file name="LookupTableHeader_Editor.java">
-      <node id="5860825012164260528" at="11,79,12,83" concept="9" />
+      <node id="5860825012164260528" at="11,79,12,81" concept="9" />
       <node id="5860825012164260528" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5860825012164260528" at="11,79,12,83" />
+      <scope id="5860825012164260528" at="11,79,12,81" />
       <scope id="5860825012164260528" at="11,0,14,0">
         <var name="editorContext" id="5860825012164260528" />
         <var name="node" id="5860825012164260528" />
       </scope>
       <unit id="5860825012164260528" at="10,0,15,0" name="org.iets3.core.expr.lookup.editor.LookupTableHeader_Editor" />
     </file>
-    <file name="LookupTableHeader_EditorBuilder_a.java">
-      <node id="5860825012164260528" at="29,97,30,19" concept="14" />
+    <file name="LookupTableHeader_EditorBuilder.java">
+      <node id="5860825012164260528" at="29,95,30,19" concept="14" />
       <node id="5860825012164260528" at="30,19,31,18" concept="2" />
       <node id="5860825012164260528" at="36,26,37,18" concept="9" />
       <node id="5860825012164260528" at="40,39,41,32" concept="9" />
@@ -1889,7 +1889,7 @@
       <node id="5860825012164260528" at="84,87,87,7" concept="6" />
       <node id="5860825012164260528" at="87,7,90,7" concept="6" />
       <node id="5860825012164260528" at="106,0,109,0" concept="7" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="5860825012164260528" at="29,0,33,0" concept="1" trace="LookupTableHeader_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5860825012164260528" at="29,0,33,0" concept="1" trace="LookupTableHeader_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5860825012164260528" at="55,0,59,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012164260528" at="63,0,67,0" concept="1" trace="valSingleRoleHandler_o4u1tx_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5860825012164260528" at="34,0,39,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -1906,7 +1906,7 @@
       <scope id="5860825012164260528" at="88,42,89,44" />
       <scope id="5860825012164260528" at="102,17,103,42" />
       <scope id="5860825012164260528" at="106,40,107,24" />
-      <scope id="5860825012164260528" at="29,97,31,18" />
+      <scope id="5860825012164260528" at="29,95,31,18" />
       <scope id="5860825012164260528" at="55,40,57,33">
         <var name="provider" id="5860825012164260528" />
       </scope>
@@ -1947,24 +1947,24 @@
       <scope id="5860825012164260528" at="44,0,55,0" />
       <scope id="5860825012164260528" at="93,44,104,7" />
       <scope id="5860825012164260528" at="92,0,106,0" />
-      <unit id="5860825012164260528" at="111,0,114,0" name="org.iets3.core.expr.lookup.editor.LookupTableHeader_EditorBuilder_a$LINKS" />
-      <unit id="5860825012164260528" at="59,0,110,0" name="org.iets3.core.expr.lookup.editor.LookupTableHeader_EditorBuilder_a$valSingleRoleHandler_o4u1tx_a0" />
-      <unit id="5860825012164260528" at="25,0,115,0" name="org.iets3.core.expr.lookup.editor.LookupTableHeader_EditorBuilder_a" />
+      <unit id="5860825012164260528" at="111,0,114,0" name="org.iets3.core.expr.lookup.editor.LookupTableHeader_EditorBuilder$LINKS" />
+      <unit id="5860825012164260528" at="59,0,110,0" name="org.iets3.core.expr.lookup.editor.LookupTableHeader_EditorBuilder$valSingleRoleHandler_o4u1tx_a0" />
+      <unit id="5860825012164260528" at="25,0,115,0" name="org.iets3.core.expr.lookup.editor.LookupTableHeader_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:569d9f63-2448-42f2-8386-30da19f70f46(org.iets3.core.expr.lookup.editor)/5860825012167906815">
     <file name="LookupTableType_Editor.java">
-      <node id="5860825012167906815" at="11,79,12,81" concept="9" />
+      <node id="5860825012167906815" at="11,79,12,79" concept="9" />
       <node id="5860825012167906815" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5860825012167906815" at="11,79,12,81" />
+      <scope id="5860825012167906815" at="11,79,12,79" />
       <scope id="5860825012167906815" at="11,0,14,0">
         <var name="editorContext" id="5860825012167906815" />
         <var name="node" id="5860825012167906815" />
       </scope>
       <unit id="5860825012167906815" at="10,0,15,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_Editor" />
     </file>
-    <file name="LookupTableType_EditorBuilder_a.java">
-      <node id="5860825012167906815" at="30,95,31,19" concept="14" />
+    <file name="LookupTableType_EditorBuilder.java">
+      <node id="5860825012167906815" at="30,93,31,19" concept="14" />
       <node id="5860825012167906815" at="31,19,32,18" concept="2" />
       <node id="5860825012167906815" at="37,26,38,18" concept="9" />
       <node id="5860825012167906815" at="41,39,42,32" concept="9" />
@@ -2086,7 +2086,7 @@
       <node id="5860825012167906815" at="234,87,237,7" concept="6" />
       <node id="5860825012167906815" at="237,7,240,7" concept="6" />
       <node id="5860825012167906815" at="256,0,259,0" concept="7" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="5860825012167906815" at="30,0,34,0" concept="1" trace="LookupTableType_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5860825012167906815" at="30,0,34,0" concept="1" trace="LookupTableType_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5516590086054251316" at="60,0,64,0" concept="7" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012167906815" at="74,0,78,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012167906815" at="82,0,86,0" concept="1" trace="rowTypeSingleRoleHandler_dvtllr_c0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -2132,7 +2132,7 @@
       <scope id="5860825012167906815" at="238,42,239,48" />
       <scope id="5860825012167906815" at="252,17,253,42" />
       <scope id="5860825012167906815" at="256,40,257,28" />
-      <scope id="5860825012167906815" at="30,95,32,18" />
+      <scope id="5860825012167906815" at="30,93,32,18" />
       <scope id="5516590086054251316" at="60,42,62,22">
         <var name="editorCell" id="5516590086054251316" />
       </scope>
@@ -2252,26 +2252,26 @@
       <scope id="5860825012167906815" at="172,0,186,0" />
       <scope id="5860825012167906815" at="242,0,256,0" />
       <scope id="5860825012167906815" at="45,0,60,0" />
-      <unit id="5860825012167906815" at="261,0,266,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder_a$LINKS" />
-      <unit id="5860825012167906815" at="78,0,129,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder_a$rowTypeSingleRoleHandler_dvtllr_c0" />
-      <unit id="5860825012167906815" at="139,0,190,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder_a$colTypeSingleRoleHandler_dvtllr_e0" />
-      <unit id="5860825012167906815" at="209,0,260,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder_a$resTypeSingleRoleHandler_dvtllr_h0" />
-      <unit id="5860825012167906815" at="26,0,267,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder_a" />
+      <unit id="5860825012167906815" at="261,0,266,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder$LINKS" />
+      <unit id="5860825012167906815" at="78,0,129,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder$rowTypeSingleRoleHandler_dvtllr_c0" />
+      <unit id="5860825012167906815" at="139,0,190,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder$colTypeSingleRoleHandler_dvtllr_e0" />
+      <unit id="5860825012167906815" at="209,0,260,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder$resTypeSingleRoleHandler_dvtllr_h0" />
+      <unit id="5860825012167906815" at="26,0,267,0" name="org.iets3.core.expr.lookup.editor.LookupTableType_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:569d9f63-2448-42f2-8386-30da19f70f46(org.iets3.core.expr.lookup.editor)/5860825012168503388">
     <file name="LookupTarget_Editor.java">
-      <node id="5860825012168503388" at="11,79,12,78" concept="9" />
+      <node id="5860825012168503388" at="11,79,12,76" concept="9" />
       <node id="5860825012168503388" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5860825012168503388" at="11,79,12,78" />
+      <scope id="5860825012168503388" at="11,79,12,76" />
       <scope id="5860825012168503388" at="11,0,14,0">
         <var name="editorContext" id="5860825012168503388" />
         <var name="node" id="5860825012168503388" />
       </scope>
       <unit id="5860825012168503388" at="10,0,15,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_Editor" />
     </file>
-    <file name="LookupTarget_EditorBuilder_a.java">
-      <node id="5860825012168503388" at="30,92,31,19" concept="14" />
+    <file name="LookupTarget_EditorBuilder.java">
+      <node id="5860825012168503388" at="30,90,31,19" concept="14" />
       <node id="5860825012168503388" at="31,19,32,18" concept="2" />
       <node id="5860825012168503388" at="37,26,38,18" concept="9" />
       <node id="5860825012168503388" at="41,39,42,32" concept="9" />
@@ -2364,7 +2364,7 @@
       <node id="5860825012168503388" at="165,87,168,7" concept="6" />
       <node id="5860825012168503388" at="168,7,171,7" concept="6" />
       <node id="5860825012168503388" at="187,0,190,0" concept="7" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="5860825012168503388" at="30,0,34,0" concept="1" trace="LookupTarget_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5860825012168503388" at="30,0,34,0" concept="1" trace="LookupTarget_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1790111001739578056" at="58,0,62,0" concept="7" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012168503388" at="72,0,76,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012168503388" at="80,0,84,0" concept="1" trace="rowValSingleRoleHandler_v4lvsw_c0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -2397,7 +2397,7 @@
       <scope id="5860825012168503388" at="169,42,170,47" />
       <scope id="5860825012168503388" at="183,17,184,42" />
       <scope id="5860825012168503388" at="187,40,188,27" />
-      <scope id="5860825012168503388" at="30,92,32,18" />
+      <scope id="5860825012168503388" at="30,90,32,18" />
       <scope id="1790111001739578056" at="58,42,60,22">
         <var name="editorCell" id="1790111001739578056" />
       </scope>
@@ -2485,25 +2485,25 @@
       <scope id="5860825012168503388" at="45,0,58,0" />
       <scope id="5860825012168503388" at="109,0,123,0" />
       <scope id="5860825012168503388" at="173,0,187,0" />
-      <unit id="5860825012168503388" at="201,0,205,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_EditorBuilder_a$LINKS" />
-      <unit id="5860825012168503388" at="76,0,127,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_EditorBuilder_a$rowValSingleRoleHandler_v4lvsw_c0" />
-      <unit id="5860825012168503388" at="140,0,191,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_EditorBuilder_a$colValSingleRoleHandler_v4lvsw_e0" />
-      <unit id="5860825012168503388" at="26,0,206,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_EditorBuilder_a" />
+      <unit id="5860825012168503388" at="201,0,205,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_EditorBuilder$LINKS" />
+      <unit id="5860825012168503388" at="76,0,127,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_EditorBuilder$rowValSingleRoleHandler_v4lvsw_c0" />
+      <unit id="5860825012168503388" at="140,0,191,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_EditorBuilder$colValSingleRoleHandler_v4lvsw_e0" />
+      <unit id="5860825012168503388" at="26,0,206,0" name="org.iets3.core.expr.lookup.editor.LookupTarget_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:569d9f63-2448-42f2-8386-30da19f70f46(org.iets3.core.expr.lookup.editor)/5860825012168681393">
     <file name="LookupTableRef_Editor.java">
-      <node id="5860825012168681393" at="11,79,12,80" concept="9" />
+      <node id="5860825012168681393" at="11,79,12,78" concept="9" />
       <node id="5860825012168681393" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5860825012168681393" at="11,79,12,80" />
+      <scope id="5860825012168681393" at="11,79,12,78" />
       <scope id="5860825012168681393" at="11,0,14,0">
         <var name="editorContext" id="5860825012168681393" />
         <var name="node" id="5860825012168681393" />
       </scope>
       <unit id="5860825012168681393" at="10,0,15,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_Editor" />
     </file>
-    <file name="LookupTableRef_EditorBuilder_a.java">
-      <node id="5860825012168681393" at="43,94,44,19" concept="14" />
+    <file name="LookupTableRef_EditorBuilder.java">
+      <node id="5860825012168681393" at="43,92,44,19" concept="14" />
       <node id="5860825012168681393" at="44,19,45,18" concept="2" />
       <node id="5860825012168681393" at="50,26,51,18" concept="9" />
       <node id="5860825012168681393" at="54,39,55,32" concept="9" />
@@ -2566,7 +2566,7 @@
       <node id="5860825012168681463" at="102,0,104,0" concept="3" trace="myNode" />
       <node id="5860825012168681393" at="54,0,57,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5860825012168681463" at="112,0,115,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5860825012168681393" at="43,0,47,0" concept="1" trace="LookupTableRef_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5860825012168681393" at="43,0,47,0" concept="1" trace="LookupTableRef_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5860825012168681393" at="87,0,91,5" concept="6" />
       <node id="5860825012168681393" at="48,0,53,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5860825012168681393" at="94,205,99,22" concept="6" />
@@ -2585,7 +2585,7 @@
       <scope id="5860825012168681463" at="112,41,113,32" />
       <scope id="5860825012168681463" at="118,28,119,20" />
       <scope id="5860825012168681479" at="142,17,143,42" />
-      <scope id="5860825012168681393" at="43,94,45,18" />
+      <scope id="5860825012168681393" at="43,92,45,18" />
       <scope id="5860825012168681393" at="88,40,90,44" />
       <scope id="5860825012168681393" at="95,73,97,145">
         <var name="manager" id="5860825012168681393" />
@@ -2640,22 +2640,22 @@
         <var name="referenceLink" id="5860825012168681393" />
       </scope>
       <scope id="5860825012168681393" at="66,0,101,0" />
-      <unit id="5860825012168681393" at="148,0,151,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder_a$LINKS" />
-      <unit id="5860825012168681393" at="157,0,160,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder_a$PROPS" />
-      <unit id="5860825012168681393" at="152,0,156,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder_a$CONCEPTS" />
-      <unit id="5860825012168681393" at="68,42,83,5" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder_a$1" />
-      <unit id="5860825012168681463" at="101,0,147,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder_a$Inline_Builder0" />
-      <unit id="5860825012168681393" at="39,0,161,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder_a" />
+      <unit id="5860825012168681393" at="148,0,151,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder$LINKS" />
+      <unit id="5860825012168681393" at="157,0,160,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder$PROPS" />
+      <unit id="5860825012168681393" at="152,0,156,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder$CONCEPTS" />
+      <unit id="5860825012168681393" at="68,42,83,5" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder$1" />
+      <unit id="5860825012168681463" at="101,0,147,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder$Inline_Builder0" />
+      <unit id="5860825012168681393" at="39,0,161,0" name="org.iets3.core.expr.lookup.editor.LookupTableRef_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:569d9f63-2448-42f2-8386-30da19f70f46(org.iets3.core.expr.lookup.editor)/7168989441348625640">
     <file name="DummyForGrammarCells.java">
       <node id="7168989441348625640" at="15,47,16,35" concept="9" />
-      <node id="7168989441348625640" at="18,79,19,89" concept="9" />
+      <node id="7168989441348625640" at="18,79,19,87" concept="9" />
       <node id="7168989441348625640" at="18,0,21,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7168989441348625640" at="14,0,18,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="7168989441348625640" at="15,47,16,35" />
-      <scope id="7168989441348625640" at="18,79,19,89" />
+      <scope id="7168989441348625640" at="18,79,19,87" />
       <scope id="7168989441348625640" at="18,0,21,0">
         <var name="editorContext" id="7168989441348625640" />
         <var name="node" id="7168989441348625640" />
@@ -2663,8 +2663,8 @@
       <scope id="7168989441348625640" at="14,0,18,0" />
       <unit id="7168989441348625640" at="13,0,22,0" name="org.iets3.core.expr.lookup.editor.DummyForGrammarCells" />
     </file>
-    <file name="DummyForGrammarCells_ComponentBuilder_a.java">
-      <node id="7168989441348625640" at="16,103,17,19" concept="14" />
+    <file name="DummyForGrammarCells_ComponentBuilder.java">
+      <node id="7168989441348625640" at="16,101,17,19" concept="14" />
       <node id="7168989441348625640" at="17,19,18,18" concept="2" />
       <node id="7168989441348625640" at="23,26,24,18" concept="9" />
       <node id="7168989441348625640" at="27,39,28,30" concept="9" />
@@ -2674,12 +2674,12 @@
       <node id="7168989441348625641" at="34,34,35,22" concept="9" />
       <node id="7168989441348625640" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="7168989441348625640" at="27,0,30,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7168989441348625640" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7168989441348625640" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7168989441348625640" at="21,0,26,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7168989441348625641" at="31,0,37,0" concept="7" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7168989441348625640" at="23,26,24,18" />
       <scope id="7168989441348625640" at="27,39,28,30" />
-      <scope id="7168989441348625640" at="16,103,18,18" />
+      <scope id="7168989441348625640" at="16,101,18,18" />
       <scope id="7168989441348625640" at="27,0,30,0" />
       <scope id="7168989441348625640" at="16,0,20,0">
         <var name="context" id="7168989441348625640" />
@@ -2690,7 +2690,7 @@
       </scope>
       <scope id="7168989441348625640" at="21,0,26,0" />
       <scope id="7168989441348625641" at="31,0,37,0" />
-      <unit id="7168989441348625640" at="12,0,38,0" name="org.iets3.core.expr.lookup.editor.DummyForGrammarCells_ComponentBuilder_a" />
+      <unit id="7168989441348625640" at="12,0,38,0" name="org.iets3.core.expr.lookup.editor.DummyForGrammarCells_ComponentBuilder" />
     </file>
   </root>
 </debug-info>

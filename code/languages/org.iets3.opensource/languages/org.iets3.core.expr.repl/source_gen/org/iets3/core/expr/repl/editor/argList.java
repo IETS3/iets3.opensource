@@ -16,6 +16,6 @@ public class argList implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new argList_ComponentBuilder_a(editorContext, node).createCell();
+    return new argList_ComponentBuilder(editorContext, node).createCell();
   }
 }

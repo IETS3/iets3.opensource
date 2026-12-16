@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class LocalVarAssignColDef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new LocalVarAssignColDef_EditorBuilder_a(editorContext, node).createCell();
+    return new LocalVarAssignColDef_EditorBuilder(editorContext, node).createCell();
   }
 }

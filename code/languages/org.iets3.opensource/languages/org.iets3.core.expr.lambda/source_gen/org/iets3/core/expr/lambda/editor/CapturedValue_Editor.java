@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CapturedValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CapturedValue_EditorBuilder_a(editorContext, node).createCell();
+    return new CapturedValue_EditorBuilder(editorContext, node).createCell();
   }
 }

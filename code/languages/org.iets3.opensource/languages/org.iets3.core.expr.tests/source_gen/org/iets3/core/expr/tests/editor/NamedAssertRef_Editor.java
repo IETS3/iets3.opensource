@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NamedAssertRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NamedAssertRef_EditorBuilder_a(editorContext, node).createCell();
+    return new NamedAssertRef_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -16,6 +16,6 @@ public class InlineComponentInstance_Diagram_Header implements ConceptEditorComp
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new InlineComponentInstance_Diagram_Header_ComponentBuilder_a(editorContext, node).createCell();
+    return new InlineComponentInstance_Diagram_Header_ComponentBuilder(editorContext, node).createCell();
   }
 }

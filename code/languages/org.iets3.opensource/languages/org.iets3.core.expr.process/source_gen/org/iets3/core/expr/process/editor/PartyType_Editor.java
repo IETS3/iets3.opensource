@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PartyType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PartyType_EditorBuilder_a(editorContext, node).createCell();
+    return new PartyType_EditorBuilder(editorContext, node).createCell();
   }
 }

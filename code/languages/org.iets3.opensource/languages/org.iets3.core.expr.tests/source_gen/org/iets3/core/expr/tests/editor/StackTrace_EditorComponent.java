@@ -16,6 +16,6 @@ public class StackTrace_EditorComponent implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new StackTrace_EditorComponent_ComponentBuilder_a(editorContext, node).createCell();
+    return new StackTrace_EditorComponent_ComponentBuilder(editorContext, node).createCell();
   }
 }

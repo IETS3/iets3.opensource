@@ -18,6 +18,6 @@ public class MetaFunction_conciseMetaFunctions_Editor extends DefaultNodeEditor 
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MetaFunction_conciseMetaFunctions_EditorBuilder_a(editorContext, node).createCell();
+    return new MetaFunction_conciseMetaFunctions_EditorBuilder(editorContext, node).createCell();
   }
 }

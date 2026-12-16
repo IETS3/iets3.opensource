@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class UnitExponent_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new UnitExponent_EditorBuilder_a(editorContext, node).createCell();
+    return new UnitExponent_EditorBuilder(editorContext, node).createCell();
   }
 }

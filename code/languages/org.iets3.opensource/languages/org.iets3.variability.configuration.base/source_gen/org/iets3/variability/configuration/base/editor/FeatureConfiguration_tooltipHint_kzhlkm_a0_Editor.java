@@ -18,6 +18,6 @@ public class FeatureConfiguration_tooltipHint_kzhlkm_a0_Editor extends DefaultNo
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureConfiguration_tooltipHint_kzhlkm_a0_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureConfiguration_tooltipHint_kzhlkm_a0_EditorBuilder(editorContext, node).createCell();
   }
 }

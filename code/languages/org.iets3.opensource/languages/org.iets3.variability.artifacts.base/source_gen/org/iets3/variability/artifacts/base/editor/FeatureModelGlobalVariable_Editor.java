@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FeatureModelGlobalVariable_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureModelGlobalVariable_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureModelGlobalVariable_EditorBuilder(editorContext, node).createCell();
   }
 }

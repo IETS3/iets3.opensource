@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class IntermediateRS_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new IntermediateRS_EditorBuilder_a(editorContext, node).createCell();
+    return new IntermediateRS_EditorBuilder(editorContext, node).createCell();
   }
 }

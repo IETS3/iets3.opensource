@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SheetType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SheetType_EditorBuilder_a(editorContext, node).createCell();
+    return new SheetType_EditorBuilder(editorContext, node).createCell();
   }
 }

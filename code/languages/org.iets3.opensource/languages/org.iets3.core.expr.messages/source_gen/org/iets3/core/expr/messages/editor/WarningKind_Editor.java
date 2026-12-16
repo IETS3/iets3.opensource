@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class WarningKind_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new WarningKind_EditorBuilder_a(editorContext, node).createCell();
+    return new WarningKind_EditorBuilder(editorContext, node).createCell();
   }
 }

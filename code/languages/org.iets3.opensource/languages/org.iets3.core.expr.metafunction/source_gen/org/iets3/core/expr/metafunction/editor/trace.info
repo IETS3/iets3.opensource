@@ -57,17 +57,17 @@
   </root>
   <root nodeRef="r:a400ed35-ac22-4120-ba70-81900e061534(org.iets3.core.expr.metafunction.editor)/1586346444242480286">
     <file name="MetaFunction_Editor.java">
-      <node id="1586346444242480286" at="11,79,12,78" concept="6" />
+      <node id="1586346444242480286" at="11,79,12,76" concept="6" />
       <node id="1586346444242480286" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1586346444242480286" at="11,79,12,78" />
+      <scope id="1586346444242480286" at="11,79,12,76" />
       <scope id="1586346444242480286" at="11,0,14,0">
         <var name="editorContext" id="1586346444242480286" />
         <var name="node" id="1586346444242480286" />
       </scope>
       <unit id="1586346444242480286" at="10,0,15,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_Editor" />
     </file>
-    <file name="MetaFunction_EditorBuilder_a.java">
-      <node id="1586346444242480286" at="46,92,47,19" concept="9" />
+    <file name="MetaFunction_EditorBuilder.java">
+      <node id="1586346444242480286" at="46,90,47,19" concept="9" />
       <node id="1586346444242480286" at="47,19,48,18" concept="1" />
       <node id="1586346444242480286" at="53,26,54,18" concept="6" />
       <node id="1586346444242480286" at="57,39,58,32" concept="6" />
@@ -92,9 +92,9 @@
       <node id="1586346444242480344" at="85,49,86,52" concept="1" />
       <node id="1586346444242480348" at="86,52,87,49" concept="1" />
       <node id="1586346444242480286" at="87,49,88,70" concept="1" />
-      <node id="1586346444242480286" at="89,39,90,56" concept="1" />
+      <node id="1586346444242480286" at="89,27,90,56" concept="1" />
       <node id="1586346444242480286" at="91,5,92,22" concept="6" />
-      <node id="3795092733473466212" at="94,48,95,121" concept="6" />
+      <node id="3795092733473466212" at="94,36,95,121" concept="6" />
       <node id="1586346444242480342" at="97,41,98,94" concept="5" />
       <node id="1586346444242480342" at="98,94,99,49" concept="1" />
       <node id="1586346444242480342" at="99,49,100,34" concept="5" />
@@ -233,7 +233,7 @@
       <node id="1586346444242480286" at="57,0,60,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1586346444242480286" at="72,55,75,5" concept="3" />
       <node id="1586346444242480286" at="88,70,91,5" concept="3" />
-      <node id="3795092733473466212" at="94,0,97,0" concept="4" trace="nodeCondition_dxqmif_a4a0a#()Z" />
+      <node id="3795092733473466212" at="94,0,97,0" concept="4" trace="nodeCondition0#()Z" />
       <node id="1586346444242480286" at="126,0,129,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="1586346444242480286" at="129,0,132,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="1586346444242480286" at="227,0,230,5" concept="3" />
@@ -246,7 +246,7 @@
       <node id="1586346444242480286" at="342,87,345,7" concept="3" />
       <node id="1586346444242480286" at="345,7,348,7" concept="3" />
       <node id="1586346444242480286" at="364,0,367,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="1586346444242480286" at="46,0,50,0" concept="0" trace="MetaFunction_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1586346444242480286" at="46,0,50,0" concept="0" trace="MetaFunction_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1586346444242480286" at="117,0,121,0" concept="0" trace="argsListHandler_dxqmif_b0a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="1586346444242480286" at="122,0,126,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1586346444242480286" at="155,97,159,9" concept="3" />
@@ -292,8 +292,8 @@
       <scope id="1586346444242480286" at="53,26,54,18" />
       <scope id="1586346444242480286" at="57,39,58,32" />
       <scope id="1586346444242480286" at="73,89,74,130" />
-      <scope id="1586346444242480286" at="89,39,90,56" />
-      <scope id="3795092733473466212" at="94,48,95,121" />
+      <scope id="1586346444242480286" at="89,27,90,56" />
+      <scope id="3795092733473466212" at="94,36,95,121" />
       <scope id="1586346444242480286" at="123,28,124,20" />
       <scope id="1586346444242480286" at="126,40,127,29" />
       <scope id="1586346444242480286" at="129,48,130,46" />
@@ -313,7 +313,7 @@
       <scope id="1586346444242480286" at="346,42,347,45" />
       <scope id="1586346444242480286" at="360,17,361,42" />
       <scope id="1586346444242480286" at="364,40,365,25" />
-      <scope id="1586346444242480286" at="46,92,48,18" />
+      <scope id="1586346444242480286" at="46,90,48,18" />
       <scope id="1586346444242480286" at="117,80,119,25" />
       <scope id="1586346444242480286" at="156,122,158,146" />
       <scope id="1586346444242480286" at="162,34,164,142" />
@@ -479,28 +479,28 @@
         <var name="elementNode" id="1586346444242480286" />
         <var name="isEmptyCell" id="1586346444242480286" />
       </scope>
-      <unit id="1586346444242480286" at="375,0,379,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder_a$CONCEPTS" />
-      <unit id="1586346444242480286" at="369,0,374,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder_a$LINKS" />
-      <unit id="1586346444242480286" at="218,0,226,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder_a$GenericMenuPart_a0d0a0_0" />
-      <unit id="1586346444242480286" at="250,0,304,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder_a$effectSingleRoleHandler_dxqmif_a4a0a" />
-      <unit id="1586346444242480286" at="314,0,368,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder_a$bodySingleRoleHandler_dxqmif_c0" />
-      <unit id="1586346444242480286" at="113,0,202,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder_a$argsListHandler_dxqmif_b0a0" />
-      <unit id="1586346444242480286" at="42,0,380,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder_a" />
+      <unit id="1586346444242480286" at="375,0,379,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder$CONCEPTS" />
+      <unit id="1586346444242480286" at="369,0,374,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder$LINKS" />
+      <unit id="1586346444242480286" at="218,0,226,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder$GenericMenuPart_a0d0a0_0" />
+      <unit id="1586346444242480286" at="250,0,304,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder$effectSingleRoleHandler_dxqmif_a4a0a" />
+      <unit id="1586346444242480286" at="314,0,368,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder$bodySingleRoleHandler_dxqmif_c0" />
+      <unit id="1586346444242480286" at="113,0,202,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder$argsListHandler_dxqmif_b0a0" />
+      <unit id="1586346444242480286" at="42,0,380,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a400ed35-ac22-4120-ba70-81900e061534(org.iets3.core.expr.metafunction.editor)/1586346444242492768">
     <file name="MetaFunctionArgument_Editor.java">
-      <node id="1586346444242492768" at="11,79,12,86" concept="6" />
+      <node id="1586346444242492768" at="11,79,12,84" concept="6" />
       <node id="1586346444242492768" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1586346444242492768" at="11,79,12,86" />
+      <scope id="1586346444242492768" at="11,79,12,84" />
       <scope id="1586346444242492768" at="11,0,14,0">
         <var name="editorContext" id="1586346444242492768" />
         <var name="node" id="1586346444242492768" />
       </scope>
       <unit id="1586346444242492768" at="10,0,15,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_Editor" />
     </file>
-    <file name="MetaFunctionArgument_EditorBuilder_a.java">
-      <node id="1586346444242492768" at="34,100,35,19" concept="9" />
+    <file name="MetaFunctionArgument_EditorBuilder.java">
+      <node id="1586346444242492768" at="34,98,35,19" concept="9" />
       <node id="1586346444242492768" at="35,19,36,18" concept="1" />
       <node id="1586346444242492768" at="41,26,42,18" concept="6" />
       <node id="1586346444242492768" at="45,39,46,32" concept="6" />
@@ -531,7 +531,7 @@
       <node id="1586346444242492768" at="87,0,88,0" concept="8" trace="PropertyAttribute$Gb" />
       <node id="1586346444242492768" at="31,0,33,0" concept="2" trace="myNode" />
       <node id="1586346444242492768" at="45,0,48,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1586346444242492768" at="34,0,38,0" concept="0" trace="MetaFunctionArgument_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1586346444242492768" at="34,0,38,0" concept="0" trace="MetaFunctionArgument_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1586346444242492768" at="39,0,44,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1586346444242492770" at="71,208,76,24" concept="3" />
       <node id="1586346444242492768" at="49,0,57,0" concept="4" trace="createCollection_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -540,7 +540,7 @@
       <scope id="1586346444242492768" at="41,26,42,18" />
       <scope id="1586346444242492768" at="45,39,46,32" />
       <scope id="1586346444242492770" at="77,15,78,40" />
-      <scope id="1586346444242492768" at="34,100,36,18" />
+      <scope id="1586346444242492768" at="34,98,36,18" />
       <scope id="1586346444242492770" at="72,74,74,145">
         <var name="manager" id="1586346444242492770" />
       </scope>
@@ -563,20 +563,20 @@
       </scope>
       <scope id="1586346444242492770" at="57,41,79,5" />
       <scope id="1586346444242492770" at="57,0,81,0" />
-      <unit id="1586346444242492768" at="82,0,85,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_EditorBuilder_a$PROPS" />
-      <unit id="1586346444242492768" at="86,0,89,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_EditorBuilder_a$CONCEPTS" />
-      <unit id="1586346444242492768" at="30,0,90,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_EditorBuilder_a" />
+      <unit id="1586346444242492768" at="82,0,85,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_EditorBuilder$PROPS" />
+      <unit id="1586346444242492768" at="86,0,89,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_EditorBuilder$CONCEPTS" />
+      <unit id="1586346444242492768" at="30,0,90,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a400ed35-ac22-4120-ba70-81900e061534(org.iets3.core.expr.metafunction.editor)/1586346444246529091">
     <file name="MetaFunction_conciseMetaFunctions_Editor.java">
       <node id="1586346444246529091" at="14,0,15,0" concept="2" trace="myContextHints" />
       <node id="1586346444246529091" at="17,47,18,26" concept="6" />
-      <node id="1586346444246529091" at="20,79,21,99" concept="6" />
+      <node id="1586346444246529091" at="20,79,21,97" concept="6" />
       <node id="1586346444246529091" at="20,0,23,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1586346444246529091" at="15,0,20,0" concept="4" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="1586346444246529091" at="17,47,18,26" />
-      <scope id="1586346444246529091" at="20,79,21,99" />
+      <scope id="1586346444246529091" at="20,79,21,97" />
       <scope id="1586346444246529091" at="20,0,23,0">
         <var name="editorContext" id="1586346444246529091" />
         <var name="node" id="1586346444246529091" />
@@ -584,8 +584,8 @@
       <scope id="1586346444246529091" at="15,0,20,0" />
       <unit id="1586346444246529091" at="13,0,24,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_Editor" />
     </file>
-    <file name="MetaFunction_conciseMetaFunctions_EditorBuilder_a.java">
-      <node id="1586346444246529091" at="29,113,30,19" concept="9" />
+    <file name="MetaFunction_conciseMetaFunctions_EditorBuilder.java">
+      <node id="1586346444246529091" at="29,111,30,19" concept="9" />
       <node id="1586346444246529091" at="30,19,31,18" concept="1" />
       <node id="1586346444246529091" at="36,26,37,18" concept="6" />
       <node id="1586346444246529091" at="40,39,41,32" concept="6" />
@@ -631,7 +631,7 @@
       <node id="1586346444246529091" at="91,87,94,7" concept="3" />
       <node id="1586346444246529091" at="94,7,97,7" concept="3" />
       <node id="1586346444246529091" at="113,0,116,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="1586346444246529091" at="29,0,33,0" concept="0" trace="MetaFunction_conciseMetaFunctions_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1586346444246529091" at="29,0,33,0" concept="0" trace="MetaFunction_conciseMetaFunctions_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1586346444246529091" at="59,0,63,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1586346444246529091" at="67,0,71,0" concept="0" trace="bodySingleRoleHandler_yd7w7b_b0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="1586346444246529091" at="34,0,39,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -650,7 +650,7 @@
       <scope id="1586346444246529091" at="95,42,96,45" />
       <scope id="1586346444246529091" at="109,17,110,42" />
       <scope id="1586346444246529091" at="113,40,114,25" />
-      <scope id="1586346444246529091" at="29,113,31,18" />
+      <scope id="1586346444246529091" at="29,111,31,18" />
       <scope id="1586346444246529091" at="59,40,61,33">
         <var name="provider" id="1586346444246529091" />
       </scope>
@@ -695,21 +695,21 @@
       <scope id="1586346444246529091" at="44,0,53,0" />
       <scope id="1586346444246529091" at="100,44,111,7" />
       <scope id="1586346444246529091" at="99,0,113,0" />
-      <unit id="1586346444246529091" at="118,0,121,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_EditorBuilder_a$LINKS" />
-      <unit id="1586346444246529091" at="122,0,125,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_EditorBuilder_a$CONCEPTS" />
-      <unit id="1586346444246529091" at="63,0,117,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_EditorBuilder_a$bodySingleRoleHandler_yd7w7b_b0" />
-      <unit id="1586346444246529091" at="25,0,126,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_EditorBuilder_a" />
+      <unit id="1586346444246529091" at="118,0,121,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_EditorBuilder$LINKS" />
+      <unit id="1586346444246529091" at="122,0,125,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_EditorBuilder$CONCEPTS" />
+      <unit id="1586346444246529091" at="63,0,117,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_EditorBuilder$bodySingleRoleHandler_yd7w7b_b0" />
+      <unit id="1586346444246529091" at="25,0,126,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_conciseMetaFunctions_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a400ed35-ac22-4120-ba70-81900e061534(org.iets3.core.expr.metafunction.editor)/5994308065059740914">
     <file name="MetaFunctionArgument_detailedMetaFunctions_Editor.java">
       <node id="5994308065059740914" at="14,0,15,0" concept="2" trace="myContextHints" />
       <node id="5994308065059740914" at="17,47,18,26" concept="6" />
-      <node id="5994308065059740914" at="20,79,21,108" concept="6" />
+      <node id="5994308065059740914" at="20,79,21,106" concept="6" />
       <node id="5994308065059740914" at="20,0,23,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5994308065059740914" at="15,0,20,0" concept="4" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="5994308065059740914" at="17,47,18,26" />
-      <scope id="5994308065059740914" at="20,79,21,108" />
+      <scope id="5994308065059740914" at="20,79,21,106" />
       <scope id="5994308065059740914" at="20,0,23,0">
         <var name="editorContext" id="5994308065059740914" />
         <var name="node" id="5994308065059740914" />
@@ -717,8 +717,8 @@
       <scope id="5994308065059740914" at="15,0,20,0" />
       <unit id="5994308065059740914" at="13,0,24,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_Editor" />
     </file>
-    <file name="MetaFunctionArgument_detailedMetaFunctions_EditorBuilder_a.java">
-      <node id="5994308065059740914" at="44,122,45,19" concept="9" />
+    <file name="MetaFunctionArgument_detailedMetaFunctions_EditorBuilder.java">
+      <node id="5994308065059740914" at="44,120,45,19" concept="9" />
       <node id="5994308065059740914" at="45,19,46,18" concept="1" />
       <node id="5994308065059740914" at="51,26,52,18" concept="6" />
       <node id="5994308065059740914" at="55,39,56,32" concept="6" />
@@ -784,7 +784,7 @@
       <node id="5994308065059740914" at="131,87,134,7" concept="3" />
       <node id="5994308065059740914" at="134,7,137,7" concept="3" />
       <node id="5994308065059740914" at="153,0,156,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="5994308065059740914" at="44,0,48,0" concept="0" trace="MetaFunctionArgument_detailedMetaFunctions_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5994308065059740914" at="44,0,48,0" concept="0" trace="MetaFunctionArgument_detailedMetaFunctions_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5994308065059740914" at="102,0,106,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5994308065059740914" at="110,0,114,0" concept="0" trace="typeSingleRoleHandler_1iaq91_c0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5994308065059740914" at="49,0,54,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -806,7 +806,7 @@
       <scope id="5994308065059740914" at="135,42,136,45" />
       <scope id="5994308065059740914" at="149,17,150,42" />
       <scope id="5994308065059740914" at="153,40,154,25" />
-      <scope id="5994308065059740914" at="44,122,46,18" />
+      <scope id="5994308065059740914" at="44,120,46,18" />
       <scope id="5994308065060168050" at="84,74,86,145">
         <var name="manager" id="5994308065060168050" />
       </scope>
@@ -863,22 +863,22 @@
       </scope>
       <scope id="5994308065060168050" at="69,41,91,5" />
       <scope id="5994308065060168050" at="69,0,93,0" />
-      <unit id="5994308065059740914" at="158,0,161,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder_a$PROPS" />
-      <unit id="5994308065059740914" at="162,0,165,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder_a$CONCEPTS" />
-      <unit id="5994308065059740914" at="166,0,169,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder_a$LINKS" />
-      <unit id="5994308065059740914" at="106,0,157,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder_a$typeSingleRoleHandler_1iaq91_c0" />
-      <unit id="5994308065059740914" at="40,0,170,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder_a" />
+      <unit id="5994308065059740914" at="158,0,161,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder$PROPS" />
+      <unit id="5994308065059740914" at="162,0,165,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder$CONCEPTS" />
+      <unit id="5994308065059740914" at="166,0,169,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder$LINKS" />
+      <unit id="5994308065059740914" at="106,0,157,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder$typeSingleRoleHandler_1iaq91_c0" />
+      <unit id="5994308065059740914" at="40,0,170,0" name="org.iets3.core.expr.metafunction.editor.MetaFunctionArgument_detailedMetaFunctions_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a400ed35-ac22-4120-ba70-81900e061534(org.iets3.core.expr.metafunction.editor)/5994308065059743902">
     <file name="MetaFunction_detailedMetaFunctions_Editor.java">
       <node id="5994308065059743902" at="14,0,15,0" concept="2" trace="myContextHints" />
       <node id="5994308065059743902" at="17,47,18,26" concept="6" />
-      <node id="5994308065059743902" at="20,79,21,100" concept="6" />
+      <node id="5994308065059743902" at="20,79,21,98" concept="6" />
       <node id="5994308065059743902" at="20,0,23,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5994308065059743902" at="15,0,20,0" concept="4" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="5994308065059743902" at="17,47,18,26" />
-      <scope id="5994308065059743902" at="20,79,21,100" />
+      <scope id="5994308065059743902" at="20,79,21,98" />
       <scope id="5994308065059743902" at="20,0,23,0">
         <var name="editorContext" id="5994308065059743902" />
         <var name="node" id="5994308065059743902" />
@@ -886,8 +886,8 @@
       <scope id="5994308065059743902" at="15,0,20,0" />
       <unit id="5994308065059743902" at="13,0,24,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_Editor" />
     </file>
-    <file name="MetaFunction_detailedMetaFunctions_EditorBuilder_a.java">
-      <node id="5994308065059743902" at="46,114,47,19" concept="9" />
+    <file name="MetaFunction_detailedMetaFunctions_EditorBuilder.java">
+      <node id="5994308065059743902" at="46,112,47,19" concept="9" />
       <node id="5994308065059743902" at="47,19,48,18" concept="1" />
       <node id="5994308065059743902" at="53,26,54,18" concept="6" />
       <node id="5994308065059743902" at="57,39,58,32" concept="6" />
@@ -912,11 +912,11 @@
       <node id="5994308065059743908" at="85,49,86,52" concept="1" />
       <node id="5994308065059743912" at="86,52,87,49" concept="1" />
       <node id="5994308065059743902" at="87,49,88,70" concept="1" />
-      <node id="5994308065059743902" at="89,39,90,56" concept="1" />
+      <node id="5994308065059743902" at="89,27,90,56" concept="1" />
       <node id="5994308065059743914" at="91,5,92,49" concept="1" />
       <node id="5994308065059743915" at="92,49,93,48" concept="1" />
       <node id="5994308065059743902" at="93,48,94,22" concept="6" />
-      <node id="3795092733473466240" at="96,48,97,121" concept="6" />
+      <node id="3795092733473466240" at="96,36,97,121" concept="6" />
       <node id="5994308065059743906" at="99,41,100,94" concept="5" />
       <node id="5994308065059743906" at="100,94,101,49" concept="1" />
       <node id="5994308065059743906" at="101,49,102,34" concept="5" />
@@ -1085,7 +1085,7 @@
       <node id="5994308065059743902" at="57,0,60,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5994308065059743902" at="72,55,75,5" concept="3" />
       <node id="5994308065059743902" at="88,70,91,5" concept="3" />
-      <node id="3795092733473466240" at="96,0,99,0" concept="4" trace="nodeCondition_8aqa4k_a4a0a#()Z" />
+      <node id="3795092733473466240" at="96,0,99,0" concept="4" trace="nodeCondition0#()Z" />
       <node id="5994308065059743902" at="128,0,131,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="5994308065059743902" at="131,0,134,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="5994308065059743902" at="229,0,232,5" concept="3" />
@@ -1101,7 +1101,7 @@
       <node id="5994308065059743902" at="408,87,411,7" concept="3" />
       <node id="5994308065059743902" at="411,7,414,7" concept="3" />
       <node id="5994308065059743902" at="430,0,433,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="5994308065059743902" at="46,0,50,0" concept="0" trace="MetaFunction_detailedMetaFunctions_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5994308065059743902" at="46,0,50,0" concept="0" trace="MetaFunction_detailedMetaFunctions_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5994308065059743902" at="119,0,123,0" concept="0" trace="argsListHandler_8aqa4k_b0a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5994308065059743902" at="124,0,128,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5994308065059743902" at="157,97,161,9" concept="3" />
@@ -1155,8 +1155,8 @@
       <scope id="5994308065059743902" at="53,26,54,18" />
       <scope id="5994308065059743902" at="57,39,58,32" />
       <scope id="5994308065059743902" at="73,89,74,130" />
-      <scope id="5994308065059743902" at="89,39,90,56" />
-      <scope id="3795092733473466240" at="96,48,97,121" />
+      <scope id="5994308065059743902" at="89,27,90,56" />
+      <scope id="3795092733473466240" at="96,36,97,121" />
       <scope id="5994308065059743902" at="125,28,126,20" />
       <scope id="5994308065059743902" at="128,40,129,29" />
       <scope id="5994308065059743902" at="131,48,132,46" />
@@ -1181,7 +1181,7 @@
       <scope id="5994308065059743902" at="412,42,413,45" />
       <scope id="5994308065059743902" at="426,17,427,42" />
       <scope id="5994308065059743902" at="430,40,431,25" />
-      <scope id="5994308065059743902" at="46,114,48,18" />
+      <scope id="5994308065059743902" at="46,112,48,18" />
       <scope id="5994308065059743902" at="119,80,121,25" />
       <scope id="5994308065059743902" at="158,122,160,146" />
       <scope id="5994308065059743902" at="164,34,166,142" />
@@ -1381,29 +1381,29 @@
         <var name="elementNode" id="5994308065059743902" />
         <var name="isEmptyCell" id="5994308065059743902" />
       </scope>
-      <unit id="5994308065059743902" at="442,0,446,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder_a$CONCEPTS" />
-      <unit id="5994308065059743902" at="435,0,441,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder_a$LINKS" />
-      <unit id="5994308065059743902" at="220,0,228,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder_a$GenericMenuPart_a0d0a0" />
-      <unit id="5994308065059743902" at="319,0,370,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder_a$typeSingleRoleHandler_8aqa4k_g0a0" />
-      <unit id="5994308065059743902" at="252,0,306,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder_a$effectSingleRoleHandler_8aqa4k_a4a0a" />
-      <unit id="5994308065059743902" at="380,0,434,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder_a$bodySingleRoleHandler_8aqa4k_c0" />
-      <unit id="5994308065059743902" at="115,0,204,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder_a$argsListHandler_8aqa4k_b0a0" />
-      <unit id="5994308065059743902" at="42,0,447,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder_a" />
+      <unit id="5994308065059743902" at="442,0,446,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder$CONCEPTS" />
+      <unit id="5994308065059743902" at="435,0,441,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder$LINKS" />
+      <unit id="5994308065059743902" at="220,0,228,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder$GenericMenuPart_a0d0a0" />
+      <unit id="5994308065059743902" at="319,0,370,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder$typeSingleRoleHandler_8aqa4k_g0a0" />
+      <unit id="5994308065059743902" at="252,0,306,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder$effectSingleRoleHandler_8aqa4k_a4a0a" />
+      <unit id="5994308065059743902" at="380,0,434,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder$bodySingleRoleHandler_8aqa4k_c0" />
+      <unit id="5994308065059743902" at="115,0,204,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder$argsListHandler_8aqa4k_b0a0" />
+      <unit id="5994308065059743902" at="42,0,447,0" name="org.iets3.core.expr.metafunction.editor.MetaFunction_detailedMetaFunctions_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a400ed35-ac22-4120-ba70-81900e061534(org.iets3.core.expr.metafunction.editor)/5994308065068956555">
     <file name="MetaFunArgRef_Editor.java">
-      <node id="5994308065068956555" at="11,79,12,79" concept="6" />
+      <node id="5994308065068956555" at="11,79,12,77" concept="6" />
       <node id="5994308065068956555" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5994308065068956555" at="11,79,12,79" />
+      <scope id="5994308065068956555" at="11,79,12,77" />
       <scope id="5994308065068956555" at="11,0,14,0">
         <var name="editorContext" id="5994308065068956555" />
         <var name="node" id="5994308065068956555" />
       </scope>
       <unit id="5994308065068956555" at="10,0,15,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_Editor" />
     </file>
-    <file name="MetaFunArgRef_EditorBuilder_a.java">
-      <node id="5994308065068956555" at="45,93,46,19" concept="9" />
+    <file name="MetaFunArgRef_EditorBuilder.java">
+      <node id="5994308065068956555" at="45,91,46,19" concept="9" />
       <node id="5994308065068956555" at="46,19,47,18" concept="1" />
       <node id="5994308065068956555" at="52,26,53,18" concept="6" />
       <node id="5994308065068956555" at="56,39,57,32" concept="6" />
@@ -1468,7 +1468,7 @@
       <node id="5994308065068956559" at="104,0,106,0" concept="2" trace="myNode" />
       <node id="5994308065068956555" at="56,0,59,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5994308065068956559" at="114,0,117,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5994308065068956555" at="45,0,49,0" concept="0" trace="MetaFunArgRef_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5994308065068956555" at="45,0,49,0" concept="0" trace="MetaFunArgRef_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5994308065068956555" at="89,0,93,5" concept="3" />
       <node id="5994308065068956555" at="50,0,55,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5994308065068956555" at="96,205,101,22" concept="3" />
@@ -1487,7 +1487,7 @@
       <scope id="5994308065068956559" at="114,41,115,32" />
       <scope id="5994308065068956559" at="120,28,121,20" />
       <scope id="5994308065068956569" at="146,17,147,42" />
-      <scope id="5994308065068956555" at="45,93,47,18" />
+      <scope id="5994308065068956555" at="45,91,47,18" />
       <scope id="5994308065068956555" at="90,40,92,42" />
       <scope id="5994308065068956555" at="97,73,99,145">
         <var name="manager" id="5994308065068956555" />
@@ -1542,12 +1542,12 @@
         <var name="referenceLink" id="5994308065068956555" />
       </scope>
       <scope id="5994308065068956555" at="68,0,103,0" />
-      <unit id="5994308065068956555" at="152,0,155,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder_a$LINKS" />
-      <unit id="5994308065068956555" at="161,0,164,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder_a$PROPS" />
-      <unit id="5994308065068956555" at="156,0,160,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder_a$CONCEPTS" />
-      <unit id="5994308065068956555" at="70,42,85,5" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder_a$1" />
-      <unit id="5994308065068956559" at="103,0,151,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder_a$Inline_Builder0" />
-      <unit id="5994308065068956555" at="41,0,165,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder_a" />
+      <unit id="5994308065068956555" at="152,0,155,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder$LINKS" />
+      <unit id="5994308065068956555" at="161,0,164,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder$PROPS" />
+      <unit id="5994308065068956555" at="156,0,160,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder$CONCEPTS" />
+      <unit id="5994308065068956555" at="70,42,85,5" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder$1" />
+      <unit id="5994308065068956559" at="103,0,151,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder$Inline_Builder0" />
+      <unit id="5994308065068956555" at="41,0,165,0" name="org.iets3.core.expr.metafunction.editor.MetaFunArgRef_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:a400ed35-ac22-4120-ba70-81900e061534(org.iets3.core.expr.metafunction.editor)/7063650061636248134">
@@ -1587,11 +1587,11 @@
   <root nodeRef="r:a400ed35-ac22-4120-ba70-81900e061534(org.iets3.core.expr.metafunction.editor)/7168989441348625644">
     <file name="DummyForGrammarCells.java">
       <node id="7168989441348625644" at="15,47,16,35" concept="6" />
-      <node id="7168989441348625644" at="18,79,19,89" concept="6" />
+      <node id="7168989441348625644" at="18,79,19,87" concept="6" />
       <node id="7168989441348625644" at="18,0,21,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7168989441348625644" at="14,0,18,0" concept="4" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="7168989441348625644" at="15,47,16,35" />
-      <scope id="7168989441348625644" at="18,79,19,89" />
+      <scope id="7168989441348625644" at="18,79,19,87" />
       <scope id="7168989441348625644" at="18,0,21,0">
         <var name="editorContext" id="7168989441348625644" />
         <var name="node" id="7168989441348625644" />
@@ -1599,8 +1599,8 @@
       <scope id="7168989441348625644" at="14,0,18,0" />
       <unit id="7168989441348625644" at="13,0,22,0" name="org.iets3.core.expr.metafunction.editor.DummyForGrammarCells" />
     </file>
-    <file name="DummyForGrammarCells_ComponentBuilder_a.java">
-      <node id="7168989441348625644" at="16,103,17,19" concept="9" />
+    <file name="DummyForGrammarCells_ComponentBuilder.java">
+      <node id="7168989441348625644" at="16,101,17,19" concept="9" />
       <node id="7168989441348625644" at="17,19,18,18" concept="1" />
       <node id="7168989441348625644" at="23,26,24,18" concept="6" />
       <node id="7168989441348625644" at="27,39,28,30" concept="6" />
@@ -1610,12 +1610,12 @@
       <node id="7168989441348625645" at="34,34,35,22" concept="6" />
       <node id="7168989441348625644" at="13,0,15,0" concept="2" trace="myNode" />
       <node id="7168989441348625644" at="27,0,30,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7168989441348625644" at="16,0,20,0" concept="0" trace="DummyForGrammarCells_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7168989441348625644" at="16,0,20,0" concept="0" trace="DummyForGrammarCells_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7168989441348625644" at="21,0,26,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7168989441348625645" at="31,0,37,0" concept="4" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7168989441348625644" at="23,26,24,18" />
       <scope id="7168989441348625644" at="27,39,28,30" />
-      <scope id="7168989441348625644" at="16,103,18,18" />
+      <scope id="7168989441348625644" at="16,101,18,18" />
       <scope id="7168989441348625644" at="27,0,30,0" />
       <scope id="7168989441348625644" at="16,0,20,0">
         <var name="context" id="7168989441348625644" />
@@ -1626,7 +1626,7 @@
       </scope>
       <scope id="7168989441348625644" at="21,0,26,0" />
       <scope id="7168989441348625645" at="31,0,37,0" />
-      <unit id="7168989441348625644" at="12,0,38,0" name="org.iets3.core.expr.metafunction.editor.DummyForGrammarCells_ComponentBuilder_a" />
+      <unit id="7168989441348625644" at="12,0,38,0" name="org.iets3.core.expr.metafunction.editor.DummyForGrammarCells_ComponentBuilder" />
     </file>
   </root>
 </debug-info>

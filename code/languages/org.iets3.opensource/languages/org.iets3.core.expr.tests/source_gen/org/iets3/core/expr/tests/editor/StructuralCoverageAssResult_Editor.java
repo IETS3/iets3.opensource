@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class StructuralCoverageAssResult_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new StructuralCoverageAssResult_EditorBuilder_a(editorContext, node).createCell();
+    return new StructuralCoverageAssResult_EditorBuilder(editorContext, node).createCell();
   }
 }

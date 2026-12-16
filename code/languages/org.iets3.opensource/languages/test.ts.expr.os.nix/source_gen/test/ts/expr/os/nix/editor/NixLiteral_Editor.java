@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NixLiteral_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NixLiteral_EditorBuilder_a(editorContext, node).createCell();
+    return new NixLiteral_EditorBuilder(editorContext, node).createCell();
   }
 }

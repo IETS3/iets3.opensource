@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class BusInstanceRefTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new BusInstanceRefTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new BusInstanceRefTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

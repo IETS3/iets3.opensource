@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class LiveType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new LiveType_EditorBuilder_a(editorContext, node).createCell();
+    return new LiveType_EditorBuilder(editorContext, node).createCell();
   }
 }

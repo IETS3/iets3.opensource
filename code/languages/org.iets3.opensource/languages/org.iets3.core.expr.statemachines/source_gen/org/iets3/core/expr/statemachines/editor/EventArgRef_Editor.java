@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EventArgRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EventArgRef_EditorBuilder_a(editorContext, node).createCell();
+    return new EventArgRef_EditorBuilder(editorContext, node).createCell();
   }
 }

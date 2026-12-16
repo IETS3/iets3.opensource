@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DimensionMultiplication_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DimensionMultiplication_EditorBuilder_a(editorContext, node).createCell();
+    return new DimensionMultiplication_EditorBuilder(editorContext, node).createCell();
   }
 }

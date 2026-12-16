@@ -18,6 +18,6 @@ public class AbstractState_tooltipHint_t9jw5r_c0a0_Editor extends DefaultNodeEdi
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AbstractState_tooltipHint_t9jw5r_c0a0_EditorBuilder_a(editorContext, node).createCell();
+    return new AbstractState_tooltipHint_t9jw5r_c0a0_EditorBuilder(editorContext, node).createCell();
   }
 }

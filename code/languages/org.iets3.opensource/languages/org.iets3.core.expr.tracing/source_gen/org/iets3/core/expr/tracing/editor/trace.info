@@ -20,8 +20,8 @@
     </file>
   </root>
   <root nodeRef="r:e2d5029d-edd9-44e0-9764-dc3ac8433eaf(org.iets3.core.expr.tracing.editor)/25870125863218245">
-    <file name="BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder_a.java">
-      <node id="25870125863218245" at="33,122,34,19" concept="13" />
+    <file name="BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder.java">
+      <node id="25870125863218245" at="33,120,34,19" concept="13" />
       <node id="25870125863218245" at="34,19,35,18" concept="2" />
       <node id="25870125863218245" at="40,26,41,18" concept="8" />
       <node id="25870125863218245" at="44,39,45,38" concept="8" />
@@ -31,20 +31,20 @@
       <node id="25870125863218245" at="51,28,52,31" concept="2" />
       <node id="25870125863218245" at="52,31,53,22" concept="8" />
       <node id="25870125863218245" at="55,44,56,40" concept="7" />
-      <node id="25870125863218245" at="56,40,57,54" concept="2" />
-      <node id="25870125863218245" at="57,54,58,33" concept="7" />
+      <node id="25870125863218245" at="56,40,57,44" concept="2" />
+      <node id="25870125863218245" at="57,44,58,33" concept="7" />
       <node id="25870125863218245" at="59,31,60,41" concept="2" />
       <node id="25870125863218245" at="61,12,62,40" concept="2" />
       <node id="25870125863218245" at="63,5,64,22" concept="8" />
-      <node id="25870125863227034" at="66,46,67,47" concept="7" />
+      <node id="25870125863227034" at="66,36,67,47" concept="7" />
       <node id="25870125863229958" at="67,47,68,22" concept="8" />
       <node id="25870125863218245" at="70,44,71,40" concept="7" />
-      <node id="25870125863218245" at="71,40,72,55" concept="2" />
-      <node id="25870125863218245" at="72,55,73,33" concept="7" />
+      <node id="25870125863218245" at="71,40,72,44" concept="2" />
+      <node id="25870125863218245" at="72,44,73,33" concept="7" />
       <node id="25870125863218245" at="74,31,75,40" concept="2" />
       <node id="25870125863218245" at="76,12,77,40" concept="2" />
       <node id="25870125863218245" at="78,5,79,22" concept="8" />
-      <node id="25870125863348199" at="81,47,82,58" concept="9" />
+      <node id="25870125863348199" at="81,36,82,58" concept="9" />
       <node id="25870125863322934" at="82,58,83,83" concept="8" />
       <node id="25870125863218245" at="85,43,86,120" concept="7" />
       <node id="25870125863218245" at="86,120,87,51" concept="2" />
@@ -149,9 +149,9 @@
       <node id="6811751752575320365" at="197,58,200,9" concept="5" />
       <node id="6811751752575320326" at="216,0,219,0" concept="6" trace="_StyleParameter_QueryFunction_z39m8j_a0b0a0a_0#()Ljava/awt/Color;" />
       <node id="6811751752575320351" at="223,0,226,0" concept="6" trace="_StyleParameter_QueryFunction_z39m8j_a3b0a0a_0#()Ljava/awt/Color;" />
-      <node id="25870125863218245" at="33,0,37,0" concept="1" trace="BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="25870125863218245" at="66,0,70,0" concept="6" trace="nodeCondition_z39m8j_a0a#()Z" />
-      <node id="25870125863297854" at="81,0,85,0" concept="6" trace="nodeCondition_z39m8j_a0a0#()Z" />
+      <node id="25870125863218245" at="33,0,37,0" concept="1" trace="BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="25870125863218245" at="66,0,70,0" concept="6" trace="nodeCondition0#()Z" />
+      <node id="25870125863297854" at="81,0,85,0" concept="6" trace="nodeCondition1#()Z" />
       <node id="8301104699168454571" at="105,43,109,5" concept="0" />
       <node id="8301104699168454590" at="161,0,165,0" concept="6" trace="_StyleParameter_QueryFunction_z39m8j_a3b0a0a#()I" />
       <node id="6811751752575320303" at="188,43,192,5" concept="0" />
@@ -193,11 +193,11 @@
       <scope id="6811751752575320366" at="198,36,199,32" />
       <scope id="6811751752575320327" at="216,66,217,49" />
       <scope id="6811751752575320352" at="223,66,224,49" />
-      <scope id="25870125863218245" at="33,122,35,18" />
-      <scope id="25870125863218245" at="66,46,68,22">
+      <scope id="25870125863218245" at="33,120,35,18" />
+      <scope id="25870125863218245" at="66,36,68,22">
         <var name="tv" id="25870125863227035" />
       </scope>
-      <scope id="25870125863297855" at="81,47,83,83" />
+      <scope id="25870125863297855" at="81,36,83,83" />
       <scope id="8301104699168454571" at="106,5,108,24">
         <var name="editorCell" id="8301104699168454571" />
       </scope>
@@ -294,23 +294,23 @@
       </scope>
       <scope id="25870125863218245" at="194,0,216,0" />
       <scope id="25870125863218245" at="135,0,158,0" />
-      <unit id="25870125863218245" at="136,88,144,5" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder_a$1" />
-      <unit id="25870125863218245" at="195,88,203,5" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder_a$2" />
-      <unit id="25870125863218245" at="29,0,233,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder_a" />
+      <unit id="25870125863218245" at="136,88,144,5" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder$1" />
+      <unit id="25870125863218245" at="195,88,203,5" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder$2" />
+      <unit id="25870125863218245" at="29,0,233,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_EditorBuilder" />
     </file>
     <file name="BaseConcept_IETS3Tracing_conditionalEditor_Editor_Tracing.java">
       <node id="25870125863218245" at="15,0,16,0" concept="3" trace="myContextHints" />
       <node id="25870125863218245" at="18,47,19,26" concept="8" />
-      <node id="25870125863218245" at="21,79,22,108" concept="8" />
-      <node id="25870125863218245" at="24,82,25,111" concept="8" />
+      <node id="25870125863218245" at="21,79,22,106" concept="8" />
+      <node id="25870125863218245" at="24,82,25,109" concept="8" />
       <node id="25870125863218245" at="27,28,28,15" concept="8" />
       <node id="25870125863218245" at="21,0,24,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="25870125863218245" at="24,0,27,0" concept="6" trace="createInspectedCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="25870125863218245" at="27,0,30,0" concept="6" trace="getPriority#()I" />
       <node id="25870125863218245" at="16,0,21,0" concept="6" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="25870125863218245" at="18,47,19,26" />
-      <scope id="25870125863218245" at="21,79,22,108" />
-      <scope id="25870125863218245" at="24,82,25,111" />
+      <scope id="25870125863218245" at="21,79,22,106" />
+      <scope id="25870125863218245" at="24,82,25,109" />
       <scope id="25870125863218245" at="27,28,28,15" />
       <scope id="25870125863218245" at="21,0,24,0">
         <var name="editorContext" id="25870125863218245" />
@@ -324,8 +324,8 @@
       <scope id="25870125863218245" at="16,0,21,0" />
       <unit id="25870125863218245" at="14,0,31,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_Editor_Tracing" />
     </file>
-    <file name="BaseConcept_IETS3Tracing_conditionalEditor_InspectorBuilder_a.java">
-      <node id="25870125863218245" at="16,125,17,19" concept="13" />
+    <file name="BaseConcept_IETS3Tracing_conditionalEditor_InspectorBuilder.java">
+      <node id="25870125863218245" at="16,123,17,19" concept="13" />
       <node id="25870125863218245" at="17,19,18,18" concept="2" />
       <node id="25870125863218245" at="23,26,24,18" concept="8" />
       <node id="25870125863218245" at="27,39,28,38" concept="8" />
@@ -334,12 +334,12 @@
       <node id="25870125863218245" at="33,39,34,28" concept="2" />
       <node id="25870125863218245" at="34,28,35,22" concept="8" />
       <node id="25870125863218245" at="37,44,38,40" concept="7" />
-      <node id="25870125863218245" at="38,40,39,56" concept="2" />
-      <node id="25870125863218245" at="39,56,40,33" concept="7" />
+      <node id="25870125863218245" at="38,40,39,44" concept="2" />
+      <node id="25870125863218245" at="39,44,40,33" concept="7" />
       <node id="25870125863218245" at="41,31,42,40" concept="2" />
       <node id="25870125863218245" at="43,12,44,40" concept="2" />
       <node id="25870125863218245" at="45,5,46,22" concept="8" />
-      <node id="25870125863227034" at="48,48,49,47" concept="7" />
+      <node id="25870125863227034" at="48,36,49,47" concept="7" />
       <node id="25870125863229958" at="49,47,50,22" concept="8" />
       <node id="2094867378299466460" at="53,5,54,143" concept="7" />
       <node id="2094867378299466460" at="54,143,55,24" concept="8" />
@@ -348,8 +348,8 @@
       <node id="25870125863218245" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="25870125863218245" at="43,10,45,5" concept="0" />
       <node id="25870125863218245" at="27,0,30,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="25870125863218245" at="16,0,20,0" concept="1" trace="BaseConcept_IETS3Tracing_conditionalEditor_InspectorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="25870125863218245" at="48,0,52,0" concept="6" trace="nodeCondition_z39m8j_a0a_0#()Z" />
+      <node id="25870125863218245" at="16,0,20,0" concept="1" trace="BaseConcept_IETS3Tracing_conditionalEditor_InspectorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="25870125863218245" at="48,0,52,0" concept="6" trace="nodeCondition0#()Z" />
       <node id="2094867378299466460" at="52,43,56,5" concept="0" />
       <node id="25870125863218245" at="58,43,62,5" concept="0" />
       <node id="25870125863218245" at="21,0,26,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -362,8 +362,8 @@
       <scope id="25870125863218245" at="27,39,28,38" />
       <scope id="25870125863218245" at="41,31,42,40" />
       <scope id="25870125863218245" at="43,12,44,40" />
-      <scope id="25870125863218245" at="16,125,18,18" />
-      <scope id="25870125863218245" at="48,48,50,22">
+      <scope id="25870125863218245" at="16,123,18,18" />
+      <scope id="25870125863218245" at="48,36,50,22">
         <var name="tv" id="25870125863227035" />
       </scope>
       <scope id="2094867378299466460" at="53,5,55,24">
@@ -392,12 +392,12 @@
         <var name="editorCell" id="25870125863218245" />
       </scope>
       <scope id="25870125863218245" at="37,0,48,0" />
-      <unit id="25870125863218245" at="12,0,65,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_InspectorBuilder_a" />
+      <unit id="25870125863218245" at="12,0,65,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_IETS3Tracing_conditionalEditor_InspectorBuilder" />
     </file>
   </root>
   <root nodeRef="r:e2d5029d-edd9-44e0-9764-dc3ac8433eaf(org.iets3.core.expr.tracing.editor)/3038759137009127939">
-    <file name="Expression_showReviewState_conditionalEditor_EditorBuilder_a.java">
-      <node id="3038759137009127939" at="35,124,36,19" concept="13" />
+    <file name="Expression_showReviewState_conditionalEditor_EditorBuilder.java">
+      <node id="3038759137009127939" at="35,122,36,19" concept="13" />
       <node id="3038759137009127939" at="36,19,37,18" concept="2" />
       <node id="3038759137009127939" at="42,26,43,18" concept="8" />
       <node id="3038759137009127939" at="46,39,47,38" concept="8" />
@@ -407,20 +407,20 @@
       <node id="3038759137009127939" at="53,28,54,31" concept="2" />
       <node id="3038759137009127939" at="54,31,55,22" concept="8" />
       <node id="3038759137009127939" at="57,44,58,40" concept="7" />
-      <node id="3038759137009127939" at="58,40,59,54" concept="2" />
-      <node id="3038759137009127939" at="59,54,60,33" concept="7" />
+      <node id="3038759137009127939" at="58,40,59,44" concept="2" />
+      <node id="3038759137009127939" at="59,44,60,33" concept="7" />
       <node id="3038759137009127939" at="61,31,62,41" concept="2" />
       <node id="3038759137009127939" at="63,12,64,40" concept="2" />
       <node id="3038759137009127939" at="65,5,66,22" concept="8" />
-      <node id="3038759137009127942" at="68,46,69,47" concept="7" />
+      <node id="3038759137009127942" at="68,36,69,47" concept="7" />
       <node id="3038759137009127947" at="69,47,70,22" concept="8" />
       <node id="3038759137009127939" at="72,44,73,40" concept="7" />
-      <node id="3038759137009127939" at="73,40,74,55" concept="2" />
-      <node id="3038759137009127939" at="74,55,75,33" concept="7" />
+      <node id="3038759137009127939" at="73,40,74,44" concept="2" />
+      <node id="3038759137009127939" at="74,44,75,33" concept="7" />
       <node id="3038759137009127939" at="76,31,77,40" concept="2" />
       <node id="3038759137009127939" at="78,12,79,40" concept="2" />
       <node id="3038759137009127939" at="80,5,81,22" concept="8" />
-      <node id="3038759137009127966" at="83,47,84,58" concept="9" />
+      <node id="3038759137009127966" at="83,36,84,58" concept="9" />
       <node id="3038759137009127968" at="84,58,85,134" concept="8" />
       <node id="3038759137009127939" at="87,43,88,120" concept="7" />
       <node id="3038759137009127939" at="88,120,89,51" concept="2" />
@@ -501,9 +501,9 @@
       <node id="3038759137009128027" at="164,0,167,0" concept="6" trace="_StyleParameter_QueryFunction_3fwvqp_a1a0a0#()Ljava/awt/Color;" />
       <node id="3038759137009127939" at="175,0,178,0" concept="6" trace="getText#()Ljava/lang/String;" />
       <node id="3038759137009128037" at="189,0,192,0" concept="6" trace="_StyleParameter_QueryFunction_3fwvqp_a2b0a0a#()Ljava/awt/Color;" />
-      <node id="3038759137009127939" at="35,0,39,0" concept="1" trace="Expression_showReviewState_conditionalEditor_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="3038759137009127939" at="68,0,72,0" concept="6" trace="nodeCondition_3fwvqp_a0a#()Z" />
-      <node id="3038759137009127964" at="83,0,87,0" concept="6" trace="nodeCondition_3fwvqp_a0a0#()Z" />
+      <node id="3038759137009127939" at="35,0,39,0" concept="1" trace="Expression_showReviewState_conditionalEditor_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3038759137009127939" at="68,0,72,0" concept="6" trace="nodeCondition0#()Z" />
+      <node id="3038759137009127964" at="83,0,87,0" concept="6" trace="nodeCondition1#()Z" />
       <node id="3038759137009127980" at="107,43,111,5" concept="0" />
       <node id="3038759137009127993" at="145,0,149,0" concept="6" trace="_StyleParameter_QueryFunction_3fwvqp_a2c0a0a#()I" />
       <node id="3038759137009128032" at="167,43,171,5" concept="0" />
@@ -538,11 +538,11 @@
       <scope id="3038759137009128028" at="164,63,165,43" />
       <scope id="3038759137009128043" at="175,31,176,60" />
       <scope id="3038759137009128038" at="189,64,190,43" />
-      <scope id="3038759137009127939" at="35,124,37,18" />
-      <scope id="3038759137009127939" at="68,46,70,22">
+      <scope id="3038759137009127939" at="35,122,37,18" />
+      <scope id="3038759137009127939" at="68,36,70,22">
         <var name="tv" id="3038759137009127943" />
       </scope>
-      <scope id="3038759137009127965" at="83,47,85,134" />
+      <scope id="3038759137009127965" at="83,36,85,134" />
       <scope id="3038759137009127980" at="108,5,110,24">
         <var name="editorCell" id="3038759137009127980" />
       </scope>
@@ -621,24 +621,24 @@
       </scope>
       <scope id="3038759137009127939" at="173,0,189,0" />
       <scope id="3038759137009127939" at="128,0,145,0" />
-      <unit id="3038759137009127939" at="199,0,202,0" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_EditorBuilder_a$CONCEPTS" />
-      <unit id="3038759137009127939" at="129,88,133,5" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_EditorBuilder_a$1" />
-      <unit id="3038759137009127939" at="174,88,178,5" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_EditorBuilder_a$2" />
-      <unit id="3038759137009127939" at="31,0,203,0" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_EditorBuilder_a" />
+      <unit id="3038759137009127939" at="199,0,202,0" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_EditorBuilder$CONCEPTS" />
+      <unit id="3038759137009127939" at="129,88,133,5" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_EditorBuilder$1" />
+      <unit id="3038759137009127939" at="174,88,178,5" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_EditorBuilder$2" />
+      <unit id="3038759137009127939" at="31,0,203,0" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_EditorBuilder" />
     </file>
     <file name="Expression_showReviewState_conditionalEditor_Editor_Tracing.java">
       <node id="3038759137009127939" at="15,0,16,0" concept="3" trace="myContextHints" />
       <node id="3038759137009127939" at="18,47,19,26" concept="8" />
-      <node id="3038759137009127939" at="21,79,22,110" concept="8" />
-      <node id="3038759137009127939" at="24,82,25,113" concept="8" />
+      <node id="3038759137009127939" at="21,79,22,108" concept="8" />
+      <node id="3038759137009127939" at="24,82,25,111" concept="8" />
       <node id="3038759137009127939" at="27,28,28,15" concept="8" />
       <node id="3038759137009127939" at="21,0,24,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3038759137009127939" at="24,0,27,0" concept="6" trace="createInspectedCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3038759137009127939" at="27,0,30,0" concept="6" trace="getPriority#()I" />
       <node id="3038759137009127939" at="16,0,21,0" concept="6" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="3038759137009127939" at="18,47,19,26" />
-      <scope id="3038759137009127939" at="21,79,22,110" />
-      <scope id="3038759137009127939" at="24,82,25,113" />
+      <scope id="3038759137009127939" at="21,79,22,108" />
+      <scope id="3038759137009127939" at="24,82,25,111" />
       <scope id="3038759137009127939" at="27,28,28,15" />
       <scope id="3038759137009127939" at="21,0,24,0">
         <var name="editorContext" id="3038759137009127939" />
@@ -652,8 +652,8 @@
       <scope id="3038759137009127939" at="16,0,21,0" />
       <unit id="3038759137009127939" at="14,0,31,0" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_Editor_Tracing" />
     </file>
-    <file name="Expression_showReviewState_conditionalEditor_InspectorBuilder_a.java">
-      <node id="3038759137009127939" at="25,127,26,19" concept="13" />
+    <file name="Expression_showReviewState_conditionalEditor_InspectorBuilder.java">
+      <node id="3038759137009127939" at="25,125,26,19" concept="13" />
       <node id="3038759137009127939" at="26,19,27,18" concept="2" />
       <node id="3038759137009127939" at="32,26,33,18" concept="8" />
       <node id="3038759137009127939" at="36,39,37,38" concept="8" />
@@ -662,12 +662,12 @@
       <node id="3038759137009127939" at="42,39,43,28" concept="2" />
       <node id="3038759137009127939" at="43,28,44,22" concept="8" />
       <node id="3038759137009127939" at="46,44,47,40" concept="7" />
-      <node id="3038759137009127939" at="47,40,48,56" concept="2" />
-      <node id="3038759137009127939" at="48,56,49,33" concept="7" />
+      <node id="3038759137009127939" at="47,40,48,44" concept="2" />
+      <node id="3038759137009127939" at="48,44,49,33" concept="7" />
       <node id="3038759137009127939" at="50,31,51,40" concept="2" />
       <node id="3038759137009127939" at="52,12,53,40" concept="2" />
       <node id="3038759137009127939" at="54,5,55,22" concept="8" />
-      <node id="3038759137009127942" at="57,48,58,47" concept="7" />
+      <node id="3038759137009127942" at="57,36,58,47" concept="7" />
       <node id="3038759137009127947" at="58,47,59,22" concept="8" />
       <node id="3038759137009127939" at="61,43,62,120" concept="7" />
       <node id="3038759137009127939" at="62,120,63,48" concept="2" />
@@ -690,8 +690,8 @@
       <node id="3038759137009127939" at="52,10,54,5" concept="0" />
       <node id="3038759137009127939" at="36,0,39,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3038759137009127952" at="70,0,73,0" concept="6" trace="getText#()Ljava/lang/String;" />
-      <node id="3038759137009127939" at="25,0,29,0" concept="1" trace="Expression_showReviewState_conditionalEditor_InspectorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
-      <node id="3038759137009127939" at="57,0,61,0" concept="6" trace="nodeCondition_3fwvqp_a0a_0#()Z" />
+      <node id="3038759137009127939" at="25,0,29,0" concept="1" trace="Expression_showReviewState_conditionalEditor_InspectorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3038759137009127939" at="57,0,61,0" concept="6" trace="nodeCondition0#()Z" />
       <node id="3038759137009127961" at="82,43,86,5" concept="0" />
       <node id="3038759137009127939" at="88,43,92,5" concept="0" />
       <node id="3038759137009127939" at="30,0,35,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -708,8 +708,8 @@
       <scope id="3038759137009127939" at="50,31,51,40" />
       <scope id="3038759137009127939" at="52,12,53,40" />
       <scope id="3038759137009127955" at="70,31,71,54" />
-      <scope id="3038759137009127939" at="25,127,27,18" />
-      <scope id="3038759137009127939" at="57,48,59,22">
+      <scope id="3038759137009127939" at="25,125,27,18" />
+      <scope id="3038759137009127939" at="57,36,59,22">
         <var name="tv" id="3038759137009127943" />
       </scope>
       <scope id="3038759137009127961" at="83,5,85,24">
@@ -748,8 +748,8 @@
         <var name="style" id="3038759137009127952" />
       </scope>
       <scope id="3038759137009127952" at="68,0,82,0" />
-      <unit id="3038759137009127952" at="69,88,73,5" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_InspectorBuilder_a$1" />
-      <unit id="3038759137009127939" at="21,0,95,0" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_InspectorBuilder_a" />
+      <unit id="3038759137009127952" at="69,88,73,5" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_InspectorBuilder$1" />
+      <unit id="3038759137009127939" at="21,0,95,0" name="org.iets3.core.expr.tracing.editor.Expression_showReviewState_conditionalEditor_InspectorBuilder" />
     </file>
   </root>
   <root nodeRef="r:e2d5029d-edd9-44e0-9764-dc3ac8433eaf(org.iets3.core.expr.tracing.editor)/3038759137009179418">
@@ -913,8 +913,8 @@
     </file>
   </root>
   <root nodeRef="r:e2d5029d-edd9-44e0-9764-dc3ac8433eaf(org.iets3.core.expr.tracing.editor)/6811751752567637263">
-    <file name="BaseConcept_conditionalEditor_EditorBuilder_a.java">
-      <node id="6811751752567637263" at="26,109,27,19" concept="13" />
+    <file name="BaseConcept_conditionalEditor_EditorBuilder.java">
+      <node id="6811751752567637263" at="26,107,27,19" concept="13" />
       <node id="6811751752567637263" at="27,19,28,18" concept="2" />
       <node id="6811751752567637263" at="33,26,34,18" concept="8" />
       <node id="6811751752567637263" at="37,39,38,38" concept="8" />
@@ -924,12 +924,12 @@
       <node id="6811751752567637263" at="44,28,45,31" concept="2" />
       <node id="6811751752567637263" at="45,31,46,22" concept="8" />
       <node id="6811751752567637263" at="48,44,49,40" concept="7" />
-      <node id="6811751752567637263" at="49,40,50,54" concept="2" />
-      <node id="6811751752567637263" at="50,54,51,33" concept="7" />
+      <node id="6811751752567637263" at="49,40,50,44" concept="2" />
+      <node id="6811751752567637263" at="50,44,51,33" concept="7" />
       <node id="6811751752567637263" at="52,31,53,40" concept="2" />
       <node id="6811751752567637263" at="54,12,55,40" concept="2" />
       <node id="6811751752567637263" at="56,5,57,22" concept="8" />
-      <node id="1821843508845639247" at="59,46,60,178" concept="8" />
+      <node id="1821843508845639247" at="59,36,60,178" concept="8" />
       <node id="6811751752567637263" at="62,43,63,118" concept="7" />
       <node id="6811751752567637263" at="63,118,64,50" concept="2" />
       <node id="6811751752567637263" at="64,50,65,34" concept="7" />
@@ -950,11 +950,11 @@
       <node id="6811751752567637263" at="23,0,25,0" concept="3" trace="myNode" />
       <node id="6811751752567637263" at="54,10,56,5" concept="0" />
       <node id="6811751752567637263" at="37,0,40,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6811751752567637263" at="59,0,62,0" concept="6" trace="nodeCondition_46qgkg_a0a#()Z" />
+      <node id="6811751752567637263" at="59,0,62,0" concept="6" trace="nodeCondition0#()Z" />
       <node id="8904178052374283461" at="72,94,75,5" concept="5" />
       <node id="6811751752572851074" at="76,92,79,5" concept="5" />
       <node id="6811751752574370572" at="79,5,82,5" concept="5" />
-      <node id="6811751752567637263" at="26,0,30,0" concept="1" trace="BaseConcept_conditionalEditor_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6811751752567637263" at="26,0,30,0" concept="1" trace="BaseConcept_conditionalEditor_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6811751752567637292" at="85,43,89,5" concept="0" />
       <node id="6811751752567637263" at="91,43,95,5" concept="0" />
       <node id="6811751752567637263" at="31,0,36,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -969,11 +969,11 @@
       <scope id="6811751752567637263" at="37,39,38,38" />
       <scope id="6811751752567637263" at="52,31,53,40" />
       <scope id="6811751752567637263" at="54,12,55,40" />
-      <scope id="6811751752567637263" at="59,46,60,178" />
+      <scope id="6811751752567637263" at="59,36,60,178" />
       <scope id="8904178052374283462" at="73,21,74,73" />
       <scope id="6811751752572851076" at="77,21,78,72" />
       <scope id="6811751752574370574" at="80,170,81,72" />
-      <scope id="6811751752567637263" at="26,109,28,18" />
+      <scope id="6811751752567637263" at="26,107,28,18" />
       <scope id="6811751752567637292" at="86,5,88,24">
         <var name="editorCell" id="6811751752567637292" />
       </scope>
@@ -1010,21 +1010,21 @@
         <var name="cv" id="8904178052374279138" />
       </scope>
       <scope id="6811751752572840022" at="71,0,85,0" />
-      <unit id="6811751752567637263" at="22,0,98,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_conditionalEditor_EditorBuilder_a" />
+      <unit id="6811751752567637263" at="22,0,98,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_conditionalEditor_EditorBuilder" />
     </file>
     <file name="BaseConcept_conditionalEditor_Editor_Coloring.java">
       <node id="6811751752567637263" at="15,0,16,0" concept="3" trace="myContextHints" />
       <node id="6811751752567637263" at="18,47,19,26" concept="8" />
-      <node id="6811751752567637263" at="21,79,22,95" concept="8" />
-      <node id="6811751752567637263" at="24,82,25,98" concept="8" />
+      <node id="6811751752567637263" at="21,79,22,93" concept="8" />
+      <node id="6811751752567637263" at="24,82,25,96" concept="8" />
       <node id="6811751752567637263" at="27,28,28,15" concept="8" />
       <node id="6811751752567637263" at="21,0,24,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6811751752567637263" at="24,0,27,0" concept="6" trace="createInspectedCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6811751752567637263" at="27,0,30,0" concept="6" trace="getPriority#()I" />
       <node id="6811751752567637263" at="16,0,21,0" concept="6" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="6811751752567637263" at="18,47,19,26" />
-      <scope id="6811751752567637263" at="21,79,22,95" />
-      <scope id="6811751752567637263" at="24,82,25,98" />
+      <scope id="6811751752567637263" at="21,79,22,93" />
+      <scope id="6811751752567637263" at="24,82,25,96" />
       <scope id="6811751752567637263" at="27,28,28,15" />
       <scope id="6811751752567637263" at="21,0,24,0">
         <var name="editorContext" id="6811751752567637263" />
@@ -1038,8 +1038,8 @@
       <scope id="6811751752567637263" at="16,0,21,0" />
       <unit id="6811751752567637263" at="14,0,31,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_conditionalEditor_Editor_Coloring" />
     </file>
-    <file name="BaseConcept_conditionalEditor_InspectorBuilder_a.java">
-      <node id="6811751752567637263" at="17,112,18,19" concept="13" />
+    <file name="BaseConcept_conditionalEditor_InspectorBuilder.java">
+      <node id="6811751752567637263" at="17,110,18,19" concept="13" />
       <node id="6811751752567637263" at="18,19,19,18" concept="2" />
       <node id="6811751752567637263" at="24,26,25,18" concept="8" />
       <node id="6811751752567637263" at="28,39,29,38" concept="8" />
@@ -1048,12 +1048,12 @@
       <node id="6811751752567637263" at="34,39,35,28" concept="2" />
       <node id="6811751752567637263" at="35,28,36,22" concept="8" />
       <node id="6811751752567637263" at="38,44,39,40" concept="7" />
-      <node id="6811751752567637263" at="39,40,40,56" concept="2" />
-      <node id="6811751752567637263" at="40,56,41,33" concept="7" />
+      <node id="6811751752567637263" at="39,40,40,44" concept="2" />
+      <node id="6811751752567637263" at="40,44,41,33" concept="7" />
       <node id="6811751752567637263" at="42,31,43,40" concept="2" />
       <node id="6811751752567637263" at="44,12,45,40" concept="2" />
       <node id="6811751752567637263" at="46,5,47,22" concept="8" />
-      <node id="1821843508845639247" at="49,48,50,178" concept="8" />
+      <node id="1821843508845639247" at="49,36,50,178" concept="8" />
       <node id="6811751752567637416" at="53,5,54,131" concept="7" />
       <node id="6811751752567637416" at="54,131,55,24" concept="8" />
       <node id="6811751752567637263" at="59,5,60,131" concept="7" />
@@ -1061,8 +1061,8 @@
       <node id="6811751752567637263" at="14,0,16,0" concept="3" trace="myNode" />
       <node id="6811751752567637263" at="44,10,46,5" concept="0" />
       <node id="6811751752567637263" at="28,0,31,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6811751752567637263" at="49,0,52,0" concept="6" trace="nodeCondition_46qgkg_a0a_0#()Z" />
-      <node id="6811751752567637263" at="17,0,21,0" concept="1" trace="BaseConcept_conditionalEditor_InspectorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6811751752567637263" at="49,0,52,0" concept="6" trace="nodeCondition0#()Z" />
+      <node id="6811751752567637263" at="17,0,21,0" concept="1" trace="BaseConcept_conditionalEditor_InspectorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6811751752567637416" at="52,43,56,5" concept="0" />
       <node id="6811751752567637263" at="58,43,62,5" concept="0" />
       <node id="6811751752567637263" at="22,0,27,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -1075,8 +1075,8 @@
       <scope id="6811751752567637263" at="28,39,29,38" />
       <scope id="6811751752567637263" at="42,31,43,40" />
       <scope id="6811751752567637263" at="44,12,45,40" />
-      <scope id="6811751752567637263" at="49,48,50,178" />
-      <scope id="6811751752567637263" at="17,112,19,18" />
+      <scope id="6811751752567637263" at="49,36,50,178" />
+      <scope id="6811751752567637263" at="17,110,19,18" />
       <scope id="6811751752567637416" at="53,5,55,24">
         <var name="editorCell" id="6811751752567637416" />
       </scope>
@@ -1103,7 +1103,7 @@
         <var name="editorCell" id="6811751752567637263" />
       </scope>
       <scope id="6811751752567637263" at="38,0,49,0" />
-      <unit id="6811751752567637263" at="13,0,65,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_conditionalEditor_InspectorBuilder_a" />
+      <unit id="6811751752567637263" at="13,0,65,0" name="org.iets3.core.expr.tracing.editor.BaseConcept_conditionalEditor_InspectorBuilder" />
     </file>
   </root>
 </debug-info>

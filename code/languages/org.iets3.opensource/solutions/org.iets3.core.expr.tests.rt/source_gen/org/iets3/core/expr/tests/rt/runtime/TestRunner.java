@@ -7,7 +7,7 @@ import org.junit.Assert;
 import org.iets3.core.expr.tests.behavior.IEvalResult;
 import org.iets3.core.expr.tests.behavior.AbstractTestItem__BehaviorDescriptor;
 import org.iets3.core.expr.genjava.tests.genutil.SourceNodeUrls;
-import jetbrains.mps.ide.httpsupport.manager.plugin.MPSInternalPortManager;
+import jetbrains.mps.ide.httpsupport.manager.MPSInternalPort;
 
 public class TestRunner {
 
@@ -31,7 +31,7 @@ public class TestRunner {
    */
   private static int currentPort() {
     try {
-      return MPSInternalPortManager.getCurrentPort();
+      return MPSInternalPort.getCurrentPort();
     } catch (RuntimeException | LinkageError e) {
       return 63320;
     }

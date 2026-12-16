@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DataColDefRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DataColDefRef_EditorBuilder_a(editorContext, node).createCell();
+    return new DataColDefRef_EditorBuilder(editorContext, node).createCell();
   }
 }

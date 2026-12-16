@@ -16,6 +16,6 @@ public class FeatureAttrAssignmentEditor implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureAttrAssignmentEditor_ComponentBuilder_a(editorContext, node).createCell();
+    return new FeatureAttrAssignmentEditor_ComponentBuilder(editorContext, node).createCell();
   }
 }

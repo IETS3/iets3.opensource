@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MappingContainer_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MappingContainer_EditorBuilder_a(editorContext, node).createCell();
+    return new MappingContainer_EditorBuilder(editorContext, node).createCell();
   }
 }

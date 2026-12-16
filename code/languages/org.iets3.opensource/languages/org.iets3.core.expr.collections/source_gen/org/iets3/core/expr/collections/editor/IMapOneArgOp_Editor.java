@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class IMapOneArgOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new IMapOneArgOp_EditorBuilder_a(editorContext, node).createCell();
+    return new IMapOneArgOp_EditorBuilder(editorContext, node).createCell();
   }
 }

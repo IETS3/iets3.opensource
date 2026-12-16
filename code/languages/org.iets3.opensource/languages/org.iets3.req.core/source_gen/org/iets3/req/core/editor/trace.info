@@ -499,17 +499,17 @@
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/380060842849086666">
     <file name="State_Editor.java">
-      <node id="380060842849086666" at="11,79,12,71" concept="9" />
+      <node id="380060842849086666" at="11,79,12,69" concept="9" />
       <node id="380060842849086666" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="380060842849086666" at="11,79,12,71" />
+      <scope id="380060842849086666" at="11,79,12,69" />
       <scope id="380060842849086666" at="11,0,14,0">
         <var name="editorContext" id="380060842849086666" />
         <var name="node" id="380060842849086666" />
       </scope>
       <unit id="380060842849086666" at="10,0,15,0" name="org.iets3.req.core.editor.State_Editor" />
     </file>
-    <file name="State_EditorBuilder_a.java">
-      <node id="380060842849086666" at="16,85,17,19" concept="14" />
+    <file name="State_EditorBuilder.java">
+      <node id="380060842849086666" at="16,83,17,19" concept="14" />
       <node id="380060842849086666" at="17,19,18,18" concept="2" />
       <node id="380060842849086666" at="23,26,24,18" concept="9" />
       <node id="380060842849086666" at="27,39,28,31" concept="9" />
@@ -520,13 +520,13 @@
       <node id="380060842849086671" at="37,5,38,22" concept="9" />
       <node id="380060842849086666" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="380060842849086666" at="27,0,30,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="380060842849086666" at="16,0,20,0" concept="1" trace="State_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="380060842849086666" at="16,0,20,0" concept="1" trace="State_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="380060842849086671" at="33,72,37,5" concept="6" />
       <node id="380060842849086666" at="21,0,26,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="380060842849086671" at="31,0,40,0" concept="7" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="380060842849086666" at="23,26,24,18" />
       <scope id="380060842849086666" at="27,39,28,31" />
-      <scope id="380060842849086666" at="16,85,18,18" />
+      <scope id="380060842849086666" at="16,83,18,18" />
       <scope id="380060842849086671" at="34,26,36,30" />
       <scope id="380060842849086666" at="27,0,30,0" />
       <scope id="380060842849086666" at="16,0,20,0">
@@ -539,18 +539,18 @@
         <var name="editorCell" id="380060842849086671" />
       </scope>
       <scope id="380060842849086671" at="31,0,40,0" />
-      <unit id="380060842849086666" at="12,0,41,0" name="org.iets3.req.core.editor.State_EditorBuilder_a" />
+      <unit id="380060842849086666" at="12,0,41,0" name="org.iets3.req.core.editor.State_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/4245955037983387618">
     <file name="DefaultRequirement_table_Editor.java">
       <node id="4245955037983387618" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="4245955037983387618" at="17,47,18,26" concept="9" />
-      <node id="4245955037983387618" at="20,79,21,90" concept="9" />
+      <node id="4245955037983387618" at="20,79,21,88" concept="9" />
       <node id="4245955037983387618" at="20,0,23,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4245955037983387618" at="15,0,20,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="4245955037983387618" at="17,47,18,26" />
-      <scope id="4245955037983387618" at="20,79,21,90" />
+      <scope id="4245955037983387618" at="20,79,21,88" />
       <scope id="4245955037983387618" at="20,0,23,0">
         <var name="editorContext" id="4245955037983387618" />
         <var name="node" id="4245955037983387618" />
@@ -558,8 +558,8 @@
       <scope id="4245955037983387618" at="15,0,20,0" />
       <unit id="4245955037983387618" at="13,0,24,0" name="org.iets3.req.core.editor.DefaultRequirement_table_Editor" />
     </file>
-    <file name="DefaultRequirement_table_EditorBuilder_a.java">
-      <node id="4245955037983387618" at="84,104,85,19" concept="14" />
+    <file name="DefaultRequirement_table_EditorBuilder.java">
+      <node id="4245955037983387618" at="84,102,85,19" concept="14" />
       <node id="4245955037983387618" at="85,19,86,18" concept="2" />
       <node id="4245955037983387618" at="91,26,92,18" concept="9" />
       <node id="4245955037983387618" at="95,39,96,34" concept="9" />
@@ -1002,7 +1002,7 @@
       <node id="4245955037983391897" at="727,0,730,0" concept="7" trace="condition#()Z" />
       <node id="4245955037983391897" at="786,0,789,0" concept="7" trace="execute#(Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="4245955037983391897" at="794,0,797,0" concept="7" trace="create#()V" />
-      <node id="4245955037983387618" at="84,0,88,0" concept="1" trace="DefaultRequirement_table_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4245955037983387618" at="84,0,88,0" concept="1" trace="DefaultRequirement_table_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4245955037983387618" at="408,0,412,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4245955037983387618" at="416,0,420,0" concept="1" trace="kindSingleRoleHandler_jcypnx_a2a0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="4245955037983387618" at="511,0,515,0" concept="7" trace="createRefNode_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -1157,7 +1157,7 @@
       <scope id="4245955037983391897" at="774,15,775,40" />
       <scope id="4245955037983391897" at="786,47,787,36" />
       <scope id="4245955037983391897" at="794,30,795,36" />
-      <scope id="4245955037983387618" at="84,104,86,18" />
+      <scope id="4245955037983387618" at="84,102,86,18" />
       <scope id="4245955037983391722" at="279,74,281,145">
         <var name="manager" id="4245955037983391722" />
       </scope>
@@ -1627,45 +1627,45 @@
         <var name="editorContext" id="4245955037983391897" />
         <var name="node" id="4245955037983391897" />
       </scope>
-      <unit id="4245955037983391897" at="737,53,737,146" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$18" />
-      <unit id="4245955037983387618" at="138,14,142,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$2" />
-      <unit id="4245955037983391897" at="151,12,155,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$3" />
-      <unit id="4245955037983693148" at="249,88,253,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$7" />
-      <unit id="4245955037983391897" at="726,14,730,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$17" />
-      <unit id="4245955037983391897" at="785,55,789,7" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$20" />
-      <unit id="4245955037983391897" at="793,47,797,7" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$21" />
-      <unit id="4245955037983387618" at="807,0,811,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$PROPS" />
-      <unit id="4245955037983387618" at="812,0,816,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$CONCEPTS" />
-      <unit id="4245955037983387618" at="105,30,111,7" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$1" />
-      <unit id="4245955037983387618" at="168,28,174,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$4" />
-      <unit id="4245955037983387618" at="207,28,213,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$5" />
-      <unit id="4245955037983387618" at="220,28,226,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$6" />
-      <unit id="4245955037983387618" at="315,28,321,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$9" />
-      <unit id="4245955037983387618" at="387,28,393,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$11" />
-      <unit id="4245955037983387618" at="490,28,496,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$13" />
-      <unit id="4245955037983387618" at="593,28,599,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$15" />
-      <unit id="4245955037983391897" at="761,38,767,9" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$19" />
-      <unit id="4245955037983387618" at="817,0,823,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$LINKS" />
-      <unit id="4245955037983387618" at="290,28,299,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$8" />
-      <unit id="4245955037983387618" at="362,28,371,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$10" />
-      <unit id="4245955037983387618" at="465,28,474,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$12" />
-      <unit id="4245955037983387618" at="568,28,577,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$14" />
-      <unit id="4245955037983387618" at="703,28,712,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$16" />
-      <unit id="4245955037983387618" at="412,0,463,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$kindSingleRoleHandler_jcypnx_a2a0a" />
-      <unit id="4245955037983387618" at="515,0,566,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$stateSingleRoleHandler_jcypnx_a3a0a" />
-      <unit id="4245955037983387618" at="625,0,701,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a$tagsListHandler_jcypnx_a4a0a" />
-      <unit id="4245955037983387618" at="80,0,824,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder_a" />
+      <unit id="4245955037983391897" at="737,53,737,146" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$18" />
+      <unit id="4245955037983387618" at="138,14,142,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$2" />
+      <unit id="4245955037983391897" at="151,12,155,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$3" />
+      <unit id="4245955037983693148" at="249,88,253,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$7" />
+      <unit id="4245955037983391897" at="726,14,730,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$17" />
+      <unit id="4245955037983391897" at="785,55,789,7" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$20" />
+      <unit id="4245955037983391897" at="793,47,797,7" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$21" />
+      <unit id="4245955037983387618" at="807,0,811,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$PROPS" />
+      <unit id="4245955037983387618" at="812,0,816,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$CONCEPTS" />
+      <unit id="4245955037983387618" at="105,30,111,7" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$1" />
+      <unit id="4245955037983387618" at="168,28,174,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$4" />
+      <unit id="4245955037983387618" at="207,28,213,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$5" />
+      <unit id="4245955037983387618" at="220,28,226,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$6" />
+      <unit id="4245955037983387618" at="315,28,321,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$9" />
+      <unit id="4245955037983387618" at="387,28,393,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$11" />
+      <unit id="4245955037983387618" at="490,28,496,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$13" />
+      <unit id="4245955037983387618" at="593,28,599,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$15" />
+      <unit id="4245955037983391897" at="761,38,767,9" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$19" />
+      <unit id="4245955037983387618" at="817,0,823,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$LINKS" />
+      <unit id="4245955037983387618" at="290,28,299,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$8" />
+      <unit id="4245955037983387618" at="362,28,371,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$10" />
+      <unit id="4245955037983387618" at="465,28,474,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$12" />
+      <unit id="4245955037983387618" at="568,28,577,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$14" />
+      <unit id="4245955037983387618" at="703,28,712,5" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$16" />
+      <unit id="4245955037983387618" at="412,0,463,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$kindSingleRoleHandler_jcypnx_a2a0a" />
+      <unit id="4245955037983387618" at="515,0,566,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$stateSingleRoleHandler_jcypnx_a3a0a" />
+      <unit id="4245955037983387618" at="625,0,701,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder$tagsListHandler_jcypnx_a4a0a" />
+      <unit id="4245955037983387618" at="80,0,824,0" name="org.iets3.req.core.editor.DefaultRequirement_table_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/4245955037983817639">
     <file name="DefaultRequirement_table_tableWithDetails_Editor.java">
       <node id="4245955037983817639" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="4245955037983817639" at="17,47,18,26" concept="9" />
-      <node id="4245955037983817639" at="20,79,21,107" concept="9" />
+      <node id="4245955037983817639" at="20,79,21,105" concept="9" />
       <node id="4245955037983817639" at="20,0,23,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4245955037983817639" at="15,0,20,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="4245955037983817639" at="17,47,18,26" />
-      <scope id="4245955037983817639" at="20,79,21,107" />
+      <scope id="4245955037983817639" at="20,79,21,105" />
       <scope id="4245955037983817639" at="20,0,23,0">
         <var name="editorContext" id="4245955037983817639" />
         <var name="node" id="4245955037983817639" />
@@ -1673,8 +1673,8 @@
       <scope id="4245955037983817639" at="15,0,20,0" />
       <unit id="4245955037983817639" at="13,0,24,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_Editor" />
     </file>
-    <file name="DefaultRequirement_table_tableWithDetails_EditorBuilder_a.java">
-      <node id="4245955037983817639" at="84,121,85,19" concept="14" />
+    <file name="DefaultRequirement_table_tableWithDetails_EditorBuilder.java">
+      <node id="4245955037983817639" at="84,119,85,19" concept="14" />
       <node id="4245955037983817639" at="85,19,86,18" concept="2" />
       <node id="4245955037983817639" at="91,26,92,18" concept="9" />
       <node id="4245955037983817639" at="95,39,96,34" concept="9" />
@@ -2148,7 +2148,7 @@
       <node id="4245955037983817709" at="789,0,792,0" concept="7" trace="condition#()Z" />
       <node id="4245955037983817709" at="848,0,851,0" concept="7" trace="execute#(Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="4245955037983817709" at="856,0,859,0" concept="7" trace="create#()V" />
-      <node id="4245955037983817639" at="84,0,88,0" concept="1" trace="DefaultRequirement_table_tableWithDetails_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="4245955037983817639" at="84,0,88,0" concept="1" trace="DefaultRequirement_table_tableWithDetails_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="4245955037983817639" at="367,0,371,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="4245955037983817639" at="375,0,379,0" concept="1" trace="docSingleRoleHandler_1e1faw_b0b0a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="4245955037983817639" at="470,0,474,0" concept="7" trace="createRefNode_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -2316,7 +2316,7 @@
       <scope id="4245955037983817709" at="836,15,837,40" />
       <scope id="4245955037983817709" at="848,47,849,36" />
       <scope id="4245955037983817709" at="856,30,857,36" />
-      <scope id="4245955037983817639" at="84,121,86,18" />
+      <scope id="4245955037983817639" at="84,119,86,18" />
       <scope id="4245955037983817667" at="279,74,281,145">
         <var name="manager" id="4245955037983817667" />
       </scope>
@@ -2819,49 +2819,49 @@
         <var name="editorContext" id="4245955037983817709" />
         <var name="node" id="4245955037983817709" />
       </scope>
-      <unit id="4245955037983817709" at="799,53,799,146" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$18" />
-      <unit id="4245955037983817639" at="138,14,142,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$2" />
-      <unit id="4245955037983817709" at="151,12,155,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$3" />
-      <unit id="4245955037983817646" at="249,88,253,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$7" />
-      <unit id="4245955037983817709" at="788,14,792,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$17" />
-      <unit id="4245955037983817709" at="847,55,851,7" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$20" />
-      <unit id="4245955037983817709" at="855,47,859,7" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$21" />
-      <unit id="4245955037983817639" at="869,0,873,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$PROPS" />
-      <unit id="4245955037983817639" at="874,0,878,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$CONCEPTS" />
-      <unit id="4245955037983817639" at="105,30,111,7" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$1" />
-      <unit id="4245955037983817639" at="168,28,174,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$4" />
-      <unit id="4245955037983817639" at="207,28,213,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$5" />
-      <unit id="4245955037983817639" at="220,28,226,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$6" />
-      <unit id="4245955037983817639" at="315,28,321,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$9" />
-      <unit id="4245955037983817639" at="449,28,455,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$11" />
-      <unit id="4245955037983817639" at="552,28,558,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$13" />
-      <unit id="4245955037983817639" at="655,28,661,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$15" />
-      <unit id="4245955037983817709" at="823,38,829,9" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$19" />
-      <unit id="4245955037983817639" at="879,0,886,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$LINKS" />
-      <unit id="4245955037983817639" at="290,28,299,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$8" />
-      <unit id="4245955037983817639" at="424,28,433,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$10" />
-      <unit id="4245955037983817639" at="527,28,536,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$12" />
-      <unit id="4245955037983817639" at="630,28,639,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$14" />
-      <unit id="4245955037983817639" at="765,28,774,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$16" />
-      <unit id="4245955037983817639" at="371,0,422,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$docSingleRoleHandler_1e1faw_b0b0a0" />
-      <unit id="4245955037983817639" at="474,0,525,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$kindSingleRoleHandler_1e1faw_a2a0a" />
-      <unit id="4245955037983817639" at="577,0,628,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$stateSingleRoleHandler_1e1faw_a3a0a" />
-      <unit id="4245955037983817639" at="687,0,763,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a$tagsListHandler_1e1faw_a4a0a" />
-      <unit id="4245955037983817639" at="80,0,887,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder_a" />
+      <unit id="4245955037983817709" at="799,53,799,146" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$18" />
+      <unit id="4245955037983817639" at="138,14,142,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$2" />
+      <unit id="4245955037983817709" at="151,12,155,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$3" />
+      <unit id="4245955037983817646" at="249,88,253,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$7" />
+      <unit id="4245955037983817709" at="788,14,792,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$17" />
+      <unit id="4245955037983817709" at="847,55,851,7" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$20" />
+      <unit id="4245955037983817709" at="855,47,859,7" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$21" />
+      <unit id="4245955037983817639" at="869,0,873,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$PROPS" />
+      <unit id="4245955037983817639" at="874,0,878,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$CONCEPTS" />
+      <unit id="4245955037983817639" at="105,30,111,7" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$1" />
+      <unit id="4245955037983817639" at="168,28,174,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$4" />
+      <unit id="4245955037983817639" at="207,28,213,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$5" />
+      <unit id="4245955037983817639" at="220,28,226,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$6" />
+      <unit id="4245955037983817639" at="315,28,321,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$9" />
+      <unit id="4245955037983817639" at="449,28,455,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$11" />
+      <unit id="4245955037983817639" at="552,28,558,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$13" />
+      <unit id="4245955037983817639" at="655,28,661,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$15" />
+      <unit id="4245955037983817709" at="823,38,829,9" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$19" />
+      <unit id="4245955037983817639" at="879,0,886,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$LINKS" />
+      <unit id="4245955037983817639" at="290,28,299,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$8" />
+      <unit id="4245955037983817639" at="424,28,433,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$10" />
+      <unit id="4245955037983817639" at="527,28,536,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$12" />
+      <unit id="4245955037983817639" at="630,28,639,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$14" />
+      <unit id="4245955037983817639" at="765,28,774,5" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$16" />
+      <unit id="4245955037983817639" at="371,0,422,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$docSingleRoleHandler_1e1faw_b0b0a0" />
+      <unit id="4245955037983817639" at="474,0,525,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$kindSingleRoleHandler_1e1faw_a2a0a" />
+      <unit id="4245955037983817639" at="577,0,628,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$stateSingleRoleHandler_1e1faw_a3a0a" />
+      <unit id="4245955037983817639" at="687,0,763,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder$tagsListHandler_1e1faw_a4a0a" />
+      <unit id="4245955037983817639" at="80,0,887,0" name="org.iets3.req.core.editor.DefaultRequirement_table_tableWithDetails_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5151426049053136338">
     <file name="DefaultRequirement_presentationMode_Editor.java">
       <node id="5151426049053136338" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="5151426049053136338" at="17,47,18,26" concept="9" />
-      <node id="5151426049053136338" at="20,79,21,101" concept="9" />
-      <node id="5151426049053136338" at="23,82,24,104" concept="9" />
+      <node id="5151426049053136338" at="20,79,21,99" concept="9" />
+      <node id="5151426049053136338" at="23,82,24,102" concept="9" />
       <node id="5151426049053136338" at="20,0,23,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5151426049053136338" at="23,0,26,0" concept="7" trace="createInspectedCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5151426049053136338" at="15,0,20,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="5151426049053136338" at="17,47,18,26" />
-      <scope id="5151426049053136338" at="20,79,21,101" />
-      <scope id="5151426049053136338" at="23,82,24,104" />
+      <scope id="5151426049053136338" at="20,79,21,99" />
+      <scope id="5151426049053136338" at="23,82,24,102" />
       <scope id="5151426049053136338" at="20,0,23,0">
         <var name="editorContext" id="5151426049053136338" />
         <var name="node" id="5151426049053136338" />
@@ -2873,8 +2873,8 @@
       <scope id="5151426049053136338" at="15,0,20,0" />
       <unit id="5151426049053136338" at="13,0,27,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_Editor" />
     </file>
-    <file name="DefaultRequirement_presentationMode_EditorBuilder_a.java">
-      <node id="5151426049053136338" at="62,115,63,19" concept="14" />
+    <file name="DefaultRequirement_presentationMode_EditorBuilder.java">
+      <node id="5151426049053136338" at="62,113,63,19" concept="14" />
       <node id="5151426049053136338" at="63,19,64,18" concept="2" />
       <node id="5151426049053136338" at="69,26,70,18" concept="9" />
       <node id="5151426049053136338" at="73,39,74,32" concept="9" />
@@ -2885,9 +2885,9 @@
       <node id="5151426049053136338" at="81,31,82,34" concept="8" />
       <node id="5151426049053136338" at="82,34,83,49" concept="2" />
       <node id="5151426049053136338" at="83,49,84,40" concept="2" />
-      <node id="5151426049053136340" at="85,37,86,53" concept="2" />
+      <node id="5151426049053136340" at="85,27,86,53" concept="2" />
       <node id="5151426049053136338" at="87,5,88,22" concept="9" />
-      <node id="5255989819274889606" at="90,46,91,89" concept="9" />
+      <node id="5255989819274889606" at="90,36,91,89" concept="9" />
       <node id="5151426049053136338" at="93,43,94,118" concept="8" />
       <node id="5151426049053136338" at="94,118,95,49" concept="2" />
       <node id="5151426049053136338" at="95,49,96,34" concept="8" />
@@ -3043,7 +3043,7 @@
       <node id="5151426049053136338" at="271,0,273,0" concept="3" trace="myNode" />
       <node id="5151426049053136338" at="73,0,76,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5151426049053136340" at="84,40,87,5" concept="6" />
-      <node id="5255989819274885450" at="90,0,93,0" concept="7" trace="nodeCondition_y2knqh_a0a#()Z" />
+      <node id="5255989819274885450" at="90,0,93,0" concept="7" trace="nodeCondition0#()Z" />
       <node id="5151426049053136338" at="124,0,127,0" concept="7" trace="createCustomFactory_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5151426049053136338" at="134,0,137,0" concept="7" trace="createCustomFactory_3#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5151426049053136338" at="148,42,151,7" concept="6" />
@@ -3057,7 +3057,7 @@
       <node id="5151426049053136338" at="286,0,289,0" concept="7" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="5151426049053136338" at="330,96,333,9" concept="6" />
       <node id="8812464827222989758" at="348,0,351,0" concept="7" trace="getText#()Ljava/lang/String;" />
-      <node id="5151426049053136338" at="62,0,66,0" concept="1" trace="DefaultRequirement_presentationMode_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5151426049053136338" at="62,0,66,0" concept="1" trace="DefaultRequirement_presentationMode_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5151426049053136338" at="193,0,197,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5151426049053136338" at="201,0,205,0" concept="1" trace="docSingleRoleHandler_y2knqh_c0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5151426049053136338" at="274,0,278,0" concept="1" trace="requirementsListHandler_y2knqh_e0a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -3097,8 +3097,8 @@
       <node id="5151426049053136338" at="137,0,165,0" concept="7" trace="createProperty_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="5151426049053136338" at="69,26,70,18" />
       <scope id="5151426049053136338" at="73,39,74,32" />
-      <scope id="5151426049053136340" at="85,37,86,53" />
-      <scope id="5255989819274885451" at="90,46,91,89" />
+      <scope id="5151426049053136340" at="85,27,86,53" />
+      <scope id="5255989819274885451" at="90,36,91,89" />
       <scope id="5151426049053136338" at="124,46,125,64" />
       <scope id="5151426049053136338" at="134,46,135,64" />
       <scope id="5151426049053136338" at="149,17,150,97" />
@@ -3117,7 +3117,7 @@
       <scope id="5151426049053136338" at="304,17,305,42" />
       <scope id="5151426049053136338" at="331,34,332,91" />
       <scope id="8812464827222989764" at="348,31,349,140" />
-      <scope id="5151426049053136338" at="62,115,64,18" />
+      <scope id="5151426049053136338" at="62,113,64,18" />
       <scope id="5151426049053136338" at="156,74,158,145">
         <var name="manager" id="5151426049053136338" />
       </scope>
@@ -3266,17 +3266,17 @@
       </scope>
       <scope id="5151426049053136338" at="137,41,163,5" />
       <scope id="5151426049053136338" at="137,0,165,0" />
-      <unit id="5151426049053136338" at="361,0,364,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder_a$PROPS" />
-      <unit id="5151426049053136338" at="169,88,173,5" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder_a$1" />
-      <unit id="8812464827222989758" at="347,88,351,5" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder_a$2" />
-      <unit id="5151426049053136338" at="365,0,369,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder_a$CONCEPTS" />
-      <unit id="5151426049053136338" at="370,0,374,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder_a$LINKS" />
-      <unit id="5151426049053136338" at="197,0,248,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder_a$docSingleRoleHandler_y2knqh_c0a" />
-      <unit id="5151426049053136338" at="270,0,346,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder_a$requirementsListHandler_y2knqh_e0a" />
-      <unit id="5151426049053136338" at="58,0,375,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder_a" />
+      <unit id="5151426049053136338" at="361,0,364,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder$PROPS" />
+      <unit id="5151426049053136338" at="169,88,173,5" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder$1" />
+      <unit id="8812464827222989758" at="347,88,351,5" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder$2" />
+      <unit id="5151426049053136338" at="365,0,369,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder$CONCEPTS" />
+      <unit id="5151426049053136338" at="370,0,374,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder$LINKS" />
+      <unit id="5151426049053136338" at="197,0,248,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder$docSingleRoleHandler_y2knqh_c0a" />
+      <unit id="5151426049053136338" at="270,0,346,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder$requirementsListHandler_y2knqh_e0a" />
+      <unit id="5151426049053136338" at="58,0,375,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_EditorBuilder" />
     </file>
-    <file name="DefaultRequirement_presentationMode_InspectorBuilder_a.java">
-      <node id="5151426049053136338" at="55,118,56,19" concept="14" />
+    <file name="DefaultRequirement_presentationMode_InspectorBuilder.java">
+      <node id="5151426049053136338" at="55,116,56,19" concept="14" />
       <node id="5151426049053136338" at="56,19,57,18" concept="2" />
       <node id="5151426049053136338" at="62,26,63,18" concept="9" />
       <node id="5151426049053136338" at="66,39,67,32" concept="9" />
@@ -3463,7 +3463,7 @@
       <node id="5151426049053136338" at="265,0,268,0" concept="7" trace="getNoTargetText#()Ljava/lang/String;" />
       <node id="5151426049053136338" at="299,0,302,0" concept="7" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="5151426049053136338" at="302,0,305,0" concept="7" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="5151426049053136338" at="55,0,59,0" concept="1" trace="DefaultRequirement_presentationMode_InspectorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5151426049053136338" at="55,0,59,0" concept="1" trace="DefaultRequirement_presentationMode_InspectorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5151426049053136338" at="149,0,153,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5151426049053136338" at="157,0,161,0" concept="1" trace="kindSingleRoleHandler_y2knqh_b2a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5151426049053136338" at="214,0,218,0" concept="7" trace="createRefNode_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -3527,7 +3527,7 @@
       <scope id="5151426049053136338" at="299,40,300,29" />
       <scope id="5151426049053136338" at="302,48,303,29" />
       <scope id="5151426049053136338" at="320,17,321,42" />
-      <scope id="5151426049053136338" at="55,118,57,18" />
+      <scope id="5151426049053136338" at="55,116,57,18" />
       <scope id="5151426049053618548" at="116,74,118,145">
         <var name="manager" id="5151426049053618548" />
       </scope>
@@ -3686,14 +3686,14 @@
         <var name="elementNode" id="5151426049053136338" />
         <var name="isEmptyCell" id="5151426049053136338" />
       </scope>
-      <unit id="5151426049053136338" at="383,0,386,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder_a$PROPS" />
-      <unit id="5151426049053136338" at="387,0,392,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder_a$LINKS" />
-      <unit id="5151426049053136338" at="376,0,382,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder_a$CONCEPTS" />
-      <unit id="8812464827222548395" at="84,88,92,5" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder_a$1" />
-      <unit id="5151426049053136338" at="153,0,204,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder_a$kindSingleRoleHandler_y2knqh_b2a" />
-      <unit id="5151426049053136338" at="218,0,269,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder_a$stateSingleRoleHandler_y2knqh_d2a" />
-      <unit id="5151426049053136338" at="286,0,375,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder_a$tagsListHandler_y2knqh_f2a" />
-      <unit id="5151426049053136338" at="51,0,393,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder_a" />
+      <unit id="5151426049053136338" at="383,0,386,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder$PROPS" />
+      <unit id="5151426049053136338" at="387,0,392,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder$LINKS" />
+      <unit id="5151426049053136338" at="376,0,382,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder$CONCEPTS" />
+      <unit id="8812464827222548395" at="84,88,92,5" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder$1" />
+      <unit id="5151426049053136338" at="153,0,204,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder$kindSingleRoleHandler_y2knqh_b2a" />
+      <unit id="5151426049053136338" at="218,0,269,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder$stateSingleRoleHandler_y2knqh_d2a" />
+      <unit id="5151426049053136338" at="286,0,375,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder$tagsListHandler_y2knqh_f2a" />
+      <unit id="5151426049053136338" at="51,0,393,0" name="org.iets3.req.core.editor.DefaultRequirement_presentationMode_InspectorBuilder" />
     </file>
     <file name="GrammarActionsDescriptor.java">
       <node id="5151426049053136361" at="71,53,72,103" concept="8" />
@@ -3819,12 +3819,12 @@
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5151426049053173768">
     <file name="RequirementsChunk_Editor.java">
-      <node id="5151426049053173768" at="11,79,12,83" concept="9" />
-      <node id="5151426049053173768" at="14,82,15,86" concept="9" />
+      <node id="5151426049053173768" at="11,79,12,81" concept="9" />
+      <node id="5151426049053173768" at="14,82,15,84" concept="9" />
       <node id="5151426049053173768" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5151426049053173768" at="14,0,17,0" concept="7" trace="createInspectedCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5151426049053173768" at="11,79,12,83" />
-      <scope id="5151426049053173768" at="14,82,15,86" />
+      <scope id="5151426049053173768" at="11,79,12,81" />
+      <scope id="5151426049053173768" at="14,82,15,84" />
       <scope id="5151426049053173768" at="11,0,14,0">
         <var name="editorContext" id="5151426049053173768" />
         <var name="node" id="5151426049053173768" />
@@ -3835,8 +3835,8 @@
       </scope>
       <unit id="5151426049053173768" at="10,0,18,0" name="org.iets3.req.core.editor.RequirementsChunk_Editor" />
     </file>
-    <file name="RequirementsChunk_EditorBuilder_a.java">
-      <node id="5151426049053173768" at="57,97,58,19" concept="14" />
+    <file name="RequirementsChunk_EditorBuilder.java">
+      <node id="5151426049053173768" at="57,95,58,19" concept="14" />
       <node id="5151426049053173768" at="58,19,59,18" concept="2" />
       <node id="5151426049053173768" at="64,26,65,18" concept="9" />
       <node id="5151426049053173768" at="68,39,69,32" concept="9" />
@@ -3999,7 +3999,7 @@
       <node id="5151426049053173768" at="269,0,272,0" concept="7" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="5151426049053173768" at="272,0,275,0" concept="7" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="5151426049053173768" at="316,96,319,9" concept="6" />
-      <node id="5151426049053173768" at="57,0,61,0" concept="1" trace="RequirementsChunk_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5151426049053173768" at="57,0,61,0" concept="1" trace="RequirementsChunk_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5151426049053173768" at="174,0,178,5" concept="6" />
       <node id="5151426049053173768" at="260,0,264,0" concept="1" trace="requirementsListHandler_3kaxiv_e0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5151426049053173768" at="265,0,269,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -4050,7 +4050,7 @@
       <scope id="5151426049053173768" at="272,48,273,45" />
       <scope id="5151426049053173768" at="290,17,291,42" />
       <scope id="5151426049053173768" at="317,34,318,91" />
-      <scope id="5151426049053173768" at="57,97,59,18" />
+      <scope id="5151426049053173768" at="57,95,59,18" />
       <scope id="5151426049053173768" at="118,74,120,145">
         <var name="manager" id="5151426049053173768" />
       </scope>
@@ -4187,16 +4187,16 @@
         <var name="referenceLink" id="5151426049053173768" />
       </scope>
       <scope id="5151426049053173768" at="153,0,188,0" />
-      <unit id="5151426049053173768" at="324,0,327,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder_a$PROPS" />
-      <unit id="5151426049053173768" at="334,0,338,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder_a$LINKS" />
-      <unit id="5151426049053173768" at="328,0,333,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder_a$CONCEPTS" />
-      <unit id="5151426049053173768" at="155,42,170,5" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder_a$1" />
-      <unit id="8812464827222210436" at="188,0,231,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder_a$Inline_Builder0" />
-      <unit id="5151426049053173768" at="256,0,323,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder_a$requirementsListHandler_3kaxiv_e0" />
-      <unit id="5151426049053173768" at="53,0,339,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder_a" />
+      <unit id="5151426049053173768" at="324,0,327,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder$PROPS" />
+      <unit id="5151426049053173768" at="334,0,338,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder$LINKS" />
+      <unit id="5151426049053173768" at="328,0,333,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder$CONCEPTS" />
+      <unit id="5151426049053173768" at="155,42,170,5" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder$1" />
+      <unit id="8812464827222210436" at="188,0,231,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder$Inline_Builder0" />
+      <unit id="5151426049053173768" at="256,0,323,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder$requirementsListHandler_3kaxiv_e0" />
+      <unit id="5151426049053173768" at="53,0,339,0" name="org.iets3.req.core.editor.RequirementsChunk_EditorBuilder" />
     </file>
-    <file name="RequirementsChunk_InspectorBuilder_a.java">
-      <node id="5151426049053173768" at="16,100,17,19" concept="14" />
+    <file name="RequirementsChunk_InspectorBuilder.java">
+      <node id="5151426049053173768" at="16,98,17,19" concept="14" />
       <node id="5151426049053173768" at="17,19,18,18" concept="2" />
       <node id="5151426049053173768" at="23,26,24,18" concept="9" />
       <node id="5151426049053173768" at="27,39,28,31" concept="9" />
@@ -4207,13 +4207,13 @@
       <node id="5255989819274201631" at="37,5,38,22" concept="9" />
       <node id="5151426049053173768" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="5151426049053173768" at="27,0,30,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5151426049053173768" at="16,0,20,0" concept="1" trace="RequirementsChunk_InspectorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5151426049053173768" at="16,0,20,0" concept="1" trace="RequirementsChunk_InspectorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5255989819274201631" at="33,72,37,5" concept="6" />
       <node id="5151426049053173768" at="21,0,26,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5255989819274201631" at="31,0,40,0" concept="7" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="5151426049053173768" at="23,26,24,18" />
       <scope id="5151426049053173768" at="27,39,28,31" />
-      <scope id="5151426049053173768" at="16,100,18,18" />
+      <scope id="5151426049053173768" at="16,98,18,18" />
       <scope id="5255989819274201631" at="34,26,36,30" />
       <scope id="5151426049053173768" at="27,0,30,0" />
       <scope id="5151426049053173768" at="16,0,20,0">
@@ -4226,22 +4226,22 @@
         <var name="editorCell" id="5255989819274201631" />
       </scope>
       <scope id="5255989819274201631" at="31,0,40,0" />
-      <unit id="5151426049053173768" at="12,0,41,0" name="org.iets3.req.core.editor.RequirementsChunk_InspectorBuilder_a" />
+      <unit id="5151426049053173768" at="12,0,41,0" name="org.iets3.req.core.editor.RequirementsChunk_InspectorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5151426049053572125">
     <file name="RequirementsDocSection_Editor.java">
-      <node id="5151426049053572125" at="11,79,12,88" concept="9" />
+      <node id="5151426049053572125" at="11,79,12,86" concept="9" />
       <node id="5151426049053572125" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5151426049053572125" at="11,79,12,88" />
+      <scope id="5151426049053572125" at="11,79,12,86" />
       <scope id="5151426049053572125" at="11,0,14,0">
         <var name="editorContext" id="5151426049053572125" />
         <var name="node" id="5151426049053572125" />
       </scope>
       <unit id="5151426049053572125" at="10,0,15,0" name="org.iets3.req.core.editor.RequirementsDocSection_Editor" />
     </file>
-    <file name="RequirementsDocSection_EditorBuilder_a.java">
-      <node id="5151426049053572125" at="44,102,45,19" concept="14" />
+    <file name="RequirementsDocSection_EditorBuilder.java">
+      <node id="5151426049053572125" at="44,100,45,19" concept="14" />
       <node id="5151426049053572125" at="45,19,46,18" concept="2" />
       <node id="5151426049053572125" at="51,26,52,18" concept="9" />
       <node id="5151426049053572125" at="55,39,56,32" concept="9" />
@@ -4319,7 +4319,7 @@
       <node id="5151426049053572125" at="99,0,102,0" concept="7" trace="nodeFactory#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5151426049053572125" at="142,96,145,9" concept="6" />
       <node id="3350625596580064269" at="168,0,171,0" concept="7" trace="getText#()Ljava/lang/String;" />
-      <node id="5151426049053572125" at="44,0,48,0" concept="1" trace="RequirementsDocSection_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5151426049053572125" at="44,0,48,0" concept="1" trace="RequirementsDocSection_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5151426049053572125" at="80,0,84,0" concept="1" trace="contentsListHandler_codyzb_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5151426049053572125" at="85,0,89,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5151426049053572125" at="124,97,128,9" concept="6" />
@@ -4350,7 +4350,7 @@
       <scope id="5151426049053572125" at="116,17,117,42" />
       <scope id="5151426049053572125" at="143,34,144,91" />
       <scope id="3350625596580064272" at="168,31,169,210" />
-      <scope id="5151426049053572125" at="44,102,46,18" />
+      <scope id="5151426049053572125" at="44,100,46,18" />
       <scope id="5151426049053572125" at="80,82,82,25" />
       <scope id="5151426049053572125" at="125,122,127,146" />
       <scope id="5151426049053572125" at="131,34,133,142" />
@@ -4425,27 +4425,27 @@
         <var name="elementNode" id="5151426049053572125" />
         <var name="isEmptyCell" id="5151426049053572125" />
       </scope>
-      <unit id="5151426049053572125" at="182,0,185,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder_a$LINKS" />
-      <unit id="5151426049053572125" at="186,0,189,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder_a$CONCEPTS" />
-      <unit id="3350625596580064269" at="167,88,171,5" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder_a$1" />
-      <unit id="5151426049053572125" at="190,0,194,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder_a$PROPS" />
-      <unit id="5151426049053572125" at="76,0,158,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder_a$contentsListHandler_codyzb_a0" />
-      <unit id="5151426049053572125" at="40,0,195,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder_a" />
+      <unit id="5151426049053572125" at="182,0,185,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder$LINKS" />
+      <unit id="5151426049053572125" at="186,0,189,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder$CONCEPTS" />
+      <unit id="3350625596580064269" at="167,88,171,5" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder$1" />
+      <unit id="5151426049053572125" at="190,0,194,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder$PROPS" />
+      <unit id="5151426049053572125" at="76,0,158,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder$contentsListHandler_codyzb_a0" />
+      <unit id="5151426049053572125" at="40,0,195,0" name="org.iets3.req.core.editor.RequirementsDocSection_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5151426049053646134">
     <file name="Kind_Editor.java">
-      <node id="5151426049053646134" at="11,79,12,70" concept="9" />
+      <node id="5151426049053646134" at="11,79,12,68" concept="9" />
       <node id="5151426049053646134" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5151426049053646134" at="11,79,12,70" />
+      <scope id="5151426049053646134" at="11,79,12,68" />
       <scope id="5151426049053646134" at="11,0,14,0">
         <var name="editorContext" id="5151426049053646134" />
         <var name="node" id="5151426049053646134" />
       </scope>
       <unit id="5151426049053646134" at="10,0,15,0" name="org.iets3.req.core.editor.Kind_Editor" />
     </file>
-    <file name="Kind_EditorBuilder_a.java">
-      <node id="5151426049053646134" at="16,84,17,19" concept="14" />
+    <file name="Kind_EditorBuilder.java">
+      <node id="5151426049053646134" at="16,82,17,19" concept="14" />
       <node id="5151426049053646134" at="17,19,18,18" concept="2" />
       <node id="5151426049053646134" at="23,26,24,18" concept="9" />
       <node id="5151426049053646134" at="27,39,28,31" concept="9" />
@@ -4456,13 +4456,13 @@
       <node id="5151426049053646136" at="37,5,38,22" concept="9" />
       <node id="5151426049053646134" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="5151426049053646134" at="27,0,30,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5151426049053646134" at="16,0,20,0" concept="1" trace="Kind_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5151426049053646134" at="16,0,20,0" concept="1" trace="Kind_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5151426049053646136" at="33,72,37,5" concept="6" />
       <node id="5151426049053646134" at="21,0,26,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5151426049053646136" at="31,0,40,0" concept="7" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="5151426049053646134" at="23,26,24,18" />
       <scope id="5151426049053646134" at="27,39,28,31" />
-      <scope id="5151426049053646134" at="16,84,18,18" />
+      <scope id="5151426049053646134" at="16,82,18,18" />
       <scope id="5151426049053646136" at="34,26,36,30" />
       <scope id="5151426049053646134" at="27,0,30,0" />
       <scope id="5151426049053646134" at="16,0,20,0">
@@ -4475,22 +4475,22 @@
         <var name="editorCell" id="5151426049053646136" />
       </scope>
       <scope id="5151426049053646136" at="31,0,40,0" />
-      <unit id="5151426049053646134" at="12,0,41,0" name="org.iets3.req.core.editor.Kind_EditorBuilder_a" />
+      <unit id="5151426049053646134" at="12,0,41,0" name="org.iets3.req.core.editor.Kind_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5151426049053646163">
     <file name="Tag_Editor.java">
-      <node id="5151426049053646163" at="11,79,12,69" concept="9" />
+      <node id="5151426049053646163" at="11,79,12,67" concept="9" />
       <node id="5151426049053646163" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5151426049053646163" at="11,79,12,69" />
+      <scope id="5151426049053646163" at="11,79,12,67" />
       <scope id="5151426049053646163" at="11,0,14,0">
         <var name="editorContext" id="5151426049053646163" />
         <var name="node" id="5151426049053646163" />
       </scope>
       <unit id="5151426049053646163" at="10,0,15,0" name="org.iets3.req.core.editor.Tag_Editor" />
     </file>
-    <file name="Tag_EditorBuilder_a.java">
-      <node id="5151426049053646163" at="16,83,17,19" concept="14" />
+    <file name="Tag_EditorBuilder.java">
+      <node id="5151426049053646163" at="16,81,17,19" concept="14" />
       <node id="5151426049053646163" at="17,19,18,18" concept="2" />
       <node id="5151426049053646163" at="23,26,24,18" concept="9" />
       <node id="5151426049053646163" at="27,39,28,31" concept="9" />
@@ -4501,13 +4501,13 @@
       <node id="5151426049053646169" at="37,5,38,22" concept="9" />
       <node id="5151426049053646163" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="5151426049053646163" at="27,0,30,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5151426049053646163" at="16,0,20,0" concept="1" trace="Tag_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5151426049053646163" at="16,0,20,0" concept="1" trace="Tag_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5151426049053646169" at="33,72,37,5" concept="6" />
       <node id="5151426049053646163" at="21,0,26,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5151426049053646169" at="31,0,40,0" concept="7" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="5151426049053646163" at="23,26,24,18" />
       <scope id="5151426049053646163" at="27,39,28,31" />
-      <scope id="5151426049053646163" at="16,83,18,18" />
+      <scope id="5151426049053646163" at="16,81,18,18" />
       <scope id="5151426049053646169" at="34,26,36,30" />
       <scope id="5151426049053646163" at="27,0,30,0" />
       <scope id="5151426049053646163" at="16,0,20,0">
@@ -4520,17 +4520,17 @@
         <var name="editorCell" id="5151426049053646169" />
       </scope>
       <scope id="5151426049053646169" at="31,0,40,0" />
-      <unit id="5151426049053646163" at="12,0,41,0" name="org.iets3.req.core.editor.Tag_EditorBuilder_a" />
+      <unit id="5151426049053646163" at="12,0,41,0" name="org.iets3.req.core.editor.Tag_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5255989819274201623">
     <file name="ReqChunkDetails.java">
       <node id="5255989819274201623" at="15,47,16,35" concept="9" />
-      <node id="5255989819274201623" at="18,79,19,84" concept="9" />
+      <node id="5255989819274201623" at="18,79,19,82" concept="9" />
       <node id="5255989819274201623" at="18,0,21,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5255989819274201623" at="14,0,18,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="5255989819274201623" at="15,47,16,35" />
-      <scope id="5255989819274201623" at="18,79,19,84" />
+      <scope id="5255989819274201623" at="18,79,19,82" />
       <scope id="5255989819274201623" at="18,0,21,0">
         <var name="editorContext" id="5255989819274201623" />
         <var name="node" id="5255989819274201623" />
@@ -4538,8 +4538,8 @@
       <scope id="5255989819274201623" at="14,0,18,0" />
       <unit id="5255989819274201623" at="13,0,22,0" name="org.iets3.req.core.editor.ReqChunkDetails" />
     </file>
-    <file name="ReqChunkDetails_ComponentBuilder_a.java">
-      <node id="5255989819274201623" at="24,98,25,19" concept="14" />
+    <file name="ReqChunkDetails_ComponentBuilder.java">
+      <node id="5255989819274201623" at="24,96,25,19" concept="14" />
       <node id="5255989819274201623" at="25,19,26,18" concept="2" />
       <node id="5255989819274201623" at="31,26,32,18" concept="9" />
       <node id="5255989819274201623" at="35,39,36,32" concept="9" />
@@ -4574,7 +4574,7 @@
       <node id="5255989819274201623" at="81,0,82,0" concept="12" trace="hideEmptyChildReqsSection$guzy" />
       <node id="5255989819274201623" at="21,0,23,0" concept="3" trace="myNode" />
       <node id="5255989819274201623" at="35,0,38,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5255989819274201623" at="24,0,28,0" concept="1" trace="ReqChunkDetails_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5255989819274201623" at="24,0,28,0" concept="1" trace="ReqChunkDetails_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5255989819274201629" at="67,57,71,22" concept="6" />
       <node id="5255989819274201623" at="29,0,34,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5255989819274201626" at="46,0,52,0" concept="7" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -4585,7 +4585,7 @@
       <scope id="5255989819274201623" at="31,26,32,18" />
       <scope id="5255989819274201623" at="35,39,36,32" />
       <scope id="5255989819274201629" at="68,35,69,115" />
-      <scope id="5255989819274201623" at="24,98,26,18" />
+      <scope id="5255989819274201623" at="24,96,26,18" />
       <scope id="5255989819274201623" at="35,0,38,0" />
       <scope id="5255989819274201623" at="24,0,28,0">
         <var name="context" id="5255989819274201623" />
@@ -4615,19 +4615,19 @@
         <var name="provider" id="5255989819274201629" />
       </scope>
       <scope id="5255989819274201629" at="59,0,73,0" />
-      <unit id="5255989819274201623" at="80,0,83,0" name="org.iets3.req.core.editor.ReqChunkDetails_ComponentBuilder_a$PROPS" />
-      <unit id="5255989819274201623" at="20,0,84,0" name="org.iets3.req.core.editor.ReqChunkDetails_ComponentBuilder_a" />
+      <unit id="5255989819274201623" at="80,0,83,0" name="org.iets3.req.core.editor.ReqChunkDetails_ComponentBuilder$PROPS" />
+      <unit id="5255989819274201623" at="20,0,84,0" name="org.iets3.req.core.editor.ReqChunkDetails_ComponentBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5369777174314216736">
     <file name="RequirementsDocSection_presentationMode_Editor.java">
       <node id="5369777174314216736" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="5369777174314216736" at="17,47,18,26" concept="9" />
-      <node id="5369777174314216736" at="20,79,21,105" concept="9" />
+      <node id="5369777174314216736" at="20,79,21,103" concept="9" />
       <node id="5369777174314216736" at="20,0,23,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5369777174314216736" at="15,0,20,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="5369777174314216736" at="17,47,18,26" />
-      <scope id="5369777174314216736" at="20,79,21,105" />
+      <scope id="5369777174314216736" at="20,79,21,103" />
       <scope id="5369777174314216736" at="20,0,23,0">
         <var name="editorContext" id="5369777174314216736" />
         <var name="node" id="5369777174314216736" />
@@ -4635,8 +4635,8 @@
       <scope id="5369777174314216736" at="15,0,20,0" />
       <unit id="5369777174314216736" at="13,0,24,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_Editor" />
     </file>
-    <file name="RequirementsDocSection_presentationMode_EditorBuilder_a.java">
-      <node id="5369777174314216736" at="41,119,42,19" concept="14" />
+    <file name="RequirementsDocSection_presentationMode_EditorBuilder.java">
+      <node id="5369777174314216736" at="41,117,42,19" concept="14" />
       <node id="5369777174314216736" at="42,19,43,18" concept="2" />
       <node id="5369777174314216736" at="48,26,49,18" concept="9" />
       <node id="5369777174314216736" at="52,39,53,32" concept="9" />
@@ -4707,7 +4707,7 @@
       <node id="5369777174314216736" at="95,0,98,0" concept="7" trace="nodeFactory#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5369777174314216736" at="138,96,141,9" concept="6" />
       <node id="5369777174314216784" at="156,0,159,0" concept="7" trace="getText#()Ljava/lang/String;" />
-      <node id="5369777174314216736" at="41,0,45,0" concept="1" trace="RequirementsDocSection_presentationMode_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5369777174314216736" at="41,0,45,0" concept="1" trace="RequirementsDocSection_presentationMode_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5369777174314216736" at="76,0,80,0" concept="1" trace="contentsListHandler_lki3za_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5369777174314216736" at="81,0,85,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5369777174314216736" at="120,97,124,9" concept="6" />
@@ -4737,7 +4737,7 @@
       <scope id="5369777174314216736" at="112,17,113,42" />
       <scope id="5369777174314216736" at="139,34,140,91" />
       <scope id="5369777174314216787" at="156,31,157,210" />
-      <scope id="5369777174314216736" at="41,119,43,18" />
+      <scope id="5369777174314216736" at="41,117,43,18" />
       <scope id="5369777174314216736" at="76,82,78,25" />
       <scope id="5369777174314216736" at="121,122,123,146" />
       <scope id="5369777174314216736" at="127,34,129,142" />
@@ -4807,12 +4807,12 @@
         <var name="elementNode" id="5369777174314216736" />
         <var name="isEmptyCell" id="5369777174314216736" />
       </scope>
-      <unit id="5369777174314216736" at="170,0,173,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder_a$LINKS" />
-      <unit id="5369777174314216736" at="174,0,177,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder_a$CONCEPTS" />
-      <unit id="5369777174314216784" at="155,88,159,5" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder_a$1" />
-      <unit id="5369777174314216736" at="178,0,182,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder_a$PROPS" />
-      <unit id="5369777174314216736" at="72,0,154,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder_a$contentsListHandler_lki3za_a0" />
-      <unit id="5369777174314216736" at="37,0,183,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder_a" />
+      <unit id="5369777174314216736" at="170,0,173,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder$LINKS" />
+      <unit id="5369777174314216736" at="174,0,177,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder$CONCEPTS" />
+      <unit id="5369777174314216784" at="155,88,159,5" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder$1" />
+      <unit id="5369777174314216736" at="178,0,182,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder$PROPS" />
+      <unit id="5369777174314216736" at="72,0,154,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder$contentsListHandler_lki3za_a0" />
+      <unit id="5369777174314216736" at="37,0,183,0" name="org.iets3.req.core.editor.RequirementsDocSection_presentationMode_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5376544076589443512">
@@ -4977,17 +4977,17 @@
       <unit id="8479184967782846332" at="442,74,545,7" name="org.iets3.req.core.editor.GrammarActionsDescriptor$5" />
     </file>
     <file name="RelTag_Editor.java">
-      <node id="5376544076589443512" at="11,79,12,72" concept="9" />
+      <node id="5376544076589443512" at="11,79,12,70" concept="9" />
       <node id="5376544076589443512" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="5376544076589443512" at="11,79,12,72" />
+      <scope id="5376544076589443512" at="11,79,12,70" />
       <scope id="5376544076589443512" at="11,0,14,0">
         <var name="editorContext" id="5376544076589443512" />
         <var name="node" id="5376544076589443512" />
       </scope>
       <unit id="5376544076589443512" at="10,0,15,0" name="org.iets3.req.core.editor.RelTag_Editor" />
     </file>
-    <file name="RelTag_EditorBuilder_a.java">
-      <node id="5376544076589443512" at="44,86,45,19" concept="14" />
+    <file name="RelTag_EditorBuilder.java">
+      <node id="5376544076589443512" at="44,84,45,19" concept="14" />
       <node id="5376544076589443512" at="45,19,46,18" concept="2" />
       <node id="5376544076589443512" at="51,26,52,18" concept="9" />
       <node id="5376544076589443512" at="55,39,56,32" concept="9" />
@@ -5163,7 +5163,7 @@
       <node id="5376544076589443512" at="316,73,319,13" concept="6" />
       <node id="8479184967782846335" at="339,73,342,13" concept="6" />
       <node id="5376544076589443512" at="351,0,354,0" concept="7" trace="createCustomFactory_7#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5376544076589443512" at="44,0,48,0" concept="1" trace="RelTag_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5376544076589443512" at="44,0,48,0" concept="1" trace="RelTag_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5376544076589443512" at="88,0,92,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5376544076589443512" at="96,0,100,0" concept="1" trace="kindSingleRoleHandler_hhi5jp_a0a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5376544076589443512" at="221,0,225,0" concept="1" trace="targetsListHandler_hhi5jp_a0b0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -5241,7 +5241,7 @@
       <scope id="8479184967782846335" at="331,20,332,112" />
       <scope id="8479184967782846335" at="340,42,341,26" />
       <scope id="5376544076589443512" at="351,48,352,66" />
-      <scope id="5376544076589443512" at="44,86,46,18" />
+      <scope id="5376544076589443512" at="44,84,46,18" />
       <scope id="5376544076589443512" at="88,40,90,33">
         <var name="provider" id="5376544076589443512" />
       </scope>
@@ -5434,29 +5434,29 @@
         <var name="editorContext" id="5376544076589443512" />
         <var name="node" id="5376544076589443512" />
       </scope>
-      <unit id="5376544076589443512" at="370,0,373,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a$CONCEPTS" />
-      <unit id="5376544076589443512" at="365,0,369,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a$LINKS" />
-      <unit id="5376544076589443512" at="154,48,176,7" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a$1" />
-      <unit id="8479184967782846334" at="177,51,199,7" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a$2" />
-      <unit id="5376544076589443512" at="301,50,323,9" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a$targetsListHandler_hhi5jp_a0b0$1" />
-      <unit id="8479184967782846335" at="324,53,346,9" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a$targetsListHandler_hhi5jp_a0b0$2" />
-      <unit id="5376544076589443512" at="92,0,143,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a$kindSingleRoleHandler_hhi5jp_a0a0" />
-      <unit id="5376544076589443512" at="217,0,364,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a$targetsListHandler_hhi5jp_a0b0" />
-      <unit id="5376544076589443512" at="40,0,374,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder_a" />
+      <unit id="5376544076589443512" at="370,0,373,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder$CONCEPTS" />
+      <unit id="5376544076589443512" at="365,0,369,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder$LINKS" />
+      <unit id="5376544076589443512" at="154,48,176,7" name="org.iets3.req.core.editor.RelTag_EditorBuilder$1" />
+      <unit id="8479184967782846334" at="177,51,199,7" name="org.iets3.req.core.editor.RelTag_EditorBuilder$2" />
+      <unit id="5376544076589443512" at="301,50,323,9" name="org.iets3.req.core.editor.RelTag_EditorBuilder$targetsListHandler_hhi5jp_a0b0$1" />
+      <unit id="8479184967782846335" at="324,53,346,9" name="org.iets3.req.core.editor.RelTag_EditorBuilder$targetsListHandler_hhi5jp_a0b0$2" />
+      <unit id="5376544076589443512" at="92,0,143,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder$kindSingleRoleHandler_hhi5jp_a0a0" />
+      <unit id="5376544076589443512" at="217,0,364,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder$targetsListHandler_hhi5jp_a0b0" />
+      <unit id="5376544076589443512" at="40,0,374,0" name="org.iets3.req.core.editor.RelTag_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/5376544076592004063">
     <file name="RequirementsChunk_table_Editor.java">
       <node id="5376544076592004063" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="5376544076592004063" at="17,47,18,26" concept="9" />
-      <node id="5376544076592004063" at="20,79,21,89" concept="9" />
-      <node id="5376544076592004063" at="23,82,24,92" concept="9" />
+      <node id="5376544076592004063" at="20,79,21,87" concept="9" />
+      <node id="5376544076592004063" at="23,82,24,90" concept="9" />
       <node id="5376544076592004063" at="20,0,23,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5376544076592004063" at="23,0,26,0" concept="7" trace="createInspectedCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5376544076592004063" at="15,0,20,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="5376544076592004063" at="17,47,18,26" />
-      <scope id="5376544076592004063" at="20,79,21,89" />
-      <scope id="5376544076592004063" at="23,82,24,92" />
+      <scope id="5376544076592004063" at="20,79,21,87" />
+      <scope id="5376544076592004063" at="23,82,24,90" />
       <scope id="5376544076592004063" at="20,0,23,0">
         <var name="editorContext" id="5376544076592004063" />
         <var name="node" id="5376544076592004063" />
@@ -5468,8 +5468,8 @@
       <scope id="5376544076592004063" at="15,0,20,0" />
       <unit id="5376544076592004063" at="13,0,27,0" name="org.iets3.req.core.editor.RequirementsChunk_table_Editor" />
     </file>
-    <file name="RequirementsChunk_table_EditorBuilder_a.java">
-      <node id="5376544076592004063" at="75,103,76,19" concept="14" />
+    <file name="RequirementsChunk_table_EditorBuilder.java">
+      <node id="5376544076592004063" at="75,101,76,19" concept="14" />
       <node id="5376544076592004063" at="76,19,77,18" concept="2" />
       <node id="5376544076592004063" at="82,26,83,18" concept="9" />
       <node id="5376544076592004063" at="86,39,87,32" concept="9" />
@@ -5707,7 +5707,7 @@
       <node id="5376544076592004063" at="334,47,337,7" concept="6" />
       <node id="5376544076592006927" at="404,0,407,0" concept="7" trace="execute#(Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="5376544076592006927" at="412,0,415,0" concept="7" trace="create#()V" />
-      <node id="5376544076592004063" at="75,0,79,0" concept="1" trace="RequirementsChunk_table_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5376544076592004063" at="75,0,79,0" concept="1" trace="RequirementsChunk_table_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5376544076592004063" at="192,0,196,5" concept="6" />
       <node id="5376544076592004063" at="278,27,282,11" concept="0" />
       <node id="5376544076592004063" at="284,24,288,11" concept="0" />
@@ -5766,7 +5766,7 @@
       <scope id="5376544076592006927" at="392,15,393,40" />
       <scope id="5376544076592006927" at="404,47,405,36" />
       <scope id="5376544076592006927" at="412,30,413,36" />
-      <scope id="5376544076592004063" at="75,103,77,18" />
+      <scope id="5376544076592004063" at="75,101,77,18" />
       <scope id="5376544076592004063" at="136,74,138,145">
         <var name="manager" id="5376544076592004063" />
       </scope>
@@ -5962,21 +5962,21 @@
         <var name="editorContext" id="5376544076592006927" />
         <var name="node" id="5376544076592006927" />
       </scope>
-      <unit id="5376544076592006927" at="355,53,355,146" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$4" />
-      <unit id="5376544076592004063" at="425,0,428,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$PROPS" />
-      <unit id="5376544076592006927" at="403,55,407,7" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$6" />
-      <unit id="5376544076592006927" at="411,47,415,7" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$7" />
-      <unit id="5376544076592004063" at="429,0,433,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$CONCEPTS" />
-      <unit id="5376544076592004063" at="434,0,438,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$LINKS" />
-      <unit id="5376544076592004063" at="297,43,303,11" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$2" />
-      <unit id="5376544076592004063" at="340,28,346,5" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$3" />
-      <unit id="5376544076592006927" at="379,38,385,9" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$5" />
-      <unit id="5376544076592004063" at="173,42,188,5" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$1" />
-      <unit id="5376544076592004102" at="206,0,249,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a$Inline_Builder0" />
-      <unit id="5376544076592004063" at="71,0,439,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder_a" />
+      <unit id="5376544076592006927" at="355,53,355,146" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$4" />
+      <unit id="5376544076592004063" at="425,0,428,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$PROPS" />
+      <unit id="5376544076592006927" at="403,55,407,7" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$6" />
+      <unit id="5376544076592006927" at="411,47,415,7" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$7" />
+      <unit id="5376544076592004063" at="429,0,433,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$CONCEPTS" />
+      <unit id="5376544076592004063" at="434,0,438,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$LINKS" />
+      <unit id="5376544076592004063" at="297,43,303,11" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$2" />
+      <unit id="5376544076592004063" at="340,28,346,5" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$3" />
+      <unit id="5376544076592006927" at="379,38,385,9" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$5" />
+      <unit id="5376544076592004063" at="173,42,188,5" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$1" />
+      <unit id="5376544076592004102" at="206,0,249,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder$Inline_Builder0" />
+      <unit id="5376544076592004063" at="71,0,439,0" name="org.iets3.req.core.editor.RequirementsChunk_table_EditorBuilder" />
     </file>
-    <file name="RequirementsChunk_table_InspectorBuilder_a.java">
-      <node id="5376544076592004063" at="16,106,17,19" concept="14" />
+    <file name="RequirementsChunk_table_InspectorBuilder.java">
+      <node id="5376544076592004063" at="16,104,17,19" concept="14" />
       <node id="5376544076592004063" at="17,19,18,18" concept="2" />
       <node id="5376544076592004063" at="23,26,24,18" concept="9" />
       <node id="5376544076592004063" at="27,39,28,31" concept="9" />
@@ -5987,13 +5987,13 @@
       <node id="5255989819274205306" at="37,5,38,22" concept="9" />
       <node id="5376544076592004063" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="5376544076592004063" at="27,0,30,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="5376544076592004063" at="16,0,20,0" concept="1" trace="RequirementsChunk_table_InspectorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="5376544076592004063" at="16,0,20,0" concept="1" trace="RequirementsChunk_table_InspectorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="5255989819274205306" at="33,72,37,5" concept="6" />
       <node id="5376544076592004063" at="21,0,26,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="5255989819274205306" at="31,0,40,0" concept="7" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="5376544076592004063" at="23,26,24,18" />
       <scope id="5376544076592004063" at="27,39,28,31" />
-      <scope id="5376544076592004063" at="16,106,18,18" />
+      <scope id="5376544076592004063" at="16,104,18,18" />
       <scope id="5255989819274205306" at="34,26,36,30" />
       <scope id="5376544076592004063" at="27,0,30,0" />
       <scope id="5376544076592004063" at="16,0,20,0">
@@ -6006,7 +6006,7 @@
         <var name="editorCell" id="5255989819274205306" />
       </scope>
       <scope id="5255989819274205306" at="31,0,40,0" />
-      <unit id="5376544076592004063" at="12,0,41,0" name="org.iets3.req.core.editor.RequirementsChunk_table_InspectorBuilder_a" />
+      <unit id="5376544076592004063" at="12,0,41,0" name="org.iets3.req.core.editor.RequirementsChunk_table_InspectorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/6906000695315024231">
@@ -6112,17 +6112,17 @@
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/6906000695315626035">
     <file name="ReqRef_Editor.java">
-      <node id="6906000695315626035" at="11,79,12,72" concept="9" />
+      <node id="6906000695315626035" at="11,79,12,70" concept="9" />
       <node id="6906000695315626035" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="6906000695315626035" at="11,79,12,72" />
+      <scope id="6906000695315626035" at="11,79,12,70" />
       <scope id="6906000695315626035" at="11,0,14,0">
         <var name="editorContext" id="6906000695315626035" />
         <var name="node" id="6906000695315626035" />
       </scope>
       <unit id="6906000695315626035" at="10,0,15,0" name="org.iets3.req.core.editor.ReqRef_Editor" />
     </file>
-    <file name="ReqRef_EditorBuilder_a.java">
-      <node id="6906000695315626035" at="44,86,45,19" concept="14" />
+    <file name="ReqRef_EditorBuilder.java">
+      <node id="6906000695315626035" at="44,84,45,19" concept="14" />
       <node id="6906000695315626035" at="45,19,46,18" concept="2" />
       <node id="6906000695315626035" at="51,26,52,18" concept="9" />
       <node id="6906000695315626035" at="55,39,56,29" concept="9" />
@@ -6187,7 +6187,7 @@
       <node id="6906000695315631445" at="105,0,107,0" concept="3" trace="myNode" />
       <node id="6906000695315626035" at="55,0,58,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6906000695315631445" at="115,0,118,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6906000695315626035" at="44,0,48,0" concept="1" trace="ReqRef_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6906000695315626035" at="44,0,48,0" concept="1" trace="ReqRef_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6906000695315626035" at="90,0,94,5" concept="6" />
       <node id="6906000695315626035" at="49,0,54,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="6906000695315626035" at="97,205,102,22" concept="6" />
@@ -6206,7 +6206,7 @@
       <scope id="6906000695315631445" at="115,41,116,32" />
       <scope id="6906000695315631445" at="121,28,122,20" />
       <scope id="6906000695315631832" at="145,17,146,42" />
-      <scope id="6906000695315626035" at="44,86,46,18" />
+      <scope id="6906000695315626035" at="44,84,46,18" />
       <scope id="6906000695315626035" at="91,40,93,41" />
       <scope id="6906000695315626035" at="98,73,100,145">
         <var name="manager" id="6906000695315626035" />
@@ -6263,21 +6263,21 @@
         <var name="referenceLink" id="6906000695315626035" />
       </scope>
       <scope id="6906000695315626035" at="69,0,104,0" />
-      <unit id="6906000695315626035" at="151,0,154,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder_a$LINKS" />
-      <unit id="6906000695315626035" at="160,0,163,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder_a$PROPS" />
-      <unit id="6906000695315626035" at="155,0,159,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder_a$CONCEPTS" />
-      <unit id="6906000695315626035" at="71,42,86,5" name="org.iets3.req.core.editor.ReqRef_EditorBuilder_a$1" />
-      <unit id="6906000695315631445" at="104,0,150,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder_a$Inline_Builder0" />
-      <unit id="6906000695315626035" at="40,0,164,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder_a" />
+      <unit id="6906000695315626035" at="151,0,154,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder$LINKS" />
+      <unit id="6906000695315626035" at="160,0,163,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder$PROPS" />
+      <unit id="6906000695315626035" at="155,0,159,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder$CONCEPTS" />
+      <unit id="6906000695315626035" at="71,42,86,5" name="org.iets3.req.core.editor.ReqRef_EditorBuilder$1" />
+      <unit id="6906000695315631445" at="104,0,150,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder$Inline_Builder0" />
+      <unit id="6906000695315626035" at="40,0,164,0" name="org.iets3.req.core.editor.ReqRef_EditorBuilder" />
     </file>
     <file name="ReqRef_tooltipHint_eb1otn_a_Editor.java">
       <node id="8812464827221414536" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="8812464827221414536" at="17,47,18,26" concept="9" />
-      <node id="8812464827221414536" at="20,79,21,93" concept="9" />
+      <node id="8812464827221414536" at="20,79,21,91" concept="9" />
       <node id="8812464827221414536" at="20,0,23,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8812464827221414536" at="15,0,20,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="8812464827221414536" at="17,47,18,26" />
-      <scope id="8812464827221414536" at="20,79,21,93" />
+      <scope id="8812464827221414536" at="20,79,21,91" />
       <scope id="8812464827221414536" at="20,0,23,0">
         <var name="editorContext" id="8812464827221414536" />
         <var name="node" id="8812464827221414536" />
@@ -6285,8 +6285,8 @@
       <scope id="8812464827221414536" at="15,0,20,0" />
       <unit id="8812464827221414536" at="13,0,24,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_Editor" />
     </file>
-    <file name="ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a.java">
-      <node id="8812464827221414536" at="48,107,49,19" concept="14" />
+    <file name="ReqRef_tooltipHint_eb1otn_a_EditorBuilder.java">
+      <node id="8812464827221414536" at="48,105,49,19" concept="14" />
       <node id="8812464827221414536" at="49,19,50,18" concept="2" />
       <node id="8812464827221414536" at="55,26,56,18" concept="9" />
       <node id="8812464827221414536" at="59,39,60,32" concept="9" />
@@ -6458,7 +6458,7 @@
       <node id="8812464827221414536" at="304,0,307,0" concept="7" trace="executeQuery#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/lang/Object;" />
       <node id="8812464827221414536" at="320,0,323,0" concept="7" trace="insertNewNode#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;ZLjetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="8812464827221414536" at="323,0,326,0" concept="7" trace="deleteNode#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
-      <node id="8812464827221414536" at="48,0,52,0" concept="1" trace="ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8812464827221414536" at="48,0,52,0" concept="1" trace="ReqRef_tooltipHint_eb1otn_a_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8812464827221414536" at="151,0,155,0" concept="1" trace="QueryListHandler_vwtfpn_a1a0#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Z)V" />
       <node id="8812464827221414536" at="205,0,209,0" concept="7" trace="getSubstituteInfo#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lcom/mbeddr/mpsutil/editor/querylist/runtime/SubstituteInfoFactory;Ljetbrains/mps/openapi/editor/EditorContext;)Ljetbrains/mps/openapi/editor/cells/SubstituteInfo;" />
       <node id="8812464827221414536" at="262,0,266,0" concept="1" trace="QueryListHandler_vwtfpn_c1a0#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Z)V" />
@@ -6525,7 +6525,7 @@
       <scope id="8812464827221414536" at="312,14,313,62" />
       <scope id="8812464827221414536" at="317,158,318,41" />
       <scope id="8812464827221414536" at="333,17,334,42" />
-      <scope id="8812464827221414536" at="48,107,50,18" />
+      <scope id="8812464827221414536" at="48,105,50,18" />
       <scope id="8812464827221414536" at="151,99,153,25" />
       <scope id="8812464827221414536" at="219,11,221,303" />
       <scope id="8812464827221414536" at="262,99,264,25" />
@@ -6717,14 +6717,14 @@
         <var name="elementNode" id="8812464827221414536" />
         <var name="listOwner" id="8812464827221414536" />
       </scope>
-      <unit id="8812464827221414536" at="353,0,356,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a$PROPS" />
-      <unit id="8812464827221414570" at="93,88,97,5" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a$1" />
-      <unit id="8812464827223212272" at="108,88,112,5" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a$2" />
-      <unit id="8812464827221414536" at="357,0,361,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a$CONCEPTS" />
-      <unit id="8812464827221414536" at="347,0,352,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a$LINKS" />
-      <unit id="8812464827221414536" at="146,0,235,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a$QueryListHandler_vwtfpn_a1a0" />
-      <unit id="8812464827221414536" at="257,0,346,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a$QueryListHandler_vwtfpn_c1a0" />
-      <unit id="8812464827221414536" at="44,0,362,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder_a" />
+      <unit id="8812464827221414536" at="353,0,356,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder$PROPS" />
+      <unit id="8812464827221414570" at="93,88,97,5" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder$1" />
+      <unit id="8812464827223212272" at="108,88,112,5" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder$2" />
+      <unit id="8812464827221414536" at="357,0,361,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder$CONCEPTS" />
+      <unit id="8812464827221414536" at="347,0,352,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder$LINKS" />
+      <unit id="8812464827221414536" at="146,0,235,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder$QueryListHandler_vwtfpn_a1a0" />
+      <unit id="8812464827221414536" at="257,0,346,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder$QueryListHandler_vwtfpn_c1a0" />
+      <unit id="8812464827221414536" at="44,0,362,0" name="org.iets3.req.core.editor.ReqRef_tooltipHint_eb1otn_a_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/6906000695315630366">
@@ -7050,7 +7050,7 @@
       <unit id="8479184967781357738" at="234,74,337,7" name="org.iets3.req.core.editor.GrammarActionsDescriptor$3" />
       <unit id="8479184967781357738" at="338,74,441,7" name="org.iets3.req.core.editor.GrammarActionsDescriptor$4" />
     </file>
-    <file name="ReqRelWord_EditorBuilder_a.java">
+    <file name="ReqRelWord_EditorBuilder.java">
       <node id="8479184967781357738" at="215,50,216,54" concept="2" />
       <node id="6906000695315630392" at="216,54,217,55" concept="2" />
       <node id="6906000695315630392" at="324,58,325,0" concept="11" />
@@ -7136,10 +7136,10 @@
       <scope id="6906000695315722185" at="481,0,492,0">
         <var name="editorContext" id="6906000695315722185" />
       </scope>
-      <unit id="6906000695315630392" at="323,51,345,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$6" />
-      <unit id="6906000695315722185" at="470,53,492,9" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$targetsListHandler_f682kz_a1a2a$2" />
+      <unit id="6906000695315630392" at="323,51,345,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$6" />
+      <unit id="6906000695315722185" at="470,53,492,9" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$targetsListHandler_f682kz_a1a2a$2" />
     </file>
-    <file name="ReqRelWord_presentationMode_EditorBuilder_a.java">
+    <file name="ReqRelWord_presentationMode_EditorBuilder.java">
       <node id="8479184967781357738" at="78,49,79,54" concept="2" />
       <node id="6906000695315630392" at="79,54,80,54" concept="2" />
       <node id="6906000695315630392" at="187,58,188,0" concept="11" />
@@ -7225,16 +7225,16 @@
       <scope id="6906000695315722185" at="344,0,355,0">
         <var name="editorContext" id="6906000695315722185" />
       </scope>
-      <unit id="6906000695315630392" at="186,51,208,7" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a$2" />
-      <unit id="6906000695315722185" at="333,53,355,9" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a$targetsListHandler_7oxd9m_a1a0$2" />
+      <unit id="6906000695315630392" at="186,51,208,7" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder$2" />
+      <unit id="6906000695315722185" at="333,53,355,9" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder$targetsListHandler_7oxd9m_a1a0$2" />
     </file>
     <file name="relation.java">
       <node id="6906000695315630366" at="15,47,16,35" concept="9" />
-      <node id="6906000695315630366" at="18,79,19,77" concept="9" />
+      <node id="6906000695315630366" at="18,79,19,75" concept="9" />
       <node id="6906000695315630366" at="18,0,21,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6906000695315630366" at="14,0,18,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="6906000695315630366" at="15,47,16,35" />
-      <scope id="6906000695315630366" at="18,79,19,77" />
+      <scope id="6906000695315630366" at="18,79,19,75" />
       <scope id="6906000695315630366" at="18,0,21,0">
         <var name="editorContext" id="6906000695315630366" />
         <var name="node" id="6906000695315630366" />
@@ -7242,8 +7242,8 @@
       <scope id="6906000695315630366" at="14,0,18,0" />
       <unit id="6906000695315630366" at="13,0,22,0" name="org.iets3.req.core.editor.relation" />
     </file>
-    <file name="relation_ComponentBuilder_a.java">
-      <node id="6906000695315630366" at="45,91,46,19" concept="14" />
+    <file name="relation_ComponentBuilder.java">
+      <node id="6906000695315630366" at="45,89,46,19" concept="14" />
       <node id="6906000695315630366" at="46,19,47,18" concept="2" />
       <node id="6906000695315630366" at="52,26,53,18" concept="9" />
       <node id="6906000695315630366" at="56,39,57,32" concept="9" />
@@ -7413,7 +7413,7 @@
       <node id="6906000695315630366" at="309,73,312,13" concept="6" />
       <node id="6906000695315722185" at="332,73,335,13" concept="6" />
       <node id="6906000695315630366" at="344,0,347,0" concept="7" trace="createCustomFactory_7#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6906000695315630366" at="45,0,49,0" concept="1" trace="relation_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6906000695315630366" at="45,0,49,0" concept="1" trace="relation_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6906000695315630366" at="87,0,91,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6906000695315630366" at="95,0,99,0" concept="1" trace="kindSingleRoleHandler_uxia66_a0a0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="6906000695315630366" at="214,0,218,0" concept="1" trace="targetsListHandler_uxia66_a1a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -7490,7 +7490,7 @@
       <scope id="6906000695315722185" at="324,20,325,112" />
       <scope id="6906000695315722185" at="333,42,334,26" />
       <scope id="6906000695315630366" at="344,48,345,66" />
-      <scope id="6906000695315630366" at="45,91,47,18" />
+      <scope id="6906000695315630366" at="45,89,47,18" />
       <scope id="6906000695315630366" at="87,40,89,33">
         <var name="provider" id="6906000695315630366" />
       </scope>
@@ -7679,30 +7679,30 @@
         <var name="editorContext" id="6906000695315630366" />
         <var name="node" id="6906000695315630366" />
       </scope>
-      <unit id="6906000695315630366" at="363,0,366,0" name="org.iets3.req.core.editor.relation_ComponentBuilder_a$CONCEPTS" />
-      <unit id="6906000695315630366" at="358,0,362,0" name="org.iets3.req.core.editor.relation_ComponentBuilder_a$LINKS" />
-      <unit id="6906000695315630366" at="147,48,169,7" name="org.iets3.req.core.editor.relation_ComponentBuilder_a$1" />
-      <unit id="6906000695315630392" at="170,51,192,7" name="org.iets3.req.core.editor.relation_ComponentBuilder_a$2" />
-      <unit id="6906000695315630366" at="294,50,316,9" name="org.iets3.req.core.editor.relation_ComponentBuilder_a$targetsListHandler_uxia66_a1a$1" />
-      <unit id="6906000695315722185" at="317,53,339,9" name="org.iets3.req.core.editor.relation_ComponentBuilder_a$targetsListHandler_uxia66_a1a$2" />
-      <unit id="6906000695315630366" at="91,0,142,0" name="org.iets3.req.core.editor.relation_ComponentBuilder_a$kindSingleRoleHandler_uxia66_a0a0" />
-      <unit id="6906000695315630366" at="210,0,357,0" name="org.iets3.req.core.editor.relation_ComponentBuilder_a$targetsListHandler_uxia66_a1a" />
-      <unit id="6906000695315630366" at="41,0,367,0" name="org.iets3.req.core.editor.relation_ComponentBuilder_a" />
+      <unit id="6906000695315630366" at="363,0,366,0" name="org.iets3.req.core.editor.relation_ComponentBuilder$CONCEPTS" />
+      <unit id="6906000695315630366" at="358,0,362,0" name="org.iets3.req.core.editor.relation_ComponentBuilder$LINKS" />
+      <unit id="6906000695315630366" at="147,48,169,7" name="org.iets3.req.core.editor.relation_ComponentBuilder$1" />
+      <unit id="6906000695315630392" at="170,51,192,7" name="org.iets3.req.core.editor.relation_ComponentBuilder$2" />
+      <unit id="6906000695315630366" at="294,50,316,9" name="org.iets3.req.core.editor.relation_ComponentBuilder$targetsListHandler_uxia66_a1a$1" />
+      <unit id="6906000695315722185" at="317,53,339,9" name="org.iets3.req.core.editor.relation_ComponentBuilder$targetsListHandler_uxia66_a1a$2" />
+      <unit id="6906000695315630366" at="91,0,142,0" name="org.iets3.req.core.editor.relation_ComponentBuilder$kindSingleRoleHandler_uxia66_a0a0" />
+      <unit id="6906000695315630366" at="210,0,357,0" name="org.iets3.req.core.editor.relation_ComponentBuilder$targetsListHandler_uxia66_a1a" />
+      <unit id="6906000695315630366" at="41,0,367,0" name="org.iets3.req.core.editor.relation_ComponentBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/6906000695315637421">
     <file name="RelationKind_Editor.java">
-      <node id="6906000695315637421" at="11,79,12,78" concept="9" />
+      <node id="6906000695315637421" at="11,79,12,76" concept="9" />
       <node id="6906000695315637421" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="6906000695315637421" at="11,79,12,78" />
+      <scope id="6906000695315637421" at="11,79,12,76" />
       <scope id="6906000695315637421" at="11,0,14,0">
         <var name="editorContext" id="6906000695315637421" />
         <var name="node" id="6906000695315637421" />
       </scope>
       <unit id="6906000695315637421" at="10,0,15,0" name="org.iets3.req.core.editor.RelationKind_Editor" />
     </file>
-    <file name="RelationKind_EditorBuilder_a.java">
-      <node id="6906000695315637421" at="16,92,17,19" concept="14" />
+    <file name="RelationKind_EditorBuilder.java">
+      <node id="6906000695315637421" at="16,90,17,19" concept="14" />
       <node id="6906000695315637421" at="17,19,18,18" concept="2" />
       <node id="6906000695315637421" at="23,26,24,18" concept="9" />
       <node id="6906000695315637421" at="27,39,28,31" concept="9" />
@@ -7713,13 +7713,13 @@
       <node id="6906000695315637435" at="37,5,38,22" concept="9" />
       <node id="6906000695315637421" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="6906000695315637421" at="27,0,30,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6906000695315637421" at="16,0,20,0" concept="1" trace="RelationKind_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6906000695315637421" at="16,0,20,0" concept="1" trace="RelationKind_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6906000695315637435" at="33,72,37,5" concept="6" />
       <node id="6906000695315637421" at="21,0,26,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="6906000695315637435" at="31,0,40,0" concept="7" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="6906000695315637421" at="23,26,24,18" />
       <scope id="6906000695315637421" at="27,39,28,31" />
-      <scope id="6906000695315637421" at="16,92,18,18" />
+      <scope id="6906000695315637421" at="16,90,18,18" />
       <scope id="6906000695315637435" at="34,26,36,30" />
       <scope id="6906000695315637421" at="27,0,30,0" />
       <scope id="6906000695315637421" at="16,0,20,0">
@@ -7732,22 +7732,22 @@
         <var name="editorCell" id="6906000695315637435" />
       </scope>
       <scope id="6906000695315637435" at="31,0,40,0" />
-      <unit id="6906000695315637421" at="12,0,41,0" name="org.iets3.req.core.editor.RelationKind_EditorBuilder_a" />
+      <unit id="6906000695315637421" at="12,0,41,0" name="org.iets3.req.core.editor.RelationKind_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/6906000695315638045">
     <file name="ReqRelWord_Editor.java">
-      <node id="6906000695315638045" at="11,79,12,76" concept="9" />
+      <node id="6906000695315638045" at="11,79,12,74" concept="9" />
       <node id="6906000695315638045" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="6906000695315638045" at="11,79,12,76" />
+      <scope id="6906000695315638045" at="11,79,12,74" />
       <scope id="6906000695315638045" at="11,0,14,0">
         <var name="editorContext" id="6906000695315638045" />
         <var name="node" id="6906000695315638045" />
       </scope>
       <unit id="6906000695315638045" at="10,0,15,0" name="org.iets3.req.core.editor.ReqRelWord_Editor" />
     </file>
-    <file name="ReqRelWord_EditorBuilder_a.java">
-      <node id="6906000695315638045" at="45,90,46,19" concept="14" />
+    <file name="ReqRelWord_EditorBuilder.java">
+      <node id="6906000695315638045" at="45,88,46,19" concept="14" />
       <node id="6906000695315638045" at="46,19,47,18" concept="2" />
       <node id="6906000695315638045" at="52,26,53,18" concept="9" />
       <node id="6906000695315638045" at="56,39,57,32" concept="9" />
@@ -8016,7 +8016,7 @@
       <node id="6906000695315638045" at="530,71,533,11" concept="6" />
       <node id="6906000695315638066" at="553,71,556,11" concept="6" />
       <node id="6906000695315638045" at="565,0,568,0" concept="7" trace="createCustomFactory_15#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6906000695315638045" at="45,0,49,0" concept="1" trace="ReqRelWord_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6906000695315638045" at="45,0,49,0" concept="1" trace="ReqRelWord_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6906000695315638045" at="240,0,244,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6906000695315638045" at="248,0,252,0" concept="1" trace="kindSingleRoleHandler_f682kz_a0a0c0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="6906000695315638045" at="367,0,371,0" concept="1" trace="targetsListHandler_f682kz_a1a2a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -8135,7 +8135,7 @@
       <scope id="6906000695315638066" at="545,18,546,110" />
       <scope id="6906000695315638066" at="554,40,555,24" />
       <scope id="6906000695315638045" at="565,47,566,65" />
-      <scope id="6906000695315638045" at="45,90,47,18" />
+      <scope id="6906000695315638045" at="45,88,47,18" />
       <scope id="6906000695315638045" at="240,40,242,33">
         <var name="provider" id="6906000695315638045" />
       </scope>
@@ -8436,30 +8436,30 @@
         <var name="editorContext" id="6906000695315638045" />
         <var name="node" id="6906000695315638045" />
       </scope>
-      <unit id="6906000695315638045" at="583,0,586,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$CONCEPTS" />
-      <unit id="6906000695315638045" at="578,0,582,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$LINKS" />
-      <unit id="6906000695315638045" at="76,48,98,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$1" />
-      <unit id="6906000695315638054" at="99,51,121,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$2" />
-      <unit id="6906000695315638045" at="140,48,162,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$3" />
-      <unit id="6906000695315638062" at="163,51,185,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$4" />
-      <unit id="6906000695315638045" at="300,48,322,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$5" />
-      <unit id="6906000695315638045" at="447,50,469,9" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$targetsListHandler_f682kz_a1a2a$1" />
-      <unit id="6906000695315638045" at="515,48,537,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$7" />
-      <unit id="6906000695315638066" at="538,51,560,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$8" />
-      <unit id="6906000695315638045" at="244,0,295,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$kindSingleRoleHandler_f682kz_a0a0c0" />
-      <unit id="6906000695315638045" at="363,0,510,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a$targetsListHandler_f682kz_a1a2a" />
-      <unit id="6906000695315638045" at="41,0,587,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder_a" />
+      <unit id="6906000695315638045" at="583,0,586,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$CONCEPTS" />
+      <unit id="6906000695315638045" at="578,0,582,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$LINKS" />
+      <unit id="6906000695315638045" at="76,48,98,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$1" />
+      <unit id="6906000695315638054" at="99,51,121,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$2" />
+      <unit id="6906000695315638045" at="140,48,162,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$3" />
+      <unit id="6906000695315638062" at="163,51,185,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$4" />
+      <unit id="6906000695315638045" at="300,48,322,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$5" />
+      <unit id="6906000695315638045" at="447,50,469,9" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$targetsListHandler_f682kz_a1a2a$1" />
+      <unit id="6906000695315638045" at="515,48,537,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$7" />
+      <unit id="6906000695315638066" at="538,51,560,7" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$8" />
+      <unit id="6906000695315638045" at="244,0,295,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$kindSingleRoleHandler_f682kz_a0a0c0" />
+      <unit id="6906000695315638045" at="363,0,510,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder$targetsListHandler_f682kz_a1a2a" />
+      <unit id="6906000695315638045" at="41,0,587,0" name="org.iets3.req.core.editor.ReqRelWord_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/6906000695315751674">
     <file name="ReqRelWord_presentationMode_Editor.java">
       <node id="6906000695315751674" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="6906000695315751674" at="17,47,18,26" concept="9" />
-      <node id="6906000695315751674" at="20,79,21,93" concept="9" />
+      <node id="6906000695315751674" at="20,79,21,91" concept="9" />
       <node id="6906000695315751674" at="20,0,23,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6906000695315751674" at="15,0,20,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="6906000695315751674" at="17,47,18,26" />
-      <scope id="6906000695315751674" at="20,79,21,93" />
+      <scope id="6906000695315751674" at="20,79,21,91" />
       <scope id="6906000695315751674" at="20,0,23,0">
         <var name="editorContext" id="6906000695315751674" />
         <var name="node" id="6906000695315751674" />
@@ -8467,8 +8467,8 @@
       <scope id="6906000695315751674" at="15,0,20,0" />
       <unit id="6906000695315751674" at="13,0,24,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_Editor" />
     </file>
-    <file name="ReqRelWord_presentationMode_EditorBuilder_a.java">
-      <node id="6906000695315751674" at="46,107,47,19" concept="14" />
+    <file name="ReqRelWord_presentationMode_EditorBuilder.java">
+      <node id="6906000695315751674" at="46,105,47,19" concept="14" />
       <node id="6906000695315751674" at="47,19,48,18" concept="2" />
       <node id="6906000695315751674" at="53,26,54,18" concept="9" />
       <node id="6906000695315751674" at="57,39,58,35" concept="9" />
@@ -8613,7 +8613,7 @@
       <node id="6906000695315751674" at="242,0,245,0" concept="7" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="6906000695315751674" at="325,73,328,13" concept="6" />
       <node id="6906000695315751674" at="360,0,363,0" concept="7" trace="createCustomFactory_9#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6906000695315751674" at="46,0,50,0" concept="1" trace="ReqRelWord_presentationMode_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6906000695315751674" at="46,0,50,0" concept="1" trace="ReqRelWord_presentationMode_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6906000695315751674" at="66,72,70,5" concept="6" />
       <node id="6906000695315751674" at="103,0,107,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6906000695315751674" at="111,0,115,0" concept="1" trace="kindSingleRoleHandler_7oxd9m_a0a0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -8678,7 +8678,7 @@
       <scope id="6906000695315751674" at="317,20,318,112" />
       <scope id="6906000695315751674" at="326,42,327,26" />
       <scope id="6906000695315751674" at="360,48,361,66" />
-      <scope id="6906000695315751674" at="46,107,48,18" />
+      <scope id="6906000695315751674" at="46,105,48,18" />
       <scope id="6906000695315751674" at="67,26,69,30" />
       <scope id="6906000695315751674" at="103,40,105,33">
         <var name="provider" id="6906000695315751674" />
@@ -8843,23 +8843,23 @@
         <var name="editorContext" id="6906000695315751674" />
         <var name="node" id="6906000695315751674" />
       </scope>
-      <unit id="6906000695315751674" at="379,0,382,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a$CONCEPTS" />
-      <unit id="6906000695315751674" at="374,0,378,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a$LINKS" />
-      <unit id="6906000695315751674" at="163,48,185,7" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a$1" />
-      <unit id="6906000695315751674" at="310,50,332,9" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a$targetsListHandler_7oxd9m_a1a0$1" />
-      <unit id="6906000695315751674" at="107,0,158,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a$kindSingleRoleHandler_7oxd9m_a0a0a" />
-      <unit id="6906000695315751674" at="226,0,373,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a$targetsListHandler_7oxd9m_a1a0" />
-      <unit id="6906000695315751674" at="42,0,383,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder_a" />
+      <unit id="6906000695315751674" at="379,0,382,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder$CONCEPTS" />
+      <unit id="6906000695315751674" at="374,0,378,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder$LINKS" />
+      <unit id="6906000695315751674" at="163,48,185,7" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder$1" />
+      <unit id="6906000695315751674" at="310,50,332,9" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder$targetsListHandler_7oxd9m_a1a0$1" />
+      <unit id="6906000695315751674" at="107,0,158,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder$kindSingleRoleHandler_7oxd9m_a0a0a" />
+      <unit id="6906000695315751674" at="226,0,373,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder$targetsListHandler_7oxd9m_a1a0" />
+      <unit id="6906000695315751674" at="42,0,383,0" name="org.iets3.req.core.editor.ReqRelWord_presentationMode_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/7168989441348625668">
     <file name="DummyForGrammarCells.java">
       <node id="7168989441348625668" at="15,47,16,35" concept="9" />
-      <node id="7168989441348625668" at="18,79,19,89" concept="9" />
+      <node id="7168989441348625668" at="18,79,19,87" concept="9" />
       <node id="7168989441348625668" at="18,0,21,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7168989441348625668" at="14,0,18,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="7168989441348625668" at="15,47,16,35" />
-      <scope id="7168989441348625668" at="18,79,19,89" />
+      <scope id="7168989441348625668" at="18,79,19,87" />
       <scope id="7168989441348625668" at="18,0,21,0">
         <var name="editorContext" id="7168989441348625668" />
         <var name="node" id="7168989441348625668" />
@@ -8867,8 +8867,8 @@
       <scope id="7168989441348625668" at="14,0,18,0" />
       <unit id="7168989441348625668" at="13,0,22,0" name="org.iets3.req.core.editor.DummyForGrammarCells" />
     </file>
-    <file name="DummyForGrammarCells_ComponentBuilder_a.java">
-      <node id="7168989441348625668" at="16,103,17,19" concept="14" />
+    <file name="DummyForGrammarCells_ComponentBuilder.java">
+      <node id="7168989441348625668" at="16,101,17,19" concept="14" />
       <node id="7168989441348625668" at="17,19,18,18" concept="2" />
       <node id="7168989441348625668" at="23,26,24,18" concept="9" />
       <node id="7168989441348625668" at="27,39,28,30" concept="9" />
@@ -8878,12 +8878,12 @@
       <node id="7168989441348625669" at="34,34,35,22" concept="9" />
       <node id="7168989441348625668" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="7168989441348625668" at="27,0,30,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7168989441348625668" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7168989441348625668" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7168989441348625668" at="21,0,26,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7168989441348625669" at="31,0,37,0" concept="7" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7168989441348625668" at="23,26,24,18" />
       <scope id="7168989441348625668" at="27,39,28,30" />
-      <scope id="7168989441348625668" at="16,103,18,18" />
+      <scope id="7168989441348625668" at="16,101,18,18" />
       <scope id="7168989441348625668" at="27,0,30,0" />
       <scope id="7168989441348625668" at="16,0,20,0">
         <var name="context" id="7168989441348625668" />
@@ -8894,7 +8894,7 @@
       </scope>
       <scope id="7168989441348625668" at="21,0,26,0" />
       <scope id="7168989441348625669" at="31,0,37,0" />
-      <unit id="7168989441348625668" at="12,0,38,0" name="org.iets3.req.core.editor.DummyForGrammarCells_ComponentBuilder_a" />
+      <unit id="7168989441348625668" at="12,0,38,0" name="org.iets3.req.core.editor.DummyForGrammarCells_ComponentBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/8130322681347616463">
@@ -9711,17 +9711,17 @@
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/8479184967782930131">
     <file name="CCTag_Editor.java">
-      <node id="8479184967782930131" at="11,79,12,71" concept="9" />
+      <node id="8479184967782930131" at="11,79,12,69" concept="9" />
       <node id="8479184967782930131" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8479184967782930131" at="11,79,12,71" />
+      <scope id="8479184967782930131" at="11,79,12,69" />
       <scope id="8479184967782930131" at="11,0,14,0">
         <var name="editorContext" id="8479184967782930131" />
         <var name="node" id="8479184967782930131" />
       </scope>
       <unit id="8479184967782930131" at="10,0,15,0" name="org.iets3.req.core.editor.CCTag_Editor" />
     </file>
-    <file name="CCTag_EditorBuilder_a.java">
-      <node id="8479184967782930131" at="34,85,35,19" concept="14" />
+    <file name="CCTag_EditorBuilder.java">
+      <node id="8479184967782930131" at="34,83,35,19" concept="14" />
       <node id="8479184967782930131" at="35,19,36,18" concept="2" />
       <node id="8479184967782930131" at="41,26,42,18" concept="9" />
       <node id="8479184967782930131" at="45,39,46,32" concept="9" />
@@ -9789,7 +9789,7 @@
       <node id="8479184967782930131" at="45,0,48,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8479184967782930131" at="84,0,87,0" concept="7" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="8479184967782930131" at="87,0,90,0" concept="7" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="8479184967782930131" at="34,0,38,0" concept="1" trace="CCTag_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8479184967782930131" at="34,0,38,0" concept="1" trace="CCTag_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8479184967782930131" at="75,0,79,0" concept="1" trace="usersListHandler_80xru1_b0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="8479184967782930131" at="80,0,84,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="8479184967782930131" at="113,97,117,9" concept="6" />
@@ -9816,7 +9816,7 @@
       <scope id="8479184967782930131" at="84,40,85,30" />
       <scope id="8479184967782930131" at="87,48,88,33" />
       <scope id="8479184967782930131" at="105,17,106,42" />
-      <scope id="8479184967782930131" at="34,85,36,18" />
+      <scope id="8479184967782930131" at="34,83,36,18" />
       <scope id="8479184967782930131" at="75,79,77,25" />
       <scope id="8479184967782930131" at="114,122,116,146" />
       <scope id="8479184967782930131" at="120,34,122,142" />
@@ -9882,25 +9882,25 @@
         <var name="elementNode" id="8479184967782930131" />
         <var name="isEmptyCell" id="8479184967782930131" />
       </scope>
-      <unit id="8479184967782930131" at="161,0,164,0" name="org.iets3.req.core.editor.CCTag_EditorBuilder_a$LINKS" />
-      <unit id="8479184967782930131" at="165,0,168,0" name="org.iets3.req.core.editor.CCTag_EditorBuilder_a$CONCEPTS" />
-      <unit id="8479184967782930131" at="71,0,160,0" name="org.iets3.req.core.editor.CCTag_EditorBuilder_a$usersListHandler_80xru1_b0" />
-      <unit id="8479184967782930131" at="30,0,169,0" name="org.iets3.req.core.editor.CCTag_EditorBuilder_a" />
+      <unit id="8479184967782930131" at="161,0,164,0" name="org.iets3.req.core.editor.CCTag_EditorBuilder$LINKS" />
+      <unit id="8479184967782930131" at="165,0,168,0" name="org.iets3.req.core.editor.CCTag_EditorBuilder$CONCEPTS" />
+      <unit id="8479184967782930131" at="71,0,160,0" name="org.iets3.req.core.editor.CCTag_EditorBuilder$usersListHandler_80xru1_b0" />
+      <unit id="8479184967782930131" at="30,0,169,0" name="org.iets3.req.core.editor.CCTag_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/8812464827221349828">
     <file name="PlainReqRefWord_Editor.java">
-      <node id="8812464827221349828" at="11,79,12,81" concept="9" />
+      <node id="8812464827221349828" at="11,79,12,79" concept="9" />
       <node id="8812464827221349828" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8812464827221349828" at="11,79,12,81" />
+      <scope id="8812464827221349828" at="11,79,12,79" />
       <scope id="8812464827221349828" at="11,0,14,0">
         <var name="editorContext" id="8812464827221349828" />
         <var name="node" id="8812464827221349828" />
       </scope>
       <unit id="8812464827221349828" at="10,0,15,0" name="org.iets3.req.core.editor.PlainReqRefWord_Editor" />
     </file>
-    <file name="PlainReqRefWord_EditorBuilder_a.java">
-      <node id="8812464827221349828" at="30,95,31,19" concept="14" />
+    <file name="PlainReqRefWord_EditorBuilder.java">
+      <node id="8812464827221349828" at="30,93,31,19" concept="14" />
       <node id="8812464827221349828" at="31,19,32,18" concept="2" />
       <node id="8812464827221349828" at="37,26,38,18" concept="9" />
       <node id="8812464827221349828" at="41,39,42,32" concept="9" />
@@ -9960,7 +9960,7 @@
       <node id="8812464827221349828" at="101,87,104,7" concept="6" />
       <node id="8812464827221349828" at="104,7,107,7" concept="6" />
       <node id="8812464827221349828" at="123,0,126,0" concept="7" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="8812464827221349828" at="30,0,34,0" concept="1" trace="PlainReqRefWord_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8812464827221349828" at="30,0,34,0" concept="1" trace="PlainReqRefWord_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8812464827221349828" at="72,0,76,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8812464827221349828" at="80,0,84,0" concept="1" trace="refSingleRoleHandler_6ksqf5_c0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="8812464827221349828" at="35,0,40,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -9980,7 +9980,7 @@
       <scope id="8812464827221349828" at="105,42,106,44" />
       <scope id="8812464827221349828" at="119,17,120,42" />
       <scope id="8812464827221349828" at="123,40,124,24" />
-      <scope id="8812464827221349828" at="30,95,32,18" />
+      <scope id="8812464827221349828" at="30,93,32,18" />
       <scope id="8812464827221349828" at="72,40,74,33">
         <var name="provider" id="8812464827221349828" />
       </scope>
@@ -10034,9 +10034,9 @@
       <scope id="8812464827221349828" at="45,0,56,0" />
       <scope id="8812464827221349828" at="110,44,121,7" />
       <scope id="8812464827221349828" at="109,0,123,0" />
-      <unit id="8812464827221349828" at="137,0,140,0" name="org.iets3.req.core.editor.PlainReqRefWord_EditorBuilder_a$LINKS" />
-      <unit id="8812464827221349828" at="76,0,127,0" name="org.iets3.req.core.editor.PlainReqRefWord_EditorBuilder_a$refSingleRoleHandler_6ksqf5_c0" />
-      <unit id="8812464827221349828" at="26,0,141,0" name="org.iets3.req.core.editor.PlainReqRefWord_EditorBuilder_a" />
+      <unit id="8812464827221349828" at="137,0,140,0" name="org.iets3.req.core.editor.PlainReqRefWord_EditorBuilder$LINKS" />
+      <unit id="8812464827221349828" at="76,0,127,0" name="org.iets3.req.core.editor.PlainReqRefWord_EditorBuilder$refSingleRoleHandler_6ksqf5_c0" />
+      <unit id="8812464827221349828" at="26,0,141,0" name="org.iets3.req.core.editor.PlainReqRefWord_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/8812464827223246585">
@@ -10380,17 +10380,17 @@
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/8812464827223377670">
     <file name="DefaultRequirement_Editor.java">
-      <node id="8812464827223377670" at="11,79,12,84" concept="9" />
+      <node id="8812464827223377670" at="11,79,12,82" concept="9" />
       <node id="8812464827223377670" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8812464827223377670" at="11,79,12,84" />
+      <scope id="8812464827223377670" at="11,79,12,82" />
       <scope id="8812464827223377670" at="11,0,14,0">
         <var name="editorContext" id="8812464827223377670" />
         <var name="node" id="8812464827223377670" />
       </scope>
       <unit id="8812464827223377670" at="10,0,15,0" name="org.iets3.req.core.editor.DefaultRequirement_Editor" />
     </file>
-    <file name="DefaultRequirement_EditorBuilder_a.java">
-      <node id="8812464827223377670" at="74,98,75,19" concept="14" />
+    <file name="DefaultRequirement_EditorBuilder.java">
+      <node id="8812464827223377670" at="74,96,75,19" concept="14" />
       <node id="8812464827223377670" at="75,19,76,18" concept="2" />
       <node id="8812464827223377670" at="81,26,82,18" concept="9" />
       <node id="8812464827223377670" at="85,39,86,32" concept="9" />
@@ -10401,9 +10401,9 @@
       <node id="8812464827223377670" at="93,31,94,34" concept="8" />
       <node id="8812464827223377670" at="94,34,95,49" concept="2" />
       <node id="8812464827223377670" at="95,49,96,40" concept="2" />
-      <node id="8812464827223377671" at="97,37,98,53" concept="2" />
+      <node id="8812464827223377671" at="97,27,98,53" concept="2" />
       <node id="8812464827223377670" at="99,5,100,22" concept="9" />
-      <node id="5255989819274862279" at="102,46,103,89" concept="9" />
+      <node id="5255989819274862279" at="102,36,103,89" concept="9" />
       <node id="8812464827223377670" at="105,43,106,118" concept="8" />
       <node id="8812464827223377670" at="106,118,107,49" concept="2" />
       <node id="8812464827223377670" at="107,49,108,34" concept="8" />
@@ -10794,7 +10794,7 @@
       <node id="8812464827223377670" at="693,0,695,0" concept="3" trace="myNode" />
       <node id="8812464827223377670" at="85,0,88,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8812464827223377671" at="96,40,99,5" concept="6" />
-      <node id="5255989819274861995" at="102,0,105,0" concept="7" trace="nodeCondition_phoryd_a0a#()Z" />
+      <node id="5255989819274861995" at="102,0,105,0" concept="7" trace="nodeCondition0#()Z" />
       <node id="8812464827223377670" at="145,0,148,0" concept="7" trace="createCustomFactory_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8812464827223377670" at="155,0,158,0" concept="7" trace="createCustomFactory_3#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8812464827223377670" at="170,42,173,7" concept="6" />
@@ -10819,7 +10819,7 @@
       <node id="8812464827223377670" at="708,0,711,0" concept="7" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="8812464827223377670" at="752,96,755,9" concept="6" />
       <node id="8812464827223377774" at="770,0,773,0" concept="7" trace="getText#()Ljava/lang/String;" />
-      <node id="8812464827223377670" at="74,0,78,0" concept="1" trace="DefaultRequirement_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8812464827223377670" at="74,0,78,0" concept="1" trace="DefaultRequirement_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8812464827223377670" at="275,0,279,0" concept="7" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8812464827223377670" at="283,0,287,0" concept="1" trace="ownerSingleRoleHandler_phoryd_b2c0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="8812464827223377670" at="340,0,344,0" concept="7" trace="createRefNode_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -10914,8 +10914,8 @@
       <node id="8812464827223377670" at="158,0,187,0" concept="7" trace="createProperty_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="8812464827223377670" at="81,26,82,18" />
       <scope id="8812464827223377670" at="85,39,86,32" />
-      <scope id="8812464827223377671" at="97,37,98,53" />
-      <scope id="5255989819274861996" at="102,46,103,89" />
+      <scope id="8812464827223377671" at="97,27,98,53" />
+      <scope id="5255989819274861996" at="102,36,103,89" />
       <scope id="8812464827223377670" at="145,46,146,64" />
       <scope id="8812464827223377670" at="155,46,156,64" />
       <scope id="8812464827223377670" at="171,17,172,97" />
@@ -10956,7 +10956,7 @@
       <scope id="8812464827223377670" at="726,17,727,42" />
       <scope id="8812464827223377670" at="753,34,754,91" />
       <scope id="8812464827223377777" at="770,31,771,140" />
-      <scope id="8812464827223377670" at="74,98,76,18" />
+      <scope id="8812464827223377670" at="74,96,76,18" />
       <scope id="8812464827223377670" at="178,74,180,145">
         <var name="manager" id="8812464827223377670" />
       </scope>
@@ -11314,28 +11314,28 @@
       </scope>
       <scope id="8812464827223377670" at="158,41,185,5" />
       <scope id="8812464827223377670" at="158,0,187,0" />
-      <unit id="8479184967782121757" at="573,88,577,5" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$2" />
-      <unit id="8812464827223377774" at="769,88,773,5" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$3" />
-      <unit id="8812464827223377670" at="783,0,787,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$PROPS" />
-      <unit id="8812464827223377670" at="788,0,794,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$CONCEPTS" />
-      <unit id="8812464827223377696" at="207,88,215,5" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$1" />
-      <unit id="8812464827223377670" at="795,0,803,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$LINKS" />
-      <unit id="8812464827223377670" at="279,0,330,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$ownerSingleRoleHandler_phoryd_b2c0a" />
-      <unit id="8812464827223377670" at="344,0,395,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$kindSingleRoleHandler_phoryd_d2c0a" />
-      <unit id="8812464827223377670" at="409,0,460,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$stateSingleRoleHandler_phoryd_f2c0a" />
-      <unit id="8812464827223377670" at="619,0,670,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$docSingleRoleHandler_phoryd_f0a" />
-      <unit id="8812464827223377670" at="488,0,564,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$tagsListHandler_phoryd_f2a0" />
-      <unit id="8812464827223377670" at="692,0,768,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a$requirementsListHandler_phoryd_h0a" />
-      <unit id="8812464827223377670" at="70,0,804,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder_a" />
+      <unit id="8479184967782121757" at="573,88,577,5" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$2" />
+      <unit id="8812464827223377774" at="769,88,773,5" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$3" />
+      <unit id="8812464827223377670" at="783,0,787,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$PROPS" />
+      <unit id="8812464827223377670" at="788,0,794,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$CONCEPTS" />
+      <unit id="8812464827223377696" at="207,88,215,5" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$1" />
+      <unit id="8812464827223377670" at="795,0,803,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$LINKS" />
+      <unit id="8812464827223377670" at="279,0,330,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$ownerSingleRoleHandler_phoryd_b2c0a" />
+      <unit id="8812464827223377670" at="344,0,395,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$kindSingleRoleHandler_phoryd_d2c0a" />
+      <unit id="8812464827223377670" at="409,0,460,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$stateSingleRoleHandler_phoryd_f2c0a" />
+      <unit id="8812464827223377670" at="619,0,670,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$docSingleRoleHandler_phoryd_f0a" />
+      <unit id="8812464827223377670" at="488,0,564,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$tagsListHandler_phoryd_f2a0" />
+      <unit id="8812464827223377670" at="692,0,768,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder$requirementsListHandler_phoryd_h0a" />
+      <unit id="8812464827223377670" at="70,0,804,0" name="org.iets3.req.core.editor.DefaultRequirement_EditorBuilder" />
     </file>
     <file name="DefaultRequirement_tooltipHint_phoryd_a5c0_Editor.java">
       <node id="8479184967782329042" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="8479184967782329042" at="17,47,18,26" concept="9" />
-      <node id="8479184967782329042" at="20,79,21,108" concept="9" />
+      <node id="8479184967782329042" at="20,79,21,106" concept="9" />
       <node id="8479184967782329042" at="20,0,23,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8479184967782329042" at="15,0,20,0" concept="7" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="8479184967782329042" at="17,47,18,26" />
-      <scope id="8479184967782329042" at="20,79,21,108" />
+      <scope id="8479184967782329042" at="20,79,21,106" />
       <scope id="8479184967782329042" at="20,0,23,0">
         <var name="editorContext" id="8479184967782329042" />
         <var name="node" id="8479184967782329042" />
@@ -11343,8 +11343,8 @@
       <scope id="8479184967782329042" at="15,0,20,0" />
       <unit id="8479184967782329042" at="13,0,24,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_Editor" />
     </file>
-    <file name="DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder_a.java">
-      <node id="8479184967782329042" at="37,122,38,19" concept="14" />
+    <file name="DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder.java">
+      <node id="8479184967782329042" at="37,120,38,19" concept="14" />
       <node id="8479184967782329042" at="38,19,39,18" concept="2" />
       <node id="8479184967782329042" at="44,26,45,18" concept="9" />
       <node id="8479184967782329042" at="48,39,49,32" concept="9" />
@@ -11414,7 +11414,7 @@
       <node id="8479184967782329042" at="127,0,130,0" concept="7" trace="executeQuery#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/lang/Object;" />
       <node id="8479184967782329042" at="143,0,146,0" concept="7" trace="insertNewNode#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;ZLjetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="8479184967782329042" at="146,0,149,0" concept="7" trace="deleteNode#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
-      <node id="8479184967782329042" at="37,0,41,0" concept="1" trace="DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8479184967782329042" at="37,0,41,0" concept="1" trace="DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8479184967782329042" at="85,0,89,0" concept="1" trace="QueryListHandler_txx9du_a0#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Z)V" />
       <node id="8479184967782329042" at="139,0,143,0" concept="7" trace="getSubstituteInfo#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lcom/mbeddr/mpsutil/editor/querylist/runtime/SubstituteInfoFactory;Ljetbrains/mps/openapi/editor/EditorContext;)Ljetbrains/mps/openapi/editor/cells/SubstituteInfo;" />
       <node id="8479184967782329042" at="42,0,47,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -11446,7 +11446,7 @@
       <scope id="8479184967782329042" at="135,14,136,62" />
       <scope id="8479184967782329042" at="140,158,141,41" />
       <scope id="8479184967782329042" at="156,17,157,42" />
-      <scope id="8479184967782329042" at="37,122,39,18" />
+      <scope id="8479184967782329042" at="37,120,39,18" />
       <scope id="8479184967782329042" at="85,97,87,25" />
       <scope id="8479184967782329042" at="153,11,155,303" />
       <scope id="8479184967782329042" at="48,0,51,0" />
@@ -11533,10 +11533,10 @@
         <var name="elementNode" id="8479184967782329042" />
         <var name="listOwner" id="8479184967782329042" />
       </scope>
-      <unit id="8479184967782329042" at="170,0,173,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder_a$CONCEPTS" />
-      <unit id="8479184967782329042" at="174,0,177,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder_a$LINKS" />
-      <unit id="8479184967782329042" at="80,0,169,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder_a$QueryListHandler_txx9du_a0" />
-      <unit id="8479184967782329042" at="33,0,178,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder_a" />
+      <unit id="8479184967782329042" at="170,0,173,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder$CONCEPTS" />
+      <unit id="8479184967782329042" at="174,0,177,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder$LINKS" />
+      <unit id="8479184967782329042" at="80,0,169,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder$QueryListHandler_txx9du_a0" />
+      <unit id="8479184967782329042" at="33,0,178,0" name="org.iets3.req.core.editor.DefaultRequirement_tooltipHint_phoryd_a5c0_EditorBuilder" />
     </file>
     <file name="GrammarActionsDescriptor.java">
       <node id="8812464827223377674" at="153,53,154,103" concept="8" />
@@ -11662,17 +11662,17 @@
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/8906162732673130951">
     <file name="PriorityTag_Editor.java">
-      <node id="8906162732673130951" at="11,79,12,77" concept="9" />
+      <node id="8906162732673130951" at="11,79,12,75" concept="9" />
       <node id="8906162732673130951" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8906162732673130951" at="11,79,12,77" />
+      <scope id="8906162732673130951" at="11,79,12,75" />
       <scope id="8906162732673130951" at="11,0,14,0">
         <var name="editorContext" id="8906162732673130951" />
         <var name="node" id="8906162732673130951" />
       </scope>
       <unit id="8906162732673130951" at="10,0,15,0" name="org.iets3.req.core.editor.PriorityTag_Editor" />
     </file>
-    <file name="PriorityTag_EditorBuilder_a.java">
-      <node id="8906162732673130951" at="32,91,33,19" concept="14" />
+    <file name="PriorityTag_EditorBuilder.java">
+      <node id="8906162732673130951" at="32,89,33,19" concept="14" />
       <node id="8906162732673130951" at="33,19,34,18" concept="2" />
       <node id="8906162732673130951" at="39,26,40,18" concept="9" />
       <node id="8906162732673130951" at="43,39,44,32" concept="9" />
@@ -11705,7 +11705,7 @@
       <node id="8906162732673130951" at="89,0,90,0" concept="12" trace="PropertyAttribute$Gb" />
       <node id="8906162732673130951" at="29,0,31,0" concept="3" trace="myNode" />
       <node id="8906162732673130951" at="43,0,46,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="8906162732673130951" at="32,0,36,0" concept="1" trace="PriorityTag_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8906162732673130951" at="32,0,36,0" concept="1" trace="PriorityTag_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8906162732673130951" at="37,0,42,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="8906162732673130980" at="73,208,78,24" concept="6" />
       <node id="8906162732673130968" at="56,0,62,0" concept="7" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -11715,7 +11715,7 @@
       <scope id="8906162732673130951" at="39,26,40,18" />
       <scope id="8906162732673130951" at="43,39,44,32" />
       <scope id="8906162732673130980" at="79,15,80,40" />
-      <scope id="8906162732673130951" at="32,91,34,18" />
+      <scope id="8906162732673130951" at="32,89,34,18" />
       <scope id="8906162732673130980" at="74,74,76,145">
         <var name="manager" id="8906162732673130980" />
       </scope>
@@ -11741,24 +11741,24 @@
       </scope>
       <scope id="8906162732673130980" at="62,41,81,5" />
       <scope id="8906162732673130980" at="62,0,83,0" />
-      <unit id="8906162732673130951" at="84,0,87,0" name="org.iets3.req.core.editor.PriorityTag_EditorBuilder_a$PROPS" />
-      <unit id="8906162732673130951" at="88,0,91,0" name="org.iets3.req.core.editor.PriorityTag_EditorBuilder_a$CONCEPTS" />
-      <unit id="8906162732673130951" at="28,0,92,0" name="org.iets3.req.core.editor.PriorityTag_EditorBuilder_a" />
+      <unit id="8906162732673130951" at="84,0,87,0" name="org.iets3.req.core.editor.PriorityTag_EditorBuilder$PROPS" />
+      <unit id="8906162732673130951" at="88,0,91,0" name="org.iets3.req.core.editor.PriorityTag_EditorBuilder$CONCEPTS" />
+      <unit id="8906162732673130951" at="28,0,92,0" name="org.iets3.req.core.editor.PriorityTag_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:27a6aca5-5303-472c-ab94-c439b75def9c(org.iets3.req.core.editor)/8913201067422874027">
     <file name="NonMergeableWord_Editor.java">
-      <node id="8913201067422874027" at="11,79,12,82" concept="9" />
+      <node id="8913201067422874027" at="11,79,12,80" concept="9" />
       <node id="8913201067422874027" at="11,0,14,0" concept="7" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="8913201067422874027" at="11,79,12,82" />
+      <scope id="8913201067422874027" at="11,79,12,80" />
       <scope id="8913201067422874027" at="11,0,14,0">
         <var name="editorContext" id="8913201067422874027" />
         <var name="node" id="8913201067422874027" />
       </scope>
       <unit id="8913201067422874027" at="10,0,15,0" name="org.iets3.req.core.editor.NonMergeableWord_Editor" />
     </file>
-    <file name="NonMergeableWord_EditorBuilder_a.java">
-      <node id="8913201067422874027" at="34,96,35,19" concept="14" />
+    <file name="NonMergeableWord_EditorBuilder.java">
+      <node id="8913201067422874027" at="34,94,35,19" concept="14" />
       <node id="8913201067422874027" at="35,19,36,18" concept="2" />
       <node id="8913201067422874027" at="41,26,42,18" concept="9" />
       <node id="8913201067422874027" at="45,39,46,30" concept="9" />
@@ -11785,7 +11785,7 @@
       <node id="8913201067422874027" at="81,0,82,0" concept="12" trace="PropertyAttribute$Gb" />
       <node id="8913201067422874027" at="31,0,33,0" concept="3" trace="myNode" />
       <node id="8913201067422874027" at="45,0,48,0" concept="7" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="8913201067422874027" at="34,0,38,0" concept="1" trace="NonMergeableWord_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="8913201067422874027" at="34,0,38,0" concept="1" trace="NonMergeableWord_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8913201067422874027" at="39,0,44,0" concept="7" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="8913201067423098175" at="65,208,70,24" concept="6" />
       <node id="8913201067423098175" at="50,39,73,5" concept="16" />
@@ -11793,7 +11793,7 @@
       <scope id="8913201067422874027" at="41,26,42,18" />
       <scope id="8913201067422874027" at="45,39,46,30" />
       <scope id="8913201067423098175" at="71,15,72,40" />
-      <scope id="8913201067422874027" at="34,96,36,18" />
+      <scope id="8913201067422874027" at="34,94,36,18" />
       <scope id="8913201067423098175" at="66,74,68,145">
         <var name="manager" id="8913201067423098175" />
       </scope>
@@ -11812,9 +11812,9 @@
       </scope>
       <scope id="8913201067423098175" at="49,41,73,5" />
       <scope id="8913201067423098175" at="49,0,75,0" />
-      <unit id="8913201067422874027" at="76,0,79,0" name="org.iets3.req.core.editor.NonMergeableWord_EditorBuilder_a$PROPS" />
-      <unit id="8913201067422874027" at="80,0,83,0" name="org.iets3.req.core.editor.NonMergeableWord_EditorBuilder_a$CONCEPTS" />
-      <unit id="8913201067422874027" at="30,0,84,0" name="org.iets3.req.core.editor.NonMergeableWord_EditorBuilder_a" />
+      <unit id="8913201067422874027" at="76,0,79,0" name="org.iets3.req.core.editor.NonMergeableWord_EditorBuilder$PROPS" />
+      <unit id="8913201067422874027" at="80,0,83,0" name="org.iets3.req.core.editor.NonMergeableWord_EditorBuilder$CONCEPTS" />
+      <unit id="8913201067422874027" at="30,0,84,0" name="org.iets3.req.core.editor.NonMergeableWord_EditorBuilder" />
     </file>
   </root>
 </debug-info>

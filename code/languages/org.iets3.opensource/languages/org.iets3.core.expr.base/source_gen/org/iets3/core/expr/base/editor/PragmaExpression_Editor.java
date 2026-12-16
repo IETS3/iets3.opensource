@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PragmaExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PragmaExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new PragmaExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

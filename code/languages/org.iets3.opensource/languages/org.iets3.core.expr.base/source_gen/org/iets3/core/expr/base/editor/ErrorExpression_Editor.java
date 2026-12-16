@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ErrorExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ErrorExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new ErrorExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

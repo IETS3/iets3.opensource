@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TrigonometricExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TrigonometricExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new TrigonometricExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

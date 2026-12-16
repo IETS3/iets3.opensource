@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class OptExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new OptExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new OptExpression_EditorBuilder(editorContext, node).createCell();
   }
 }
