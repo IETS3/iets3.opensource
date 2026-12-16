@@ -20,6 +20,7 @@
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" />
     <import index="lzb2" ref="498d89d2-c2e9-11e2-ad49-6cf049e62fe5/java:com.intellij.ui(MPS.IDEA/)" />
     <import index="z0fb" ref="r:0b928dd6-dd7e-45a8-b309-a2e315b7877a(de.itemis.mps.editor.celllayout.styles.editor)" />
+    <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="buwp" ref="r:8405f486-53b5-4fe6-af3e-7f68358bd631(org.iets3.core.expr.base.editor)" implicit="true" />
     <import index="pbu6" ref="r:83e946de-2a7f-4a4c-b3c9-4f671aa7f2db(org.iets3.core.expr.base.behavior)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
@@ -818,6 +819,39 @@
       </node>
       <node concept="3F0ifn" id="6zmBjqUkwJC" role="3EZMnx">
         <property role="3F0ifm" value="=&gt;" />
+        <node concept="3tD6jV" id="zmSkOZx8Xf" role="3F10Kt">
+          <ref role="3tD7wE" to="z0fb:2Z1i4cz3n6i" resolve="_line-break-after-group" />
+          <node concept="3sjG9q" id="zmSkOZx8Xg" role="3tD6jU">
+            <node concept="3clFbS" id="zmSkOZx8Xh" role="2VODD2">
+              <node concept="3clFbF" id="zmSkOZx8Xi" role="3cqZAp">
+                <node concept="3K4zz7" id="zmSkOZxg20" role="3clFbG">
+                  <node concept="2OqwBi" id="zmSkOZxg24" role="3K4Cdx">
+                    <node concept="2OqwBi" id="zmSkOZxg27" role="2Oq$k0">
+                      <node concept="pncrf" id="zmSkOZxg2a" role="2Oq$k0" />
+                      <node concept="3TrEf2" id="zmSkOZxg2b" role="2OqNvi">
+                        <ref role="3Tt5mk" to="zzzn:6zmBjqUkwH3" resolve="expression" />
+                      </node>
+                    </node>
+                    <node concept="1mIQ4w" id="zmSkOZxg2c" role="2OqNvi">
+                      <node concept="chp4Y" id="zmSkOZxg2e" role="cj9EA">
+                        <ref role="cht4Q" to="zzzn:49WTic8ig5D" resolve="BlockExpression" />
+                      </node>
+                    </node>
+                  </node>
+                  <node concept="10Nm6u" id="zmSkOZxg2f" role="3K4E3e" />
+                  <node concept="2YIFZM" id="zmSkOZxg2g" role="3K4GZi">
+                    <ref role="1Pybhc" to="33ny:~Arrays" resolve="Arrays" />
+                    <ref role="37wK5l" to="33ny:~Arrays.asList(java.lang.Object...)" resolve="asList" />
+                    <node concept="pncrf" id="zmSkOZxg2h" role="37wK5m" />
+                    <node concept="Xl_RD" id="zmSkOZxg2i" role="37wK5m">
+                      <property role="Xl_RC" value="=&gt;" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
       </node>
       <node concept="3F1sOY" id="6zmBjqUkwLH" role="3EZMnx">
         <ref role="1NtTu8" to="zzzn:6zmBjqUkwH3" resolve="expression" />

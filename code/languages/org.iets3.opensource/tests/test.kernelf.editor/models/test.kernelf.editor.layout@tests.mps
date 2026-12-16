@@ -5827,5 +5827,118 @@
       </node>
     </node>
   </node>
+  <node concept="LiM7Y" id="zmSkOZfc$p">
+    <property role="TrG5h" value="layoutChainBeforeClosingBrackets" />
+    <property role="3YCmrE" value="A chain whose operands fit on the line, but not the closing brackets that follow it, breaks before its operator instead of wrapping before its last operand" />
+    <node concept="1qefOq" id="zmSkOZfc$q" role="25YQCW">
+      <node concept="2zPypq" id="zmSkOZfc$s" role="1qenE9">
+        <property role="TrG5h" value="sums" />
+        <node concept="1QScDb" id="zmSkOZfc$u" role="2lDidJ">
+          <node concept="3iw6QE" id="zmSkOZfc$x" role="1QScD9">
+            <node concept="3izI60" id="zmSkOZfc$_" role="2lDidJ">
+              <node concept="30dDZf" id="zmSkOZfc$B" role="2lDidJ">
+                <node concept="3izPEI" id="zmSkOZfc$E" role="30dEsF" />
+                <node concept="30bXRB" id="zmSkOZfc$F" role="30dEs_">
+                  <property role="30bXRw" value="200000000000000000" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="3iBYfx" id="zmSkOZfc$G" role="2lDidJ">
+            <node concept="30bXRB" id="zmSkOZfc$H" role="3iBYfI">
+              <property role="30bXRw" value="1000000" />
+              <node concept="LIFWc" id="zmSkOZfc$I" role="lGtFl">
+                <property role="LIFWd" value="property_value" />
+                <property role="LIFWa" value="0" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="zmSkOZfc$J" role="LjaKd">
+      <node concept="3clFbF" id="zmSkOZfc$K" role="3cqZAp">
+        <node concept="2YIFZM" id="zmSkOZfc$M" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="zmSkOZfc$N" role="37wK5m" />
+          <node concept="3cmrfG" id="zmSkOZfc$O" role="37wK5m">
+            <property role="3cmrfH" value="31" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOZfc$P" role="37wK5m">
+            <property role="Xl_RC" value="val sums = list(1000000)" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOZfc$Q" role="37wK5m">
+            <property role="Xl_RC" value="  .map(|it" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOZfc$R" role="37wK5m">
+            <property role="Xl_RC" value="        + 200000000000000000|)" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="zmSkOZ_$LQ">
+    <property role="TrG5h" value="layoutLambdaBodyOnOwnLine" />
+    <property role="3YCmrE" value="The body of a lambda that doesn't fit after the =&gt; starts a line of its own, also when only its closing | goes past the margin" />
+    <node concept="1qefOq" id="zmSkOZ_$LR" role="25YQCW">
+      <node concept="2zPypq" id="zmSkOZ_$LT" role="1qenE9">
+        <property role="TrG5h" value="sum" />
+        <node concept="3ix9CK" id="zmSkOZ_$LV" role="2lDidJ">
+          <node concept="3ix9CS" id="zmSkOZ_$LY" role="3ix9CL">
+            <property role="TrG5h" value="first" />
+            <node concept="mLuIC" id="zmSkOZ_$LZ" role="3ix9CU" />
+            <node concept="LIFWc" id="zmSkOZ_$M0" role="lGtFl">
+              <property role="LIFWd" value="property_name" />
+              <property role="LIFWa" value="0" />
+            </node>
+          </node>
+          <node concept="3ix9CS" id="zmSkOZ_$M1" role="3ix9CL">
+            <property role="TrG5h" value="second" />
+            <node concept="mLuIC" id="zmSkOZ_$M2" role="3ix9CU" />
+          </node>
+          <node concept="30dDZf" id="zmSkOZ_$M3" role="3ix9pP">
+            <node concept="3ix4Yz" id="zmSkOZ_$M6" role="30dEsF">
+              <ref role="3ix4Yw" node="zmSkOZ_$LY" resolve="first" />
+            </node>
+            <node concept="3ix4Yz" id="zmSkOZ_$M7" role="30dEs_">
+              <ref role="3ix4Yw" node="zmSkOZ_$M1" resolve="second" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="zmSkOZ_$M8" role="LjaKd">
+      <node concept="3clFbF" id="zmSkOZAYEW" role="3cqZAp">
+        <node concept="2YIFZM" id="zmSkOZAYEY" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="zmSkOZAYEZ" role="37wK5m" />
+          <node concept="3cmrfG" id="zmSkOZAYF0" role="37wK5m">
+            <property role="3cmrfH" value="60" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOZAYF1" role="37wK5m">
+            <property role="Xl_RC" value="val sum = |first: number, second: number =&gt; first + second|" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbF" id="zmSkOZ_$M9" role="3cqZAp">
+        <node concept="2YIFZM" id="zmSkOZ_$Mb" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="zmSkOZ_$Mc" role="37wK5m" />
+          <node concept="3cmrfG" id="zmSkOZ_$Md" role="37wK5m">
+            <property role="3cmrfH" value="59" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOZ_$Me" role="37wK5m">
+            <property role="Xl_RC" value="val sum = |first: number, second: number =&gt;" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOZ_$Mf" role="37wK5m">
+            <property role="Xl_RC" value="  first + second|" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
 </model>
 
