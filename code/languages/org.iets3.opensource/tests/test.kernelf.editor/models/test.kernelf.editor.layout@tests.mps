@@ -330,6 +330,14 @@
       </concept>
       <concept id="2152957725070518937" name="org.iets3.core.expr.base.structure.MaxExpression" flags="ng" index="3YCzOX" />
     </language>
+    <language id="92d2ea16-5a42-4fdf-a676-c7604efe3504" name="de.slisson.mps.richtext">
+      <concept id="2557074442922380897" name="de.slisson.mps.richtext.structure.Text" flags="ng" index="19SGf9">
+        <child id="2557074442922392302" name="words" index="19SJt6" />
+      </concept>
+      <concept id="2557074442922438156" name="de.slisson.mps.richtext.structure.Word" flags="ng" index="19SUe$">
+        <property id="2557074442922438158" name="escapedValue" index="19SUeA" />
+      </concept>
+    </language>
     <language id="6b277d9a-d52d-416f-a209-1919bd737f50" name="org.iets3.core.expr.simpleTypes">
       <concept id="7971844778467001950" name="org.iets3.core.expr.simpleTypes.structure.OtherwiseLiteral" flags="ng" index="2fHqz8" />
       <concept id="8219602584782245544" name="org.iets3.core.expr.simpleTypes.structure.NumberType" flags="ng" index="mLuIC" />
@@ -433,6 +441,14 @@
       <concept id="5955298286240875029" name="org.iets3.core.expr.adt.structure.MatchCase" flags="ng" index="1Kh3CC">
         <child id="5955298286240875036" name="pattern" index="1Kh3Cx" />
         <child id="5955298286240875038" name="result" index="1Kh3Cz" />
+      </concept>
+    </language>
+    <language id="d4280a54-f6df-4383-aa41-d1b2bffa7eb1" name="com.mbeddr.core.base">
+      <concept id="8375407818529178006" name="com.mbeddr.core.base.structure.TextBlock" flags="ng" index="OjmMv">
+        <child id="8375407818529178007" name="text" index="OjmMu" />
+      </concept>
+      <concept id="3857533489766146428" name="com.mbeddr.core.base.structure.ElementDocumentation" flags="ng" index="1z9TsT">
+        <child id="4052432714772608243" name="text" index="1w35rA" />
       </concept>
     </language>
     <language id="443f4c36-fcf5-4eb6-9500-8d06ed259e3e" name="jetbrains.mps.baseLanguage.classifiers">
@@ -5935,6 +5951,135 @@
           </node>
           <node concept="Xl_RD" id="zmSkOZ_$Mf" role="37wK5m">
             <property role="Xl_RC" value="  first + second|" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5lAb6HO1Kjh">
+    <property role="TrG5h" value="layoutDocumentedListElements" />
+    <property role="3YCmrE" value="A comment attached to an element of a list starts a line of its own above the element, so the list breaks before every element" />
+    <node concept="1qefOq" id="5lAb6HO1Kji" role="25YQCW">
+      <node concept="2zPypq" id="5lAb6HO1Kjk" role="1qenE9">
+        <property role="TrG5h" value="costs" />
+        <node concept="3iBYfx" id="5lAb6HO1Kjm" role="2lDidJ">
+          <node concept="30bXRB" id="5lAb6HO1Kjn" role="3iBYfI">
+            <property role="30bXRw" value="100" />
+            <node concept="LIFWc" id="5lAb6HO1Kjo" role="lGtFl">
+              <property role="LIFWd" value="property_value" />
+              <property role="LIFWa" value="0" />
+            </node>
+            <node concept="1z9TsT" id="5lAb6HO1Kjp" role="lGtFl">
+              <node concept="OjmMv" id="5lAb6HO1Kjt" role="1w35rA">
+                <node concept="19SGf9" id="5lAb6HO1Kjw" role="OjmMu">
+                  <node concept="19SUe$" id="5lAb6HO1Kjy" role="19SJt6">
+                    <property role="19SUeA" value="base amount&#10;per unit" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="30bXRB" id="5lAb6HO1Kjz" role="3iBYfI">
+            <property role="30bXRw" value="200" />
+            <node concept="1z9TsT" id="5lAb6HO1Kj$" role="lGtFl">
+              <node concept="OjmMv" id="5lAb6HO1KjC" role="1w35rA">
+                <node concept="19SGf9" id="5lAb6HO1KjF" role="OjmMu">
+                  <node concept="19SUe$" id="5lAb6HO1KjH" role="19SJt6">
+                    <property role="19SUeA" value="surcharge" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="30bXRB" id="5lAb6HO1KjI" role="3iBYfI">
+            <property role="30bXRw" value="300" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5lAb6HO1KjJ" role="LjaKd">
+      <node concept="3clFbF" id="5lAb6HO1KjK" role="3cqZAp">
+        <node concept="2YIFZM" id="5lAb6HO1KjM" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="5lAb6HO1KjN" role="37wK5m" />
+          <node concept="3cmrfG" id="5lAb6HO1KjO" role="37wK5m">
+            <property role="3cmrfH" value="60" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjP" role="37wK5m">
+            <property role="Xl_RC" value="val costs = list(" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjQ" role="37wK5m">
+            <property role="Xl_RC" value="  /* base amount" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjR" role="37wK5m">
+            <property role="Xl_RC" value="     per unit" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjS" role="37wK5m">
+            <property role="Xl_RC" value="  */" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjT" role="37wK5m">
+            <property role="Xl_RC" value="  100," />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjU" role="37wK5m">
+            <property role="Xl_RC" value="  // surcharge" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjV" role="37wK5m">
+            <property role="Xl_RC" value="  200," />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjW" role="37wK5m">
+            <property role="Xl_RC" value="  300" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KjX" role="37wK5m">
+            <property role="Xl_RC" value=")" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5lAb6HO1KYn">
+    <property role="TrG5h" value="layoutDocumentedOperand" />
+    <property role="3YCmrE" value="A comment attached to an operand in the middle of a line stays where the operand starts, and the operand starts the next line below it" />
+    <node concept="1qefOq" id="5lAb6HO1KYo" role="25YQCW">
+      <node concept="2zPypq" id="5lAb6HO1KYq" role="1qenE9">
+        <property role="TrG5h" value="total" />
+        <node concept="30dDZf" id="5lAb6HO1KYs" role="2lDidJ">
+          <node concept="30bXRB" id="5lAb6HO1KYv" role="30dEsF">
+            <property role="30bXRw" value="100" />
+            <node concept="LIFWc" id="5lAb6HO1KYw" role="lGtFl">
+              <property role="LIFWd" value="property_value" />
+              <property role="LIFWa" value="0" />
+            </node>
+          </node>
+          <node concept="30bXRB" id="5lAb6HO1KYx" role="30dEs_">
+            <property role="30bXRw" value="200" />
+            <node concept="1z9TsT" id="5lAb6HO1KYy" role="lGtFl">
+              <node concept="OjmMv" id="5lAb6HO1KYA" role="1w35rA">
+                <node concept="19SGf9" id="5lAb6HO1KYD" role="OjmMu">
+                  <node concept="19SUe$" id="5lAb6HO1KYF" role="19SJt6">
+                    <property role="19SUeA" value="surcharge" />
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5lAb6HO1KYG" role="LjaKd">
+      <node concept="3clFbF" id="5lAb6HO1KYH" role="3cqZAp">
+        <node concept="2YIFZM" id="5lAb6HO1KYJ" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="5lAb6HO1KYK" role="37wK5m" />
+          <node concept="3cmrfG" id="5lAb6HO1KYL" role="37wK5m">
+            <property role="3cmrfH" value="60" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KYM" role="37wK5m">
+            <property role="Xl_RC" value="val total = 100 + // surcharge" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HO1KYN" role="37wK5m">
+            <property role="Xl_RC" value="                  200" />
           </node>
         </node>
       </node>
