@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<debug-info version="2">
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123140:jetbrains.mps.baseLanguage.structure.ConstructorDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123155:jetbrains.mps.baseLanguage.structure.ExpressionStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1144226303539:jetbrains.mps.baseLanguage.structure.ForeachStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123165:jetbrains.mps.baseLanguage.structure.InstanceMethodDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/6329021646629104954:jetbrains.mps.baseLanguage.structure.SingleLineComment" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068580123157:jetbrains.mps.baseLanguage.structure.Statement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/5351203823916750322:jetbrains.mps.baseLanguage.structure.TryUniversalStatement" />
+  <root>
+    <file name="FindUsagesDescriptor.java">
+      <unit at="34,0,37,0" name="org.iets3.variability.configuration.base.findUsages.FindUsagesDescriptor$CONCEPTS" />
+      <unit at="13,0,38,0" name="org.iets3.variability.configuration.base.findUsages.FindUsagesDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:f81deab5-d7f7-43ff-8782-8314c950bd5b(org.iets3.variability.configuration.base.findUsages)/8870635367783920448">
+    <file name="FeatureModelConfigurations_Finder.java">
+      <node id="8870635367783920451" at="31,46,32,16" concept="5" />
+      <node id="8870635367783920448" at="35,34,36,36" concept="5" />
+      <node id="8870635367783920448" at="39,38,40,64" concept="5" />
+      <node id="8870635367783920448" at="43,41,44,39" concept="5" />
+      <node id="5219193928609542837" at="47,43,48,51" concept="6" />
+      <node id="5219193928609542847" at="48,51,49,275" concept="5" />
+      <node id="8870635367783920448" at="53,128,54,39" concept="1" />
+      <node id="5219193928609542863" at="55,9,56,73" concept="6" />
+      <node id="5219193928609542876" at="56,73,57,100" concept="4" />
+      <node id="5219193928610725532" at="57,100,58,0" concept="7" />
+      <node id="8870635367785933508" at="58,0,59,80" concept="6" />
+      <node id="8870635367783920455" at="59,80,60,187" concept="4" />
+      <node id="8870635367783920462" at="60,187,61,288" concept="1" />
+      <node id="8870635367786711083" at="61,288,62,0" concept="7" />
+      <node id="8870635367785933470" at="62,0,63,98" concept="6" />
+      <node id="8870635367786714515" at="63,98,64,48" concept="6" />
+      <node id="8870635367785933492" at="65,224,66,90" concept="6" />
+      <node id="8870635367785134597" at="66,90,67,462" concept="1" />
+      <node id="8870635367783920448" at="69,15,70,21" concept="1" />
+      <node id="8870635367785939612" at="75,45,76,68" concept="6" />
+      <node id="8870635367785138413" at="76,68,77,140" concept="5" />
+      <node id="8870635367783920448" at="82,46,83,89" concept="5" />
+      <node id="8870635367783920448" at="87,0,88,0" concept="8" trace="IFeatureContext$Bo" />
+      <node id="8870635367783920448" at="88,0,89,0" concept="8" trace="FeatureModel$X0" />
+      <node id="8870635367783920448" at="89,0,90,0" concept="8" trace="FeatureTreeNode$HV" />
+      <node id="8870635367783920448" at="90,0,91,0" concept="8" trace="FeatureModelConfiguration$nE" />
+      <node id="8870635367783920448" at="91,0,92,0" concept="8" trace="FeatureConfiguration$x2" />
+      <node id="8870635367783920448" at="92,0,93,0" concept="8" trace="InlineFeatureConfigurationContent$P5" />
+      <node id="8870635367783920448" at="93,0,94,0" concept="8" trace="FeatureModelInclude$Iq" />
+      <node id="8870635367783920448" at="97,0,98,0" concept="8" trace="root$XEj1" />
+      <node id="8870635367783920448" at="98,0,99,0" concept="8" trace="content$Wdfq" />
+      <node id="8870635367783920448" at="28,0,30,0" concept="0" trace="FeatureModelConfigurations_Finder#()V" />
+      <node id="8870635367783920448" at="30,0,34,0" concept="3" trace="isUsedByDefault#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="8870635367783920448" at="34,0,38,0" concept="3" trace="getDescription#()Ljava/lang/String;" />
+      <node id="8870635367783920448" at="38,0,42,0" concept="3" trace="getLongDescription#()Ljava/lang/String;" />
+      <node id="8870635367783920448" at="42,0,46,0" concept="3" trace="getSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8870635367785134589" at="64,48,68,7" concept="2" />
+      <node id="8870635367783920448" at="46,0,51,0" concept="3" trace="isApplicable#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="8870635367783920448" at="74,0,79,0" concept="3" trace="getNodeCategory#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/String;" />
+      <node id="8870635367783920448" at="80,0,85,0" concept="3" trace="getDeclarationNode#()Lorg/jetbrains/mps/openapi/model/SNodeReference;" />
+      <node id="8870635367783920448" at="54,39,71,5" concept="9" />
+      <node id="8870635367783920448" at="52,0,73,0" concept="3" trace="doFind0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/module/SearchScope;Ljetbrains/mps/ide/findusages/findalgorithm/finders/IFinder/FindCallback;Lorg/jetbrains/mps/openapi/util/ProgressMonitor;)V" />
+      <scope id="8870635367783920448" at="28,46,28,46" />
+      <scope id="8870635367783920450" at="31,46,32,16" />
+      <scope id="8870635367783920448" at="35,34,36,36" />
+      <scope id="8870635367783920448" at="39,38,40,64" />
+      <scope id="8870635367783920448" at="43,41,44,39" />
+      <scope id="8870635367783920448" at="69,15,70,21" />
+      <scope id="8870635367783920448" at="82,46,83,89" />
+      <scope id="8870635367783920448" at="28,0,30,0" />
+      <scope id="5219193928609542836" at="47,43,49,275" />
+      <scope id="8870635367785134596" at="65,224,67,462" />
+      <scope id="8870635367785138412" at="75,45,77,140" />
+      <scope id="8870635367783920448" at="30,0,34,0">
+        <var name="node" id="8870635367783920448" />
+      </scope>
+      <scope id="8870635367783920448" at="34,0,38,0" />
+      <scope id="8870635367783920448" at="38,0,42,0" />
+      <scope id="8870635367783920448" at="42,0,46,0" />
+      <scope id="8870635367785134589" at="64,48,68,7">
+        <var name="fmi" id="8870635367785134590" />
+      </scope>
+      <scope id="8870635367783920448" at="46,0,51,0">
+        <var name="node" id="8870635367783920448" />
+      </scope>
+      <scope id="8870635367783920448" at="74,0,79,0">
+        <var name="node" id="8870635367783920448" />
+      </scope>
+      <scope id="8870635367783920448" at="80,0,85,0" />
+      <scope id="8870635367783920454" at="55,9,68,7">
+        <var name="fm" id="5219193928609542877" />
+        <var name="usages" id="8870635367783920456" />
+      </scope>
+      <scope id="8870635367783920448" at="53,128,71,5" />
+      <scope id="8870635367783920448" at="52,0,73,0">
+        <var name="callback" id="8870635367783920448" />
+        <var name="monitor" id="8870635367783920448" />
+        <var name="node" id="8870635367783920448" />
+        <var name="scope" id="8870635367783920448" />
+      </scope>
+      <unit id="8870635367783920448" at="96,0,100,0" name="org.iets3.variability.configuration.base.findUsages.FeatureModelConfigurations_Finder$LINKS" />
+      <unit id="8870635367783920448" at="86,0,95,0" name="org.iets3.variability.configuration.base.findUsages.FeatureModelConfigurations_Finder$CONCEPTS" />
+      <unit id="8870635367783920448" at="27,0,101,0" name="org.iets3.variability.configuration.base.findUsages.FeatureModelConfigurations_Finder" />
+    </file>
+    <file name="FindUsagesDescriptor.java">
+      <node id="8870635367783920448" at="22,13,23,55" concept="5" />
+      <node id="8870635367783920448" at="30,40,31,74" concept="1" />
+      <scope id="8870635367783920448" at="22,13,23,55" />
+    </file>
+  </root>
+</debug-info>
+
