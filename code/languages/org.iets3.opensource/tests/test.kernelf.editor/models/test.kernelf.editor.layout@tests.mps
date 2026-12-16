@@ -4747,7 +4747,7 @@
           <node concept="Xl_RD" id="2jwXzmjvhLk" role="37wK5m">
             <property role="Xl_RC" value="                 + 6000000" />
           </node>
-          <node concept="Xl_RD" id="2jwXzmjvJmz" role="37wK5m">
+          <node concept="Xl_RD" id="zmSkOYG6_P" role="37wK5m">
             <property role="Xl_RC" value="        height 1" />
           </node>
         </node>
@@ -5687,6 +5687,141 @@
           </node>
           <node concept="Xl_RD" id="zmSkOXBET6" role="37wK5m">
             <property role="Xl_RC" value="}" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="zmSkOXFoMU">
+    <property role="TrG5h" value="layoutAlternativesConditionColumnWidth" />
+    <property role="3YCmrE" value="A condition that breaks because it shares the width with the values of the alternatives leaves no space before the =&gt;: its column is only as wide as its widest line" />
+    <node concept="1qefOq" id="zmSkOXFoMV" role="25YQCW">
+      <node concept="2zPypq" id="zmSkOXFoMX" role="1qenE9">
+        <property role="TrG5h" value="text" />
+        <node concept="2fGnzi" id="zmSkOXFoMZ" role="2lDidJ">
+          <node concept="2fGnzd" id="zmSkOXFoN2" role="2fGnxs">
+            <node concept="30deo4" id="zmSkOXFoN5" role="2fGnzS">
+              <node concept="30d7iD" id="zmSkOXFoN8" role="30dEsF">
+                <node concept="30bXRB" id="zmSkOXFoNb" role="30dEsF">
+                  <property role="30bXRw" value="1000000" />
+                  <node concept="LIFWc" id="zmSkOXFoNc" role="lGtFl">
+                    <property role="LIFWd" value="property_value" />
+                    <property role="LIFWa" value="0" />
+                  </node>
+                </node>
+                <node concept="30bXRB" id="zmSkOXFoNd" role="30dEs_">
+                  <property role="30bXRw" value="2000000" />
+                </node>
+              </node>
+              <node concept="30d7iD" id="zmSkOXFoNe" role="30dEs_">
+                <node concept="30bXRB" id="zmSkOXFoNh" role="30dEsF">
+                  <property role="30bXRw" value="3000000" />
+                </node>
+                <node concept="30bXRB" id="zmSkOXFoNi" role="30dEs_">
+                  <property role="30bXRw" value="4000000" />
+                </node>
+              </node>
+            </node>
+            <node concept="30bdrP" id="zmSkOXFoNj" role="2fGnzA">
+              <property role="30bdrQ" value="first value" />
+            </node>
+          </node>
+          <node concept="2fGnzd" id="zmSkOXFoNk" role="2fGnxs">
+            <node concept="2fHqz8" id="zmSkOXFoNn" role="2fGnzS" />
+            <node concept="30bdrP" id="zmSkOXFoNo" role="2fGnzA">
+              <property role="30bdrQ" value="second" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="zmSkOXFoNp" role="LjaKd">
+      <node concept="3clFbF" id="zmSkOXFoNq" role="3cqZAp">
+        <node concept="2YIFZM" id="zmSkOXFoNs" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="zmSkOXFoNt" role="37wK5m" />
+          <node concept="3cmrfG" id="zmSkOXFoNu" role="37wK5m">
+            <property role="3cmrfH" value="60" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOXFoNv" role="37wK5m">
+            <property role="Xl_RC" value="val text = alt [1000000 &gt; 2000000     =&gt;  &quot;first value&quot;    ]" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOXFoNw" role="37wK5m">
+            <property role="Xl_RC" value="                  &amp;&amp; 3000000 &gt; 4000000" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOXFoNx" role="37wK5m">
+            <property role="Xl_RC" value="                otherwise             =&gt;  &quot;second&quot;" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="zmSkOYlDKX">
+    <property role="TrG5h" value="layoutAlternativesValueGetsFreedWidth" />
+    <property role="3YCmrE" value="The width a broken condition of an alternatives expression does not take goes to a value that breaks too, so that it fits on one line" />
+    <node concept="1qefOq" id="zmSkOYlDKY" role="25YQCW">
+      <node concept="2zPypq" id="zmSkOYlDL0" role="1qenE9">
+        <property role="TrG5h" value="number" />
+        <node concept="2fGnzi" id="zmSkOYlDL2" role="2lDidJ">
+          <node concept="2fGnzd" id="zmSkOYlDL5" role="2fGnxs">
+            <node concept="30deo4" id="zmSkOYlDL8" role="2fGnzS">
+              <node concept="30d7iD" id="zmSkOYlDLb" role="30dEsF">
+                <node concept="30bXRB" id="zmSkOYlDLe" role="30dEsF">
+                  <property role="30bXRw" value="1000000" />
+                  <node concept="LIFWc" id="zmSkOYlDLf" role="lGtFl">
+                    <property role="LIFWd" value="property_value" />
+                    <property role="LIFWa" value="0" />
+                  </node>
+                </node>
+                <node concept="30bXRB" id="zmSkOYlDLg" role="30dEs_">
+                  <property role="30bXRw" value="2000000" />
+                </node>
+              </node>
+              <node concept="30d7iD" id="zmSkOYlDLh" role="30dEs_">
+                <node concept="30bXRB" id="zmSkOYlDLk" role="30dEsF">
+                  <property role="30bXRw" value="3000000" />
+                </node>
+                <node concept="30bXRB" id="zmSkOYlDLl" role="30dEs_">
+                  <property role="30bXRw" value="4000000" />
+                </node>
+              </node>
+            </node>
+            <node concept="30dDZf" id="zmSkOYlDLm" role="2fGnzA">
+              <node concept="30bXRB" id="zmSkOYlDLp" role="30dEsF">
+                <property role="30bXRw" value="10000" />
+              </node>
+              <node concept="30bXRB" id="zmSkOYlDLq" role="30dEs_">
+                <property role="30bXRw" value="20000" />
+              </node>
+            </node>
+          </node>
+          <node concept="2fGnzd" id="zmSkOYlDLr" role="2fGnxs">
+            <node concept="2fHqz8" id="zmSkOYlDLu" role="2fGnzS" />
+            <node concept="30bXRB" id="zmSkOYlDLv" role="2fGnzA">
+              <property role="30bXRw" value="0" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="zmSkOYlDLw" role="LjaKd">
+      <node concept="3clFbF" id="zmSkOYlDLx" role="3cqZAp">
+        <node concept="2YIFZM" id="zmSkOYlDLz" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="zmSkOYlDL$" role="37wK5m" />
+          <node concept="3cmrfG" id="zmSkOYlDL_" role="37wK5m">
+            <property role="3cmrfH" value="60" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOYlDLA" role="37wK5m">
+            <property role="Xl_RC" value="val number = alt [1000000 &gt; 2000000     =&gt;  10000 + 20000  ]" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOYlDLB" role="37wK5m">
+            <property role="Xl_RC" value="                    &amp;&amp; 3000000 &gt; 4000000" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOYlDLC" role="37wK5m">
+            <property role="Xl_RC" value="                  otherwise             =&gt;  0" />
           </node>
         </node>
       </node>
