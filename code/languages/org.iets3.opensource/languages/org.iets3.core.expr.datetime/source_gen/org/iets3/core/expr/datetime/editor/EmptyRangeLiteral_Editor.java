@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EmptyRangeLiteral_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EmptyRangeLiteral_EditorBuilder_a(editorContext, node).createCell();
+    return new EmptyRangeLiteral_EditorBuilder(editorContext, node).createCell();
   }
 }

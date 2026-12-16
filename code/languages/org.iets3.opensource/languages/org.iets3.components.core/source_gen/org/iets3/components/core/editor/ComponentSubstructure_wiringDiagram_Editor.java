@@ -18,6 +18,6 @@ public class ComponentSubstructure_wiringDiagram_Editor extends DefaultNodeEdito
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ComponentSubstructure_wiringDiagram_EditorBuilder_a(editorContext, node).createCell();
+    return new ComponentSubstructure_wiringDiagram_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PortsTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PortsTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new PortsTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

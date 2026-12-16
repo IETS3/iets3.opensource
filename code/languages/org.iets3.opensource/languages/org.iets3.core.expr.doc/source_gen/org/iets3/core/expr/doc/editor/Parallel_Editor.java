@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class Parallel_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Parallel_EditorBuilder_a(editorContext, node).createCell();
+    return new Parallel_EditorBuilder(editorContext, node).createCell();
   }
 }

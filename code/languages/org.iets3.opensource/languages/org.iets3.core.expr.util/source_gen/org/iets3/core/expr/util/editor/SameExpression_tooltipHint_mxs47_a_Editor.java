@@ -18,6 +18,6 @@ public class SameExpression_tooltipHint_mxs47_a_Editor extends DefaultNodeEditor
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SameExpression_tooltipHint_mxs47_a_EditorBuilder_a(editorContext, node).createCell();
+    return new SameExpression_tooltipHint_mxs47_a_EditorBuilder(editorContext, node).createCell();
   }
 }

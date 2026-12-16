@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class OccurenceBasedValidationClause_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new OccurenceBasedValidationClause_EditorBuilder_a(editorContext, node).createCell();
+    return new OccurenceBasedValidationClause_EditorBuilder(editorContext, node).createCell();
   }
 }

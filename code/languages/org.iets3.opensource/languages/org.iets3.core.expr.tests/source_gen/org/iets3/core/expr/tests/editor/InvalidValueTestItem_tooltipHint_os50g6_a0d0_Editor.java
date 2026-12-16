@@ -18,6 +18,6 @@ public class InvalidValueTestItem_tooltipHint_os50g6_a0d0_Editor extends Default
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new InvalidValueTestItem_tooltipHint_os50g6_a0d0_EditorBuilder_a(editorContext, node).createCell();
+    return new InvalidValueTestItem_tooltipHint_os50g6_a0d0_EditorBuilder(editorContext, node).createCell();
   }
 }

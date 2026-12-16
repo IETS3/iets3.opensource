@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class OperatorGroup_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new OperatorGroup_EditorBuilder_a(editorContext, node).createCell();
+    return new OperatorGroup_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new OperatorGroup_InspectorBuilder_a(editorContext, node).createCell();
+    return new OperatorGroup_InspectorBuilder(editorContext, node).createCell();
   }
 }

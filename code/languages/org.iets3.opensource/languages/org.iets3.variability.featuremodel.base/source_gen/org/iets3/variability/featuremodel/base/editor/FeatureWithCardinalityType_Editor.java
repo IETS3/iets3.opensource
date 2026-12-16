@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FeatureWithCardinalityType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureWithCardinalityType_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureWithCardinalityType_EditorBuilder(editorContext, node).createCell();
   }
 }

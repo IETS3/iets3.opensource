@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:59b56fa1-3af6-4479-a7f7-5dde06545666(org.iets3.contextfilter.editor)/2214704943410815160">
     <file name="ContextFilterFrame_Editor.java">
-      <node id="2214704943410815160" at="11,79,12,84" concept="6" />
+      <node id="2214704943410815160" at="11,79,12,82" concept="6" />
       <node id="2214704943410815160" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="2214704943410815160" at="11,79,12,84" />
+      <scope id="2214704943410815160" at="11,79,12,82" />
       <scope id="2214704943410815160" at="11,0,14,0">
         <var name="editorContext" id="2214704943410815160" />
         <var name="node" id="2214704943410815160" />
       </scope>
       <unit id="2214704943410815160" at="10,0,15,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_Editor" />
     </file>
-    <file name="ContextFilterFrame_EditorBuilder_a.java">
-      <node id="2214704943410815160" at="38,98,39,19" concept="8" />
+    <file name="ContextFilterFrame_EditorBuilder.java">
+      <node id="2214704943410815160" at="38,96,39,19" concept="8" />
       <node id="2214704943410815160" at="39,19,40,18" concept="1" />
       <node id="2214704943410815160" at="45,26,46,18" concept="6" />
       <node id="2214704943410815160" at="49,39,50,32" concept="6" />
@@ -102,7 +102,7 @@
       <node id="2214704943410815160" at="85,0,88,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="2214704943410815160" at="88,0,91,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="2214704943410815160" at="132,96,135,9" concept="3" />
-      <node id="2214704943410815160" at="38,0,42,0" concept="0" trace="ContextFilterFrame_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="2214704943410815160" at="38,0,42,0" concept="0" trace="ContextFilterFrame_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="2214704943410815160" at="76,0,80,0" concept="0" trace="selectorsListHandler_nvkowj_a0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="2214704943410815160" at="81,0,85,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="2214704943410815160" at="114,97,118,9" concept="3" />
@@ -130,7 +130,7 @@
       <scope id="2214704943410815160" at="88,48,89,41" />
       <scope id="2214704943410815160" at="106,17,107,42" />
       <scope id="2214704943410815160" at="133,34,134,91" />
-      <scope id="2214704943410815160" at="38,98,40,18" />
+      <scope id="2214704943410815160" at="38,96,40,18" />
       <scope id="2214704943410815160" at="76,83,78,25" />
       <scope id="2214704943410815160" at="115,122,117,146" />
       <scope id="2214704943410815160" at="121,34,123,142" />
@@ -199,25 +199,25 @@
         <var name="elementNode" id="2214704943410815160" />
         <var name="isEmptyCell" id="2214704943410815160" />
       </scope>
-      <unit id="2214704943410815160" at="172,0,175,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_EditorBuilder_a$LINKS" />
-      <unit id="2214704943410815160" at="176,0,179,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_EditorBuilder_a$CONCEPTS" />
-      <unit id="2214704943410815160" at="72,0,139,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_EditorBuilder_a$selectorsListHandler_nvkowj_a0" />
-      <unit id="2214704943410815160" at="34,0,180,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_EditorBuilder_a" />
+      <unit id="2214704943410815160" at="172,0,175,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_EditorBuilder$LINKS" />
+      <unit id="2214704943410815160" at="176,0,179,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_EditorBuilder$CONCEPTS" />
+      <unit id="2214704943410815160" at="72,0,139,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_EditorBuilder$selectorsListHandler_nvkowj_a0" />
+      <unit id="2214704943410815160" at="34,0,180,0" name="org.iets3.contextfilter.editor.ContextFilterFrame_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:59b56fa1-3af6-4479-a7f7-5dde06545666(org.iets3.contextfilter.editor)/2214704943410959817">
     <file name="ContextSelector_Editor.java">
-      <node id="2214704943410959817" at="11,79,12,81" concept="6" />
+      <node id="2214704943410959817" at="11,79,12,79" concept="6" />
       <node id="2214704943410959817" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="2214704943410959817" at="11,79,12,81" />
+      <scope id="2214704943410959817" at="11,79,12,79" />
       <scope id="2214704943410959817" at="11,0,14,0">
         <var name="editorContext" id="2214704943410959817" />
         <var name="node" id="2214704943410959817" />
       </scope>
       <unit id="2214704943410959817" at="10,0,15,0" name="org.iets3.contextfilter.editor.ContextSelector_Editor" />
     </file>
-    <file name="ContextSelector_EditorBuilder_a.java">
-      <node id="2214704943410959817" at="55,95,56,19" concept="8" />
+    <file name="ContextSelector_EditorBuilder.java">
+      <node id="2214704943410959817" at="55,93,56,19" concept="8" />
       <node id="2214704943410959817" at="56,19,57,18" concept="1" />
       <node id="2214704943410959817" at="62,26,63,18" concept="6" />
       <node id="2214704943410959817" at="66,39,67,32" concept="6" />
@@ -229,11 +229,11 @@
       <node id="2214704943410959817" at="75,34,76,65" concept="1" />
       <node id="2214704943410960145" at="76,65,77,49" concept="1" />
       <node id="2214704943410959817" at="77,49,78,40" concept="1" />
-      <node id="2214704943410959830" at="79,37,80,51" concept="1" />
-      <node id="2214704943410959843" at="82,37,83,64" concept="1" />
+      <node id="2214704943410959830" at="79,27,80,51" concept="1" />
+      <node id="2214704943410959843" at="82,27,83,64" concept="1" />
       <node id="2214704943410959817" at="84,5,85,22" concept="6" />
-      <node id="6997081605885453457" at="87,46,88,126" concept="6" />
-      <node id="2214704943411036405" at="90,46,91,218" concept="6" />
+      <node id="6997081605885453457" at="87,36,88,126" concept="6" />
+      <node id="2214704943411036405" at="90,36,91,218" concept="6" />
       <node id="2214704943410959817" at="93,80,94,93" concept="5" />
       <node id="2214704943410959817" at="94,93,95,47" concept="1" />
       <node id="2214704943410959817" at="95,47,96,22" concept="6" />
@@ -275,12 +275,12 @@
       <node id="2214704943410959817" at="66,0,69,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="2214704943410959830" at="78,40,81,5" concept="3" />
       <node id="2214704943410959843" at="81,5,84,5" concept="3" />
-      <node id="6997081605885452170" at="87,0,90,0" concept="4" trace="nodeCondition_sfaqlr_a0a#()Z" />
-      <node id="2214704943411036152" at="90,0,93,0" concept="4" trace="nodeCondition_sfaqlr_a1a#()Z" />
+      <node id="6997081605885452170" at="87,0,90,0" concept="4" trace="nodeCondition0#()Z" />
+      <node id="2214704943411036152" at="90,0,93,0" concept="4" trace="nodeCondition1#()Z" />
       <node id="2214704943410959817" at="98,0,101,0" concept="4" trace="createDropDown_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="2214704943411019051" at="142,0,145,0" concept="4" trace="getPropertyValues#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/util/List;" />
       <node id="2214704943410959843" at="148,0,151,0" concept="4" trace="getText#()Ljava/lang/String;" />
-      <node id="2214704943410959817" at="55,0,59,0" concept="0" trace="ContextSelector_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="2214704943410959817" at="55,0,59,0" concept="0" trace="ContextSelector_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="2214704943410959817" at="60,0,65,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="2214704943410959817" at="93,0,98,0" concept="4" trace="createDropDown_0#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="2214704943410959817" at="115,208,120,24" concept="3" />
@@ -296,15 +296,15 @@
       <scope id="2214704943411019051" at="126,59,126,59" />
       <scope id="2214704943410959817" at="62,26,63,18" />
       <scope id="2214704943410959817" at="66,39,67,32" />
-      <scope id="2214704943410959830" at="79,37,80,51" />
-      <scope id="2214704943410959843" at="82,37,83,64" />
-      <scope id="6997081605885452171" at="87,46,88,126" />
-      <scope id="2214704943411036153" at="90,46,91,218" />
+      <scope id="2214704943410959830" at="79,27,80,51" />
+      <scope id="2214704943410959843" at="82,27,83,64" />
+      <scope id="6997081605885452171" at="87,36,88,126" />
+      <scope id="2214704943411036153" at="90,36,91,218" />
       <scope id="2214704943410959817" at="98,41,99,59" />
       <scope id="2214704943410959817" at="121,15,122,40" />
       <scope id="2214704943411019051" at="142,87,143,153" />
       <scope id="2214704943410959849" at="148,31,149,137" />
-      <scope id="2214704943410959817" at="55,95,57,18" />
+      <scope id="2214704943410959817" at="55,93,57,18" />
       <scope id="2214704943410959817" at="116,74,118,145">
         <var name="manager" id="2214704943410959817" />
       </scope>
@@ -359,12 +359,12 @@
       </scope>
       <scope id="2214704943410959817" at="101,41,123,5" />
       <scope id="2214704943410959817" at="101,0,125,0" />
-      <unit id="2214704943410959817" at="162,0,165,0" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder_a$PROPS" />
-      <unit id="2214704943410959817" at="166,0,169,0" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder_a$CONCEPTS" />
-      <unit id="2214704943410959843" at="147,88,151,5" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder_a$1" />
-      <unit id="2214704943411019051" at="131,38,138,9" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder_a$ContextSelector_choice_cellMenu_sfaqlr_a0a0a$1" />
-      <unit id="2214704943411019051" at="125,0,146,0" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder_a$ContextSelector_choice_cellMenu_sfaqlr_a0a0a" />
-      <unit id="2214704943410959817" at="51,0,170,0" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder_a" />
+      <unit id="2214704943410959817" at="162,0,165,0" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder$PROPS" />
+      <unit id="2214704943410959817" at="166,0,169,0" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder$CONCEPTS" />
+      <unit id="2214704943410959843" at="147,88,151,5" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder$1" />
+      <unit id="2214704943411019051" at="131,38,138,9" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder$ContextSelector_choice_cellMenu_sfaqlr_a0a0a$1" />
+      <unit id="2214704943411019051" at="125,0,146,0" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder$ContextSelector_choice_cellMenu_sfaqlr_a0a0a" />
+      <unit id="2214704943410959817" at="51,0,170,0" name="org.iets3.contextfilter.editor.ContextSelector_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:59b56fa1-3af6-4479-a7f7-5dde06545666(org.iets3.contextfilter.editor)/6997081605887469305">

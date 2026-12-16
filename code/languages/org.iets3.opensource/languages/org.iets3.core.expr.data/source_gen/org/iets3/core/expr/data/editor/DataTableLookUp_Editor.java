@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DataTableLookUp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DataTableLookUp_EditorBuilder_a(editorContext, node).createCell();
+    return new DataTableLookUp_EditorBuilder(editorContext, node).createCell();
   }
 }

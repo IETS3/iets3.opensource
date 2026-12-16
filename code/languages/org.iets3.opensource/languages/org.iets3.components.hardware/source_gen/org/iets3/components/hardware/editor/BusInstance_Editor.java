@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class BusInstance_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new BusInstance_EditorBuilder_a(editorContext, node).createCell();
+    return new BusInstance_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new BusInstance_InspectorBuilder_a(editorContext, node).createCell();
+    return new BusInstance_InspectorBuilder(editorContext, node).createCell();
   }
 }

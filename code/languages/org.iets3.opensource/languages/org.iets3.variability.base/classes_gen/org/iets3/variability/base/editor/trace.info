@@ -60,17 +60,17 @@
   </root>
   <root nodeRef="r:657b9157-a191-44db-93aa-6c27642f0f64(org.iets3.variability.base.editor)/3989254429232909946">
     <file name="VariabilityModelChunk_Editor.java">
-      <node id="3989254429232909946" at="11,79,12,87" concept="6" />
+      <node id="3989254429232909946" at="11,79,12,85" concept="6" />
       <node id="3989254429232909946" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3989254429232909946" at="11,79,12,87" />
+      <scope id="3989254429232909946" at="11,79,12,85" />
       <scope id="3989254429232909946" at="11,0,14,0">
         <var name="editorContext" id="3989254429232909946" />
         <var name="node" id="3989254429232909946" />
       </scope>
       <unit id="3989254429232909946" at="10,0,15,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_Editor" />
     </file>
-    <file name="VariabilityModelChunk_EditorBuilder_a.java">
-      <node id="3989254429232909946" at="55,101,56,19" concept="9" />
+    <file name="VariabilityModelChunk_EditorBuilder.java">
+      <node id="3989254429232909946" at="55,99,56,19" concept="9" />
       <node id="3989254429232909946" at="56,19,57,18" concept="1" />
       <node id="3989254429232909946" at="62,26,63,18" concept="6" />
       <node id="3989254429232909946" at="66,39,67,32" concept="6" />
@@ -246,7 +246,7 @@
       <node id="3989254429232909946" at="296,0,299,0" concept="4" trace="createNodeToInsert#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3989254429232909946" at="300,0,303,0" concept="4" trace="nodeFactory#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3989254429232909946" at="343,96,346,9" concept="3" />
-      <node id="3989254429232909946" at="55,0,59,0" concept="0" trace="VariabilityModelChunk_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3989254429232909946" at="55,0,59,0" concept="0" trace="VariabilityModelChunk_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="8492736225391509239" at="136,0,140,0" concept="4" trace="createIndentCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8492736225391509272" at="140,0,144,0" concept="4" trace="createIndentCell_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="8492736225391509305" at="144,0,148,0" concept="4" trace="createIndentCell_2#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -311,7 +311,7 @@
       <scope id="7804632404593343134" at="300,73,301,204" />
       <scope id="3989254429232909946" at="317,17,318,42" />
       <scope id="3989254429232909946" at="344,34,345,91" />
-      <scope id="3989254429232909946" at="55,101,57,18" />
+      <scope id="3989254429232909946" at="55,99,57,18" />
       <scope id="5151426049053173789" at="127,74,129,145">
         <var name="manager" id="5151426049053173789" />
       </scope>
@@ -487,27 +487,27 @@
         <var name="elementNode" id="3989254429232909946" />
         <var name="isEmptyCell" id="3989254429232909946" />
       </scope>
-      <unit id="3989254429232909946" at="360,0,363,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder_a$PROPS" />
-      <unit id="3989254429232909946" at="370,0,374,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder_a$LINKS" />
-      <unit id="3989254429232909946" at="364,0,369,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder_a$CONCEPTS" />
-      <unit id="3989254429232909946" at="188,0,255,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder_a$importsListHandler_ffflqo_b9a0" />
-      <unit id="3989254429232909946" at="277,0,359,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder_a$contentsListHandler_ffflqo_d0" />
-      <unit id="3989254429232909946" at="51,0,375,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder_a" />
+      <unit id="3989254429232909946" at="360,0,363,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder$PROPS" />
+      <unit id="3989254429232909946" at="370,0,374,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder$LINKS" />
+      <unit id="3989254429232909946" at="364,0,369,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder$CONCEPTS" />
+      <unit id="3989254429232909946" at="188,0,255,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder$importsListHandler_ffflqo_b9a0" />
+      <unit id="3989254429232909946" at="277,0,359,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder$contentsListHandler_ffflqo_d0" />
+      <unit id="3989254429232909946" at="51,0,375,0" name="org.iets3.variability.base.editor.VariabilityModelChunk_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:657b9157-a191-44db-93aa-6c27642f0f64(org.iets3.variability.base.editor)/3989254429232914816">
     <file name="EmptyVariabilityContent_Editor.java">
-      <node id="3989254429232914816" at="11,79,12,89" concept="6" />
+      <node id="3989254429232914816" at="11,79,12,87" concept="6" />
       <node id="3989254429232914816" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3989254429232914816" at="11,79,12,89" />
+      <scope id="3989254429232914816" at="11,79,12,87" />
       <scope id="3989254429232914816" at="11,0,14,0">
         <var name="editorContext" id="3989254429232914816" />
         <var name="node" id="3989254429232914816" />
       </scope>
       <unit id="3989254429232914816" at="10,0,15,0" name="org.iets3.variability.base.editor.EmptyVariabilityContent_Editor" />
     </file>
-    <file name="EmptyVariabilityContent_EditorBuilder_a.java">
-      <node id="3989254429232914816" at="19,103,20,19" concept="9" />
+    <file name="EmptyVariabilityContent_EditorBuilder.java">
+      <node id="3989254429232914816" at="19,101,20,19" concept="9" />
       <node id="3989254429232914816" at="20,19,21,18" concept="1" />
       <node id="3989254429232914816" at="26,26,27,18" concept="6" />
       <node id="3989254429232914816" at="30,39,31,30" concept="6" />
@@ -522,12 +522,12 @@
       <node id="3989254429232914818" at="42,34,43,22" concept="6" />
       <node id="3989254429232914816" at="16,0,18,0" concept="2" trace="myNode" />
       <node id="3989254429232914816" at="30,0,33,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="3989254429232914816" at="19,0,23,0" concept="0" trace="EmptyVariabilityContent_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3989254429232914816" at="19,0,23,0" concept="0" trace="EmptyVariabilityContent_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3989254429232914816" at="24,0,29,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3989254429232914818" at="34,0,45,0" concept="4" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="3989254429232914816" at="26,26,27,18" />
       <scope id="3989254429232914816" at="30,39,31,30" />
-      <scope id="3989254429232914816" at="19,103,21,18" />
+      <scope id="3989254429232914816" at="19,101,21,18" />
       <scope id="3989254429232914816" at="30,0,33,0" />
       <scope id="3989254429232914816" at="19,0,23,0">
         <var name="context" id="3989254429232914816" />
@@ -539,7 +539,7 @@
         <var name="style" id="3989254429232914818" />
       </scope>
       <scope id="3989254429232914818" at="34,0,45,0" />
-      <unit id="3989254429232914816" at="15,0,46,0" name="org.iets3.variability.base.editor.EmptyVariabilityContent_EditorBuilder_a" />
+      <unit id="3989254429232914816" at="15,0,46,0" name="org.iets3.variability.base.editor.EmptyVariabilityContent_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:657b9157-a191-44db-93aa-6c27642f0f64(org.iets3.variability.base.editor)/5395001904733156295">

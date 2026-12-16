@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SpecificErrorType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SpecificErrorType_EditorBuilder_a(editorContext, node).createCell();
+    return new SpecificErrorType_EditorBuilder(editorContext, node).createCell();
   }
 }

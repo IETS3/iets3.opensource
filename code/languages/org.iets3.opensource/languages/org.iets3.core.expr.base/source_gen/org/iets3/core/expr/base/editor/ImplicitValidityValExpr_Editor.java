@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ImplicitValidityValExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ImplicitValidityValExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new ImplicitValidityValExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MaxCountCheck_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MaxCountCheck_EditorBuilder_a(editorContext, node).createCell();
+    return new MaxCountCheck_EditorBuilder(editorContext, node).createCell();
   }
 }

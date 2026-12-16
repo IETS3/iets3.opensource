@@ -16,6 +16,6 @@ public class AbstractFeatureConfigInspector implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AbstractFeatureConfigInspector_ComponentBuilder_a(editorContext, node).createCell();
+    return new AbstractFeatureConfigInspector_ComponentBuilder(editorContext, node).createCell();
   }
 }

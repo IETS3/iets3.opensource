@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CoordCellRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CoordCellRef_EditorBuilder_a(editorContext, node).createCell();
+    return new CoordCellRef_EditorBuilder(editorContext, node).createCell();
   }
 }

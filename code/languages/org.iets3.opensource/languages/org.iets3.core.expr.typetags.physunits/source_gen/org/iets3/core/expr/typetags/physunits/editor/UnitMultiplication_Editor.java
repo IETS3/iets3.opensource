@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class UnitMultiplication_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new UnitMultiplication_EditorBuilder_a(editorContext, node).createCell();
+    return new UnitMultiplication_EditorBuilder(editorContext, node).createCell();
   }
 }

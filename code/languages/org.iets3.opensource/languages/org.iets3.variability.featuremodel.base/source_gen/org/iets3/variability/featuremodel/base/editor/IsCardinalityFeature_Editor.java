@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class IsCardinalityFeature_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new IsCardinalityFeature_EditorBuilder_a(editorContext, node).createCell();
+    return new IsCardinalityFeature_EditorBuilder(editorContext, node).createCell();
   }
 }
