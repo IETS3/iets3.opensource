@@ -5,6 +5,8 @@ package org.iets3.variability.configuration.base.findUsages;
 import jetbrains.mps.ide.findusages.findalgorithm.finders.GeneratedFinder;
 import org.jetbrains.mps.openapi.model.SNode;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
+import org.iets3.variability.featuremodel.base.behavior.FeatureTreeNode__BehaviorDescriptor;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.mps.openapi.module.SearchScope;
 import jetbrains.mps.ide.findusages.findalgorithm.finders.IFinder;
@@ -13,13 +15,13 @@ import java.util.List;
 import jetbrains.mps.ide.findusages.view.FindUtils;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.internal.collections.runtime.Sequence;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import java.util.Objects;
 import org.iets3.variability.configuration.base.behavior.FeatureModelConfiguration__BehaviorDescriptor;
 import org.jetbrains.annotations.Nullable;
 import org.jetbrains.mps.openapi.model.SNodeReference;
-import org.jetbrains.mps.openapi.language.SConcept;
+import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
+import org.jetbrains.mps.openapi.language.SConcept;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
 
 public class FeatureModelConfigurations_Finder extends GeneratedFinder {
@@ -39,20 +41,28 @@ public class FeatureModelConfigurations_Finder extends GeneratedFinder {
   }
   @Override
   public SAbstractConcept getSConcept() {
-    return CONCEPTS.FeatureModel$X0;
+    return CONCEPTS.IFeatureContext$Bo;
+  }
+  @Override
+  public boolean isApplicable(SNode node) {
+    // the feature model itself or its root feature
+    return SNodeOperations.isInstanceOf(node, CONCEPTS.FeatureModel$X0) || (SNodeOperations.isInstanceOf(node, CONCEPTS.FeatureTreeNode$HV) && (boolean) FeatureTreeNode__BehaviorDescriptor.isRoot_id7Nu9WvXvoDo.invoke(SNodeOperations.cast(node, CONCEPTS.FeatureTreeNode$HV)));
   }
 
   @Override
   protected void doFind0(@NotNull SNode node, SearchScope scope, final IFinder.FindCallback callback, ProgressMonitor monitor) {
     monitor.start(getDescription(), 3);
     try {
+      // node is the feature model or its root feature (see isApplicable)
+      final SNode fm = SNodeOperations.getNodeAncestor(node, CONCEPTS.FeatureModel$X0, true, false);
+
       // configurations reference the root feature, not the feature model itself
-      List<SNode> usages = FindUtils.executeFinder("jetbrains.mps.lang.structure.findUsages.NodeUsages_Finder", SLinkOperations.getTarget(node, LINKS.root$XEj1), scope, monitor.subTask(1));
-      Sequence.fromIterable(SNodeOperations.ofConcept(usages, CONCEPTS.FeatureModelConfiguration$nE)).where((it) -> Objects.equals(FeatureModelConfiguration__BehaviorDescriptor.getFeatureModel_id7PHwTKCuj99.invoke(it), node)).visitAll((it) -> callback.onUsageFound(createSingleResult(it)));
+      List<SNode> usages = FindUtils.executeFinder("jetbrains.mps.lang.structure.findUsages.NodeUsages_Finder", SLinkOperations.getTarget(fm, LINKS.root$XEj1), scope, monitor.subTask(1));
+      Sequence.fromIterable(SNodeOperations.ofConcept(usages, CONCEPTS.FeatureModelConfiguration$nE)).where((it) -> Objects.equals(FeatureModelConfiguration__BehaviorDescriptor.getFeatureModel_id7PHwTKCuj99.invoke(it), fm)).visitAll((it) -> callback.onUsageFound(createSingleResult(it)));
 
       // inline configurations: configs of includes of this feature model whose content is inlined
       // (not a reference to a separate config);
-      for (SNode fmi : Sequence.fromIterable(SNodeOperations.ofConcept(FindUtils.executeFinder("jetbrains.mps.lang.structure.findUsages.NodeUsages_Finder", node, scope, monitor.subTask(1)), CONCEPTS.FeatureModelInclude$Iq))) {
+      for (SNode fmi : Sequence.fromIterable(SNodeOperations.ofConcept(FindUtils.executeFinder("jetbrains.mps.lang.structure.findUsages.NodeUsages_Finder", fm, scope, monitor.subTask(1)), CONCEPTS.FeatureModelInclude$Iq))) {
         // the inlined content is reported, as its presentation names the enclosing config
         Sequence.fromIterable(SNodeOperations.ofConcept(FindUtils.executeFinder("jetbrains.mps.lang.structure.findUsages.NodeUsages_Finder", fmi, scope, monitor.subTask(1)), CONCEPTS.FeatureConfiguration$x2)).where((it) -> SNodeOperations.isInstanceOf(SLinkOperations.getTarget(it, LINKS.content$Wdfq), CONCEPTS.InlineFeatureConfigurationContent$P5)).visitAll((it) -> callback.onUsageFound(createSingleResult(SLinkOperations.getTarget(it, LINKS.content$Wdfq))));
       }
@@ -74,7 +84,9 @@ public class FeatureModelConfigurations_Finder extends GeneratedFinder {
   }
 
   private static final class CONCEPTS {
+    /*package*/ static final SInterfaceConcept IFeatureContext$Bo = MetaAdapterFactory.getInterfaceConcept(0x165f1d0525064544L, 0x895e1424f54166ecL, 0x302aa0c2dde3bc72L, "org.iets3.variability.featuremodel.base.structure.IFeatureContext");
     /*package*/ static final SConcept FeatureModel$X0 = MetaAdapterFactory.getConcept(0x165f1d0525064544L, 0x895e1424f54166ecL, 0x375cadc47516a211L, "org.iets3.variability.featuremodel.base.structure.FeatureModel");
+    /*package*/ static final SConcept FeatureTreeNode$HV = MetaAdapterFactory.getConcept(0x165f1d0525064544L, 0x895e1424f54166ecL, 0x375cadc475172167L, "org.iets3.variability.featuremodel.base.structure.FeatureTreeNode");
     /*package*/ static final SConcept FeatureModelConfiguration$nE = MetaAdapterFactory.getConcept(0x71226ee2bbc445d2L, 0xa41d20b97237156cL, 0x5cf5c0d0479ec915L, "org.iets3.variability.configuration.base.structure.FeatureModelConfiguration");
     /*package*/ static final SConcept FeatureConfiguration$x2 = MetaAdapterFactory.getConcept(0x71226ee2bbc445d2L, 0xa41d20b97237156cL, 0x5cf5c0d0479ec91dL, "org.iets3.variability.configuration.base.structure.FeatureConfiguration");
     /*package*/ static final SConcept InlineFeatureConfigurationContent$P5 = MetaAdapterFactory.getConcept(0x71226ee2bbc445d2L, 0xa41d20b97237156cL, 0x5cf5c0d0479f4bfcL, "org.iets3.variability.configuration.base.structure.InlineFeatureConfigurationContent");
