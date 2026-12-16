@@ -73,10 +73,14 @@
       </concept>
       <concept id="7554398283340640412" name="org.iets3.core.expr.collections.structure.MapOp" flags="ng" index="3iw6QE" />
       <concept id="7554398283340715406" name="org.iets3.core.expr.collections.structure.WhereOp" flags="ng" index="3izCyS" />
+      <concept id="7554398283339749509" name="org.iets3.core.expr.collections.structure.CollectionType" flags="ng" index="3iBWmN">
+        <child id="7554398283339749510" name="baseType" index="3iBWmK" />
+      </concept>
       <concept id="7554398283339759319" name="org.iets3.core.expr.collections.structure.ListLiteral" flags="ng" index="3iBYfx">
         <property id="1736600265398767994" name="useVerticalLayout" index="2nUfn7" />
         <child id="7554398283339759320" name="elements" index="3iBYfI" />
       </concept>
+      <concept id="7554398283339757344" name="org.iets3.core.expr.collections.structure.ListType" flags="ng" index="3iBYCm" />
       <concept id="8448265401163111273" name="org.iets3.core.expr.collections.structure.KeyValuePair" flags="ng" index="1DGDZQ">
         <child id="8448265401163111276" name="val" index="1DGDZN" />
         <child id="8448265401163111274" name="key" index="1DGDZP" />
@@ -5492,6 +5496,98 @@
           </node>
           <node concept="Xl_RD" id="zmSkOTm4Bm" role="37wK5m">
             <property role="Xl_RC" value="}" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="zmSkOWAbiO">
+    <property role="TrG5h" value="layoutFunctionBodyOnLineOfItsOwn" />
+    <property role="3YCmrE" value="The body of a function that doesn't fit after the parameters starts a line of its own with the =, where it breaks like any other line" />
+    <node concept="1qefOq" id="zmSkOWAbiP" role="25YQCW">
+      <node concept="1aga60" id="zmSkOWAbiR" role="1qenE9">
+        <property role="TrG5h" value="total" />
+        <node concept="1ahQXy" id="zmSkOWAbiT" role="1ahQWs">
+          <property role="TrG5h" value="values" />
+          <node concept="3iBYCm" id="zmSkOWAbiU" role="3ix9CU">
+            <node concept="mLuIC" id="zmSkOWAbiW" role="3iBWmK" />
+          </node>
+        </node>
+        <node concept="1QScDb" id="zmSkOWAbiX" role="1ahQXP">
+          <node concept="2$5g5R" id="zmSkOWAbj0" role="1QScD9" />
+          <node concept="1QScDb" id="zmSkOWAbj1" role="2lDidJ">
+            <node concept="3iw6QE" id="zmSkOWAbj4" role="1QScD9">
+              <node concept="3izI60" id="zmSkOWAbj8" role="2lDidJ">
+                <node concept="30dDTi" id="zmSkOWAbja" role="2lDidJ">
+                  <node concept="3izPEI" id="zmSkOWAbjd" role="30dEsF" />
+                  <node concept="30bXRB" id="zmSkOWAbje" role="30dEs_">
+                    <property role="30bXRw" value="2000000" />
+                    <node concept="LIFWc" id="zmSkOWAbjf" role="lGtFl">
+                      <property role="LIFWd" value="property_value" />
+                      <property role="LIFWa" value="0" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+            <node concept="1QScDb" id="zmSkOWAbjg" role="2lDidJ">
+              <node concept="3izCyS" id="zmSkOWAbjj" role="1QScD9">
+                <node concept="3izI60" id="zmSkOWAbjn" role="2lDidJ">
+                  <node concept="30d7iD" id="zmSkOWAbjp" role="2lDidJ">
+                    <node concept="3izPEI" id="zmSkOWAbjs" role="30dEsF" />
+                    <node concept="30bXRB" id="zmSkOWAbjt" role="30dEs_">
+                      <property role="30bXRw" value="1000000" />
+                    </node>
+                  </node>
+                </node>
+              </node>
+              <node concept="1afdae" id="zmSkOWAbju" role="2lDidJ">
+                <ref role="1afue_" node="zmSkOWAbiT" resolve="values" />
+              </node>
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="zmSkOWAbjv" role="LjaKd">
+      <node concept="3clFbF" id="zmSkOWAbjw" role="3cqZAp">
+        <node concept="2YIFZM" id="zmSkOWAbjy" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="zmSkOWAbjz" role="37wK5m" />
+          <node concept="3cmrfG" id="zmSkOWAbj$" role="37wK5m">
+            <property role="3cmrfH" value="60" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOWAbj_" role="37wK5m">
+            <property role="Xl_RC" value="fun total(values: list&lt;number&gt;)" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOWAbjA" role="37wK5m">
+            <property role="Xl_RC" value="  = values.where(|it &gt; 1000000|).map(|it * 2000000|).sum" />
+          </node>
+        </node>
+      </node>
+      <node concept="3clFbF" id="zmSkOWAbjB" role="3cqZAp">
+        <node concept="2YIFZM" id="zmSkOWAbjD" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="zmSkOWAbjE" role="37wK5m" />
+          <node concept="3cmrfG" id="zmSkOWAbjF" role="37wK5m">
+            <property role="3cmrfH" value="40" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOWAbjG" role="37wK5m">
+            <property role="Xl_RC" value="fun total(values: list&lt;number&gt;)" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOWAbjH" role="37wK5m">
+            <property role="Xl_RC" value="  = values" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOWAbjI" role="37wK5m">
+            <property role="Xl_RC" value="    .where(|it &gt; 1000000|)" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOWAbjJ" role="37wK5m">
+            <property role="Xl_RC" value="    .map(|it * 2000000|)" />
+          </node>
+          <node concept="Xl_RD" id="zmSkOWAbjK" role="37wK5m">
+            <property role="Xl_RC" value="    .sum" />
           </node>
         </node>
       </node>

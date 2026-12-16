@@ -45,6 +45,7 @@
     <import index="nlpl" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.editor.runtime.commands(MPS.Editor/)" />
     <import index="4my4" ref="1ed103c3-3aa6-49b7-9c21-6765ee11f224/java:jetbrains.mps.nodeEditor.sidetransform(MPS.Editor/)" />
     <import index="c17a" ref="8865b7a8-5271-43d3-884c-6fd1d9cfdd34/java:org.jetbrains.mps.openapi.language(MPS.OpenAPI/)" />
+    <import index="33ny" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.util(JDK/)" />
     <import index="i6kd" ref="r:2261c766-d7b6-49d7-91bd-1207e471af0b(org.iets3.core.expr.lambda.editor)" implicit="true" />
     <import index="tpcu" ref="r:00000000-0000-4000-0000-011c89590282(jetbrains.mps.lang.core.behavior)" implicit="true" />
     <import index="wyt6" ref="6354ebe7-c22a-4a0f-ac54-50b52ab9b065/java:java.lang(JDK/)" implicit="true" />
@@ -1305,6 +1306,23 @@
                     <node concept="chp4Y" id="5a_u3Oz1s5e" role="cj9EA">
                       <ref role="cht4Q" to="hm2y:YXKE79ImBi" resolve="IWantNewLine" />
                     </node>
+                  </node>
+                </node>
+              </node>
+            </node>
+          </node>
+        </node>
+        <node concept="3tD6jV" id="zmSkOWaiqd" role="3F10Kt">
+          <ref role="3tD7wE" to="z0fb:2Z1i4cz3n6f" resolve="_line-break-before-group" />
+          <node concept="3sjG9q" id="zmSkOWaiqe" role="3tD6jU">
+            <node concept="3clFbS" id="zmSkOWaiqf" role="2VODD2">
+              <node concept="3clFbF" id="zmSkOWaiqg" role="3cqZAp">
+                <node concept="2YIFZM" id="zmSkOWaW1N" role="3clFbG">
+                  <ref role="1Pybhc" to="33ny:~Arrays" resolve="Arrays" />
+                  <ref role="37wK5l" to="33ny:~Arrays.asList(java.lang.Object...)" resolve="asList" />
+                  <node concept="pncrf" id="zmSkOWaW1O" role="37wK5m" />
+                  <node concept="Xl_RD" id="zmSkOWaW1P" role="37wK5m">
+                    <property role="Xl_RC" value="=" />
                   </node>
                 </node>
               </node>
