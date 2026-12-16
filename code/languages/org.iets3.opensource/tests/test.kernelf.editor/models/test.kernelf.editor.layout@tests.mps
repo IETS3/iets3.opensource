@@ -345,11 +345,19 @@
       <concept id="5115872837157252552" name="org.iets3.core.expr.simpleTypes.structure.StringLiteral" flags="ng" index="30bdrP">
         <property id="5115872837157252555" name="value" index="30bdrQ" />
       </concept>
+      <concept id="5115872837157054169" name="org.iets3.core.expr.simpleTypes.structure.IntegerType" flags="ng" index="30bXR$" />
       <concept id="5115872837157054170" name="org.iets3.core.expr.simpleTypes.structure.NumberLiteral" flags="ng" index="30bXRB">
         <property id="5115872837157054173" name="value" index="30bXRw" />
       </concept>
     </language>
     <language id="71934284-d7d1-45ee-a054-8c072591085f" name="org.iets3.core.expr.toplevel">
+      <concept id="7061117989422575313" name="org.iets3.core.expr.toplevel.structure.EnumLiteral" flags="ng" index="5mgYR">
+        <child id="4577412849438473348" name="value" index="Y$80S" />
+      </concept>
+      <concept id="7061117989422575278" name="org.iets3.core.expr.toplevel.structure.EnumDeclaration" flags="ng" index="5mgZ8">
+        <child id="7061117989422575348" name="literals" index="5mgYi" />
+        <child id="3213836461276467746" name="type" index="3c3ckp" />
+      </concept>
       <concept id="7089558164906249676" name="org.iets3.core.expr.toplevel.structure.Constant" flags="ng" index="2zPypq" />
       <concept id="543569365051789113" name="org.iets3.core.expr.toplevel.structure.ConstantRef" flags="ng" index="_emDc">
         <reference id="543569365051789114" name="constant" index="_emDf" />
@@ -6080,6 +6088,77 @@
           </node>
           <node concept="Xl_RD" id="5lAb6HO1KYN" role="37wK5m">
             <property role="Xl_RC" value="                  200" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5lAb6HOV_mg">
+    <property role="TrG5h" value="layoutDocumentedEnumLiteral" />
+    <property role="3YCmrE" value="The literal below a comment is a row of the grid of the enum: its -&gt; is aligned with the others, and the comment doesn't widen the column of the names" />
+    <node concept="1qefOq" id="5lAb6HOV_mh" role="25YQCW">
+      <node concept="5mgZ8" id="5lAb6HOV_mj" role="1qenE9">
+        <property role="TrG5h" value="colors" />
+        <node concept="30bXR$" id="5lAb6HOV_mk" role="3c3ckp" />
+        <node concept="5mgYR" id="5lAb6HOV_ml" role="5mgYi">
+          <property role="TrG5h" value="red" />
+          <node concept="30bXRB" id="5lAb6HOV_mm" role="Y$80S">
+            <property role="30bXRw" value="1" />
+            <node concept="LIFWc" id="5lAb6HOV_mn" role="lGtFl">
+              <property role="LIFWd" value="property_value" />
+              <property role="LIFWa" value="0" />
+            </node>
+          </node>
+        </node>
+        <node concept="5mgYR" id="5lAb6HOV_mo" role="5mgYi">
+          <property role="TrG5h" value="green" />
+          <node concept="1z9TsT" id="5lAb6HOV_mp" role="lGtFl">
+            <node concept="OjmMv" id="5lAb6HOV_mt" role="1w35rA">
+              <node concept="19SGf9" id="5lAb6HOV_mw" role="OjmMu">
+                <node concept="19SUe$" id="5lAb6HOV_my" role="19SJt6">
+                  <property role="19SUeA" value="the default, unless something else is configured" />
+                </node>
+              </node>
+            </node>
+          </node>
+          <node concept="30bXRB" id="5lAb6HOV_mz" role="Y$80S">
+            <property role="30bXRw" value="2" />
+          </node>
+        </node>
+        <node concept="5mgYR" id="5lAb6HOV_m$" role="5mgYi">
+          <property role="TrG5h" value="blue" />
+          <node concept="30bXRB" id="5lAb6HOV_m_" role="Y$80S">
+            <property role="30bXRw" value="3" />
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5lAb6HOV_mA" role="LjaKd">
+      <node concept="3clFbF" id="5lAb6HOV_mB" role="3cqZAp">
+        <node concept="2YIFZM" id="5lAb6HOV_mD" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="5lAb6HOV_mE" role="37wK5m" />
+          <node concept="3cmrfG" id="5lAb6HOV_mF" role="37wK5m">
+            <property role="3cmrfH" value="60" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HOV_mG" role="37wK5m">
+            <property role="Xl_RC" value="enum colors&lt;int&gt; {" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HOV_mH" role="37wK5m">
+            <property role="Xl_RC" value="  red   -&gt; 1" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HOV_mI" role="37wK5m">
+            <property role="Xl_RC" value="  // the default, unless something else is configured" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HOV_mJ" role="37wK5m">
+            <property role="Xl_RC" value="  green -&gt; 2" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HOV_mK" role="37wK5m">
+            <property role="Xl_RC" value="  blue  -&gt; 3" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HOV_mL" role="37wK5m">
+            <property role="Xl_RC" value="}" />
           </node>
         </node>
       </node>
