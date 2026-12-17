@@ -2719,11 +2719,12 @@
       <node id="6113173064526131612" at="129,34,130,61" concept="4" />
       <node id="508719611258820198" at="130,61,131,57" concept="4" />
       <node id="6113173064526131613" at="131,57,132,54" concept="4" />
-      <node id="6113173064526131612" at="132,54,133,40" concept="4" />
-      <node id="6113173064526131612" at="133,40,134,34" concept="4" />
-      <node id="6113173064526131612" at="134,34,135,22" concept="11" />
-      <node id="5115872837157252585" at="139,0,140,0" concept="14" trace="Expression$D_" />
-      <node id="5115872837157252585" at="143,0,144,0" concept="14" trace="value$zwlK" />
+      <node id="2657394490087584737" at="132,54,133,59" concept="4" />
+      <node id="6113173064526131612" at="133,59,134,40" concept="4" />
+      <node id="6113173064526131612" at="134,40,135,34" concept="4" />
+      <node id="6113173064526131612" at="135,34,136,22" concept="11" />
+      <node id="5115872837157252585" at="140,0,141,0" concept="14" trace="Expression$D_" />
+      <node id="5115872837157252585" at="144,0,145,0" concept="14" trace="value$zwlK" />
       <node id="5115872837157252585" at="38,0,40,0" concept="5" trace="myNode" />
       <node id="5516590086083932382" at="80,0,82,0" concept="2" trace="ReplaceWith_Expression_cellMenu_fgt3_a0a0#()V" />
       <node id="5115872837157252585" at="52,0,55,0" concept="9" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -2733,7 +2734,7 @@
       <node id="5115872837157252585" at="46,0,51,0" concept="9" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1381973545444411135" at="114,59,119,24" concept="8" />
       <node id="5115872837157252585" at="56,0,66,0" concept="9" trace="createCollection_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6113173064526131612" at="126,0,137,0" concept="9" trace="createConstant_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
+      <node id="6113173064526131612" at="126,0,138,0" concept="9" trace="createConstant_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="5115872837157252585" at="66,0,79,0" concept="9" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1381973545444411135" at="93,39,124,5" concept="17" />
       <node id="1381973545444411135" at="90,0,126,0" concept="9" trace="createSplittableCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -2762,16 +2763,16 @@
       <scope id="5115872837157252585" at="56,43,64,22">
         <var name="editorCell" id="5115872837157252585" />
       </scope>
-      <scope id="6113173064526131612" at="126,41,135,22">
+      <scope id="5115872837157252585" at="56,0,66,0" />
+      <scope id="6113173064526131612" at="126,41,136,22">
         <var name="editorCell" id="6113173064526131612" />
         <var name="style" id="6113173064526131612" />
       </scope>
-      <scope id="5115872837157252585" at="56,0,66,0" />
       <scope id="5115872837157252585" at="66,41,77,22">
         <var name="editorCell" id="5115872837157252585" />
         <var name="style" id="5115872837157252585" />
       </scope>
-      <scope id="6113173064526131612" at="126,0,137,0" />
+      <scope id="6113173064526131612" at="126,0,138,0" />
       <scope id="5115872837157252585" at="66,0,79,0" />
       <scope id="1381973545444411135" at="94,9,120,0">
         <var name="attributeConcept" id="1381973545444411135" />
@@ -2782,10 +2783,10 @@
       </scope>
       <scope id="1381973545444411135" at="90,47,124,5" />
       <scope id="1381973545444411135" at="90,0,126,0" />
-      <unit id="5115872837157252585" at="138,0,141,0" name="org.iets3.core.expr.simpleTypes.editor.StringLiteral_EditorBuilder_a$CONCEPTS" />
-      <unit id="5115872837157252585" at="142,0,145,0" name="org.iets3.core.expr.simpleTypes.editor.StringLiteral_EditorBuilder_a$PROPS" />
+      <unit id="5115872837157252585" at="139,0,142,0" name="org.iets3.core.expr.simpleTypes.editor.StringLiteral_EditorBuilder_a$CONCEPTS" />
+      <unit id="5115872837157252585" at="143,0,146,0" name="org.iets3.core.expr.simpleTypes.editor.StringLiteral_EditorBuilder_a$PROPS" />
       <unit id="5516590086083932382" at="79,0,90,0" name="org.iets3.core.expr.simpleTypes.editor.StringLiteral_EditorBuilder_a$ReplaceWith_Expression_cellMenu_fgt3_a0a0" />
-      <unit id="5115872837157252585" at="37,0,146,0" name="org.iets3.core.expr.simpleTypes.editor.StringLiteral_EditorBuilder_a" />
+      <unit id="5115872837157252585" at="37,0,147,0" name="org.iets3.core.expr.simpleTypes.editor.StringLiteral_EditorBuilder_a" />
     </file>
   </root>
   <root nodeRef="r:6d94c93d-1ff8-4e1f-8fca-b92e9d42f070(org.iets3.core.expr.simpleTypes.editor)/5880303268806840071">

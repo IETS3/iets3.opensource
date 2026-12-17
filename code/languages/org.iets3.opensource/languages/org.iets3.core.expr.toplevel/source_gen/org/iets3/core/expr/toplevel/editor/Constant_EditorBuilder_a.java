@@ -418,6 +418,9 @@ import org.jetbrains.mps.openapi.language.SConcept;
   private EditorCell createConstant_1() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "=");
     editorCell.setCellId("Constant_b5vi9g_d0a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_align-group"), "=");
+    editorCell.getStyle().putAll(style);
     editorCell.setDefaultText("");
     return editorCell;
   }

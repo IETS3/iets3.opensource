@@ -8,13 +8,949 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242864:jetbrains.mps.baseLanguage.structure.LocalVariableDeclarationStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1068581242878:jetbrains.mps.baseLanguage.structure.ReturnStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070462154015:jetbrains.mps.baseLanguage.structure.StaticFieldDeclaration" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1081236700938:jetbrains.mps.baseLanguage.structure.StaticMethodDeclaration" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1070475587102:jetbrains.mps.baseLanguage.structure.SuperConstructorInvocation" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1164991038168:jetbrains.mps.baseLanguage.structure.ThrowStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/5351203823916750322:jetbrains.mps.baseLanguage.structure.TryUniversalStatement" />
+  <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1076505808687:jetbrains.mps.baseLanguage.structure.WhileStatement" />
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490105844803">
+    <file name="LayoutAsText.java">
+      <node id="2657394490106589234" at="36,110,37,83" concept="1" />
+      <node id="2657394490106589268" at="43,129,44,72" concept="5" />
+      <node id="2657394490106589289" at="45,39,46,52" concept="1" />
+      <node id="2657394490106589298" at="47,5,48,77" concept="5" />
+      <node id="2657394490106589310" at="48,77,49,80" concept="5" />
+      <node id="2657394490106589329" at="50,46,51,98" concept="10" />
+      <node id="2657394490105844929" at="58,116,59,40" concept="5" />
+      <node id="2657394490108039494" at="60,132,61,61" concept="5" />
+      <node id="2657394490108039501" at="61,61,62,55" concept="5" />
+      <node id="2657394490108039512" at="62,55,63,45" concept="1" />
+      <node id="2657394490108752299" at="64,11,65,47" concept="1" />
+      <node id="2657394490108752306" at="65,47,66,64" concept="1" />
+      <node id="2657394490108039527" at="66,64,67,35" concept="1" />
+      <node id="2657394490108415880" at="67,35,68,176" concept="5" />
+      <node id="2657394490108752338" at="68,176,69,101" concept="1" />
+      <node id="2657394490108039594" at="70,17,71,50" concept="1" />
+      <node id="2657394490105845024" at="73,8,74,19" concept="6" />
+      <node id="2657394490108039616" at="76,70,77,233" concept="6" />
+      <node id="2657394490105845044" at="79,68,80,81" concept="5" />
+      <node id="2657394490105845056" at="80,81,81,49" concept="1" />
+      <node id="2657394490105845061" at="81,49,82,105" concept="5" />
+      <node id="2657394490105845106" at="84,74,85,111" concept="1" />
+      <node id="2657394490105845124" at="86,7,87,97" concept="1" />
+      <node id="2657394490105845141" at="88,5,89,71" concept="5" />
+      <node id="2657394490105845182" at="90,110,91,200" concept="1" />
+      <node id="2657394490105845228" at="92,5,93,65" concept="6" />
+      <node id="2657394490105845257" at="99,83,100,45" concept="5" />
+      <node id="2657394490105845266" at="100,45,101,31" concept="5" />
+      <node id="2657394490113013218" at="102,58,103,74" concept="5" />
+      <node id="2657394490113013289" at="104,102,105,53" concept="1" />
+      <node id="2657394490113013319" at="107,38,108,25" concept="1" />
+      <node id="2657394490105845384" at="109,7,110,47" concept="1" />
+      <node id="2657394490105845400" at="110,47,111,22" concept="1" />
+      <node id="2657394490105845407" at="112,5,113,27" concept="6" />
+      <node id="2657394490105845451" at="120,61,121,50" concept="1" />
+      <node id="2657394490105845489" at="123,130,124,53" concept="1" />
+      <node id="2657394490105844803" at="129,0,130,0" concept="7" trace="INamedConcept$Kd" />
+      <node id="2657394490105844803" at="133,0,134,0" concept="7" trace="name$MnvL" />
+      <node id="2657394490105844809" at="36,0,39,0" concept="8" trace="assertLayout#(Ljetbrains/mps/nodeEditor/EditorComponent;Inull)V" />
+      <node id="2657394490106589280" at="44,72,47,5" concept="2" />
+      <node id="2657394490106589320" at="49,80,52,5" concept="3" />
+      <node id="2657394490108039603" at="76,0,79,0" concept="8" trace="findNode#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)Lorg/jetbrains/mps/openapi/model/SNode;" />
+      <node id="2657394490105845087" at="83,59,86,7" concept="3" />
+      <node id="2657394490105845153" at="89,71,92,5" concept="2" />
+      <node id="2657394490113013246" at="103,74,106,7" concept="3" />
+      <node id="2657394490113013306" at="106,7,109,7" concept="12" />
+      <node id="2657394490105845438" at="119,48,122,7" concept="2" />
+      <node id="2657394490105845080" at="82,105,88,5" concept="2" />
+      <node id="2657394490105845429" at="118,79,125,5" concept="3" />
+      <node id="2657394490108039520" at="63,45,72,7" concept="11" />
+      <node id="2657394490105845414" at="118,0,127,0" concept="8" trace="collectLeaves#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Ljava/util/List;)V" />
+      <node id="2657394490106589242" at="43,0,54,0" concept="8" trace="assertLayoutOf#(Ljetbrains/mps/nodeEditor/EditorComponent;Ljava/lang/String;Inull)V" />
+      <node id="2657394490105845273" at="101,31,112,5" concept="2" />
+      <node id="2657394490105844945" at="59,40,73,8" concept="1" />
+      <node id="2657394490105845031" at="79,0,95,0" concept="8" trace="toText#(Ljetbrains/mps/openapi/editor/cells/EditorCell;I)Ljava/lang/String;" />
+      <node id="2657394490105845236" at="99,0,115,0" concept="8" trace="lineText#(Ljava/util/List;II)Ljava/lang/String;" />
+      <node id="2657394490105844916" at="58,0,76,0" concept="8" trace="render#(Ljetbrains/mps/nodeEditor/EditorComponent;Ljava/lang/String;I)Ljava/lang/String;" />
+      <scope id="2657394490105844831" at="36,110,37,83" />
+      <scope id="2657394490106589288" at="45,39,46,52" />
+      <scope id="2657394490106589328" at="50,46,51,98" />
+      <scope id="2657394490108039593" at="70,17,71,50" />
+      <scope id="2657394490108039615" at="76,70,77,233" />
+      <scope id="2657394490105845105" at="84,74,85,111" />
+      <scope id="2657394490105845181" at="90,110,91,200" />
+      <scope id="2657394490113013288" at="104,102,105,53" />
+      <scope id="2657394490113013318" at="107,38,108,25" />
+      <scope id="2657394490105845450" at="120,61,121,50" />
+      <scope id="2657394490105845488" at="123,130,124,53" />
+      <scope id="2657394490105844809" at="36,0,39,0">
+        <var name="editorComponent" id="2657394490105844820" />
+        <var name="expectedLines" id="2657394490105844826" />
+        <var name="rightMargin" id="2657394490105844823" />
+      </scope>
+      <scope id="2657394490106589280" at="44,72,47,5">
+        <var name="line" id="2657394490106589284" />
+      </scope>
+      <scope id="2657394490108039603" at="76,0,79,0">
+        <var name="edited" id="2657394490108039609" />
+        <var name="nodeName" id="2657394490108039612" />
+      </scope>
+      <scope id="2657394490105845153" at="89,71,92,5">
+        <var name="baseline" id="2657394490105845157" />
+      </scope>
+      <scope id="2657394490105845437" at="119,48,122,7" />
+      <scope id="2657394490105845438" at="119,48,122,7">
+        <var name="child" id="2657394490105845442" />
+      </scope>
+      <scope id="2657394490105845086" at="83,59,87,97" />
+      <scope id="2657394490108039522" at="64,11,69,101">
+        <var name="cell" id="2657394490108415883" />
+      </scope>
+      <scope id="2657394490105845080" at="82,105,88,5">
+        <var name="leaf" id="2657394490105845084" />
+      </scope>
+      <scope id="2657394490105845428" at="118,79,125,5" />
+      <scope id="2657394490106589267" at="43,129,52,5">
+        <var name="actual" id="2657394490106589313" />
+        <var name="expected" id="2657394490106589301" />
+        <var name="lines" id="2657394490106589271" />
+      </scope>
+      <scope id="2657394490105845279" at="102,58,111,22">
+        <var name="column" id="2657394490113013221" />
+      </scope>
+      <scope id="2657394490105845414" at="118,0,127,0">
+        <var name="cell" id="2657394490105845420" />
+        <var name="leaves" id="2657394490105845423" />
+      </scope>
+      <scope id="2657394490106589242" at="43,0,54,0">
+        <var name="editorComponent" id="2657394490106589253" />
+        <var name="expectedLines" id="2657394490106589262" />
+        <var name="nodeName" id="2657394490106589256" />
+        <var name="rightMargin" id="2657394490106589259" />
+      </scope>
+      <scope id="2657394490105845273" at="101,31,112,5">
+        <var name="cell" id="2657394490105845277" />
+      </scope>
+      <scope id="2657394490108039493" at="60,132,72,7">
+        <var name="previousMargin" id="2657394490108039504" />
+        <var name="settings" id="2657394490108039497" />
+      </scope>
+      <scope id="2657394490105845043" at="79,68,93,65">
+        <var name="leaves" id="2657394490105845047" />
+        <var name="lines" id="2657394490105845064" />
+        <var name="text" id="2657394490105845144" />
+      </scope>
+      <scope id="2657394490105845256" at="99,83,113,27">
+        <var name="previous" id="2657394490105845269" />
+        <var name="text" id="2657394490105845260" />
+      </scope>
+      <scope id="2657394490105844928" at="58,116,74,19">
+        <var name="text" id="2657394490105844932" />
+      </scope>
+      <scope id="2657394490105845031" at="79,0,95,0">
+        <var name="charWidth" id="2657394490105845040" />
+        <var name="rootCell" id="2657394490105845037" />
+      </scope>
+      <scope id="2657394490105845236" at="99,0,115,0">
+        <var name="cells" id="2657394490105845245" />
+        <var name="charWidth" id="2657394490105845253" />
+        <var name="left" id="2657394490105845250" />
+      </scope>
+      <scope id="2657394490105844916" at="58,0,76,0">
+        <var name="editorComponent" id="2657394490105844922" />
+        <var name="nodeName" id="2657394490106589347" />
+        <var name="rightMargin" id="2657394490105844925" />
+      </scope>
+      <unit id="2657394490105844803" at="128,0,131,0" name="test.kernelf.editor.layout.LayoutAsText$CONCEPTS" />
+      <unit id="2657394490105844803" at="132,0,135,0" name="test.kernelf.editor.layout.LayoutAsText$PROPS" />
+      <unit id="2657394490105844803" at="31,0,136,0" name="test.kernelf.editor.layout.LayoutAsText" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106205917">
+    <file name="layoutBinaryChainAlignedWithFirstOperand_Test.java">
+      <node id="2657394490106205917" at="19,58,20,60" concept="9" />
+      <node id="2657394490106205917" at="24,80,25,36" concept="1" />
+      <node id="2657394490106205917" at="30,52,31,19" concept="9" />
+      <node id="2657394490106205917" at="35,51,36,53" concept="1" />
+      <node id="2657394490106205949" at="36,53,37,169" concept="1" />
+      <node id="2657394490106205917" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106205917" at="19,0,22,0" concept="0" trace="layoutBinaryChainAlignedWithFirstOperand_Test#()V" />
+      <node id="2657394490106205917" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106205917" at="23,0,27,0" concept="4" trace="test_layoutBinaryChainAlignedWithFirstOperand#()V" />
+      <node id="2657394490106205917" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106205917" at="19,58,20,60" />
+      <scope id="2657394490106205917" at="24,80,25,36" />
+      <scope id="2657394490106205917" at="30,52,31,19" />
+      <scope id="2657394490106205917" at="35,51,37,169" />
+      <scope id="2657394490106205917" at="19,0,22,0" />
+      <scope id="2657394490106205917" at="30,0,33,0">
+        <var name="owner" id="2657394490106205917" />
+      </scope>
+      <scope id="2657394490106205917" at="23,0,27,0" />
+      <scope id="2657394490106205917" at="34,0,39,0" />
+      <unit id="2657394490106205917" at="28,0,40,0" name="test.kernelf.editor.layout.layoutBinaryChainAlignedWithFirstOperand_Test$TestBody" />
+      <unit id="2657394490106205917" at="14,0,41,0" name="test.kernelf.editor.layout.layoutBinaryChainAlignedWithFirstOperand_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106207571">
+    <file name="layoutBinaryChainOnLineOfItsOwn_Test.java">
+      <node id="2657394490106207571" at="19,49,20,60" concept="9" />
+      <node id="2657394490106207571" at="24,71,25,36" concept="1" />
+      <node id="2657394490106207571" at="30,52,31,19" concept="9" />
+      <node id="2657394490106207571" at="35,51,36,53" concept="1" />
+      <node id="2657394490106207583" at="36,53,37,180" concept="1" />
+      <node id="2657394490106207571" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106207571" at="19,0,22,0" concept="0" trace="layoutBinaryChainOnLineOfItsOwn_Test#()V" />
+      <node id="2657394490106207571" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106207571" at="23,0,27,0" concept="4" trace="test_layoutBinaryChainOnLineOfItsOwn#()V" />
+      <node id="2657394490106207571" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106207571" at="19,49,20,60" />
+      <scope id="2657394490106207571" at="24,71,25,36" />
+      <scope id="2657394490106207571" at="30,52,31,19" />
+      <scope id="2657394490106207571" at="35,51,37,180" />
+      <scope id="2657394490106207571" at="19,0,22,0" />
+      <scope id="2657394490106207571" at="30,0,33,0">
+        <var name="owner" id="2657394490106207571" />
+      </scope>
+      <scope id="2657394490106207571" at="23,0,27,0" />
+      <scope id="2657394490106207571" at="34,0,39,0" />
+      <unit id="2657394490106207571" at="28,0,40,0" name="test.kernelf.editor.layout.layoutBinaryChainOnLineOfItsOwn_Test$TestBody" />
+      <unit id="2657394490106207571" at="14,0,41,0" name="test.kernelf.editor.layout.layoutBinaryChainOnLineOfItsOwn_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106211765">
+    <file name="layoutDotChain_Test.java">
+      <node id="2657394490106211765" at="19,32,20,60" concept="9" />
+      <node id="2657394490106211765" at="24,54,25,36" concept="1" />
+      <node id="2657394490106211765" at="30,52,31,19" concept="9" />
+      <node id="2657394490106211765" at="35,51,36,53" concept="1" />
+      <node id="2657394490106211808" at="36,53,37,152" concept="1" />
+      <node id="2657394490106211765" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106211765" at="19,0,22,0" concept="0" trace="layoutDotChain_Test#()V" />
+      <node id="2657394490106211765" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106211765" at="23,0,27,0" concept="4" trace="test_layoutDotChain#()V" />
+      <node id="2657394490106211765" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106211765" at="19,32,20,60" />
+      <scope id="2657394490106211765" at="24,54,25,36" />
+      <scope id="2657394490106211765" at="30,52,31,19" />
+      <scope id="2657394490106211765" at="35,51,37,152" />
+      <scope id="2657394490106211765" at="19,0,22,0" />
+      <scope id="2657394490106211765" at="30,0,33,0">
+        <var name="owner" id="2657394490106211765" />
+      </scope>
+      <scope id="2657394490106211765" at="23,0,27,0" />
+      <scope id="2657394490106211765" at="34,0,39,0" />
+      <unit id="2657394490106211765" at="28,0,40,0" name="test.kernelf.editor.layout.layoutDotChain_Test$TestBody" />
+      <unit id="2657394490106211765" at="14,0,41,0" name="test.kernelf.editor.layout.layoutDotChain_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106215164">
+    <file name="layoutElseIfChain_Test.java">
+      <node id="2657394490106215164" at="19,35,20,60" concept="9" />
+      <node id="2657394490106215164" at="24,57,25,36" concept="1" />
+      <node id="2657394490106215164" at="30,52,31,19" concept="9" />
+      <node id="2657394490106215164" at="35,51,36,53" concept="1" />
+      <node id="2657394490106215196" at="36,53,37,267" concept="1" />
+      <node id="2657394490106215164" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106215164" at="19,0,22,0" concept="0" trace="layoutElseIfChain_Test#()V" />
+      <node id="2657394490106215164" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106215164" at="23,0,27,0" concept="4" trace="test_layoutElseIfChain#()V" />
+      <node id="2657394490106215164" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106215164" at="19,35,20,60" />
+      <scope id="2657394490106215164" at="24,57,25,36" />
+      <scope id="2657394490106215164" at="30,52,31,19" />
+      <scope id="2657394490106215164" at="35,51,37,267" />
+      <scope id="2657394490106215164" at="19,0,22,0" />
+      <scope id="2657394490106215164" at="30,0,33,0">
+        <var name="owner" id="2657394490106215164" />
+      </scope>
+      <scope id="2657394490106215164" at="23,0,27,0" />
+      <scope id="2657394490106215164" at="34,0,39,0" />
+      <unit id="2657394490106215164" at="28,0,40,0" name="test.kernelf.editor.layout.layoutElseIfChain_Test$TestBody" />
+      <unit id="2657394490106215164" at="14,0,41,0" name="test.kernelf.editor.layout.layoutElseIfChain_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106217737">
+    <file name="layoutFunctionParameters_Test.java">
+      <node id="2657394490106217737" at="19,42,20,60" concept="9" />
+      <node id="2657394490106217737" at="24,64,25,36" concept="1" />
+      <node id="2657394490106217737" at="30,52,31,19" concept="9" />
+      <node id="2657394490106217737" at="35,51,36,53" concept="1" />
+      <node id="2657394490106217761" at="36,53,37,198" concept="1" />
+      <node id="2657394490106217737" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106217737" at="19,0,22,0" concept="0" trace="layoutFunctionParameters_Test#()V" />
+      <node id="2657394490106217737" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106217737" at="23,0,27,0" concept="4" trace="test_layoutFunctionParameters#()V" />
+      <node id="2657394490106217737" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106217737" at="19,42,20,60" />
+      <scope id="2657394490106217737" at="24,64,25,36" />
+      <scope id="2657394490106217737" at="30,52,31,19" />
+      <scope id="2657394490106217737" at="35,51,37,198" />
+      <scope id="2657394490106217737" at="19,0,22,0" />
+      <scope id="2657394490106217737" at="30,0,33,0">
+        <var name="owner" id="2657394490106217737" />
+      </scope>
+      <scope id="2657394490106217737" at="23,0,27,0" />
+      <scope id="2657394490106217737" at="34,0,39,0" />
+      <unit id="2657394490106217737" at="28,0,40,0" name="test.kernelf.editor.layout.layoutFunctionParameters_Test$TestBody" />
+      <unit id="2657394490106217737" at="14,0,41,0" name="test.kernelf.editor.layout.layoutFunctionParameters_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106219229">
+    <file name="layoutIfAlignedWithIf_Test.java">
+      <node id="2657394490106219229" at="19,39,20,60" concept="9" />
+      <node id="2657394490106219229" at="24,61,25,36" concept="1" />
+      <node id="2657394490106219229" at="30,52,31,19" concept="9" />
+      <node id="2657394490106219229" at="35,51,36,53" concept="1" />
+      <node id="2657394490106219249" at="36,53,37,192" concept="1" />
+      <node id="2657394490106219229" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106219229" at="19,0,22,0" concept="0" trace="layoutIfAlignedWithIf_Test#()V" />
+      <node id="2657394490106219229" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106219229" at="23,0,27,0" concept="4" trace="test_layoutIfAlignedWithIf#()V" />
+      <node id="2657394490106219229" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106219229" at="19,39,20,60" />
+      <scope id="2657394490106219229" at="24,61,25,36" />
+      <scope id="2657394490106219229" at="30,52,31,19" />
+      <scope id="2657394490106219229" at="35,51,37,192" />
+      <scope id="2657394490106219229" at="19,0,22,0" />
+      <scope id="2657394490106219229" at="30,0,33,0">
+        <var name="owner" id="2657394490106219229" />
+      </scope>
+      <scope id="2657394490106219229" at="23,0,27,0" />
+      <scope id="2657394490106219229" at="34,0,39,0" />
+      <unit id="2657394490106219229" at="28,0,40,0" name="test.kernelf.editor.layout.layoutIfAlignedWithIf_Test$TestBody" />
+      <unit id="2657394490106219229" at="14,0,41,0" name="test.kernelf.editor.layout.layoutIfAlignedWithIf_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106220793">
+    <file name="layoutIfAsOperand_Test.java">
+      <node id="2657394490106220793" at="19,35,20,60" concept="9" />
+      <node id="2657394490106220793" at="24,57,25,36" concept="1" />
+      <node id="2657394490106220793" at="30,52,31,19" concept="9" />
+      <node id="2657394490106220793" at="35,51,36,53" concept="1" />
+      <node id="2657394490106220823" at="36,53,37,237" concept="1" />
+      <node id="2657394490106220793" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106220793" at="19,0,22,0" concept="0" trace="layoutIfAsOperand_Test#()V" />
+      <node id="2657394490106220793" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106220793" at="23,0,27,0" concept="4" trace="test_layoutIfAsOperand#()V" />
+      <node id="2657394490106220793" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106220793" at="19,35,20,60" />
+      <scope id="2657394490106220793" at="24,57,25,36" />
+      <scope id="2657394490106220793" at="30,52,31,19" />
+      <scope id="2657394490106220793" at="35,51,37,237" />
+      <scope id="2657394490106220793" at="19,0,22,0" />
+      <scope id="2657394490106220793" at="30,0,33,0">
+        <var name="owner" id="2657394490106220793" />
+      </scope>
+      <scope id="2657394490106220793" at="23,0,27,0" />
+      <scope id="2657394490106220793" at="34,0,39,0" />
+      <unit id="2657394490106220793" at="28,0,40,0" name="test.kernelf.editor.layout.layoutIfAsOperand_Test$TestBody" />
+      <unit id="2657394490106220793" at="14,0,41,0" name="test.kernelf.editor.layout.layoutIfAsOperand_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106222453">
+    <file name="layoutLineThatFits_Test.java">
+      <node id="2657394490106222453" at="19,36,20,60" concept="9" />
+      <node id="2657394490106222453" at="24,58,25,36" concept="1" />
+      <node id="2657394490106222453" at="30,52,31,19" concept="9" />
+      <node id="2657394490106222453" at="35,51,36,53" concept="1" />
+      <node id="2657394490106222469" at="36,53,37,81" concept="1" />
+      <node id="2657394490106222453" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106222453" at="19,0,22,0" concept="0" trace="layoutLineThatFits_Test#()V" />
+      <node id="2657394490106222453" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106222453" at="23,0,27,0" concept="4" trace="test_layoutLineThatFits#()V" />
+      <node id="2657394490106222453" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106222453" at="19,36,20,60" />
+      <scope id="2657394490106222453" at="24,58,25,36" />
+      <scope id="2657394490106222453" at="30,52,31,19" />
+      <scope id="2657394490106222453" at="35,51,37,81" />
+      <scope id="2657394490106222453" at="19,0,22,0" />
+      <scope id="2657394490106222453" at="30,0,33,0">
+        <var name="owner" id="2657394490106222453" />
+      </scope>
+      <scope id="2657394490106222453" at="23,0,27,0" />
+      <scope id="2657394490106222453" at="34,0,39,0" />
+      <unit id="2657394490106222453" at="28,0,40,0" name="test.kernelf.editor.layout.layoutLineThatFits_Test$TestBody" />
+      <unit id="2657394490106222453" at="14,0,41,0" name="test.kernelf.editor.layout.layoutLineThatFits_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106224401">
+    <file name="layoutListOfShortElementsFilled_Test.java">
+      <node id="2657394490106224401" at="19,49,20,60" concept="9" />
+      <node id="2657394490106224401" at="24,71,25,36" concept="1" />
+      <node id="2657394490106224401" at="30,52,31,19" concept="9" />
+      <node id="2657394490106224401" at="35,51,36,53" concept="1" />
+      <node id="2657394490106224429" at="36,53,37,220" concept="1" />
+      <node id="2657394490106224401" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106224401" at="19,0,22,0" concept="0" trace="layoutListOfShortElementsFilled_Test#()V" />
+      <node id="2657394490106224401" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106224401" at="23,0,27,0" concept="4" trace="test_layoutListOfShortElementsFilled#()V" />
+      <node id="2657394490106224401" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106224401" at="19,49,20,60" />
+      <scope id="2657394490106224401" at="24,71,25,36" />
+      <scope id="2657394490106224401" at="30,52,31,19" />
+      <scope id="2657394490106224401" at="35,51,37,220" />
+      <scope id="2657394490106224401" at="19,0,22,0" />
+      <scope id="2657394490106224401" at="30,0,33,0">
+        <var name="owner" id="2657394490106224401" />
+      </scope>
+      <scope id="2657394490106224401" at="23,0,27,0" />
+      <scope id="2657394490106224401" at="34,0,39,0" />
+      <unit id="2657394490106224401" at="28,0,40,0" name="test.kernelf.editor.layout.layoutListOfShortElementsFilled_Test$TestBody" />
+      <unit id="2657394490106224401" at="14,0,41,0" name="test.kernelf.editor.layout.layoutListOfShortElementsFilled_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106226502">
+    <file name="layoutListOneElementPerLine_Test.java">
+      <node id="2657394490106226502" at="19,45,20,60" concept="9" />
+      <node id="2657394490106226502" at="24,67,25,36" concept="1" />
+      <node id="2657394490106226502" at="30,52,31,19" concept="9" />
+      <node id="2657394490106226502" at="35,51,36,53" concept="1" />
+      <node id="2657394490106226520" at="36,53,37,173" concept="1" />
+      <node id="2657394490106226502" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106226502" at="19,0,22,0" concept="0" trace="layoutListOneElementPerLine_Test#()V" />
+      <node id="2657394490106226502" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106226502" at="23,0,27,0" concept="4" trace="test_layoutListOneElementPerLine#()V" />
+      <node id="2657394490106226502" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106226502" at="19,45,20,60" />
+      <scope id="2657394490106226502" at="24,67,25,36" />
+      <scope id="2657394490106226502" at="30,52,31,19" />
+      <scope id="2657394490106226502" at="35,51,37,173" />
+      <scope id="2657394490106226502" at="19,0,22,0" />
+      <scope id="2657394490106226502" at="30,0,33,0">
+        <var name="owner" id="2657394490106226502" />
+      </scope>
+      <scope id="2657394490106226502" at="23,0,27,0" />
+      <scope id="2657394490106226502" at="34,0,39,0" />
+      <unit id="2657394490106226502" at="28,0,40,0" name="test.kernelf.editor.layout.layoutListOneElementPerLine_Test$TestBody" />
+      <unit id="2657394490106226502" at="14,0,41,0" name="test.kernelf.editor.layout.layoutListOneElementPerLine_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106228878">
+    <file name="layoutMapLiteral_Test.java">
+      <node id="2657394490106228878" at="19,34,20,60" concept="9" />
+      <node id="2657394490106228878" at="24,56,25,36" concept="1" />
+      <node id="2657394490106228878" at="30,52,31,19" concept="9" />
+      <node id="2657394490106228878" at="35,51,36,53" concept="1" />
+      <node id="2657394490106228906" at="36,53,37,161" concept="1" />
+      <node id="2657394490106228878" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106228878" at="19,0,22,0" concept="0" trace="layoutMapLiteral_Test#()V" />
+      <node id="2657394490106228878" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106228878" at="23,0,27,0" concept="4" trace="test_layoutMapLiteral#()V" />
+      <node id="2657394490106228878" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106228878" at="19,34,20,60" />
+      <scope id="2657394490106228878" at="24,56,25,36" />
+      <scope id="2657394490106228878" at="30,52,31,19" />
+      <scope id="2657394490106228878" at="35,51,37,161" />
+      <scope id="2657394490106228878" at="19,0,22,0" />
+      <scope id="2657394490106228878" at="30,0,33,0">
+        <var name="owner" id="2657394490106228878" />
+      </scope>
+      <scope id="2657394490106228878" at="23,0,27,0" />
+      <scope id="2657394490106228878" at="34,0,39,0" />
+      <unit id="2657394490106228878" at="28,0,40,0" name="test.kernelf.editor.layout.layoutMapLiteral_Test$TestBody" />
+      <unit id="2657394490106228878" at="14,0,41,0" name="test.kernelf.editor.layout.layoutMapLiteral_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106231594">
+    <file name="layoutNestedChainIndented_Test.java">
+      <node id="2657394490106231594" at="19,43,20,60" concept="9" />
+      <node id="2657394490106231594" at="24,65,25,36" concept="1" />
+      <node id="2657394490106231594" at="30,52,31,19" concept="9" />
+      <node id="2657394490106231594" at="35,51,36,53" concept="1" />
+      <node id="2657394490106231634" at="36,53,37,222" concept="1" />
+      <node id="2657394490106231594" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106231594" at="19,0,22,0" concept="0" trace="layoutNestedChainIndented_Test#()V" />
+      <node id="2657394490106231594" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106231594" at="23,0,27,0" concept="4" trace="test_layoutNestedChainIndented#()V" />
+      <node id="2657394490106231594" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106231594" at="19,43,20,60" />
+      <scope id="2657394490106231594" at="24,65,25,36" />
+      <scope id="2657394490106231594" at="30,52,31,19" />
+      <scope id="2657394490106231594" at="35,51,37,222" />
+      <scope id="2657394490106231594" at="19,0,22,0" />
+      <scope id="2657394490106231594" at="30,0,33,0">
+        <var name="owner" id="2657394490106231594" />
+      </scope>
+      <scope id="2657394490106231594" at="23,0,27,0" />
+      <scope id="2657394490106231594" at="34,0,39,0" />
+      <unit id="2657394490106231594" at="28,0,40,0" name="test.kernelf.editor.layout.layoutNestedChainIndented_Test$TestBody" />
+      <unit id="2657394490106231594" at="14,0,41,0" name="test.kernelf.editor.layout.layoutNestedChainIndented_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106235543">
+    <file name="layoutNestedLists_Test.java">
+      <node id="2657394490106235543" at="19,35,20,60" concept="9" />
+      <node id="2657394490106235543" at="24,57,25,36" concept="1" />
+      <node id="2657394490106235543" at="30,52,31,19" concept="9" />
+      <node id="2657394490106235543" at="35,51,36,53" concept="1" />
+      <node id="2657394490106235577" at="36,53,37,193" concept="1" />
+      <node id="2657394490106235543" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106235543" at="19,0,22,0" concept="0" trace="layoutNestedLists_Test#()V" />
+      <node id="2657394490106235543" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106235543" at="23,0,27,0" concept="4" trace="test_layoutNestedLists#()V" />
+      <node id="2657394490106235543" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106235543" at="19,35,20,60" />
+      <scope id="2657394490106235543" at="24,57,25,36" />
+      <scope id="2657394490106235543" at="30,52,31,19" />
+      <scope id="2657394490106235543" at="35,51,37,193" />
+      <scope id="2657394490106235543" at="19,0,22,0" />
+      <scope id="2657394490106235543" at="30,0,33,0">
+        <var name="owner" id="2657394490106235543" />
+      </scope>
+      <scope id="2657394490106235543" at="23,0,27,0" />
+      <scope id="2657394490106235543" at="34,0,39,0" />
+      <unit id="2657394490106235543" at="28,0,40,0" name="test.kernelf.editor.layout.layoutNestedLists_Test$TestBody" />
+      <unit id="2657394490106235543" at="14,0,41,0" name="test.kernelf.editor.layout.layoutNestedLists_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106239381">
+    <file name="layoutSetLiteral_Test.java">
+      <node id="2657394490106239381" at="19,34,20,60" concept="9" />
+      <node id="2657394490106239381" at="24,56,25,36" concept="1" />
+      <node id="2657394490106239381" at="30,52,31,19" concept="9" />
+      <node id="2657394490106239381" at="35,51,36,53" concept="1" />
+      <node id="2657394490106239409" at="36,53,37,219" concept="1" />
+      <node id="2657394490106239381" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106239381" at="19,0,22,0" concept="0" trace="layoutSetLiteral_Test#()V" />
+      <node id="2657394490106239381" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106239381" at="23,0,27,0" concept="4" trace="test_layoutSetLiteral#()V" />
+      <node id="2657394490106239381" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106239381" at="19,34,20,60" />
+      <scope id="2657394490106239381" at="24,56,25,36" />
+      <scope id="2657394490106239381" at="30,52,31,19" />
+      <scope id="2657394490106239381" at="35,51,37,219" />
+      <scope id="2657394490106239381" at="19,0,22,0" />
+      <scope id="2657394490106239381" at="30,0,33,0">
+        <var name="owner" id="2657394490106239381" />
+      </scope>
+      <scope id="2657394490106239381" at="23,0,27,0" />
+      <scope id="2657394490106239381" at="34,0,39,0" />
+      <unit id="2657394490106239381" at="28,0,40,0" name="test.kernelf.editor.layout.layoutSetLiteral_Test$TestBody" />
+      <unit id="2657394490106239381" at="14,0,41,0" name="test.kernelf.editor.layout.layoutSetLiteral_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106611095">
+    <file name="layoutFunctionCallArguments_Test.java">
+      <node id="2657394490106611095" at="19,45,20,60" concept="9" />
+      <node id="2657394490106611095" at="24,67,25,36" concept="1" />
+      <node id="2657394490106611095" at="30,52,31,19" concept="9" />
+      <node id="2657394490106611095" at="35,51,36,53" concept="1" />
+      <node id="2657394490106611133" at="36,53,37,157" concept="1" />
+      <node id="2657394490106611095" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106611095" at="19,0,22,0" concept="0" trace="layoutFunctionCallArguments_Test#()V" />
+      <node id="2657394490106611095" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106611095" at="23,0,27,0" concept="4" trace="test_layoutFunctionCallArguments#()V" />
+      <node id="2657394490106611095" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106611095" at="19,45,20,60" />
+      <scope id="2657394490106611095" at="24,67,25,36" />
+      <scope id="2657394490106611095" at="30,52,31,19" />
+      <scope id="2657394490106611095" at="35,51,37,157" />
+      <scope id="2657394490106611095" at="19,0,22,0" />
+      <scope id="2657394490106611095" at="30,0,33,0">
+        <var name="owner" id="2657394490106611095" />
+      </scope>
+      <scope id="2657394490106611095" at="23,0,27,0" />
+      <scope id="2657394490106611095" at="34,0,39,0" />
+      <unit id="2657394490106611095" at="28,0,40,0" name="test.kernelf.editor.layout.layoutFunctionCallArguments_Test$TestBody" />
+      <unit id="2657394490106611095" at="14,0,41,0" name="test.kernelf.editor.layout.layoutFunctionCallArguments_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490106613903">
+    <file name="layoutChainAsArgumentIndented_Test.java">
+      <node id="2657394490106613903" at="19,47,20,60" concept="9" />
+      <node id="2657394490106613903" at="24,69,25,36" concept="1" />
+      <node id="2657394490106613903" at="30,52,31,19" concept="9" />
+      <node id="2657394490106613903" at="35,51,36,53" concept="1" />
+      <node id="2657394490106613961" at="36,53,37,205" concept="1" />
+      <node id="2657394490106613903" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490106613903" at="19,0,22,0" concept="0" trace="layoutChainAsArgumentIndented_Test#()V" />
+      <node id="2657394490106613903" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490106613903" at="23,0,27,0" concept="4" trace="test_layoutChainAsArgumentIndented#()V" />
+      <node id="2657394490106613903" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490106613903" at="19,47,20,60" />
+      <scope id="2657394490106613903" at="24,69,25,36" />
+      <scope id="2657394490106613903" at="30,52,31,19" />
+      <scope id="2657394490106613903" at="35,51,37,205" />
+      <scope id="2657394490106613903" at="19,0,22,0" />
+      <scope id="2657394490106613903" at="30,0,33,0">
+        <var name="owner" id="2657394490106613903" />
+      </scope>
+      <scope id="2657394490106613903" at="23,0,27,0" />
+      <scope id="2657394490106613903" at="34,0,39,0" />
+      <unit id="2657394490106613903" at="28,0,40,0" name="test.kernelf.editor.layout.layoutChainAsArgumentIndented_Test$TestBody" />
+      <unit id="2657394490106613903" at="14,0,41,0" name="test.kernelf.editor.layout.layoutChainAsArgumentIndented_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116723894">
+    <file name="layoutTupleValue_Test.java">
+      <node id="2657394490116723894" at="19,34,20,60" concept="9" />
+      <node id="2657394490116723894" at="24,56,25,36" concept="1" />
+      <node id="2657394490116723894" at="30,52,31,19" concept="9" />
+      <node id="2657394490116723894" at="35,51,36,53" concept="1" />
+      <node id="2657394490116723913" at="36,53,37,192" concept="1" />
+      <node id="2657394490116723894" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116723894" at="19,0,22,0" concept="0" trace="layoutTupleValue_Test#()V" />
+      <node id="2657394490116723894" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116723894" at="23,0,27,0" concept="4" trace="test_layoutTupleValue#()V" />
+      <node id="2657394490116723894" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116723894" at="19,34,20,60" />
+      <scope id="2657394490116723894" at="24,56,25,36" />
+      <scope id="2657394490116723894" at="30,52,31,19" />
+      <scope id="2657394490116723894" at="35,51,37,192" />
+      <scope id="2657394490116723894" at="19,0,22,0" />
+      <scope id="2657394490116723894" at="30,0,33,0">
+        <var name="owner" id="2657394490116723894" />
+      </scope>
+      <scope id="2657394490116723894" at="23,0,27,0" />
+      <scope id="2657394490116723894" at="34,0,39,0" />
+      <unit id="2657394490116723894" at="28,0,40,0" name="test.kernelf.editor.layout.layoutTupleValue_Test$TestBody" />
+      <unit id="2657394490116723894" at="14,0,41,0" name="test.kernelf.editor.layout.layoutTupleValue_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116726264">
+    <file name="layoutMaxValues_Test.java">
+      <node id="2657394490116726264" at="19,33,20,60" concept="9" />
+      <node id="2657394490116726264" at="24,55,25,36" concept="1" />
+      <node id="2657394490116726264" at="30,52,31,19" concept="9" />
+      <node id="2657394490116726264" at="35,51,36,53" concept="1" />
+      <node id="2657394490116726284" at="36,53,37,202" concept="1" />
+      <node id="2657394490116726264" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116726264" at="19,0,22,0" concept="0" trace="layoutMaxValues_Test#()V" />
+      <node id="2657394490116726264" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116726264" at="23,0,27,0" concept="4" trace="test_layoutMaxValues#()V" />
+      <node id="2657394490116726264" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116726264" at="19,33,20,60" />
+      <scope id="2657394490116726264" at="24,55,25,36" />
+      <scope id="2657394490116726264" at="30,52,31,19" />
+      <scope id="2657394490116726264" at="35,51,37,202" />
+      <scope id="2657394490116726264" at="19,0,22,0" />
+      <scope id="2657394490116726264" at="30,0,33,0">
+        <var name="owner" id="2657394490116726264" />
+      </scope>
+      <scope id="2657394490116726264" at="23,0,27,0" />
+      <scope id="2657394490116726264" at="34,0,39,0" />
+      <unit id="2657394490116726264" at="28,0,40,0" name="test.kernelf.editor.layout.layoutMaxValues_Test$TestBody" />
+      <unit id="2657394490116726264" at="14,0,41,0" name="test.kernelf.editor.layout.layoutMaxValues_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116728911">
+    <file name="layoutFunctionValueCallArguments_Test.java">
+      <node id="2657394490116728911" at="19,50,20,60" concept="9" />
+      <node id="2657394490116728911" at="24,72,25,36" concept="1" />
+      <node id="2657394490116728911" at="30,52,31,19" concept="9" />
+      <node id="2657394490116728911" at="35,51,36,53" concept="1" />
+      <node id="2657394490116728954" at="36,53,37,190" concept="1" />
+      <node id="2657394490116728911" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116728911" at="19,0,22,0" concept="0" trace="layoutFunctionValueCallArguments_Test#()V" />
+      <node id="2657394490116728911" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116728911" at="23,0,27,0" concept="4" trace="test_layoutFunctionValueCallArguments#()V" />
+      <node id="2657394490116728911" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116728911" at="19,50,20,60" />
+      <scope id="2657394490116728911" at="24,72,25,36" />
+      <scope id="2657394490116728911" at="30,52,31,19" />
+      <scope id="2657394490116728911" at="35,51,37,190" />
+      <scope id="2657394490116728911" at="19,0,22,0" />
+      <scope id="2657394490116728911" at="30,0,33,0">
+        <var name="owner" id="2657394490116728911" />
+      </scope>
+      <scope id="2657394490116728911" at="23,0,27,0" />
+      <scope id="2657394490116728911" at="34,0,39,0" />
+      <unit id="2657394490116728911" at="28,0,40,0" name="test.kernelf.editor.layout.layoutFunctionValueCallArguments_Test$TestBody" />
+      <unit id="2657394490116728911" at="14,0,41,0" name="test.kernelf.editor.layout.layoutFunctionValueCallArguments_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116731602">
+    <file name="layoutLambdaBodyOnLineOfItsOwn_Test.java">
+      <node id="2657394490116731602" at="19,48,20,60" concept="9" />
+      <node id="2657394490116731602" at="24,70,25,36" concept="1" />
+      <node id="2657394490116731602" at="30,52,31,19" concept="9" />
+      <node id="2657394490116731602" at="35,51,36,53" concept="1" />
+      <node id="2657394490116731633" at="36,53,37,159" concept="1" />
+      <node id="2657394490116731602" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116731602" at="19,0,22,0" concept="0" trace="layoutLambdaBodyOnLineOfItsOwn_Test#()V" />
+      <node id="2657394490116731602" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116731602" at="23,0,27,0" concept="4" trace="test_layoutLambdaBodyOnLineOfItsOwn#()V" />
+      <node id="2657394490116731602" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116731602" at="19,48,20,60" />
+      <scope id="2657394490116731602" at="24,70,25,36" />
+      <scope id="2657394490116731602" at="30,52,31,19" />
+      <scope id="2657394490116731602" at="35,51,37,159" />
+      <scope id="2657394490116731602" at="19,0,22,0" />
+      <scope id="2657394490116731602" at="30,0,33,0">
+        <var name="owner" id="2657394490116731602" />
+      </scope>
+      <scope id="2657394490116731602" at="23,0,27,0" />
+      <scope id="2657394490116731602" at="34,0,39,0" />
+      <unit id="2657394490116731602" at="28,0,40,0" name="test.kernelf.editor.layout.layoutLambdaBodyOnLineOfItsOwn_Test$TestBody" />
+      <unit id="2657394490116731602" at="14,0,41,0" name="test.kernelf.editor.layout.layoutLambdaBodyOnLineOfItsOwn_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116733999">
+    <file name="layoutTryClauses_Test.java">
+      <node id="2657394490116733999" at="19,34,20,60" concept="9" />
+      <node id="2657394490116733999" at="24,56,25,36" concept="1" />
+      <node id="2657394490116733999" at="30,52,31,19" concept="9" />
+      <node id="2657394490116733999" at="35,51,36,53" concept="1" />
+      <node id="2657394490116734036" at="36,53,37,192" concept="1" />
+      <node id="2657394490116733999" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116733999" at="19,0,22,0" concept="0" trace="layoutTryClauses_Test#()V" />
+      <node id="2657394490116733999" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116733999" at="23,0,27,0" concept="4" trace="test_layoutTryClauses#()V" />
+      <node id="2657394490116733999" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116733999" at="19,34,20,60" />
+      <scope id="2657394490116733999" at="24,56,25,36" />
+      <scope id="2657394490116733999" at="30,52,31,19" />
+      <scope id="2657394490116733999" at="35,51,37,192" />
+      <scope id="2657394490116733999" at="19,0,22,0" />
+      <scope id="2657394490116733999" at="30,0,33,0">
+        <var name="owner" id="2657394490116733999" />
+      </scope>
+      <scope id="2657394490116733999" at="23,0,27,0" />
+      <scope id="2657394490116733999" at="34,0,39,0" />
+      <unit id="2657394490116733999" at="28,0,40,0" name="test.kernelf.editor.layout.layoutTryClauses_Test$TestBody" />
+      <unit id="2657394490116733999" at="14,0,41,0" name="test.kernelf.editor.layout.layoutTryClauses_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116736482">
+    <file name="layoutAlternativesCondition_Test.java">
+      <node id="2657394490116736482" at="19,45,20,60" concept="9" />
+      <node id="2657394490116736482" at="24,67,25,36" concept="1" />
+      <node id="2657394490116736482" at="30,52,31,19" concept="9" />
+      <node id="2657394490116736482" at="35,51,36,53" concept="1" />
+      <node id="2657394490116736522" at="36,53,37,255" concept="1" />
+      <node id="2657394490116736482" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116736482" at="19,0,22,0" concept="0" trace="layoutAlternativesCondition_Test#()V" />
+      <node id="2657394490116736482" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116736482" at="23,0,27,0" concept="4" trace="test_layoutAlternativesCondition#()V" />
+      <node id="2657394490116736482" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116736482" at="19,45,20,60" />
+      <scope id="2657394490116736482" at="24,67,25,36" />
+      <scope id="2657394490116736482" at="30,52,31,19" />
+      <scope id="2657394490116736482" at="35,51,37,255" />
+      <scope id="2657394490116736482" at="19,0,22,0" />
+      <scope id="2657394490116736482" at="30,0,33,0">
+        <var name="owner" id="2657394490116736482" />
+      </scope>
+      <scope id="2657394490116736482" at="23,0,27,0" />
+      <scope id="2657394490116736482" at="34,0,39,0" />
+      <unit id="2657394490116736482" at="28,0,40,0" name="test.kernelf.editor.layout.layoutAlternativesCondition_Test$TestBody" />
+      <unit id="2657394490116736482" at="14,0,41,0" name="test.kernelf.editor.layout.layoutAlternativesCondition_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116739242">
+    <file name="layoutMatchResult_Test.java">
+      <node id="2657394490116739242" at="19,35,20,60" concept="9" />
+      <node id="2657394490116739242" at="24,57,25,36" concept="1" />
+      <node id="2657394490116739242" at="30,52,31,19" concept="9" />
+      <node id="2657394490116739242" at="35,51,36,53" concept="1" />
+      <node id="2657394490116739291" at="36,53,37,261" concept="1" />
+      <node id="2657394490116739242" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116739242" at="19,0,22,0" concept="0" trace="layoutMatchResult_Test#()V" />
+      <node id="2657394490116739242" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116739242" at="23,0,27,0" concept="4" trace="test_layoutMatchResult#()V" />
+      <node id="2657394490116739242" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116739242" at="19,35,20,60" />
+      <scope id="2657394490116739242" at="24,57,25,36" />
+      <scope id="2657394490116739242" at="30,52,31,19" />
+      <scope id="2657394490116739242" at="35,51,37,261" />
+      <scope id="2657394490116739242" at="19,0,22,0" />
+      <scope id="2657394490116739242" at="30,0,33,0">
+        <var name="owner" id="2657394490116739242" />
+      </scope>
+      <scope id="2657394490116739242" at="23,0,27,0" />
+      <scope id="2657394490116739242" at="34,0,39,0" />
+      <unit id="2657394490116739242" at="28,0,40,0" name="test.kernelf.editor.layout.layoutMatchResult_Test$TestBody" />
+      <unit id="2657394490116739242" at="14,0,41,0" name="test.kernelf.editor.layout.layoutMatchResult_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116742176">
+    <file name="layoutBuilderValue_Test.java">
+      <node id="2657394490116742176" at="19,36,20,60" concept="9" />
+      <node id="2657394490116742176" at="24,58,25,36" concept="1" />
+      <node id="2657394490116742176" at="30,52,31,19" concept="9" />
+      <node id="2657394490116742176" at="35,51,36,53" concept="1" />
+      <node id="2657394490116742217" at="36,53,37,261" concept="1" />
+      <node id="2657394490116742176" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116742176" at="19,0,22,0" concept="0" trace="layoutBuilderValue_Test#()V" />
+      <node id="2657394490116742176" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116742176" at="23,0,27,0" concept="4" trace="test_layoutBuilderValue#()V" />
+      <node id="2657394490116742176" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116742176" at="19,36,20,60" />
+      <scope id="2657394490116742176" at="24,58,25,36" />
+      <scope id="2657394490116742176" at="30,52,31,19" />
+      <scope id="2657394490116742176" at="35,51,37,261" />
+      <scope id="2657394490116742176" at="19,0,22,0" />
+      <scope id="2657394490116742176" at="30,0,33,0">
+        <var name="owner" id="2657394490116742176" />
+      </scope>
+      <scope id="2657394490116742176" at="23,0,27,0" />
+      <scope id="2657394490116742176" at="34,0,39,0" />
+      <unit id="2657394490116742176" at="28,0,40,0" name="test.kernelf.editor.layout.layoutBuilderValue_Test$TestBody" />
+      <unit id="2657394490116742176" at="14,0,41,0" name="test.kernelf.editor.layout.layoutBuilderValue_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116744696">
+    <file name="layoutEarliestDates_Test.java">
+      <node id="2657394490116744696" at="19,37,20,60" concept="9" />
+      <node id="2657394490116744696" at="24,59,25,36" concept="1" />
+      <node id="2657394490116744696" at="30,52,31,19" concept="9" />
+      <node id="2657394490116744696" at="35,51,36,53" concept="1" />
+      <node id="2657394490116744709" at="36,53,37,182" concept="1" />
+      <node id="2657394490116744696" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116744696" at="19,0,22,0" concept="0" trace="layoutEarliestDates_Test#()V" />
+      <node id="2657394490116744696" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116744696" at="23,0,27,0" concept="4" trace="test_layoutEarliestDates#()V" />
+      <node id="2657394490116744696" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116744696" at="19,37,20,60" />
+      <scope id="2657394490116744696" at="24,59,25,36" />
+      <scope id="2657394490116744696" at="30,52,31,19" />
+      <scope id="2657394490116744696" at="35,51,37,182" />
+      <scope id="2657394490116744696" at="19,0,22,0" />
+      <scope id="2657394490116744696" at="30,0,33,0">
+        <var name="owner" id="2657394490116744696" />
+      </scope>
+      <scope id="2657394490116744696" at="23,0,27,0" />
+      <scope id="2657394490116744696" at="34,0,39,0" />
+      <unit id="2657394490116744696" at="28,0,40,0" name="test.kernelf.editor.layout.layoutEarliestDates_Test$TestBody" />
+      <unit id="2657394490116744696" at="14,0,41,0" name="test.kernelf.editor.layout.layoutEarliestDates_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116747222">
+    <file name="layoutRecordLiteral_Test.java">
+      <node id="2657394490116747222" at="19,37,20,60" concept="9" />
+      <node id="2657394490116747222" at="24,59,25,36" concept="1" />
+      <node id="2657394490116747222" at="30,52,31,19" concept="9" />
+      <node id="2657394490116747222" at="35,51,36,53" concept="1" />
+      <node id="2657394490116747256" at="36,53,37,174" concept="1" />
+      <node id="2657394490116747222" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116747222" at="19,0,22,0" concept="0" trace="layoutRecordLiteral_Test#()V" />
+      <node id="2657394490116747222" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116747222" at="23,0,27,0" concept="4" trace="test_layoutRecordLiteral#()V" />
+      <node id="2657394490116747222" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116747222" at="19,37,20,60" />
+      <scope id="2657394490116747222" at="24,59,25,36" />
+      <scope id="2657394490116747222" at="30,52,31,19" />
+      <scope id="2657394490116747222" at="35,51,37,174" />
+      <scope id="2657394490116747222" at="19,0,22,0" />
+      <scope id="2657394490116747222" at="30,0,33,0">
+        <var name="owner" id="2657394490116747222" />
+      </scope>
+      <scope id="2657394490116747222" at="23,0,27,0" />
+      <scope id="2657394490116747222" at="34,0,39,0" />
+      <unit id="2657394490116747222" at="28,0,40,0" name="test.kernelf.editor.layout.layoutRecordLiteral_Test$TestBody" />
+      <unit id="2657394490116747222" at="14,0,41,0" name="test.kernelf.editor.layout.layoutRecordLiteral_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490116750175">
+    <file name="layoutBlockExpression_Test.java">
+      <node id="2657394490116750175" at="19,39,20,60" concept="9" />
+      <node id="2657394490116750175" at="24,61,25,36" concept="1" />
+      <node id="2657394490116750175" at="30,52,31,19" concept="9" />
+      <node id="2657394490116750175" at="35,51,36,53" concept="1" />
+      <node id="2657394490116750213" at="36,53,37,233" concept="1" />
+      <node id="2657394490116750175" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490116750175" at="19,0,22,0" concept="0" trace="layoutBlockExpression_Test#()V" />
+      <node id="2657394490116750175" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490116750175" at="23,0,27,0" concept="4" trace="test_layoutBlockExpression#()V" />
+      <node id="2657394490116750175" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490116750175" at="19,39,20,60" />
+      <scope id="2657394490116750175" at="24,61,25,36" />
+      <scope id="2657394490116750175" at="30,52,31,19" />
+      <scope id="2657394490116750175" at="35,51,37,233" />
+      <scope id="2657394490116750175" at="19,0,22,0" />
+      <scope id="2657394490116750175" at="30,0,33,0">
+        <var name="owner" id="2657394490116750175" />
+      </scope>
+      <scope id="2657394490116750175" at="23,0,27,0" />
+      <scope id="2657394490116750175" at="34,0,39,0" />
+      <unit id="2657394490116750175" at="28,0,40,0" name="test.kernelf.editor.layout.layoutBlockExpression_Test$TestBody" />
+      <unit id="2657394490116750175" at="14,0,41,0" name="test.kernelf.editor.layout.layoutBlockExpression_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490161381087">
+    <file name="layoutAlignedConstants_Test.java">
+      <node id="2657394490161381087" at="19,40,20,60" concept="9" />
+      <node id="2657394490161381087" at="24,62,25,36" concept="1" />
+      <node id="2657394490161381087" at="30,52,31,19" concept="9" />
+      <node id="2657394490161381087" at="35,51,36,53" concept="1" />
+      <node id="2657394490161381106" at="36,53,37,194" concept="1" />
+      <node id="2657394490161381087" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490161381087" at="19,0,22,0" concept="0" trace="layoutAlignedConstants_Test#()V" />
+      <node id="2657394490161381087" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490161381087" at="23,0,27,0" concept="4" trace="test_layoutAlignedConstants#()V" />
+      <node id="2657394490161381087" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490161381087" at="19,40,20,60" />
+      <scope id="2657394490161381087" at="24,62,25,36" />
+      <scope id="2657394490161381087" at="30,52,31,19" />
+      <scope id="2657394490161381087" at="35,51,37,194" />
+      <scope id="2657394490161381087" at="19,0,22,0" />
+      <scope id="2657394490161381087" at="30,0,33,0">
+        <var name="owner" id="2657394490161381087" />
+      </scope>
+      <scope id="2657394490161381087" at="23,0,27,0" />
+      <scope id="2657394490161381087" at="34,0,39,0" />
+      <unit id="2657394490161381087" at="28,0,40,0" name="test.kernelf.editor.layout.layoutAlignedConstants_Test$TestBody" />
+      <unit id="2657394490161381087" at="14,0,41,0" name="test.kernelf.editor.layout.layoutAlignedConstants_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490161383819">
+    <file name="layoutAlignmentSplitAtLongName_Test.java">
+      <node id="2657394490161383819" at="19,48,20,60" concept="9" />
+      <node id="2657394490161383819" at="24,70,25,36" concept="1" />
+      <node id="2657394490161383819" at="30,52,31,19" concept="9" />
+      <node id="2657394490161383819" at="35,51,36,53" concept="1" />
+      <node id="2657394490161383850" at="36,53,37,286" concept="1" />
+      <node id="2657394490161383819" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490161383819" at="19,0,22,0" concept="0" trace="layoutAlignmentSplitAtLongName_Test#()V" />
+      <node id="2657394490161383819" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490161383819" at="23,0,27,0" concept="4" trace="test_layoutAlignmentSplitAtLongName#()V" />
+      <node id="2657394490161383819" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490161383819" at="19,48,20,60" />
+      <scope id="2657394490161383819" at="24,70,25,36" />
+      <scope id="2657394490161383819" at="30,52,31,19" />
+      <scope id="2657394490161383819" at="35,51,37,286" />
+      <scope id="2657394490161383819" at="19,0,22,0" />
+      <scope id="2657394490161383819" at="30,0,33,0">
+        <var name="owner" id="2657394490161383819" />
+      </scope>
+      <scope id="2657394490161383819" at="23,0,27,0" />
+      <scope id="2657394490161383819" at="34,0,39,0" />
+      <unit id="2657394490161383819" at="28,0,40,0" name="test.kernelf.editor.layout.layoutAlignmentSplitAtLongName_Test$TestBody" />
+      <unit id="2657394490161383819" at="14,0,41,0" name="test.kernelf.editor.layout.layoutAlignmentSplitAtLongName_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490161386657">
+    <file name="layoutAlignedValsInBlock_Test.java">
+      <node id="2657394490161386657" at="19,42,20,60" concept="9" />
+      <node id="2657394490161386657" at="24,64,25,36" concept="1" />
+      <node id="2657394490161386657" at="30,52,31,19" concept="9" />
+      <node id="2657394490161386657" at="35,51,36,53" concept="1" />
+      <node id="2657394490161386686" at="36,53,37,153" concept="1" />
+      <node id="2657394490161386657" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2657394490161386657" at="19,0,22,0" concept="0" trace="layoutAlignedValsInBlock_Test#()V" />
+      <node id="2657394490161386657" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2657394490161386657" at="23,0,27,0" concept="4" trace="test_layoutAlignedValsInBlock#()V" />
+      <node id="2657394490161386657" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2657394490161386657" at="19,42,20,60" />
+      <scope id="2657394490161386657" at="24,64,25,36" />
+      <scope id="2657394490161386657" at="30,52,31,19" />
+      <scope id="2657394490161386657" at="35,51,37,153" />
+      <scope id="2657394490161386657" at="19,0,22,0" />
+      <scope id="2657394490161386657" at="30,0,33,0">
+        <var name="owner" id="2657394490161386657" />
+      </scope>
+      <scope id="2657394490161386657" at="23,0,27,0" />
+      <scope id="2657394490161386657" at="34,0,39,0" />
+      <unit id="2657394490161386657" at="28,0,40,0" name="test.kernelf.editor.layout.layoutAlignedValsInBlock_Test$TestBody" />
+      <unit id="2657394490161386657" at="14,0,41,0" name="test.kernelf.editor.layout.layoutAlignedValsInBlock_Test" />
+    </file>
+  </root>
   <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/3407421514850042847">
     <file name="toggleListLiteralVerticalLayout_Test.java">
-      <node id="3407421514850042847" at="19,49,20,60" concept="8" />
+      <node id="3407421514850042847" at="19,49,20,60" concept="9" />
       <node id="3407421514850042847" at="24,71,25,36" concept="1" />
-      <node id="3407421514850042847" at="30,52,31,19" concept="8" />
+      <node id="3407421514850042847" at="30,52,31,19" concept="9" />
       <node id="3407421514850042847" at="35,51,36,72" concept="1" />
       <node id="3407421514850042860" at="36,72,37,129" concept="1" />
       <node id="3407421514850042847" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
@@ -36,14 +972,354 @@
       <unit id="3407421514850042847" at="14,0,41,0" name="test.kernelf.editor.layout.toggleListLiteralVerticalLayout_Test" />
     </file>
   </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/6153654780868101329">
+    <file name="layoutDocumentedListElements_Test.java">
+      <node id="6153654780868101329" at="19,46,20,60" concept="9" />
+      <node id="6153654780868101329" at="24,68,25,36" concept="1" />
+      <node id="6153654780868101329" at="30,52,31,19" concept="9" />
+      <node id="6153654780868101329" at="35,51,36,53" concept="1" />
+      <node id="6153654780868101360" at="36,53,37,176" concept="1" />
+      <node id="6153654780868101329" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="6153654780868101329" at="19,0,22,0" concept="0" trace="layoutDocumentedListElements_Test#()V" />
+      <node id="6153654780868101329" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="6153654780868101329" at="23,0,27,0" concept="4" trace="test_layoutDocumentedListElements#()V" />
+      <node id="6153654780868101329" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="6153654780868101329" at="19,46,20,60" />
+      <scope id="6153654780868101329" at="24,68,25,36" />
+      <scope id="6153654780868101329" at="30,52,31,19" />
+      <scope id="6153654780868101329" at="35,51,37,176" />
+      <scope id="6153654780868101329" at="19,0,22,0" />
+      <scope id="6153654780868101329" at="30,0,33,0">
+        <var name="owner" id="6153654780868101329" />
+      </scope>
+      <scope id="6153654780868101329" at="23,0,27,0" />
+      <scope id="6153654780868101329" at="34,0,39,0" />
+      <unit id="6153654780868101329" at="28,0,40,0" name="test.kernelf.editor.layout.layoutDocumentedListElements_Test$TestBody" />
+      <unit id="6153654780868101329" at="14,0,41,0" name="test.kernelf.editor.layout.layoutDocumentedListElements_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/6153654780868104087">
+    <file name="layoutDocumentedOperand_Test.java">
+      <node id="6153654780868104087" at="19,41,20,60" concept="9" />
+      <node id="6153654780868104087" at="24,63,25,36" concept="1" />
+      <node id="6153654780868104087" at="30,52,31,19" concept="9" />
+      <node id="6153654780868104087" at="35,51,36,53" concept="1" />
+      <node id="6153654780868104109" at="36,53,37,117" concept="1" />
+      <node id="6153654780868104087" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="6153654780868104087" at="19,0,22,0" concept="0" trace="layoutDocumentedOperand_Test#()V" />
+      <node id="6153654780868104087" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="6153654780868104087" at="23,0,27,0" concept="4" trace="test_layoutDocumentedOperand#()V" />
+      <node id="6153654780868104087" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="6153654780868104087" at="19,41,20,60" />
+      <scope id="6153654780868104087" at="24,63,25,36" />
+      <scope id="6153654780868104087" at="30,52,31,19" />
+      <scope id="6153654780868104087" at="35,51,37,117" />
+      <scope id="6153654780868104087" at="19,0,22,0" />
+      <scope id="6153654780868104087" at="30,0,33,0">
+        <var name="owner" id="6153654780868104087" />
+      </scope>
+      <scope id="6153654780868104087" at="23,0,27,0" />
+      <scope id="6153654780868104087" at="34,0,39,0" />
+      <unit id="6153654780868104087" at="28,0,40,0" name="test.kernelf.editor.layout.layoutDocumentedOperand_Test$TestBody" />
+      <unit id="6153654780868104087" at="14,0,41,0" name="test.kernelf.editor.layout.layoutDocumentedOperand_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/6153654780883260816">
+    <file name="layoutDocumentedEnumLiteral_Test.java">
+      <node id="6153654780883260816" at="19,45,20,60" concept="9" />
+      <node id="6153654780883260816" at="24,67,25,36" concept="1" />
+      <node id="6153654780883260816" at="30,52,31,19" concept="9" />
+      <node id="6153654780883260816" at="35,51,36,53" concept="1" />
+      <node id="6153654780883260839" at="36,53,37,190" concept="1" />
+      <node id="6153654780883260816" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="6153654780883260816" at="19,0,22,0" concept="0" trace="layoutDocumentedEnumLiteral_Test#()V" />
+      <node id="6153654780883260816" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="6153654780883260816" at="23,0,27,0" concept="4" trace="test_layoutDocumentedEnumLiteral#()V" />
+      <node id="6153654780883260816" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="6153654780883260816" at="19,45,20,60" />
+      <scope id="6153654780883260816" at="24,67,25,36" />
+      <scope id="6153654780883260816" at="30,52,31,19" />
+      <scope id="6153654780883260816" at="35,51,37,190" />
+      <scope id="6153654780883260816" at="19,0,22,0" />
+      <scope id="6153654780883260816" at="30,0,33,0">
+        <var name="owner" id="6153654780883260816" />
+      </scope>
+      <scope id="6153654780883260816" at="23,0,27,0" />
+      <scope id="6153654780883260816" at="34,0,39,0" />
+      <unit id="6153654780883260816" at="28,0,40,0" name="test.kernelf.editor.layout.layoutDocumentedEnumLiteral_Test$TestBody" />
+      <unit id="6153654780883260816" at="14,0,41,0" name="test.kernelf.editor.layout.layoutDocumentedEnumLiteral_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/6153654780943873606">
+    <file name="layoutIfWithBrokenValues_Test.java">
+      <node id="6153654780943873606" at="19,42,20,60" concept="9" />
+      <node id="6153654780943873606" at="24,64,25,36" concept="1" />
+      <node id="6153654780943873606" at="30,52,31,19" concept="9" />
+      <node id="6153654780943873606" at="35,51,36,53" concept="1" />
+      <node id="6153654780943873638" at="36,53,37,247" concept="1" />
+      <node id="6153654780943873606" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="6153654780943873606" at="19,0,22,0" concept="0" trace="layoutIfWithBrokenValues_Test#()V" />
+      <node id="6153654780943873606" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="6153654780943873606" at="23,0,27,0" concept="4" trace="test_layoutIfWithBrokenValues#()V" />
+      <node id="6153654780943873606" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="6153654780943873606" at="19,42,20,60" />
+      <scope id="6153654780943873606" at="24,64,25,36" />
+      <scope id="6153654780943873606" at="30,52,31,19" />
+      <scope id="6153654780943873606" at="35,51,37,247" />
+      <scope id="6153654780943873606" at="19,0,22,0" />
+      <scope id="6153654780943873606" at="30,0,33,0">
+        <var name="owner" id="6153654780943873606" />
+      </scope>
+      <scope id="6153654780943873606" at="23,0,27,0" />
+      <scope id="6153654780943873606" at="34,0,39,0" />
+      <unit id="6153654780943873606" at="28,0,40,0" name="test.kernelf.editor.layout.layoutIfWithBrokenValues_Test$TestBody" />
+      <unit id="6153654780943873606" at="14,0,41,0" name="test.kernelf.editor.layout.layoutIfWithBrokenValues_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119021324916">
+    <file name="layoutValueBrokenRightOfAlignedEquals_Test.java">
+      <node id="636944119021324916" at="19,55,20,60" concept="9" />
+      <node id="636944119021324916" at="24,77,25,36" concept="1" />
+      <node id="636944119021324916" at="30,52,31,19" concept="9" />
+      <node id="636944119021324916" at="35,51,36,52" concept="1" />
+      <node id="636944119021324929" at="36,52,37,427" concept="1" />
+      <node id="636944119021324916" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119021324916" at="19,0,22,0" concept="0" trace="layoutValueBrokenRightOfAlignedEquals_Test#()V" />
+      <node id="636944119021324916" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119021324916" at="23,0,27,0" concept="4" trace="test_layoutValueBrokenRightOfAlignedEquals#()V" />
+      <node id="636944119021324916" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119021324916" at="19,55,20,60" />
+      <scope id="636944119021324916" at="24,77,25,36" />
+      <scope id="636944119021324916" at="30,52,31,19" />
+      <scope id="636944119021324916" at="35,51,37,427" />
+      <scope id="636944119021324916" at="19,0,22,0" />
+      <scope id="636944119021324916" at="30,0,33,0">
+        <var name="owner" id="636944119021324916" />
+      </scope>
+      <scope id="636944119021324916" at="23,0,27,0" />
+      <scope id="636944119021324916" at="34,0,39,0" />
+      <unit id="636944119021324916" at="28,0,40,0" name="test.kernelf.editor.layout.layoutValueBrokenRightOfAlignedEquals_Test$TestBody" />
+      <unit id="636944119021324916" at="14,0,41,0" name="test.kernelf.editor.layout.layoutValueBrokenRightOfAlignedEquals_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119029627070">
+    <file name="layoutDotAfterBrokenBrackets_Test.java">
+      <node id="636944119029627070" at="19,46,20,60" concept="9" />
+      <node id="636944119029627070" at="24,68,25,36" concept="1" />
+      <node id="636944119029627070" at="30,52,31,19" concept="9" />
+      <node id="636944119029627070" at="35,51,36,52" concept="1" />
+      <node id="636944119029627097" at="36,52,37,198" concept="1" />
+      <node id="636944119029627070" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119029627070" at="19,0,22,0" concept="0" trace="layoutDotAfterBrokenBrackets_Test#()V" />
+      <node id="636944119029627070" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119029627070" at="23,0,27,0" concept="4" trace="test_layoutDotAfterBrokenBrackets#()V" />
+      <node id="636944119029627070" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119029627070" at="19,46,20,60" />
+      <scope id="636944119029627070" at="24,68,25,36" />
+      <scope id="636944119029627070" at="30,52,31,19" />
+      <scope id="636944119029627070" at="35,51,37,198" />
+      <scope id="636944119029627070" at="19,0,22,0" />
+      <scope id="636944119029627070" at="30,0,33,0">
+        <var name="owner" id="636944119029627070" />
+      </scope>
+      <scope id="636944119029627070" at="23,0,27,0" />
+      <scope id="636944119029627070" at="34,0,39,0" />
+      <unit id="636944119029627070" at="28,0,40,0" name="test.kernelf.editor.layout.layoutDotAfterBrokenBrackets_Test$TestBody" />
+      <unit id="636944119029627070" at="14,0,41,0" name="test.kernelf.editor.layout.layoutDotAfterBrokenBrackets_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119110322617">
+    <file name="layoutBlockWithOneLongValue_Test.java">
+      <node id="636944119110322617" at="19,45,20,60" concept="9" />
+      <node id="636944119110322617" at="24,67,25,36" concept="1" />
+      <node id="636944119110322617" at="30,52,31,19" concept="9" />
+      <node id="636944119110322617" at="35,51,36,52" concept="1" />
+      <node id="636944119110322640" at="36,52,37,155" concept="1" />
+      <node id="636944119110322617" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119110322617" at="19,0,22,0" concept="0" trace="layoutBlockWithOneLongValue_Test#()V" />
+      <node id="636944119110322617" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119110322617" at="23,0,27,0" concept="4" trace="test_layoutBlockWithOneLongValue#()V" />
+      <node id="636944119110322617" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119110322617" at="19,45,20,60" />
+      <scope id="636944119110322617" at="24,67,25,36" />
+      <scope id="636944119110322617" at="30,52,31,19" />
+      <scope id="636944119110322617" at="35,51,37,155" />
+      <scope id="636944119110322617" at="19,0,22,0" />
+      <scope id="636944119110322617" at="30,0,33,0">
+        <var name="owner" id="636944119110322617" />
+      </scope>
+      <scope id="636944119110322617" at="23,0,27,0" />
+      <scope id="636944119110322617" at="34,0,39,0" />
+      <unit id="636944119110322617" at="28,0,40,0" name="test.kernelf.editor.layout.layoutBlockWithOneLongValue_Test$TestBody" />
+      <unit id="636944119110322617" at="14,0,41,0" name="test.kernelf.editor.layout.layoutBlockWithOneLongValue_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119164875956">
+    <file name="layoutFunctionBodyOnLineOfItsOwn_Test.java">
+      <node id="636944119164875956" at="19,50,20,60" concept="9" />
+      <node id="636944119164875956" at="24,72,25,36" concept="1" />
+      <node id="636944119164875956" at="30,52,31,19" concept="9" />
+      <node id="636944119164875956" at="35,51,36,52" concept="1" />
+      <node id="636944119164876000" at="36,52,37,153" concept="1" />
+      <node id="636944119164876007" at="37,153,38,177" concept="1" />
+      <node id="636944119164875956" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119164875956" at="19,0,22,0" concept="0" trace="layoutFunctionBodyOnLineOfItsOwn_Test#()V" />
+      <node id="636944119164875956" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119164875956" at="23,0,27,0" concept="4" trace="test_layoutFunctionBodyOnLineOfItsOwn#()V" />
+      <node id="636944119164875956" at="34,0,40,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119164875956" at="19,50,20,60" />
+      <scope id="636944119164875956" at="24,72,25,36" />
+      <scope id="636944119164875956" at="30,52,31,19" />
+      <scope id="636944119164875956" at="19,0,22,0" />
+      <scope id="636944119164875956" at="30,0,33,0">
+        <var name="owner" id="636944119164875956" />
+      </scope>
+      <scope id="636944119164875956" at="35,51,38,177" />
+      <scope id="636944119164875956" at="23,0,27,0" />
+      <scope id="636944119164875956" at="34,0,40,0" />
+      <unit id="636944119164875956" at="28,0,41,0" name="test.kernelf.editor.layout.layoutFunctionBodyOnLineOfItsOwn_Test$TestBody" />
+      <unit id="636944119164875956" at="14,0,42,0" name="test.kernelf.editor.layout.layoutFunctionBodyOnLineOfItsOwn_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119182010802">
+    <file name="layoutValueStartingALineInABlock_Test.java">
+      <node id="636944119182010802" at="19,50,20,60" concept="9" />
+      <node id="636944119182010802" at="24,72,25,36" concept="1" />
+      <node id="636944119182010802" at="30,52,31,19" concept="9" />
+      <node id="636944119182010802" at="35,51,36,52" concept="1" />
+      <node id="636944119182010821" at="36,52,37,222" concept="1" />
+      <node id="636944119182010802" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119182010802" at="19,0,22,0" concept="0" trace="layoutValueStartingALineInABlock_Test#()V" />
+      <node id="636944119182010802" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119182010802" at="23,0,27,0" concept="4" trace="test_layoutValueStartingALineInABlock#()V" />
+      <node id="636944119182010802" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119182010802" at="19,50,20,60" />
+      <scope id="636944119182010802" at="24,72,25,36" />
+      <scope id="636944119182010802" at="30,52,31,19" />
+      <scope id="636944119182010802" at="35,51,37,222" />
+      <scope id="636944119182010802" at="19,0,22,0" />
+      <scope id="636944119182010802" at="30,0,33,0">
+        <var name="owner" id="636944119182010802" />
+      </scope>
+      <scope id="636944119182010802" at="23,0,27,0" />
+      <scope id="636944119182010802" at="34,0,39,0" />
+      <unit id="636944119182010802" at="28,0,40,0" name="test.kernelf.editor.layout.layoutValueStartingALineInABlock_Test$TestBody" />
+      <unit id="636944119182010802" at="14,0,41,0" name="test.kernelf.editor.layout.layoutValueStartingALineInABlock_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119183019194">
+    <file name="layoutAlternativesConditionColumnWidth_Test.java">
+      <node id="636944119183019194" at="19,56,20,60" concept="9" />
+      <node id="636944119183019194" at="24,78,25,36" concept="1" />
+      <node id="636944119183019194" at="30,52,31,19" concept="9" />
+      <node id="636944119183019194" at="35,51,36,52" concept="1" />
+      <node id="636944119183019226" at="36,52,37,222" concept="1" />
+      <node id="636944119183019194" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119183019194" at="19,0,22,0" concept="0" trace="layoutAlternativesConditionColumnWidth_Test#()V" />
+      <node id="636944119183019194" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119183019194" at="23,0,27,0" concept="4" trace="test_layoutAlternativesConditionColumnWidth#()V" />
+      <node id="636944119183019194" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119183019194" at="19,56,20,60" />
+      <scope id="636944119183019194" at="24,78,25,36" />
+      <scope id="636944119183019194" at="30,52,31,19" />
+      <scope id="636944119183019194" at="35,51,37,222" />
+      <scope id="636944119183019194" at="19,0,22,0" />
+      <scope id="636944119183019194" at="30,0,33,0">
+        <var name="owner" id="636944119183019194" />
+      </scope>
+      <scope id="636944119183019194" at="23,0,27,0" />
+      <scope id="636944119183019194" at="34,0,39,0" />
+      <unit id="636944119183019194" at="28,0,40,0" name="test.kernelf.editor.layout.layoutAlternativesConditionColumnWidth_Test$TestBody" />
+      <unit id="636944119183019194" at="14,0,41,0" name="test.kernelf.editor.layout.layoutAlternativesConditionColumnWidth_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119194098749">
+    <file name="layoutAlternativesValueGetsFreedWidth_Test.java">
+      <node id="636944119194098749" at="19,55,20,60" concept="9" />
+      <node id="636944119194098749" at="24,77,25,36" concept="1" />
+      <node id="636944119194098749" at="30,52,31,19" concept="9" />
+      <node id="636944119194098749" at="35,51,36,52" concept="1" />
+      <node id="636944119194098785" at="36,52,37,215" concept="1" />
+      <node id="636944119194098749" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119194098749" at="19,0,22,0" concept="0" trace="layoutAlternativesValueGetsFreedWidth_Test#()V" />
+      <node id="636944119194098749" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119194098749" at="23,0,27,0" concept="4" trace="test_layoutAlternativesValueGetsFreedWidth#()V" />
+      <node id="636944119194098749" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119194098749" at="19,55,20,60" />
+      <scope id="636944119194098749" at="24,77,25,36" />
+      <scope id="636944119194098749" at="30,52,31,19" />
+      <scope id="636944119194098749" at="35,51,37,215" />
+      <scope id="636944119194098749" at="19,0,22,0" />
+      <scope id="636944119194098749" at="30,0,33,0">
+        <var name="owner" id="636944119194098749" />
+      </scope>
+      <scope id="636944119194098749" at="23,0,27,0" />
+      <scope id="636944119194098749" at="34,0,39,0" />
+      <unit id="636944119194098749" at="28,0,40,0" name="test.kernelf.editor.layout.layoutAlternativesValueGetsFreedWidth_Test$TestBody" />
+      <unit id="636944119194098749" at="14,0,41,0" name="test.kernelf.editor.layout.layoutAlternativesValueGetsFreedWidth_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119209183513">
+    <file name="layoutChainBeforeClosingBrackets_Test.java">
+      <node id="636944119209183513" at="19,50,20,60" concept="9" />
+      <node id="636944119209183513" at="24,72,25,36" concept="1" />
+      <node id="636944119209183513" at="30,52,31,19" concept="9" />
+      <node id="636944119209183513" at="35,51,36,52" concept="1" />
+      <node id="636944119209183536" at="36,52,37,134" concept="1" />
+      <node id="636944119209183513" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119209183513" at="19,0,22,0" concept="0" trace="layoutChainBeforeClosingBrackets_Test#()V" />
+      <node id="636944119209183513" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119209183513" at="23,0,27,0" concept="4" trace="test_layoutChainBeforeClosingBrackets#()V" />
+      <node id="636944119209183513" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119209183513" at="19,50,20,60" />
+      <scope id="636944119209183513" at="24,72,25,36" />
+      <scope id="636944119209183513" at="30,52,31,19" />
+      <scope id="636944119209183513" at="35,51,37,134" />
+      <scope id="636944119209183513" at="19,0,22,0" />
+      <scope id="636944119209183513" at="30,0,33,0">
+        <var name="owner" id="636944119209183513" />
+      </scope>
+      <scope id="636944119209183513" at="23,0,27,0" />
+      <scope id="636944119209183513" at="34,0,39,0" />
+      <unit id="636944119209183513" at="28,0,40,0" name="test.kernelf.editor.layout.layoutChainBeforeClosingBrackets_Test$TestBody" />
+      <unit id="636944119209183513" at="14,0,41,0" name="test.kernelf.editor.layout.layoutChainBeforeClosingBrackets_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/636944119215049846">
+    <file name="layoutLambdaBodyOnOwnLine_Test.java">
+      <node id="636944119215049846" at="19,43,20,60" concept="9" />
+      <node id="636944119215049846" at="24,65,25,36" concept="1" />
+      <node id="636944119215049846" at="30,52,31,19" concept="9" />
+      <node id="636944119215049846" at="35,51,36,52" concept="1" />
+      <node id="636944119215418044" at="36,52,37,121" concept="1" />
+      <node id="636944119215049865" at="37,121,38,126" concept="1" />
+      <node id="636944119215049846" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="636944119215049846" at="19,0,22,0" concept="0" trace="layoutLambdaBodyOnOwnLine_Test#()V" />
+      <node id="636944119215049846" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="636944119215049846" at="23,0,27,0" concept="4" trace="test_layoutLambdaBodyOnOwnLine#()V" />
+      <node id="636944119215049846" at="34,0,40,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="636944119215049846" at="19,43,20,60" />
+      <scope id="636944119215049846" at="24,65,25,36" />
+      <scope id="636944119215049846" at="30,52,31,19" />
+      <scope id="636944119215049846" at="19,0,22,0" />
+      <scope id="636944119215049846" at="30,0,33,0">
+        <var name="owner" id="636944119215049846" />
+      </scope>
+      <scope id="636944119215049846" at="35,51,38,126" />
+      <scope id="636944119215049846" at="23,0,27,0" />
+      <scope id="636944119215049846" at="34,0,40,0" />
+      <unit id="636944119215049846" at="28,0,41,0" name="test.kernelf.editor.layout.layoutLambdaBodyOnOwnLine_Test$TestBody" />
+      <unit id="636944119215049846" at="14,0,42,0" name="test.kernelf.editor.layout.layoutLambdaBodyOnOwnLine_Test" />
+    </file>
+  </root>
   <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/6627915934851844240">
     <file name="BracketLayout_Test.java">
-      <node id="6627915934851844240" at="25,31,26,60" concept="8" />
+      <node id="6627915934851844240" at="25,31,26,60" concept="9" />
       <node id="6627915934851844360" at="30,62,31,53" concept="1" />
       <node id="6627915934855071431" at="34,53,35,44" concept="1" />
       <node id="6627915934855071445" at="38,49,39,40" concept="1" />
       <node id="6627915934855071459" at="42,58,43,49" concept="1" />
-      <node id="6627915934851844240" at="48,52,49,19" concept="8" />
+      <node id="6627915934851844240" at="48,52,49,19" concept="9" />
       <node id="6627915934851844240" at="53,36,54,115" concept="1" />
       <node id="6627915934851844360" at="57,64,58,22" concept="1" />
       <node id="6627915934851844360" at="58,22,59,131" concept="1" />
@@ -91,7 +1367,7 @@
       <node id="6627915934851844255" at="75,50,81,9" concept="2" />
       <node id="6627915934851844246" at="74,87,83,7" concept="3" />
       <node id="6627915934851844241" at="74,0,86,0" concept="4" trace="findLeafWithText#(Ljetbrains/mps/openapi/editor/cells/EditorCell;Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="6627915934855070904" at="87,97,107,7" concept="9" />
+      <node id="6627915934855070904" at="87,97,107,7" concept="11" />
       <node id="6627915934855070885" at="86,0,109,0" concept="4" trace="assertBracketsEncloseContent#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <scope id="6627915934851844240" at="25,31,26,60" />
       <scope id="6627915934851844360" at="30,62,31,53" />

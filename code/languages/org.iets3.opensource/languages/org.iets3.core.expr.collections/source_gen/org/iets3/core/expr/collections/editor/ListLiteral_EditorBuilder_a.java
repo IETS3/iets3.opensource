@@ -13,9 +13,6 @@ import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Indent;
 import jetbrains.mps.openapi.editor.style.Style;
 import jetbrains.mps.editor.runtime.style.StyleImpl;
 import jetbrains.mps.editor.runtime.style.StyleAttributes;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
-import jetbrains.mps.internal.collections.runtime.ListSequence;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.baseLanguage.closures.runtime._FunctionTypes;
 import jetbrains.mps.nodeEditor.cellMenu.CompositeSubstituteInfo;
 import jetbrains.mps.nodeEditor.cellMenu.BasicCellContext;
@@ -24,6 +21,7 @@ import jetbrains.mps.nodeEditor.cellMenu.SChildSubstituteInfoPartEx;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Property;
 import jetbrains.mps.nodeEditor.cells.ModelAccessor;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SConceptOperations;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.openapi.editor.cells.CellActionType;
 import jetbrains.mps.editor.runtime.cells.EmptyCellAction;
 import jetbrains.mps.nodeEditor.MPSFonts;
@@ -36,6 +34,7 @@ import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.AttributeOperations;
 import com.mbeddr.mpsutil.grammarcells.runtime.CellActionWithReadAccess;
 import com.mbeddr.mpsutil.grammarcells.runtime.SavedCaretPosition;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import com.mbeddr.mpsutil.grammarcells.runtime.DelegateToParentCellAction;
 import jetbrains.mps.lang.editor.cellProviders.SingleRoleCellProvider;
 import org.jetbrains.mps.openapi.language.SContainmentLink;
@@ -48,6 +47,7 @@ import java.util.List;
 import jetbrains.mps.lang.editor.menus.MenuPart;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuItem;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuContext;
+import jetbrains.mps.internal.collections.runtime.ListSequence;
 import java.util.ArrayList;
 import com.mbeddr.mpsutil.grammarcells.runtime.StringOrSequenceQuery;
 import org.iets3.core.expr.base.plugin.EditorCustomizationConfigHelper;
@@ -95,8 +95,7 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
     jetbrains.mps.nodeEditor.cells.EditorCell_Collection editorCell = new jetbrains.mps.nodeEditor.cells.EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
     editorCell.setCellId("Collection_hq0mv1_a0");
     Style style = new StyleImpl();
-    style.set(StyleAttributes.INDENT_LAYOUT_ON_NEW_LINE, _StyleParameter_QueryFunction_hq0mv1_a0a0());
-    style.set(StyleAttributes.INDENT_LAYOUT_INDENT, _StyleParameter_QueryFunction_hq0mv1_a1a0());
+    style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-group"), "list");
     editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createCustomFactory_1());
     editorCell.addEditorCell(createAlternation_0());
@@ -104,13 +103,6 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
     editorCell.addEditorCell(createRefNodeList_0());
     editorCell.addEditorCell(createConstant_2());
     return editorCell;
-  }
-  private boolean _StyleParameter_QueryFunction_hq0mv1_a0a0() {
-    final int THRESHOLD_FOR_NEW_LINES = 3;
-    return SNodeOperations.isInstanceOf(SNodeOperations.getParent(getNode()), CONCEPTS.ListLiteral$zq) && (ListSequence.fromList(SLinkOperations.getChildren(getNode(), LINKS.elements$_r5J)).count() > THRESHOLD_FOR_NEW_LINES);
-  }
-  private boolean _StyleParameter_QueryFunction_hq0mv1_a1a0() {
-    return SNodeOperations.isInstanceOf(SNodeOperations.getParent(getNode()), CONCEPTS.ListLiteral$zq);
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
 
@@ -357,6 +349,7 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
     Style style = new StyleImpl();
     style.set(StyleAttributes.PUNCTUATION_LEFT, true);
     style.set(StyleAttributes.PUNCTUATION_RIGHT, true);
+    style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-after"), true);
     editorCell.getStyle().putAll(style);
     editorCell.setDefaultText("");
     return editorCell;
@@ -448,6 +441,7 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
       style.set(StyleAttributes.PUNCTUATION_LEFT, true);
       style.set(StyleAttributes.INDENT_LAYOUT_NO_WRAP, true);
       style.set(StyleAttributes.INDENT_LAYOUT_NEW_LINE, _StyleParameter_QueryFunction_hq0mv1_a1a3a0(prevNode, nextNode));
+      style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-after"), true);
       editorCell.getStyle().putAll(style);
       editorCell.setAction(CellActionType.DELETE, new CellAction_DeleteNode(prevNode, CellAction_DeleteNode.DeleteDirection.FORWARD));
       editorCell.setAction(CellActionType.BACKSPACE, new CellAction_DeleteNode(prevNode, CellAction_DeleteNode.DeleteDirection.BACKWARD));
@@ -478,6 +472,7 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
     Style style = new StyleImpl();
     style.set(StyleAttributes.PUNCTUATION_LEFT, true);
     style.set(StyleAttributes.INDENT_LAYOUT_ON_NEW_LINE, _StyleParameter_QueryFunction_hq0mv1_a1e0a());
+    style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-closing"), true);
     editorCell.getStyle().putAll(style);
     editorCell.setDefaultText("");
     return editorCell;
@@ -485,21 +480,14 @@ import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
   private boolean _StyleParameter_QueryFunction_hq0mv1_a1e0a() {
     return (boolean) ListLiteral__BehaviorDescriptor.isVerticalLayout_id1wpDbQfWl5W.invoke(getNode());
   }
-  private boolean _StyleParameter_QueryFunction_hq0mv1_a0a() {
-    final int THRESHOLD_FOR_NEW_LINES = 3;
-    return SNodeOperations.isInstanceOf(SNodeOperations.getParent(getNode()), CONCEPTS.ListLiteral$zq) && (ListSequence.fromList(SLinkOperations.getChildren(getNode(), LINKS.elements$_r5J)).count() > THRESHOLD_FOR_NEW_LINES);
-  }
-  private boolean _StyleParameter_QueryFunction_hq0mv1_a1a() {
-    return SNodeOperations.isInstanceOf(SNodeOperations.getParent(getNode()), CONCEPTS.ListLiteral$zq);
-  }
 
   private static final class CONCEPTS {
-    /*package*/ static final SConcept ListLiteral$zq = MetaAdapterFactory.getConcept(0x2f7e2e356e744c43L, 0x9fa52465d68f5996L, 0x68d69d36ba497ed7L, "org.iets3.core.expr.collections.structure.ListLiteral");
     /*package*/ static final SConcept Expression$D_ = MetaAdapterFactory.getConcept(0xcfaa4966b7d54b69L, 0xb66a309a6e1a7290L, 0x670d5e92f854a047L, "org.iets3.core.expr.base.structure.Expression");
+    /*package*/ static final SConcept ListLiteral$zq = MetaAdapterFactory.getConcept(0x2f7e2e356e744c43L, 0x9fa52465d68f5996L, 0x68d69d36ba497ed7L, "org.iets3.core.expr.collections.structure.ListLiteral");
   }
 
   private static final class LINKS {
-    /*package*/ static final SContainmentLink elements$_r5J = MetaAdapterFactory.getContainmentLink(0x2f7e2e356e744c43L, 0x9fa52465d68f5996L, 0x68d69d36ba497ed7L, 0x68d69d36ba497ed8L, "elements");
     /*package*/ static final SContainmentLink typeConstraint$BQ$W = MetaAdapterFactory.getContainmentLink(0x2f7e2e356e744c43L, 0x9fa52465d68f5996L, 0x68d69d36ba497ed7L, 0x78a93d5e5aeb45b9L, "typeConstraint");
+    /*package*/ static final SContainmentLink elements$_r5J = MetaAdapterFactory.getContainmentLink(0x2f7e2e356e744c43L, 0x9fa52465d68f5996L, 0x68d69d36ba497ed7L, 0x68d69d36ba497ed8L, "elements");
   }
 }

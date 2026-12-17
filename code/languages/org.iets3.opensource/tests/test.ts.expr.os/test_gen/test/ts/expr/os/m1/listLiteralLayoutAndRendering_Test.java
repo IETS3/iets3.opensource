@@ -50,7 +50,7 @@ public class listLiteralLayoutAndRendering_Test extends BaseTransformationTest {
         Assert.assertTrue("explicit flag", (boolean) ListLiteral__BehaviorDescriptor.isVerticalLayout_id1wpDbQfWl5W.invoke(getAnnotatedNode("forcedVertical")));
         Assert.assertTrue("big expression element", (boolean) ListLiteral__BehaviorDescriptor.isVerticalLayout_id1wpDbQfWl5W.invoke(getAnnotatedNode("withBigElement")));
         Assert.assertTrue("documented element", (boolean) ListLiteral__BehaviorDescriptor.isVerticalLayout_id1wpDbQfWl5W.invoke(getAnnotatedNode("withDocComment")));
-        Assert.assertTrue("longer than 80 characters", (boolean) ListLiteral__BehaviorDescriptor.isVerticalLayout_id1wpDbQfWl5W.invoke(getAnnotatedNode("longList")));
+        Assert.assertFalse("a long list is broken by the indent layout", (boolean) ListLiteral__BehaviorDescriptor.isVerticalLayout_id1wpDbQfWl5W.invoke(getAnnotatedNode("longList")));
       });
     }
     public void test_testRenderReadable() throws Exception {
