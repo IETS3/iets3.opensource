@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class QuantityNeutral_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new QuantityNeutral_EditorBuilder_a(editorContext, node).createCell();
+    return new QuantityNeutral_EditorBuilder(editorContext, node).createCell();
   }
 }

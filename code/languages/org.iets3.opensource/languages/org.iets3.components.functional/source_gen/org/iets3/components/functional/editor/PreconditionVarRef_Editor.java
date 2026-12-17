@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PreconditionVarRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PreconditionVarRef_EditorBuilder_a(editorContext, node).createCell();
+    return new PreconditionVarRef_EditorBuilder(editorContext, node).createCell();
   }
 }

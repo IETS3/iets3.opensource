@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ValidateStringExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ValidateStringExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new ValidateStringExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

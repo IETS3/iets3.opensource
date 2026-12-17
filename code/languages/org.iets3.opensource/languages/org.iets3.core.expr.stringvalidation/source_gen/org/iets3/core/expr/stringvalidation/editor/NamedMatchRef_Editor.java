@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NamedMatchRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NamedMatchRef_EditorBuilder_a(editorContext, node).createCell();
+    return new NamedMatchRef_EditorBuilder(editorContext, node).createCell();
   }
 }

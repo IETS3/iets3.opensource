@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class QuoteExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new QuoteExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new QuoteExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

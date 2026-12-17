@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AlgebraicTerm_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AlgebraicTerm_EditorBuilder_a(editorContext, node).createCell();
+    return new AlgebraicTerm_EditorBuilder(editorContext, node).createCell();
   }
 }

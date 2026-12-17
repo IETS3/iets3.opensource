@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:7591ae30-d0f3-454a-9b06-803d6575e260(org.iets3.core.expr.simpleTypes.tests.editor)/1360296727230433997">
     <file name="RandomVectorProducer_Editor.java">
-      <node id="1360296727230433997" at="11,79,12,86" concept="6" />
+      <node id="1360296727230433997" at="11,79,12,84" concept="6" />
       <node id="1360296727230433997" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1360296727230433997" at="11,79,12,86" />
+      <scope id="1360296727230433997" at="11,79,12,84" />
       <scope id="1360296727230433997" at="11,0,14,0">
         <var name="editorContext" id="1360296727230433997" />
         <var name="node" id="1360296727230433997" />
       </scope>
       <unit id="1360296727230433997" at="10,0,15,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_Editor" />
     </file>
-    <file name="RandomVectorProducer_EditorBuilder_a.java">
-      <node id="1360296727230433997" at="42,100,43,19" concept="8" />
+    <file name="RandomVectorProducer_EditorBuilder.java">
+      <node id="1360296727230433997" at="42,98,43,19" concept="8" />
       <node id="1360296727230433997" at="43,19,44,18" concept="1" />
       <node id="1360296727230433997" at="49,26,50,18" concept="6" />
       <node id="1360296727230433997" at="53,39,54,32" concept="6" />
@@ -87,7 +87,7 @@
       <node id="1790111001741135976" at="76,0,78,0" concept="0" trace="ReplaceWith_TestDataProducer_cellMenu_uqlgxm_a0a0#()V" />
       <node id="1360296727230433997" at="53,0,56,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="1790111001741135976" at="78,0,81,0" concept="4" trace="getReplacementConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="1360296727230433997" at="42,0,46,0" concept="0" trace="RandomVectorProducer_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1360296727230433997" at="42,0,46,0" concept="0" trace="RandomVectorProducer_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1790111001741135976" at="81,0,85,0" concept="4" trace="createEditorMenuDescriptor#(Ljetbrains/mps/nodeEditor/cellMenu/CellContext;Ljetbrains/mps/openapi/editor/EditorContext;)Ljetbrains/mps/openapi/editor/menus/EditorMenuDescriptor;" />
       <node id="1360296727230433997" at="47,0,52,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1360296727230434096" at="97,208,102,24" concept="3" />
@@ -106,7 +106,7 @@
       <scope id="1790111001741135976" at="82,117,83,237" />
       <scope id="1360296727230434096" at="103,15,104,40" />
       <scope id="5046167311257675141" at="130,15,131,40" />
-      <scope id="1360296727230433997" at="42,100,44,18" />
+      <scope id="1360296727230433997" at="42,98,44,18" />
       <scope id="1790111001741135976" at="76,0,78,0" />
       <scope id="1360296727230434096" at="98,74,100,145">
         <var name="manager" id="1360296727230434096" />
@@ -153,25 +153,25 @@
       <scope id="5046167311257675141" at="113,41,132,5" />
       <scope id="1360296727230434096" at="86,0,107,0" />
       <scope id="5046167311257675141" at="113,0,134,0" />
-      <unit id="1360296727230433997" at="135,0,139,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_EditorBuilder_a$CONCEPTS" />
-      <unit id="1360296727230433997" at="140,0,144,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_EditorBuilder_a$PROPS" />
-      <unit id="1790111001741135976" at="75,0,86,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_EditorBuilder_a$ReplaceWith_TestDataProducer_cellMenu_uqlgxm_a0a0" />
-      <unit id="1360296727230433997" at="38,0,145,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_EditorBuilder_a" />
+      <unit id="1360296727230433997" at="135,0,139,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_EditorBuilder$CONCEPTS" />
+      <unit id="1360296727230433997" at="140,0,144,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_EditorBuilder$PROPS" />
+      <unit id="1790111001741135976" at="75,0,86,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_EditorBuilder$ReplaceWith_TestDataProducer_cellMenu_uqlgxm_a0a0" />
+      <unit id="1360296727230433997" at="38,0,145,0" name="org.iets3.core.expr.simpleTypes.tests.editor.RandomVectorProducer_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:7591ae30-d0f3-454a-9b06-803d6575e260(org.iets3.core.expr.simpleTypes.tests.editor)/543046448977223676">
     <file name="EqClassProducer_Editor.java">
-      <node id="543046448977223676" at="11,79,12,81" concept="6" />
+      <node id="543046448977223676" at="11,79,12,79" concept="6" />
       <node id="543046448977223676" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="543046448977223676" at="11,79,12,81" />
+      <scope id="543046448977223676" at="11,79,12,79" />
       <scope id="543046448977223676" at="11,0,14,0">
         <var name="editorContext" id="543046448977223676" />
         <var name="node" id="543046448977223676" />
       </scope>
       <unit id="543046448977223676" at="10,0,15,0" name="org.iets3.core.expr.simpleTypes.tests.editor.EqClassProducer_Editor" />
     </file>
-    <file name="EqClassProducer_EditorBuilder_a.java">
-      <node id="543046448977223676" at="18,95,19,19" concept="8" />
+    <file name="EqClassProducer_EditorBuilder.java">
+      <node id="543046448977223676" at="18,93,19,19" concept="8" />
       <node id="543046448977223676" at="19,19,20,18" concept="1" />
       <node id="543046448977223676" at="25,26,26,18" concept="6" />
       <node id="543046448977223676" at="29,39,30,32" concept="6" />
@@ -187,13 +187,13 @@
       <node id="543046448977223689" at="44,34,45,22" concept="6" />
       <node id="543046448977223676" at="15,0,17,0" concept="2" trace="myNode" />
       <node id="543046448977223676" at="29,0,32,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="543046448977223676" at="18,0,22,0" concept="0" trace="EqClassProducer_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="543046448977223676" at="18,0,22,0" concept="0" trace="EqClassProducer_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="543046448977223676" at="23,0,28,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="543046448977223689" at="41,0,47,0" concept="4" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="543046448977223676" at="33,0,41,0" concept="4" trace="createCollection_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="543046448977223676" at="25,26,26,18" />
       <scope id="543046448977223676" at="29,39,30,32" />
-      <scope id="543046448977223676" at="18,95,20,18" />
+      <scope id="543046448977223676" at="18,93,20,18" />
       <scope id="543046448977223676" at="29,0,32,0" />
       <scope id="543046448977223676" at="18,0,22,0">
         <var name="context" id="543046448977223676" />
@@ -208,7 +208,7 @@
       </scope>
       <scope id="543046448977223689" at="41,0,47,0" />
       <scope id="543046448977223676" at="33,0,41,0" />
-      <unit id="543046448977223676" at="14,0,48,0" name="org.iets3.core.expr.simpleTypes.tests.editor.EqClassProducer_EditorBuilder_a" />
+      <unit id="543046448977223676" at="14,0,48,0" name="org.iets3.core.expr.simpleTypes.tests.editor.EqClassProducer_EditorBuilder" />
     </file>
   </root>
 </debug-info>

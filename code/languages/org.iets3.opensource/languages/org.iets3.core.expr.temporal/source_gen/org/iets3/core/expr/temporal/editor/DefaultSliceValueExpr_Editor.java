@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class DefaultSliceValueExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new DefaultSliceValueExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new DefaultSliceValueExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

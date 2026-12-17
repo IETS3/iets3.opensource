@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class UpdateCurrencyCheck_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new UpdateCurrencyCheck_EditorBuilder_a(editorContext, node).createCell();
+    return new UpdateCurrencyCheck_EditorBuilder(editorContext, node).createCell();
   }
 }

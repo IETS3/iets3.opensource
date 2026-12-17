@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ExtendsClause_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ExtendsClause_EditorBuilder_a(editorContext, node).createCell();
+    return new ExtendsClause_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class IComputedValueAttribute_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new IComputedValueAttribute_EditorBuilder_a(editorContext, node).createCell();
+    return new IComputedValueAttribute_EditorBuilder(editorContext, node).createCell();
   }
 }

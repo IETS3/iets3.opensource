@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ProcessType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ProcessType_EditorBuilder_a(editorContext, node).createCell();
+    return new ProcessType_EditorBuilder(editorContext, node).createCell();
   }
 }

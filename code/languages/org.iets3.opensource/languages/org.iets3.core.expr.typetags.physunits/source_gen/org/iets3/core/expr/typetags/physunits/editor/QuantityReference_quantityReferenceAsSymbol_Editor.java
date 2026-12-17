@@ -18,6 +18,6 @@ public class QuantityReference_quantityReferenceAsSymbol_Editor extends DefaultN
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new QuantityReference_quantityReferenceAsSymbol_EditorBuilder_a(editorContext, node).createCell();
+    return new QuantityReference_quantityReferenceAsSymbol_EditorBuilder(editorContext, node).createCell();
   }
 }

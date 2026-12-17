@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class LookupTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new LookupTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new LookupTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

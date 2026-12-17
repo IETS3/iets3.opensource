@@ -18,6 +18,6 @@ public class AssertTestItem_tooltipHint_j7kohs_a0h0a_Editor extends DefaultNodeE
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AssertTestItem_tooltipHint_j7kohs_a0h0a_EditorBuilder_a(editorContext, node).createCell();
+    return new AssertTestItem_tooltipHint_j7kohs_a0h0a_EditorBuilder(editorContext, node).createCell();
   }
 }

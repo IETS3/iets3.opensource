@@ -16,6 +16,6 @@ public class OpAlias implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new OpAlias_ComponentBuilder_a(editorContext, node).createCell();
+    return new OpAlias_ComponentBuilder(editorContext, node).createCell();
   }
 }
