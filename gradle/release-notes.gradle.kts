@@ -1,16 +1,18 @@
 // Release notes for every version published from master / maintenance/*, see CONTRIBUTING.md and cliff.toml.
 //
-//   generateReleaseNotes   build/release-notes/RELEASE-NOTES.md for the range "previous published version of this
-//                          line" .. HEAD; packed into the artifact ZIP (org.iets3.opensource/RELEASE-NOTES.md)
-//   createGitHubRelease    GitHub pre-release with tag = version and the notes as body, after publishing
+//   generateReleaseNotes   build/release-notes/RELEASE-NOTES.md for the range "previous version of this line with a
+//                          GitHub release" .. HEAD; packed into the artifact ZIP (org.iets3.opensource/RELEASE-NOTES.md)
+//   createGitHubRelease    (build.gradle.kts) GitHub pre-release with tag = version and the notes as body, after
+//                          publishing
 //
 // Runs on CI only. Other CI builds (feature branches) create the notes as a dry run (TeamCity artifact only).
 // Locally: ./gradlew generateReleaseNotes -PreleaseNotes.line=2024.1 [-PreleaseNotes.from=<rev>]
-// Failures never fail the build (warning only).
+// Generation failures never fail the build (warning only), except a git-cliff checksum mismatch.
 //
-// Inputs: project property `github.token` (also used for the nightly releases) or env GITHUB_TOKEN for the PR
-// texts and the GitHub release; the public Nexus metadata to find the previous published version (fallback: the
-// GitHub releases, then the last 20 merges).
+// Inputs: project property `github.token` (also used for the nightly releases; put it into ~/.gradle/gradle.properties
+// rather than on the command line) for the PR texts; the release tags of origin to find the previous version with a
+// GitHub release (fallback: the versions in the itemis Maven repository, then the last 20 merges); git-cliff from its
+// GitHub releases (Ivy repository in build.gradle.kts).
 
 import java.net.URI
 import java.net.http.HttpClient
@@ -19,8 +21,12 @@ import java.net.http.HttpResponse
 import java.security.MessageDigest
 import java.time.Duration
 
-val rnRepoSlug = "IETS3/iets3.opensource"
-val rnMetadataUrl = "https://artifacts.itemis.cloud/repository/maven-mps/org/iets3/opensource/maven-metadata.xml"
+val ciBuild = rootProject.extra["ciBuild"] as Boolean
+val githubRepository = rootProject.extra["githubRepository"] as String
+val itemisMavenRepository = rootProject.extra["itemisMavenRepository"] as String
+
+val rnMetadataUrl = itemisMavenRepository.trimEnd('/') + "/" + group.toString().replace('.', '/') + "/" +
+    project.name + "/maven-metadata.xml"
 val rnGitCliffVersion: String = extensions.getByType<VersionCatalogsExtension>().named("libs")
     .findVersion("gitCliff").get().requiredVersion
 // SHA-512 of the release archives (the .sha512 files of https://github.com/orhun/git-cliff/releases), per version.
@@ -39,18 +45,39 @@ val rnGitCliffChecksums = mapOf(
 )
 
 val rnRootDir: File = rootDir
-val rnOnCi = project.hasProperty("forceCI") || project.hasProperty("teamcity")
 val rnOnTeamCity = project.hasProperty("teamcity")
 val rnVersion = project.version.toString()
 val rnNotesDir: File = layout.buildDirectory.dir("release-notes").get().asFile
 val rnNotesFile = rnNotesDir.resolve("RELEASE-NOTES.md")
 val rnToolsDir: File = layout.buildDirectory.dir("tools/git-cliff-$rnGitCliffVersion").get().asFile
-val rnToken: String? = (findProperty("github.token")?.toString() ?: System.getenv("GITHUB_TOKEN"))
-    ?.takeIf { it.isNotBlank() && it != "null" }
+val rnToken: String? = findProperty("github.token")?.toString()?.takeIf { it.isNotBlank() && it != "null" }
 
 // A version published from master / maintenance/*, e.g. 2025.1.11651.18f9299 or 9999.9.11705.b860dea
 val rnLineRelease = Regex("""^(\d{4}\.\d+)\.\d+\.[0-9a-f]{7,40}$""").find(rnVersion)
-val rnIsLineRelease = rnOnCi && rnLineRelease != null
+val rnIsLineRelease = ciBuild && rnLineRelease != null
+
+// for createGitHubRelease in build.gradle.kts
+extra.set("releaseNotesFile", rnNotesFile)
+extra.set("isLineRelease", rnIsLineRelease)
+
+val onWindows = System.getProperty("os.name").startsWith("Windows")
+val rnGitCliffTarget = run {
+    val arch = if (System.getProperty("os.arch").lowercase() in listOf("aarch64", "arm64")) "aarch64" else "x86_64"
+    when {
+        onWindows -> "x86_64-pc-windows-msvc"
+        System.getProperty("os.name").startsWith("Mac") -> "$arch-apple-darwin"
+        else -> "$arch-unknown-linux-gnu"
+    }
+}
+val rnGitCliffArchiveExtension = if (onWindows) "zip" else "tar.gz"
+
+val gitCliff = configurations.create("gitCliff") {
+    isTransitive = false
+}
+dependencies {
+    gitCliff("orhun:git-cliff:$rnGitCliffVersion:$rnGitCliffTarget@$rnGitCliffArchiveExtension")
+}
+
 val rnLine: String? = findProperty("releaseNotes.line")?.toString()
     ?: rnLineRelease?.groupValues?.get(1)
     ?: Regex("""(\d{4}\.\d+)\.\d+\.[0-9a-f]{7,40}(-SNAPSHOT)?$""").find(rnVersion)?.groupValues?.get(1)
@@ -104,36 +131,30 @@ fun rnTomlReplacement(text: String): String = buildString {
     append('"')
 }
 
+/**
+ * git-cliff from the Gradle cache (configuration `gitCliff`), checked against [rnGitCliffChecksums] on every run and
+ * unpacked once. Unpacked into a temporary directory first, so an interrupted run leaves no half-written binary.
+ */
 fun rnGitCliffExecutable(): File {
     findProperty("releaseNotes.gitCliff")?.toString()?.let { return File(it) }
-    val os = System.getProperty("os.name").lowercase()
-    val arch = if (System.getProperty("os.arch").lowercase() in listOf("aarch64", "arm64")) "aarch64" else "x86_64"
-    val target = when {
-        os.contains("win") -> "x86_64-pc-windows-msvc"
-        os.contains("mac") -> "$arch-apple-darwin"
-        else -> "$arch-unknown-linux-gnu"
-    }
-    val executable = rnToolsDir.resolve("git-cliff-$rnGitCliffVersion/git-cliff" + if (os.contains("win")) ".exe" else "")
-    if (executable.isFile) return executable
-
-    val archiveName = "git-cliff-$rnGitCliffVersion-$target." + if (os.contains("win")) "zip" else "tar.gz"
-    val url = "https://github.com/orhun/git-cliff/releases/download/v$rnGitCliffVersion/$archiveName"
-    rnToolsDir.mkdirs()
-    val archive = rnToolsDir.resolve(archiveName)
-    val response = rnHttp.send(HttpRequest.newBuilder(URI.create(url)).timeout(Duration.ofMinutes(2)).build(),
-        HttpResponse.BodyHandlers.ofFile(archive.toPath()))
-    if (response.statusCode() != 200) throw GradleException("download of $url failed: HTTP ${response.statusCode()}")
+    val archive = gitCliff.singleFile
     val actual = MessageDigest.getInstance("SHA-512").digest(archive.readBytes()).joinToString("") { "%02x".format(it) }
-    if (actual != rnGitCliffChecksums[target]) {
-        archive.delete()
-        throw RnChecksumMismatch("checksum of $archiveName does not match gradle/release-notes.gradle.kts; " +
+    if (actual != rnGitCliffChecksums[rnGitCliffTarget]) {
+        throw RnChecksumMismatch("checksum of ${archive.name} does not match gradle/release-notes.gradle.kts; " +
             "update the checksums when changing gitCliff in libs.versions.toml")
     }
+    val relativePath = "git-cliff-$rnGitCliffVersion/git-cliff" + if (onWindows) ".exe" else ""
+    val executable = rnToolsDir.resolve(relativePath)
+    if (executable.isFile) return executable
+
+    val unpacked = rnToolsDir.resolveSibling(rnToolsDir.name + ".tmp")
+    delete(unpacked, rnToolsDir)
     copy {
-        from(if (archiveName.endsWith(".zip")) zipTree(archive) else tarTree(archive))
-        into(rnToolsDir)
+        from(if (onWindows) zipTree(archive) else tarTree(archive))
+        into(unpacked)
     }
-    executable.setExecutable(true)
+    unpacked.resolve(relativePath).setExecutable(true)
+    if (!unpacked.renameTo(rnToolsDir)) throw GradleException("cannot move $unpacked to $rnToolsDir")
     return executable
 }
 
@@ -147,11 +168,13 @@ class RnChecksumMismatch(message: String) : GradleException(message)
 fun rnEnsureHistory() {
     if (rnRun("git", "rev-parse", "--is-shallow-repository").trim() != "true") return
     logger.lifecycle("Release notes: shallow clone, fetching the commit history from origin (commits only)")
+    val ownFilter = runCatching { rnRun("git", "config", "--get", "remote.origin.partialclonefilter") }.isFailure
     rnRun("git", "fetch", "--quiet", "--no-tags", "--unshallow", "--filter=tree:0", "origin",
         rnRun("git", "rev-parse", "HEAD").trim())
     // The fetch makes origin a promisor remote with this filter; without unsetting it, later fetches in a reused
     // checkout directory (TeamCity agents) would also skip trees. promisor=true stays, missing objects remain fetchable.
-    runCatching { rnRun("git", "config", "--unset", "remote.origin.partialclonefilter") }
+    // A filter that was configured before (e.g. a developer's blob:none clone) is left alone.
+    if (ownFilter) runCatching { rnRun("git", "config", "--unset", "remote.origin.partialclonefilter") }
 }
 
 data class RnStart(val commit: String, val version: String?)
@@ -165,43 +188,25 @@ fun rnNexusVersions(line: String): Map<String, String> {
 }
 
 /**
- * Fallback for [rnNexusVersions]: the GitHub releases of a line, i.e. the pre-releases of createGitHubRelease
- * (tag = version) and the nightly releases (tag = nightly-<version>). Newest first, at most 1000.
+ * Versions of a line that have a GitHub release, as commit -> version: the tags created by createGitHubRelease
+ * (tag = version, e.g. 2024.1.11838.0cee195; not the nightly-* tags).
  */
-fun rnGitHubReleaseVersions(line: String, token: String?): Map<String, String> {
-    val pattern = Regex("""^(?:nightly-)?(${Regex.escape(line)}\.\d+\.([0-9a-f]{7,40}))$""")
-    val versions = linkedMapOf<String, String>()
-    for (page in 1..10) {
-        val url = "https://api.github.com/repos/$rnRepoSlug/releases?per_page=100&page=$page"
-        val response = rnGet(url, token)
-        if (response.statusCode() != 200) throw GradleException("$url: HTTP ${response.statusCode()}")
-        val releases = groovy.json.JsonSlurper().parseText(response.body()) as List<*>
-        releases.filterIsInstance<Map<*, *>>().filter { it["draft"] != true }.forEach { release ->
-            pattern.find(release["tag_name"]?.toString().orEmpty())
-                ?.let { versions.putIfAbsent(it.groupValues[2], it.groupValues[1]) }
-        }
-        if (releases.size < 100) break
-    }
-    return versions
+fun rnReleaseTagVersions(line: String): Map<String, String> {
+    val pattern = Regex("""^([0-9a-f]{40})\trefs/tags/(${Regex.escape(line)}\.\d+\.[0-9a-f]{7,40})(\^\{\})?$""")
+    val versions = mutableMapOf<String, String>()
+    // annotated tags: the peeled line (^{}) names the commit and overrides the tag object
+    rnRun("git", "ls-remote", "--tags", "origin", "refs/tags/$line.*").lines().mapNotNull { pattern.find(it.trim()) }
+        .sortedBy { it.groupValues[3] }
+        .forEach { versions[it.groupValues[2]] = it.groupValues[1] }
+    return versions.entries.associate { (version, commit) -> commit to version }
 }
 
 /**
- * First commit on the first-parent path before HEAD that has a published version of the same line.
- * Published versions come from Nexus, or from the GitHub releases if Nexus is not reachable.
+ * First commit on the first-parent path before HEAD that has a version in [published] (commit hash or its prefix ->
+ * version).
  */
-fun rnFindStart(line: String): RnStart? {
-    findProperty("releaseNotes.from")?.toString()?.let { return RnStart(rnRun("git", "rev-parse", it).trim(), null) }
-    val published = try {
-        rnNexusVersions(line)
-    } catch (e: Exception) {
-        rnWarn("Nexus not reachable (${e.message ?: e.javaClass.simpleName}), using the GitHub releases to find the previous version")
-        try {
-            rnGitHubReleaseVersions(line, rnToken)
-        } catch (e2: Exception) {
-            rnWarn("GitHub releases not reachable (${e2.message ?: e2.javaClass.simpleName})")
-            return null
-        }
-    }
+fun rnFirstPublished(published: Map<String, String>): RnStart? {
+    if (published.isEmpty()) return null
     val candidates = rnRun("git", "rev-list", "--first-parent", "--max-count=5000", "HEAD^").lines().filter { it.isNotBlank() }
     for (commit in candidates) {
         val hash = published.keys.firstOrNull { commit.startsWith(it) } ?: continue
@@ -210,10 +215,30 @@ fun rnFindStart(line: String): RnStart? {
     return null
 }
 
+/**
+ * The previous version of the same line: the newest one with a GitHub release, so the PRs of a version that was
+ * published without a release (generation or release failed) appear in the next release. Falls back to the
+ * versions in Nexus, e.g. for the first release of a line.
+ */
+fun rnFindStart(line: String): RnStart? {
+    findProperty("releaseNotes.from")?.toString()?.let { return RnStart(rnRun("git", "rev-parse", it).trim(), null) }
+    try {
+        rnFirstPublished(rnReleaseTagVersions(line))?.let { return it }
+    } catch (e: Exception) {
+        rnWarn("release tags not readable (${e.message?.lines()?.firstOrNull() ?: e.javaClass.simpleName}), using Nexus")
+    }
+    return try {
+        rnFirstPublished(rnNexusVersions(line))
+    } catch (e: Exception) {
+        rnWarn("Nexus not reachable (${e.message ?: e.javaClass.simpleName})")
+        null
+    }
+}
+
 /** git-cliff preprocessors that replace the merge commit text of each PR by the PR title and description. */
 fun rnPrPreprocessors(range: String, token: String?): List<String> {
     if (token == null) {
-        rnWarn("no GitHub token (property github.token / env GITHUB_TOKEN), using the merge commit texts")
+        rnWarn("no GitHub token (property github.token), using the merge commit texts")
         return emptyList()
     }
     val oldFormat = Regex("""^Merge pull request #(\d+) from """)
@@ -224,7 +249,7 @@ fun rnPrPreprocessors(range: String, token: String?): List<String> {
         val old = oldFormat.find(subject)
         val number = (old ?: newFormat.find(subject))?.groupValues?.get(1) ?: continue
         val response = try {
-            rnGet("https://api.github.com/repos/$rnRepoSlug/pulls/$number", token)
+            rnGet("https://api.github.com/repos/$githubRepository/pulls/$number", token)
         } catch (e: java.io.IOException) {
             // one network failure: use the merge commit texts for this and all remaining PRs
             rnWarn("GitHub API not reachable (${e.message ?: e.javaClass.simpleName}), using the merge commit texts")
@@ -273,7 +298,10 @@ fun rnDependencies(start: String?): String {
 val generateReleaseNotes = tasks.register("generateReleaseNotes") {
     group = "publishing"
     description = "Generates build/release-notes/RELEASE-NOTES.md since the previous published version of this line."
-    onlyIf("CI build or -PreleaseNotes.line set") { rnOnCi || project.hasProperty("releaseNotes.line") }
+    onlyIf("CI build or -PreleaseNotes.line set") { ciBuild || project.hasProperty("releaseNotes.line") }
+    // depends on the published versions and the PR texts, never up to date
+    outputs.file(rnNotesFile)
+    outputs.upToDateWhen { false }
     doLast {
         try {
             val line = rnLine ?: run {
@@ -282,6 +310,8 @@ val generateReleaseNotes = tasks.register("generateReleaseNotes") {
             }
             rnNotesDir.mkdirs()
             rnNotesFile.delete()
+            // first, so a git-cliff update without new checksums fails the build before any soft-failing step
+            val gitCliffExecutable = rnGitCliffExecutable()
             rnEnsureHistory()
             val start = rnFindStart(line)
             val range: String
@@ -304,7 +334,7 @@ val generateReleaseNotes = tasks.register("generateReleaseNotes") {
             ciConfig.writeText(config.replaceFirst(marker, (listOf(marker) + rules).joinToString("\n")))
 
             val title = if (rnIsLineRelease) "iets3.opensource $rnVersion" else "iets3.opensource $rnVersion (dry run)"
-            rnRun(rnGitCliffExecutable().absolutePath, "--config", ciConfig.absolutePath,
+            rnRun(gitCliffExecutable.absolutePath, "--config", ciConfig.absolutePath,
                 "--output", rnNotesFile.absolutePath, range,
                 env = mapOf("RN_TITLE" to title, "RN_INTRO" to intro, "RN_DEPENDENCIES" to rnDependencies(start?.commit)))
             // git-cliff writes nothing if every commit of the range is skipped (e.g. only cascade PRs)
@@ -321,53 +351,12 @@ val generateReleaseNotes = tasks.register("generateReleaseNotes") {
 }
 
 tasks.named<Zip>("packageLanguages") {
-    if (rnOnCi) dependsOn(generateReleaseNotes)
-    // only versions published from master / maintenance/* ship the notes
+    // CI builds of other branches still generate the notes (dry run, TeamCity artifact)
+    if (ciBuild) dependsOn(generateReleaseNotes)
+    // only versions published from master / maintenance/* ship the notes; skipped if the generation failed
     if (rnIsLineRelease) {
-        from(rnNotesDir) {
-            include(rnNotesFile.name)
+        from(generateReleaseNotes) {
             into("org.iets3.opensource")
         }
     }
 }
-
-val createGitHubRelease = tasks.register("createGitHubRelease") {
-    group = "publishing"
-    description = "Creates a GitHub pre-release with tag = version and the release notes as body."
-    onlyIf("version published from master / maintenance/*") { rnIsLineRelease }
-    onlyIf("publishing succeeded") {
-        val publications = tasks.withType<PublishToMavenRepository>().filter { it.state.executed }
-        publications.isNotEmpty() && publications.all { it.state.failure == null }
-    }
-    doLast {
-        try {
-            val token = rnToken ?: throw GradleException("no GitHub token (property github.token / env GITHUB_TOKEN)")
-            if (!rnNotesFile.isFile) throw GradleException("$rnNotesFile missing")
-            // GitHub limits the body to 125000 characters
-            val notes = rnNotesFile.readText().let { if (it.length > 120_000) it.take(120_000) + "\n\n(truncated)" else it }
-            val payload = groovy.json.JsonOutput.toJson(mapOf(
-                "tag_name" to rnVersion,
-                "target_commitish" to rnRun("git", "rev-parse", "HEAD").trim(),
-                "name" to rnVersion,
-                "body" to notes,
-                "prerelease" to true,
-                "make_latest" to "false",
-            ))
-            val request = HttpRequest.newBuilder(URI.create("https://api.github.com/repos/$rnRepoSlug/releases"))
-                .timeout(Duration.ofSeconds(60))
-                .header("Accept", "application/vnd.github+json")
-                .header("Authorization", "Bearer $token")
-                .POST(HttpRequest.BodyPublishers.ofString(payload)).build()
-            val response = rnHttp.send(request, HttpResponse.BodyHandlers.ofString())
-            when (response.statusCode()) {
-                201 -> logger.lifecycle("GitHub release $rnVersion created")
-                422 -> rnWarn("GitHub release $rnVersion not created (exists already?): ${response.body().take(300)}")
-                else -> throw GradleException("HTTP ${response.statusCode()}: ${response.body().take(300)}")
-            }
-        } catch (e: Exception) {
-            rnWarn("GitHub release not created: ${e.message}")
-        }
-    }
-}
-
-tasks.withType<PublishToMavenRepository>().configureEach { finalizedBy(createGitHubRelease) }
