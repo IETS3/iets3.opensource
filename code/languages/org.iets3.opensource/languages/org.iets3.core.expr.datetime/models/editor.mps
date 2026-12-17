@@ -4,6 +4,7 @@
   <languages>
     <use id="18bc6592-03a6-4e29-a83a-7ff23bde13ba" name="jetbrains.mps.lang.editor" version="15" />
     <use id="9d69e719-78c8-4286-90db-fb19c107d049" name="com.mbeddr.mpsutil.grammarcells" version="2" />
+    <use id="1919c723-b60b-4592-9318-9ce96d91da44" name="de.itemis.mps.editor.celllayout" version="0" />
     <devkit ref="2677cb18-f558-4e33-bc38-a5139cee06dc(jetbrains.mps.devkit.language-design)" />
   </languages>
   <imports>
@@ -29,7 +30,6 @@
         <child id="1233141163694" name="separatorStyle" index="sWeuL" />
       </concept>
       <concept id="1237303669825" name="jetbrains.mps.lang.editor.structure.CellLayout_Indent" flags="nn" index="l2Vlx" />
-      <concept id="1142886811589" name="jetbrains.mps.lang.editor.structure.ConceptFunctionParameter_node" flags="nn" index="pncrf" />
       <concept id="1233148810477" name="jetbrains.mps.lang.editor.structure.InlineStyleDeclaration" flags="ng" index="tppnM" />
       <concept id="1080736578640" name="jetbrains.mps.lang.editor.structure.BaseEditorComponent" flags="ig" index="2wURMF">
         <child id="1080736633877" name="cellModel" index="2wV5jI" />
@@ -54,11 +54,6 @@
       <concept id="3383245079137382180" name="jetbrains.mps.lang.editor.structure.StyleClass" flags="ig" index="14StLt" />
       <concept id="1381004262292414836" name="jetbrains.mps.lang.editor.structure.ICellStyle" flags="ngI" index="1k5N5V">
         <reference id="1381004262292426837" name="parentStyleClass" index="1k5W1q" />
-      </concept>
-      <concept id="3982520150125052579" name="jetbrains.mps.lang.editor.structure.QueryFunction_AttributeStyleParameter" flags="ig" index="3sjG9q" />
-      <concept id="3982520150122341378" name="jetbrains.mps.lang.editor.structure.AttributeStyleClassItem" flags="lg" index="3tD6jV">
-        <reference id="3982520150122346707" name="attribute" index="3tD7wE" />
-        <child id="3982520150122341379" name="query" index="3tD6jU" />
       </concept>
       <concept id="1139848536355" name="jetbrains.mps.lang.editor.structure.CellModel_WithRole" flags="ng" index="1$h60E">
         <reference id="1140103550593" name="relationDeclaration" index="1NtTu8" />
@@ -171,6 +166,14 @@
         <child id="2862331529394260612" name="projection" index="1LiK7o" />
       </concept>
       <concept id="6349233906483558394" name="com.mbeddr.mpsutil.grammarcells.structure.Parameter_wrappedConcept" flags="ng" index="1ZN7lz" />
+    </language>
+    <language id="1919c723-b60b-4592-9318-9ce96d91da44" name="de.itemis.mps.editor.celllayout">
+      <concept id="8151163455374001729" name="de.itemis.mps.editor.celllayout.structure.LineBreakAfterStyle" flags="lg" index="2AE3AS" />
+      <concept id="4682418030829244851" name="de.itemis.mps.editor.celllayout.structure.StringStyle" flags="lg" index="2TzlJg">
+        <property id="1238091709220" name="value" index="1413C4" />
+      </concept>
+      <concept id="7790069501050341621" name="de.itemis.mps.editor.celllayout.structure.LineBreakClosingStyle" flags="lg" index="1_FyC5" />
+      <concept id="6857178512505662418" name="de.itemis.mps.editor.celllayout.structure.LineBreakGroupStyle" flags="lg" index="3CvJLk" />
     </language>
     <language id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel">
       <concept id="2644386474301421077" name="jetbrains.mps.lang.smodel.structure.LinkIdRefExpression" flags="nn" index="359W_D">
@@ -765,15 +768,8 @@
         <node concept="11LMrY" id="1RwPUjzgk2l" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
-        <node concept="3tD6jV" id="2jwXzmjih0x" role="3F10Kt">
-          <ref role="3tD7wE" to="z0fb:2Z1i4cz3n6i" resolve="_line-break-after-group" />
-          <node concept="3sjG9q" id="2jwXzmjih0y" role="3tD6jU">
-            <node concept="3clFbS" id="2jwXzmjih0z" role="2VODD2">
-              <node concept="3clFbF" id="2jwXzmjih0$" role="3cqZAp">
-                <node concept="pncrf" id="2jwXzmjih0_" role="3clFbG" />
-              </node>
-            </node>
-          </node>
+        <node concept="2AE3AS" id="5lAb6HQ1iiq" role="3F10Kt">
+          <property role="VOm3f" value="true" />
         </node>
       </node>
       <node concept="3F2HdR" id="1RwPUjzgk1_" role="3EZMnx">
@@ -787,15 +783,8 @@
           </node>
         </node>
         <node concept="tppnM" id="2jwXzmjih0A" role="sWeuL">
-          <node concept="3tD6jV" id="2jwXzmjih0B" role="3F10Kt">
-            <ref role="3tD7wE" to="z0fb:2Z1i4cz3n6i" resolve="_line-break-after-group" />
-            <node concept="3sjG9q" id="2jwXzmjih0C" role="3tD6jU">
-              <node concept="3clFbS" id="2jwXzmjih0D" role="2VODD2">
-                <node concept="3clFbF" id="2jwXzmjih0E" role="3cqZAp">
-                  <node concept="pncrf" id="2jwXzmjih0F" role="3clFbG" />
-                </node>
-              </node>
-            </node>
+          <node concept="2AE3AS" id="5lAb6HQ1iir" role="3F10Kt">
+            <property role="VOm3f" value="true" />
           </node>
         </node>
       </node>
@@ -804,18 +793,14 @@
         <node concept="11L4FC" id="1RwPUjzgk2d" role="3F10Kt">
           <property role="VOm3f" value="true" />
         </node>
-        <node concept="3tD6jV" id="2jwXzmjih0G" role="3F10Kt">
-          <ref role="3tD7wE" to="z0fb:2Z1i4c$Pkbu" resolve="_line-break-closing-group" />
-          <node concept="3sjG9q" id="2jwXzmjih0H" role="3tD6jU">
-            <node concept="3clFbS" id="2jwXzmjih0I" role="2VODD2">
-              <node concept="3clFbF" id="2jwXzmjih0J" role="3cqZAp">
-                <node concept="pncrf" id="2jwXzmjih0K" role="3clFbG" />
-              </node>
-            </node>
-          </node>
+        <node concept="1_FyC5" id="5lAb6HQ1iis" role="3F10Kt">
+          <property role="VOm3f" value="true" />
         </node>
       </node>
       <node concept="l2Vlx" id="1ASK_HedIy9" role="2iSdaV" />
+      <node concept="3CvJLk" id="5lAb6HQ1iip" role="3F10Kt">
+        <property role="1413C4" value="earliest-latest" />
+      </node>
     </node>
   </node>
   <node concept="24kQdi" id="41xkdV7Z9Bu">

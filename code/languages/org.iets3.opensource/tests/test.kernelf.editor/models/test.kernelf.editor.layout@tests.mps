@@ -3003,7 +3003,7 @@
   </node>
   <node concept="LiM7Y" id="2jwXzmiR7FW">
     <property role="TrG5h" value="layoutElseIfChain" />
-    <property role="3YCmrE" value="In an else-if chain the else sections break first, aligned with the if; the then of the inner if breaks aligned with the inner if" />
+    <property role="3YCmrE" value="In an else-if chain each then and else breaks aligned with the first if, and the values are aligned after the widest keyword, else if" />
     <node concept="1qefOq" id="2jwXzmiR7FX" role="25YQCW">
       <node concept="2zPypq" id="2jwXzmiR7FZ" role="1qenE9">
         <property role="TrG5h" value="grade" />
@@ -3056,22 +3056,19 @@
             <property role="3cmrfH" value="60" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR7Gx" role="37wK5m">
-            <property role="Xl_RC" value="val grade =" />
+            <property role="Xl_RC" value="val grade = if      1000000 &gt; 2000000" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR7Gy" role="37wK5m">
-            <property role="Xl_RC" value="  if 1000000 &gt; 2000000" />
+            <property role="Xl_RC" value="            then    \&quot;first\&quot;" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR7Gz" role="37wK5m">
-            <property role="Xl_RC" value="  then \&quot;first\&quot;" />
+            <property role="Xl_RC" value="            else if 3000000 &gt; 4000000" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR7G$" role="37wK5m">
-            <property role="Xl_RC" value="  else if 3000000 &gt; 4000000" />
+            <property role="Xl_RC" value="            then    \&quot;a second alternative that is long\&quot;" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR7G_" role="37wK5m">
-            <property role="Xl_RC" value="       then \&quot;a second alternative that is long\&quot;" />
-          </node>
-          <node concept="Xl_RD" id="2jwXzmiWz8B" role="37wK5m">
-            <property role="Xl_RC" value="  else \&quot;third\&quot;" />
+            <property role="Xl_RC" value="            else    \&quot;third\&quot;" />
           </node>
         </node>
       </node>
@@ -3161,7 +3158,7 @@
   </node>
   <node concept="LiM7Y" id="2jwXzmiR8Ft">
     <property role="TrG5h" value="layoutIfAlignedWithIf" />
-    <property role="3YCmrE" value="An if expression that is too long breaks before then and else, aligned with the if" />
+    <property role="3YCmrE" value="An if expression that is too long breaks before then and else, aligned with the if, and its values are aligned after the keywords" />
     <node concept="1qefOq" id="2jwXzmiR8Fu" role="25YQCW">
       <node concept="2zPypq" id="2jwXzmiR8Fw" role="1qenE9">
         <property role="TrG5h" value="choice" />
@@ -3199,7 +3196,7 @@
             <property role="3cmrfH" value="60" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR8FQ" role="37wK5m">
-            <property role="Xl_RC" value="val choice = if 1000000 &gt; 2000000" />
+            <property role="Xl_RC" value="val choice = if   1000000 &gt; 2000000" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR8FR" role="37wK5m">
             <property role="Xl_RC" value="             then \&quot;the first alternative\&quot;" />
@@ -3213,7 +3210,7 @@
   </node>
   <node concept="LiM7Y" id="2jwXzmiR93T">
     <property role="TrG5h" value="layoutIfAsOperand" />
-    <property role="3YCmrE" value="An if expression in parentheses breaks aligned with its if" />
+    <property role="3YCmrE" value="An if expression in parentheses breaks aligned with its if, and its values are aligned after the keywords" />
     <node concept="1qefOq" id="2jwXzmiR93U" role="25YQCW">
       <node concept="2zPypq" id="2jwXzmiR93W" role="1qenE9">
         <property role="TrG5h" value="text" />
@@ -3269,7 +3266,7 @@
             <property role="Xl_RC" value="  \&quot;the prefix of the text\&quot;" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR94u" role="37wK5m">
-            <property role="Xl_RC" value="  + (if 1000000 &gt; 2000000" />
+            <property role="Xl_RC" value="  + (if   1000000 &gt; 2000000" />
           </node>
           <node concept="Xl_RD" id="2jwXzmiR94v" role="37wK5m">
             <property role="Xl_RC" value="     then \&quot;the first value\&quot;" />
@@ -6159,6 +6156,82 @@
           </node>
           <node concept="Xl_RD" id="5lAb6HOV_mL" role="37wK5m">
             <property role="Xl_RC" value="}" />
+          </node>
+        </node>
+      </node>
+    </node>
+  </node>
+  <node concept="LiM7Y" id="5lAb6HSyNp6">
+    <property role="TrG5h" value="layoutIfWithBrokenValues" />
+    <property role="3YCmrE" value="The broken lines of the values of an if expression start in the column of the values" />
+    <node concept="1qefOq" id="5lAb6HSyNp7" role="25YQCW">
+      <node concept="2zPypq" id="5lAb6HSyNp9" role="1qenE9">
+        <property role="TrG5h" value="status" />
+        <node concept="39w5ZF" id="5lAb6HSyNpb" role="2lDidJ">
+          <node concept="30deo4" id="5lAb6HSyNpf" role="39w5ZE">
+            <node concept="30d7iD" id="5lAb6HSyNpi" role="30dEsF">
+              <node concept="30bXRB" id="5lAb6HSyNpl" role="30dEsF">
+                <property role="30bXRw" value="1000000000" />
+                <node concept="LIFWc" id="5lAb6HSyNpm" role="lGtFl">
+                  <property role="LIFWd" value="property_value" />
+                  <property role="LIFWa" value="0" />
+                </node>
+              </node>
+              <node concept="30bXRB" id="5lAb6HSyNpn" role="30dEs_">
+                <property role="30bXRw" value="2000000000" />
+              </node>
+            </node>
+            <node concept="30d7iD" id="5lAb6HSyNpo" role="30dEs_">
+              <node concept="30bXRB" id="5lAb6HSyNpr" role="30dEsF">
+                <property role="30bXRw" value="3000000000" />
+              </node>
+              <node concept="30bXRB" id="5lAb6HSyNps" role="30dEs_">
+                <property role="30bXRw" value="4000000000" />
+              </node>
+            </node>
+          </node>
+          <node concept="30dDZf" id="5lAb6HSyNpt" role="39w5ZG">
+            <node concept="30bdrP" id="5lAb6HSyNpw" role="30dEsF">
+              <property role="30bdrQ" value="the first part of the text" />
+            </node>
+            <node concept="30bdrP" id="5lAb6HSyNpx" role="30dEs_">
+              <property role="30bdrQ" value="the second part" />
+            </node>
+          </node>
+          <node concept="pf3Wd" id="5lAb6HSyNpy" role="pf3W8">
+            <node concept="30bdrP" id="5lAb6HSyNp$" role="2lDidJ">
+              <property role="30bdrQ" value="the other text" />
+            </node>
+          </node>
+        </node>
+      </node>
+    </node>
+    <node concept="3clFbS" id="5lAb6HSyNp_" role="LjaKd">
+      <node concept="3clFbF" id="5lAb6HSyNpA" role="3cqZAp">
+        <node concept="2YIFZM" id="5lAb6HSyNpC" role="3clFbG">
+          <ref role="1Pybhc" node="2jwXzmiPHh3" resolve="LayoutAsText" />
+          <ref role="37wK5l" node="2jwXzmiPHh9" resolve="assertLayout" />
+          <node concept="369mXd" id="5lAb6HSyNpD" role="37wK5m" />
+          <node concept="3cmrfG" id="5lAb6HSyNpE" role="37wK5m">
+            <property role="3cmrfH" value="45" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HSyNpF" role="37wK5m">
+            <property role="Xl_RC" value="val status =" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HSzkmI" role="37wK5m">
+            <property role="Xl_RC" value="  if   1000000000 &gt; 2000000000" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HSzkmJ" role="37wK5m">
+            <property role="Xl_RC" value="       &amp;&amp; 3000000000 &gt; 4000000000" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HSzkmK" role="37wK5m">
+            <property role="Xl_RC" value="  then \&quot;the first part of the text\&quot;" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HSzkmL" role="37wK5m">
+            <property role="Xl_RC" value="       + \&quot;the second part\&quot;" />
+          </node>
+          <node concept="Xl_RD" id="5lAb6HSzkmM" role="37wK5m">
+            <property role="Xl_RC" value="  else \&quot;the other text\&quot;" />
           </node>
         </node>
       </node>
