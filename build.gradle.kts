@@ -1,3 +1,4 @@
+import com.github.breadmoirai.githubreleaseplugin.GithubReleaseTask
 import de.itemis.mps.gradle.BuildLanguages
 import de.itemis.mps.gradle.GitBasedVersioning
 import de.itemis.mps.gradle.Macro
@@ -9,6 +10,11 @@ import de.itemis.mps.gradle.tasks.Remigrate
 import groovy.util.Node
 import groovy.util.NodeList
 import groovy.xml.XmlSlurper
+import java.net.URI
+import java.net.http.HttpClient
+import java.net.http.HttpRequest
+import java.net.http.HttpResponse
+import java.time.Duration
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
@@ -24,9 +30,26 @@ plugins {
     alias(libs.plugins.downloadJbr)
 }
 
+// also used by gradle/release-notes.gradle.kts
+val itemisMavenRepository = "https://artifacts.itemis.cloud/repository/maven-mps/"
+val githubRepository = "IETS3/iets3.opensource"
+extra.set("itemisMavenRepository", itemisMavenRepository)
+extra.set("githubRepository", githubRepository)
+
 repositories {
-    maven("https://artifacts.itemis.cloud/repository/maven-mps/")
+    maven(itemisMavenRepository)
     mavenCentral()
+    // git-cliff for the release notes (gradle/release-notes.gradle.kts)
+    exclusiveContent {
+        forRepository {
+            ivy("https://github.com/orhun/git-cliff/releases/download") {
+                name = "git-cliff releases"
+                patternLayout { artifact("v[revision]/[module]-[revision]-[classifier].[ext]") }
+                metadataSources { artifact() }
+            }
+        }
+        filter { includeModule("orhun", "git-cliff") }
+    }
 }
 
 val mps: Configuration by configurations.creating
@@ -531,8 +554,8 @@ publishing {
 defaultTasks.add(tasks.assemble.name)
 
 githubRelease {
-    owner = "IETS3"
-    repo = "iets3.opensource"
+    owner = githubRepository.substringBefore('/')
+    repo = githubRepository.substringAfter('/')
     token(rootProject.findProperty("github.token").toString())
     tagName = "nightly-$version"
     targetCommitish = GitBasedVersioning.getGitCommitHash()
@@ -563,3 +586,61 @@ tasks.cyclonedxDirectBom {
     includeLicenseText.set(false)
     includeConfigs.set(bundledDependencies.map { it.name }.union(listOf(languageLibs.name, mps.name)))
 }
+
+// Conventional Commits git hooks and release notes, see CONTRIBUTING.md
+apply(from = "gradle/conventional-commits.gradle.kts")
+apply(from = "gradle/release-notes.gradle.kts")
+
+// GitHub pre-release (tag = version) with the generated release notes as body, after publishing. Defined here and not in
+// gradle/release-notes.gradle.kts because the plugin classes are not visible in script plugins.
+val releaseNotesFile = extra["releaseNotesFile"] as File
+val isLineRelease = extra["isLineRelease"] as Boolean
+
+val createGitHubRelease = tasks.register<GithubReleaseTask>("createGitHubRelease") {
+    group = "publishing"
+    description = "Creates a GitHub pre-release with tag = version and the release notes as body."
+    onlyIf("version published from master / maintenance/*") { isLineRelease }
+    // in this build, not a leftover file in a reused build directory; the generation deletes it when it fails
+    onlyIf("release notes generated") { tasks.named("generateReleaseNotes").get().state.didWork && releaseNotesFile.isFile }
+    onlyIf("all publish tasks of this build succeeded") {
+        val publications = gradle.taskGraph.allTasks.filterIsInstance<PublishToMavenRepository>()
+        publications.isNotEmpty() &&
+            publications.all { it.state.executed && runCatching { it.state.rethrowFailure() }.isSuccess }
+    }
+    mustRunAfter(tasks.named("generateReleaseNotes"))
+    owner = githubRelease.owner
+    repo = githubRelease.repo
+    authorization = githubRelease.authorization
+    apiEndpoint = githubRelease.apiEndpoint
+    tagName = version.toString()
+    releaseName = version.toString()
+    targetCommitish = githubRelease.targetCommitish
+    // GitHub limits the body to 125000 characters. No assets: the artifacts are in the itemis Maven repository.
+    val coordinates = "${project.group}:${project.name}:$version"
+    val zipUrl = itemisMavenRepository + "${project.group.toString().replace('.', '/')}/${project.name}/$version/" +
+        "${project.name}-$version.zip"
+    body = provider {
+        val notes = releaseNotesFile.readText().trimEnd()
+            .let { if (it.length > 120_000) it.take(120_000) + "\n\n(truncated)" else it }
+        "$notes\n\n## Download\n\n- [ZIP]($zipUrl)\n- Maven: `$coordinates` from $itemisMavenRepository\n"
+    }
+    prerelease = true
+    draft = false
+    generateReleaseNotes = false
+    overwrite = false
+    allowUploadToExisting = false
+    dryRun = false
+    // The plugin only logs network errors (catch Exception -> printStackTrace) and the task succeeds; fail unless the
+    // release exists.
+    doLast {
+        val url = "${apiEndpoint.get().trimEnd('/')}/repos/${owner.get()}/${repo.get()}/releases/tags/${tagName.get()}"
+        val request = HttpRequest.newBuilder(URI.create(url)).timeout(Duration.ofSeconds(30))
+            .header("Accept", "application/vnd.github+json")
+            .header("Authorization", authorization.get())
+            .GET().build()
+        val status = HttpClient.newHttpClient().send(request, HttpResponse.BodyHandlers.discarding()).statusCode()
+        if (status != 200) throw GradleException("GitHub release ${tagName.get()} not found (HTTP $status), see the log above")
+    }
+}
+
+tasks.withType<PublishToMavenRepository>().configureEach { finalizedBy(createGitHubRelease) }
