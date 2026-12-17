@@ -9,7 +9,7 @@
 // runners do not stash.
 
 val hooksRepoDir: File = rootDir
-val hooksOnCi = project.hasProperty("forceCI") || project.hasProperty("teamcity")
+val ciBuild = rootProject.extra["ciBuild"] as Boolean
 val hookRunners = listOf("prek", "pre-commit")
 val onWindows = System.getProperty("os.name").startsWith("Windows")
 // ProcessBuilder only resolves .exe on Windows; some installers provide prek.cmd / pre-commit.cmd
@@ -95,7 +95,7 @@ fun hookScripts(runnerPath: String, runnerName: String): Map<String, String> {
 val installGitHooks = tasks.register("installGitHooks") {
     group = "setup"
     description = "Installs the optional Conventional Commits git hooks (commit-msg, pre-push), run via prek or pre-commit."
-    onlyIf("not on CI") { !hooksOnCi }
+    onlyIf("not on CI") { !ciBuild }
     doLast {
         val runner = findHookRunner(hooksRepoDir)
         val dir = hooksDir(hooksRepoDir)
@@ -163,7 +163,7 @@ val checkCommits = tasks.register("checkCommits") {
 listOf("setup", "resolveDependencies").firstOrNull { it in tasks.names }?.let { name ->
     tasks.named(name) {
         doLast {
-            if (!hooksOnCi && !hooksInstalled(hooksRepoDir)) logger.lifecycle(hookInstallHint)
+            if (!ciBuild && !hooksInstalled(hooksRepoDir)) logger.lifecycle(hookInstallHint)
         }
     }
 }

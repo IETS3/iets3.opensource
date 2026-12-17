@@ -91,7 +91,7 @@ Git and GitHub generate messages that do not conform. Set the message yourself i
 | bring your branch up to date | `git rebase origin/<base>` (preferred), or `git merge -m "chore: merge <base> into <branch>" origin/<base>` |
 | revert a commit or PR | `git revert --no-commit [-m 1] <sha>`, then `git commit -m "revert: <original title>"` |
 | `fixup!` / `squash!` commits | `git rebase -i --autosquash origin/<base>` before the merge |
-| GitHub buttons "Update branch", "Revert", "Merge pull request" | do not use them; use the console commands in this document |
+| GitHub buttons "Update branch", "Revert" | do not use them; use the console commands in this document |
 
 ### Fixing commit messages
 
@@ -115,7 +115,11 @@ git push --force-with-lease
 
 ## Merging
 
-Merge via the console, not the GitHub button: the merge commit subject must be the checked PR title.
+Merge with the "Merge pull request" button and keep the proposed message: the PR title with `(#N)` as subject, the
+PR description as body (repository setting, see "For maintainers"). Do not edit it: the merge commit is not checked
+again, and the release notes find the PR by `(#N)`.
+
+The same from the console, which also makes sure the PR has not changed since you looked at it:
 
 ```bash
 # one-time alias (Windows: Git Bash)
@@ -191,8 +195,11 @@ work in progress anyway: `git push --no-verify` (the PR check still applies).
 ## Release notes
 
 - Every version published from `master` and `maintenance/*` contains `org.iets3.opensource/RELEASE-NOTES.md` in its
-  ZIP and has a GitHub pre-release (tag = version) with the same text. They list the PRs since the previous published
-  version of the same MPS line, including those that arrived through the cascade
+  ZIP and has a GitHub pre-release (tag = version) with the same text and download links to the itemis Maven
+  repository. They list the PRs since the previous version of the same MPS line with a GitHub release, including
+  those that arrived through the cascade
+- Each of these versions adds a tag (e.g. `2024.1.11838.0cee195`). To keep them out of your clone:
+  `git config remote.origin.tagOpt --no-tags`
 - Notes between any two versions (use the commit hashes at the end of the versions):
   ```bash
   git clone --bare --filter=blob:none https://github.com/IETS3/iets3.opensource
@@ -217,3 +224,8 @@ In `warn` mode the checks succeed and report violations as annotations and as a 
 - The cascade workflow needs a GitHub App (contents, pull requests and workflows write) installed on the repository,
   with its ID in the variable `CASCADE_APP_ID` and its private key in the secret `CASCADE_APP_KEY`; without them no
   cascade PRs are created
+- Settings -> General -> Pull Requests -> "Allow merge commits" -> "Default commit message": "Pull request title and
+  description"; the merge button relies on it
+- The GitHub release of a version is created right after publishing, in the same Gradle run, i.e. before the TeamCity
+  step "Check for dirty files". A build that fails there may already have a release, like it already has published
+  artifacts
