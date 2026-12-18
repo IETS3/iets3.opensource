@@ -40,11 +40,11 @@ import jetbrains.mps.nodeEditor.cellMenu.SEmptyContainmentSubstituteInfo;
 import jetbrains.mps.nodeEditor.cellMenu.SChildSubstituteInfo;
 import jetbrains.mps.openapi.editor.menus.transformation.SNodeLocation;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Constant;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.AttributeOperations;
 import com.mbeddr.mpsutil.grammarcells.runtime.CellActionWithReadAccess;
 import com.mbeddr.mpsutil.grammarcells.runtime.SavedCaretPosition;
+import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import com.mbeddr.mpsutil.grammarcells.runtime.DelegateToParentCellAction;
 import java.util.List;
 import jetbrains.mps.lang.editor.menus.MenuPart;
@@ -59,7 +59,6 @@ import jetbrains.mps.smodel.action.SNodeFactoryOperations;
 import org.jetbrains.annotations.Nullable;
 import org.jetbrains.mps.openapi.language.SConcept;
 import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
-import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 
 /*package*/ class IfExpression_EditorBuilder_a extends AbstractEditorBuilder {
   @NotNull
@@ -93,13 +92,24 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     jetbrains.mps.nodeEditor.cells.EditorCell_Collection editorCell = new jetbrains.mps.nodeEditor.cells.EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
     editorCell.setCellId("Collection_gff6z_a0");
     Style style = new StyleImpl();
+    style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-group"), "if");
     style.set(StyleAttributes.SELECTABLE, true);
+    style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-block"), true);
+    editorCell.getStyle().putAll(style);
+    editorCell.addEditorCell(createCollection_1());
+    editorCell.addEditorCell(createAlternation_0());
+    return editorCell;
+  }
+  private EditorCell createCollection_1() {
+    jetbrains.mps.nodeEditor.cells.EditorCell_Collection editorCell = new jetbrains.mps.nodeEditor.cells.EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
+    editorCell.setCellId("Collection_gff6z_a0a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.SELECTABLE, false);
     editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createCustomFactory_1());
     editorCell.addEditorCell(createRefNode_0());
     editorCell.addEditorCell(createConstant_0());
     editorCell.addEditorCell(createRefNode_1());
-    editorCell.addEditorCell(createAlternation_0());
     return editorCell;
   }
   private EditorCell createCustomFactory_0(final EditorContext editorContext, final SNode node) {
@@ -120,7 +130,7 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     Style style = new StyleImpl();
     new iets3KeywordStyleClass(this).apply(style, editorCell);
     editorCell.getStyle().putAll(style);
-    editorCell.setSubstituteInfo(new CompositeSubstituteInfo(getEditorContext(), new BasicCellContext(myNode), new SubstituteInfoPartExt[]{new ReplaceWith_Expression_cellMenu_gff6z_a0a0a0(), new SChildSubstituteInfoPartEx(editorCell)}));
+    editorCell.setSubstituteInfo(new CompositeSubstituteInfo(getEditorContext(), new BasicCellContext(myNode), new SubstituteInfoPartExt[]{new ReplaceWith_Expression_cellMenu_gff6z_a0a0a0a(), new SChildSubstituteInfoPartEx(editorCell)}));
     return editorCell;
   }
   private EditorCell createCustomFactory_3() {
@@ -141,8 +151,8 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     editorCell.getStyle().putAll(style);
     return editorCell;
   }
-  public static class ReplaceWith_Expression_cellMenu_gff6z_a0a0a0 extends AbstractCellMenuPart_ReplaceNode_CustomNodeConcept {
-    public ReplaceWith_Expression_cellMenu_gff6z_a0a0a0() {
+  public static class ReplaceWith_Expression_cellMenu_gff6z_a0a0a0a extends AbstractCellMenuPart_ReplaceNode_CustomNodeConcept {
+    public ReplaceWith_Expression_cellMenu_gff6z_a0a0a0a() {
     }
     public SAbstractConcept getReplacementConcept() {
       return CONCEPTS.Expression$D_;
@@ -153,14 +163,14 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     }
   }
   private EditorCell createRefNode_0() {
-    SingleRoleCellProvider provider = new conditionSingleRoleHandler_gff6z_b0a(myNode, LINKS.condition$bVqa, getEditorContext());
+    SingleRoleCellProvider provider = new conditionSingleRoleHandler_gff6z_b0a0(myNode, LINKS.condition$bVqa, getEditorContext());
     return provider.createCell();
   }
-  private static class conditionSingleRoleHandler_gff6z_b0a extends SingleRoleCellProvider {
+  private static class conditionSingleRoleHandler_gff6z_b0a0 extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public conditionSingleRoleHandler_gff6z_b0a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public conditionSingleRoleHandler_gff6z_b0a0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
@@ -188,6 +198,9 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
       if (editorCell.getSRole() == null) {
         editorCell.setSRole(LINKS.condition$bVqa);
       }
+      Style style = new StyleImpl();
+      style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_align-group"), "if");
+      editorCell.getStyle().putAll(style);
     }
     @Override
     protected EditorCell createEmptyCell() {
@@ -209,30 +222,23 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
   }
   private EditorCell createConstant_0() {
     EditorCell_Constant editorCell = new EditorCell_Constant(getEditorContext(), myNode, "then");
-    editorCell.setCellId("Constant_gff6z_c0a");
+    editorCell.setCellId("Constant_gff6z_c0a0");
     Style style = new StyleImpl();
     new iets3KeywordStyleClass(this).apply(style, editorCell);
-    style.set(StyleAttributes.INDENT_LAYOUT_ON_NEW_LINE, _StyleParameter_QueryFunction_gff6z_a0c0a());
-    style.set(StyleAttributes.INDENT_LAYOUT_INDENT, _StyleParameter_QueryFunction_gff6z_a1c0a());
+    style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-before"), true);
     editorCell.getStyle().putAll(style);
     editorCell.setDefaultText("");
     return editorCell;
   }
-  private boolean _StyleParameter_QueryFunction_gff6z_a0c0a() {
-    return SNodeOperations.isInstanceOf(SLinkOperations.getTarget(getNode(), LINKS.condition$bVqa), CONCEPTS.IWantNewLine$M1) || SNodeOperations.isInstanceOf(SLinkOperations.getTarget(getNode(), LINKS.thenPart$bVSc), CONCEPTS.IWantNewLine$M1);
-  }
-  private boolean _StyleParameter_QueryFunction_gff6z_a1c0a() {
-    return SNodeOperations.isInstanceOf(SLinkOperations.getTarget(getNode(), LINKS.condition$bVqa), CONCEPTS.IWantNewLine$M1) || SNodeOperations.isInstanceOf(SLinkOperations.getTarget(getNode(), LINKS.thenPart$bVSc), CONCEPTS.IWantNewLine$M1);
-  }
   private EditorCell createRefNode_1() {
-    SingleRoleCellProvider provider = new thenPartSingleRoleHandler_gff6z_d0a(myNode, LINKS.thenPart$bVSc, getEditorContext());
+    SingleRoleCellProvider provider = new thenPartSingleRoleHandler_gff6z_d0a0(myNode, LINKS.thenPart$bVSc, getEditorContext());
     return provider.createCell();
   }
-  private static class thenPartSingleRoleHandler_gff6z_d0a extends SingleRoleCellProvider {
+  private static class thenPartSingleRoleHandler_gff6z_d0a0 extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public thenPartSingleRoleHandler_gff6z_d0a(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public thenPartSingleRoleHandler_gff6z_d0a0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
@@ -260,6 +266,9 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
       if (editorCell.getSRole() == null) {
         editorCell.setSRole(LINKS.thenPart$bVSc);
       }
+      Style style = new StyleImpl();
+      style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_align-group"), "if");
+      editorCell.getStyle().putAll(style);
     }
     @Override
     protected EditorCell createEmptyCell() {
@@ -281,7 +290,7 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
   }
   private EditorCell createAlternation_0() {
     boolean alternationCondition = true;
-    alternationCondition = nodeCondition_gff6z_a4a0();
+    alternationCondition = nodeCondition_gff6z_a1a0();
     EditorCell editorCell = null;
     if (alternationCondition) {
       editorCell = createCustomFactory_5();
@@ -290,7 +299,7 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     }
     return editorCell;
   }
-  private boolean nodeCondition_gff6z_a4a0() {
+  private boolean nodeCondition_gff6z_a1a0() {
     return Sequence.fromIterable(AttributeOperations.getChildNodesAndAttributes(myNode, LINKS.elseSection$kbJ$)).isNotEmpty();
   }
   private EditorCell createCustomFactory_4(final EditorContext editorContext, final SNode node) {
@@ -351,14 +360,14 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     return createCustomFactory_6(getEditorContext(), myNode);
   }
   private EditorCell createRefNode_2() {
-    SingleRoleCellProvider provider = new elseSectionSingleRoleHandler_gff6z_a0a4a0(myNode, LINKS.elseSection$kbJ$, getEditorContext());
+    SingleRoleCellProvider provider = new elseSectionSingleRoleHandler_gff6z_a0a1a0(myNode, LINKS.elseSection$kbJ$, getEditorContext());
     return provider.createCell();
   }
-  private static class elseSectionSingleRoleHandler_gff6z_a0a4a0 extends SingleRoleCellProvider {
+  private static class elseSectionSingleRoleHandler_gff6z_a0a1a0 extends SingleRoleCellProvider {
     @NotNull
     private SNode myNode;
 
-    public elseSectionSingleRoleHandler_gff6z_a0a4a0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
+    public elseSectionSingleRoleHandler_gff6z_a0a1a0(SNode ownerNode, SContainmentLink containmentLink, EditorContext context) {
       super(containmentLink, context);
       myNode = ownerNode;
     }
@@ -387,8 +396,8 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
         editorCell.setSRole(LINKS.elseSection$kbJ$);
       }
       Style style = new StyleImpl();
-      style.set(StyleAttributes.INDENT_LAYOUT_ON_NEW_LINE, _StyleParameter_QueryFunction_gff6z_a0a0a4a0());
-      style.set(StyleAttributes.INDENT_LAYOUT_INDENT, _StyleParameter_QueryFunction_gff6z_a1a0a4a0());
+      style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-group"), "if");
+      style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-before"), true);
       editorCell.getStyle().putAll(style);
     }
     @Override
@@ -408,24 +417,18 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     protected String getNoTargetText() {
       return "<no elseSection>";
     }
-    private boolean _StyleParameter_QueryFunction_gff6z_a0a0a4a0() {
-      return SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SLinkOperations.getTarget(getNode(), LINKS.elseSection$kbJ$), LINKS.expr$CW3E), CONCEPTS.IWantNewLine$M1) || SNodeOperations.isInstanceOf(SLinkOperations.getTarget(getNode(), LINKS.thenPart$bVSc), CONCEPTS.IWantNewLine$M1);
-    }
-    private boolean _StyleParameter_QueryFunction_gff6z_a1a0a4a0() {
-      return SNodeOperations.isInstanceOf(SLinkOperations.getTarget(SLinkOperations.getTarget(getNode(), LINKS.elseSection$kbJ$), LINKS.expr$CW3E), CONCEPTS.IWantNewLine$M1) || SNodeOperations.isInstanceOf(SLinkOperations.getTarget(getNode(), LINKS.thenPart$bVSc), CONCEPTS.IWantNewLine$M1);
-    }
   }
   private EditorCell createSideTransformationSectionCell_0() {
     SideTransformationHolderCell editorCell = new SideTransformationHolderCell(getEditorContext(), myNode, null, "grammar.optional for IfExpression.elseSection") {
       @Override
       public List<MenuPart<TransformationMenuItem, TransformationMenuContext>> createMenuParts() {
-        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new GenericMenuPart_a0a4a0());
+        return ListSequence.fromListAndArray(new ArrayList<MenuPart<TransformationMenuItem, TransformationMenuContext>>(), new GenericMenuPart_a0a1a0());
       }
     };
-    editorCell.setCellId("SideTransformationSectionCell_gff6z_a4a0");
+    editorCell.setCellId("SideTransformationSectionCell_gff6z_a1a0");
     return editorCell;
   }
-  private class GenericMenuPart_a0a4a0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
+  private class GenericMenuPart_a0a1a0 implements MenuPart<TransformationMenuItem, TransformationMenuContext> {
 
     @NotNull
     @Override
@@ -484,7 +487,6 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
 
   private static final class CONCEPTS {
     /*package*/ static final SConcept Expression$D_ = MetaAdapterFactory.getConcept(0xcfaa4966b7d54b69L, 0xb66a309a6e1a7290L, 0x670d5e92f854a047L, "org.iets3.core.expr.base.structure.Expression");
-    /*package*/ static final SInterfaceConcept IWantNewLine$M1 = MetaAdapterFactory.getInterfaceConcept(0xcfaa4966b7d54b69L, 0xb66a309a6e1a7290L, 0xfbdc2a1c9b969d2L, "org.iets3.core.expr.base.structure.IWantNewLine");
     /*package*/ static final SConcept IfExpression$6$ = MetaAdapterFactory.getConcept(0xcfaa4966b7d54b69L, 0xb66a309a6e1a7290L, 0x6cef3d81a56f626aL, "org.iets3.core.expr.base.structure.IfExpression");
   }
 
@@ -492,6 +494,5 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
     /*package*/ static final SContainmentLink condition$bVqa = MetaAdapterFactory.getContainmentLink(0xcfaa4966b7d54b69L, 0xb66a309a6e1a7290L, 0x6cef3d81a56f626aL, 0x6cef3d81a56f626bL, "condition");
     /*package*/ static final SContainmentLink thenPart$bVSc = MetaAdapterFactory.getContainmentLink(0xcfaa4966b7d54b69L, 0xb66a309a6e1a7290L, 0x6cef3d81a56f626aL, 0x6cef3d81a56f626dL, "thenPart");
     /*package*/ static final SContainmentLink elseSection$kbJ$ = MetaAdapterFactory.getContainmentLink(0xcfaa4966b7d54b69L, 0xb66a309a6e1a7290L, 0x6cef3d81a56f626aL, 0x86c00f011503ff8L, "elseSection");
-    /*package*/ static final SContainmentLink expr$CW3E = MetaAdapterFactory.getContainmentLink(0xcfaa4966b7d54b69L, 0xb66a309a6e1a7290L, 0x3b256bb6ae8048d8L, 0x3b256bb6ae8048d9L, "expr");
   }
 }

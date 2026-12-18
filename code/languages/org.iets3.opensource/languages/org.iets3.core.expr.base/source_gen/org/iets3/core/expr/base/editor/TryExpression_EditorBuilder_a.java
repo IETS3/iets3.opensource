@@ -111,6 +111,9 @@ import org.jetbrains.mps.openapi.language.SProperty;
   private EditorCell createCollection_1() {
     EditorCell_Collection editorCell = new EditorCell_Collection(getEditorContext(), myNode, new CellLayout_Indent());
     editorCell.setCellId("Collection_jcqzj0_a0a");
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-group"), "try");
+    editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createCustomFactory_1());
     editorCell.addEditorCell(createCustomFactory_5());
     editorCell.addEditorCell(createRefNode_0());

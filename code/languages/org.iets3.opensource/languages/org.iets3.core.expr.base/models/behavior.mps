@@ -1211,6 +1211,18 @@
           </node>
         </node>
       </node>
+      <node concept="2AHcQZ" id="2bkPmS7ifyK" role="2AJF6D">
+        <ref role="2AI5Lk" to="wyt6:~Deprecated" resolve="Deprecated" />
+      </node>
+      <node concept="P$JXv" id="2bkPmS7ifyL" role="lGtFl">
+        <node concept="TZ5HI" id="2bkPmS7ifyM" role="3nqlJM">
+          <node concept="TZ5HA" id="2bkPmS7ifyO" role="3HnX3l">
+            <node concept="1dT_AC" id="2bkPmS7ifyP" role="1dT_Ay">
+              <property role="1dT_AB" value="the editor no longer uses it: a chain of binary expressions breaks before each operator of the same priority when it doesn't fit" />
+            </node>
+          </node>
+        </node>
+      </node>
     </node>
   </node>
   <node concept="13h7C7" id="4rZeNQ6Mqkb">

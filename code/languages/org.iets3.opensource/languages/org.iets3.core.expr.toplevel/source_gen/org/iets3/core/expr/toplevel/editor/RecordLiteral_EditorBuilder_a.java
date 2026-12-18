@@ -9,6 +9,9 @@ import jetbrains.mps.openapi.editor.EditorContext;
 import jetbrains.mps.openapi.editor.cells.EditorCell;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Collection;
 import jetbrains.mps.nodeEditor.cellLayout.CellLayout_Indent;
+import jetbrains.mps.openapi.editor.style.Style;
+import jetbrains.mps.editor.runtime.style.StyleImpl;
+import jetbrains.mps.editor.runtime.style.StyleAttributes;
 import jetbrains.mps.internal.collections.runtime.ListSequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
 import org.iets3.core.expr.toplevel.behavior.IRecordType__BehaviorDescriptor;
@@ -17,9 +20,6 @@ import java.util.List;
 import jetbrains.mps.internal.collections.runtime.Sequence;
 import org.iets3.core.expr.toplevel.behavior.IRecordDeclaration__BehaviorDescriptor;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Constant;
-import jetbrains.mps.openapi.editor.style.Style;
-import jetbrains.mps.editor.runtime.style.StyleImpl;
-import jetbrains.mps.editor.runtime.style.StyleAttributes;
 import jetbrains.mps.nodeEditor.cellMenu.CompositeSubstituteInfo;
 import jetbrains.mps.nodeEditor.cellMenu.BasicCellContext;
 import jetbrains.mps.nodeEditor.cellMenu.SubstituteInfoPartExt;
@@ -45,7 +45,6 @@ import jetbrains.mps.lang.editor.cellProviders.RefNodeListHandler;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import jetbrains.mps.nodeEditor.cellActions.CellAction_DeleteNode;
 import jetbrains.mps.nodeEditor.MPSFonts;
-import org.iets3.core.expr.toplevel.behavior.RecordLiteral__BehaviorDescriptor;
 import jetbrains.mps.nodeEditor.cells.EditorCell_Property;
 import jetbrains.mps.nodeEditor.cells.ModelAccessor;
 import jetbrains.mps.editor.runtime.cells.EmptyCellAction;
@@ -77,6 +76,9 @@ import org.jetbrains.mps.openapi.language.SProperty;
     editorCell.setCellId("Collection_vkrx87_a");
     editorCell.setBig(true);
     setCellContext(editorCell);
+    Style style = new StyleImpl();
+    style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-group"), "record");
+    editorCell.getStyle().putAll(style);
     editorCell.addEditorCell(createConstant_0());
     editorCell.addEditorCell(createRefNode_0());
     editorCell.addEditorCell(createConstant_1());
@@ -179,6 +181,7 @@ import org.jetbrains.mps.openapi.language.SProperty;
     Style style = new StyleImpl();
     style.set(StyleAttributes.PUNCTUATION_LEFT, true);
     style.set(StyleAttributes.PUNCTUATION_RIGHT, true);
+    style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-after"), true);
     editorCell.getStyle().putAll(style);
     editorCell.setDefaultText("");
     return editorCell;
@@ -187,10 +190,6 @@ import org.jetbrains.mps.openapi.language.SProperty;
     AbstractCellListHandler handler = new memberValuesListHandler_vkrx87_d0(myNode, getEditorContext());
     EditorCell_Collection editorCell = handler.createCells(new CellLayout_Indent(), false);
     editorCell.setCellId("refNodeList_memberValues");
-    Style style = new StyleImpl();
-    style.set(StyleAttributes.INDENT_LAYOUT_ON_NEW_LINE, _StyleParameter_QueryFunction_vkrx87_a0d0());
-    style.set(StyleAttributes.INDENT_LAYOUT_INDENT, _StyleParameter_QueryFunction_vkrx87_a1d0());
-    editorCell.getStyle().putAll(style);
     editorCell.setSRole(handler.getElementSRole());
     return editorCell;
   }
@@ -276,7 +275,7 @@ import org.jetbrains.mps.openapi.language.SProperty;
       style.set(StyleAttributes.LAYOUT_CONSTRAINT, "noflow");
       style.set(StyleAttributes.PUNCTUATION_LEFT, true);
       style.set(StyleAttributes.FONT_STYLE, MPSFonts.PLAIN);
-      style.set(StyleAttributes.INDENT_LAYOUT_NEW_LINE, _StyleParameter_QueryFunction_vkrx87_a1a3a(prevNode, nextNode));
+      style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-after"), true);
       editorCell.getStyle().putAll(style);
       editorCell.setAction(CellActionType.DELETE, new CellAction_DeleteNode(prevNode, CellAction_DeleteNode.DeleteDirection.FORWARD));
       editorCell.setAction(CellActionType.BACKSPACE, new CellAction_DeleteNode(prevNode, CellAction_DeleteNode.DeleteDirection.BACKWARD));
@@ -291,15 +290,6 @@ import org.jetbrains.mps.openapi.language.SProperty;
       editorCell.setDefaultText("");
       return editorCell;
     }
-    private boolean _StyleParameter_QueryFunction_vkrx87_a1a3a(SNode prevNode, SNode nextNode) {
-      return (boolean) RecordLiteral__BehaviorDescriptor.isLayoutedVertically_id7D7uZV2iYHI.invoke(getNode());
-    }
-  }
-  private boolean _StyleParameter_QueryFunction_vkrx87_a0d0() {
-    return (boolean) RecordLiteral__BehaviorDescriptor.isLayoutedVertically_id7D7uZV2iYHI.invoke(getNode());
-  }
-  private boolean _StyleParameter_QueryFunction_vkrx87_a1d0() {
-    return (boolean) RecordLiteral__BehaviorDescriptor.isLayoutedVertically_id7D7uZV2iYHI.invoke(getNode());
   }
   private EditorCell createReadOnlyModelAccessor_0() {
     EditorCell_Property editorCell = EditorCell_Property.create(getEditorContext(), new ModelAccessor.ReadOnly() {
@@ -325,13 +315,10 @@ import org.jetbrains.mps.openapi.language.SProperty;
     editorCell.setCellId("Constant_vkrx87_f0");
     Style style = new StyleImpl();
     style.set(StyleAttributes.PUNCTUATION_LEFT, true);
-    style.set(StyleAttributes.INDENT_LAYOUT_ON_NEW_LINE, _StyleParameter_QueryFunction_vkrx87_a1f0());
+    style.set(StyleAttributes.getInstance().<Boolean>getAttribute("de.itemis.mps.editor.celllayout.styles", "_line-break-closing"), true);
     editorCell.getStyle().putAll(style);
     editorCell.setDefaultText("");
     return editorCell;
-  }
-  private boolean _StyleParameter_QueryFunction_vkrx87_a1f0() {
-    return (boolean) RecordLiteral__BehaviorDescriptor.isLayoutedVertically_id7D7uZV2iYHI.invoke(getNode());
   }
 
   private static final class LINKS {

@@ -221,6 +221,7 @@ import org.jetbrains.mps.openapi.language.SConcept;
     editorCell.setCellId("Constant_m0xej_a0a0b0a");
     Style style = new StyleImpl();
     style.set(StyleAttributes.PUNCTUATION_LEFT, true);
+    style.set(StyleAttributes.getInstance().<String>getAttribute("de.itemis.mps.editor.celllayout.styles", "_align-group"), ":");
     editorCell.getStyle().putAll(style);
     editorCell.setDefaultText("");
     return editorCell;

@@ -54,21 +54,7 @@ public final class ListLiteral__BehaviorDescriptor extends BaseBHDescriptor {
     return ListSequence.fromList(SLinkOperations.getChildren(__thisNode__, LINKS.elements$_r5J)).any((it) -> SNodeOperations.isInstanceOf(it, CONCEPTS.ConditionalCollectionElement$VV) || SNodeOperations.isInstanceOf(it, CONCEPTS.SpreadCollectionElement$Vp));
   }
   /*package*/ static boolean isVerticalLayout_id1wpDbQfWl5W(@NotNull SNode __thisNode__) {
-    final int MAX_INLINE_LENGTH = 80;
-    if (SPropertyOperations.getBoolean(__thisNode__, PROPS.useVerticalLayout$Iucy)) {
-      return true;
-    }
-    if (ListSequence.fromList(SLinkOperations.getChildren(__thisNode__, LINKS.elements$_r5J)).any((it) -> SNodeOperations.isInstanceOf(it, CONCEPTS.IBigExpression$gz) || ListSequence.fromList(SLinkOperations.getChildren(it, LINKS.smodelAttribute$KJ43)).any((a) -> SNodeOperations.isInstanceOf(a, CONCEPTS.IIsDocumentationComment$W9)))) {
-      return true;
-    }
-    int length = 0;
-    for (SNode e : ListSequence.fromList(SLinkOperations.getChildren(__thisNode__, LINKS.elements$_r5J))) {
-      length += Expression__BehaviorDescriptor.renderReadable_id4Y0vh0cfqjE.invoke(e).length() + 2;
-      if (length > MAX_INLINE_LENGTH) {
-        return true;
-      }
-    }
-    return false;
+    return SPropertyOperations.getBoolean(__thisNode__, PROPS.useVerticalLayout$Iucy) || ListSequence.fromList(SLinkOperations.getChildren(__thisNode__, LINKS.elements$_r5J)).any((it) -> SNodeOperations.isInstanceOf(it, CONCEPTS.IBigExpression$gz) || ListSequence.fromList(SLinkOperations.getChildren(it, LINKS.smodelAttribute$KJ43)).any((a) -> SNodeOperations.isInstanceOf(a, CONCEPTS.IIsDocumentationComment$W9)));
   }
 
   /*package*/ ListLiteral__BehaviorDescriptor() {
