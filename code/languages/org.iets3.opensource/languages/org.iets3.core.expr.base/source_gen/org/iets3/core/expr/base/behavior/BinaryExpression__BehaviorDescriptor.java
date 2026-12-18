@@ -54,6 +54,7 @@ public final class BinaryExpression__BehaviorDescriptor extends BaseBHDescriptor
       SLinkOperations.setTarget(__thisNode__, LINKS.left$zxUa, SNodeOperations.cast(c, CONCEPTS.Expression$D_));
     }
   }
+  @Deprecated
   /*package*/ static boolean requiresVerticalLayout_id15gN1OJkoy_(@NotNull SNode __thisNode__) {
     final SConcept c = SNodeOperations.getConcept(__thisNode__);
     List<SNode> allAncestorBinaries = SNodeOperations.getNodeAncestors(__thisNode__, CONCEPTS.BinaryExpression$j$, true);

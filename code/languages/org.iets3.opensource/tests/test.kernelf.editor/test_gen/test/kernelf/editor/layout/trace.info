@@ -13,6 +13,84 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1164991038168:jetbrains.mps.baseLanguage.structure.ThrowStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/5351203823916750322:jetbrains.mps.baseLanguage.structure.TryUniversalStatement" />
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1076505808687:jetbrains.mps.baseLanguage.structure.WhileStatement" />
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2509865560897561065">
+    <file name="layoutChainInCallArgumentStaysTogether_Test.java">
+      <node id="2509865560897561065" at="19,56,20,60" concept="9" />
+      <node id="2509865560897561065" at="24,78,25,36" concept="1" />
+      <node id="2509865560897561065" at="30,52,31,19" concept="9" />
+      <node id="2509865560897561065" at="35,51,36,53" concept="1" />
+      <node id="2509865560897561096" at="36,53,37,184" concept="1" />
+      <node id="2509865560897561065" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2509865560897561065" at="19,0,22,0" concept="0" trace="layoutChainInCallArgumentStaysTogether_Test#()V" />
+      <node id="2509865560897561065" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2509865560897561065" at="23,0,27,0" concept="4" trace="test_layoutChainInCallArgumentStaysTogether#()V" />
+      <node id="2509865560897561065" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2509865560897561065" at="19,56,20,60" />
+      <scope id="2509865560897561065" at="24,78,25,36" />
+      <scope id="2509865560897561065" at="30,52,31,19" />
+      <scope id="2509865560897561065" at="35,51,37,184" />
+      <scope id="2509865560897561065" at="19,0,22,0" />
+      <scope id="2509865560897561065" at="30,0,33,0">
+        <var name="owner" id="2509865560897561065" />
+      </scope>
+      <scope id="2509865560897561065" at="23,0,27,0" />
+      <scope id="2509865560897561065" at="34,0,39,0" />
+      <unit id="2509865560897561065" at="28,0,40,0" name="test.kernelf.editor.layout.layoutChainInCallArgumentStaysTogether_Test$TestBody" />
+      <unit id="2509865560897561065" at="14,0,41,0" name="test.kernelf.editor.layout.layoutChainInCallArgumentStaysTogether_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2509865560897564419">
+    <file name="layoutChainInParenthesesStaysTogether_Test.java">
+      <node id="2509865560897564419" at="19,55,20,60" concept="9" />
+      <node id="2509865560897564419" at="24,77,25,36" concept="1" />
+      <node id="2509865560897564419" at="30,52,31,19" concept="9" />
+      <node id="2509865560897564419" at="35,51,36,53" concept="1" />
+      <node id="2509865560897564447" at="36,53,37,164" concept="1" />
+      <node id="2509865560897564419" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2509865560897564419" at="19,0,22,0" concept="0" trace="layoutChainInParenthesesStaysTogether_Test#()V" />
+      <node id="2509865560897564419" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2509865560897564419" at="23,0,27,0" concept="4" trace="test_layoutChainInParenthesesStaysTogether#()V" />
+      <node id="2509865560897564419" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2509865560897564419" at="19,55,20,60" />
+      <scope id="2509865560897564419" at="24,77,25,36" />
+      <scope id="2509865560897564419" at="30,52,31,19" />
+      <scope id="2509865560897564419" at="35,51,37,164" />
+      <scope id="2509865560897564419" at="19,0,22,0" />
+      <scope id="2509865560897564419" at="30,0,33,0">
+        <var name="owner" id="2509865560897564419" />
+      </scope>
+      <scope id="2509865560897564419" at="23,0,27,0" />
+      <scope id="2509865560897564419" at="34,0,39,0" />
+      <unit id="2509865560897564419" at="28,0,40,0" name="test.kernelf.editor.layout.layoutChainInParenthesesStaysTogether_Test$TestBody" />
+      <unit id="2509865560897564419" at="14,0,41,0" name="test.kernelf.editor.layout.layoutChainInParenthesesStaysTogether_Test" />
+    </file>
+  </root>
+  <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2509865560897567880">
+    <file name="layoutPlusAndMinusBreakAsOneChain_Test.java">
+      <node id="2509865560897567880" at="19,51,20,60" concept="9" />
+      <node id="2509865560897567880" at="24,73,25,36" concept="1" />
+      <node id="2509865560897567880" at="30,52,31,19" concept="9" />
+      <node id="2509865560897567880" at="35,51,36,53" concept="1" />
+      <node id="2509865560897567904" at="36,53,37,196" concept="1" />
+      <node id="2509865560897567880" at="16,0,18,0" concept="7" trace="ourParametersCacheExtension" />
+      <node id="2509865560897567880" at="19,0,22,0" concept="0" trace="layoutPlusAndMinusBreakAsOneChain_Test#()V" />
+      <node id="2509865560897567880" at="30,0,33,0" concept="0" trace="TestBody#(Ljetbrains/mps/lang/test/runtime/TransformationTest;)V" />
+      <node id="2509865560897567880" at="23,0,27,0" concept="4" trace="test_layoutPlusAndMinusBreakAsOneChain#()V" />
+      <node id="2509865560897567880" at="34,0,39,0" concept="4" trace="testMethodImpl#()V" />
+      <scope id="2509865560897567880" at="19,51,20,60" />
+      <scope id="2509865560897567880" at="24,73,25,36" />
+      <scope id="2509865560897567880" at="30,52,31,19" />
+      <scope id="2509865560897567880" at="35,51,37,196" />
+      <scope id="2509865560897567880" at="19,0,22,0" />
+      <scope id="2509865560897567880" at="30,0,33,0">
+        <var name="owner" id="2509865560897567880" />
+      </scope>
+      <scope id="2509865560897567880" at="23,0,27,0" />
+      <scope id="2509865560897567880" at="34,0,39,0" />
+      <unit id="2509865560897567880" at="28,0,40,0" name="test.kernelf.editor.layout.layoutPlusAndMinusBreakAsOneChain_Test$TestBody" />
+      <unit id="2509865560897567880" at="14,0,41,0" name="test.kernelf.editor.layout.layoutPlusAndMinusBreakAsOneChain_Test" />
+    </file>
+  </root>
   <root nodeRef="r:0584d616-8e57-4860-aa8c-c5911fef31e7(test.kernelf.editor.layout@tests)/2657394490105844803">
     <file name="LayoutAsText.java">
       <node id="2657394490106589234" at="36,110,37,83" concept="1" />
