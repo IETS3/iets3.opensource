@@ -343,49 +343,56 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     _context.getEditorMenuTrace().pushTraceInfo();
     _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("org.iets3.core.expr.statemachines.editor.GrammarActionsDescriptor.doGetSideTransformActions", null));
     try {
-      {
-        boolean sideEnabled = false;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
-        if (sideEnabled) {
-          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
-            public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
-              List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
-              _context.getEditorMenuTrace().pushTraceInfo();
-              _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "EventArg", new SNodePointer("r:3ff9f818-daab-4449-aa16-e1231523d3a3(org.iets3.core.expr.statemachines.editor)", "7740953487931608082")));
-              try {
-              } finally {
-                _context.getEditorMenuTrace().popTraceInfo();
-              }
-              return ListSequence.fromList(result).where((it) -> it != null).toList();
-            }
-          }.query(_context)));
-        }
-      }
-      {
-        boolean sideEnabled = false;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
-        if (sideEnabled) {
-          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
-            public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
-              List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
-              _context.getEditorMenuTrace().pushTraceInfo();
-              _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "Parameter", new SNodePointer("r:3ff9f818-daab-4449-aa16-e1231523d3a3(org.iets3.core.expr.statemachines.editor)", "24388123200217600")));
-              try {
-              } finally {
-                _context.getEditorMenuTrace().popTraceInfo();
-              }
-              return ListSequence.fromList(result).where((it) -> it != null).toList();
-            }
-          }.query(_context)));
-        }
-      }
+      sideTransformActions_5rvnq0_a0a0(_context, result);
+      sideTransformActions_2k1i0x_a0a(_context, result);
     } finally {
       _context.getEditorMenuTrace().popTraceInfo();
     }
 
     return ListSequence.fromList(result).where((it) -> it != null).toList();
+  }
+
+  private void sideTransformActions_5rvnq0_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+    {
+      boolean sideEnabled = false;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
+      if (sideEnabled) {
+        ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
+          public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
+            List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
+            _context.getEditorMenuTrace().pushTraceInfo();
+            _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "EventArg", new SNodePointer("r:3ff9f818-daab-4449-aa16-e1231523d3a3(org.iets3.core.expr.statemachines.editor)", "7740953487931608082")));
+            try {
+            } finally {
+              _context.getEditorMenuTrace().popTraceInfo();
+            }
+            return ListSequence.fromList(result).where((it) -> it != null).toList();
+          }
+        }.query(_context)));
+      }
+    }
+  }
+  private void sideTransformActions_2k1i0x_a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+    {
+      boolean sideEnabled = false;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
+      if (sideEnabled) {
+        ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
+          public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
+            List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
+            _context.getEditorMenuTrace().pushTraceInfo();
+            _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "Parameter", new SNodePointer("r:3ff9f818-daab-4449-aa16-e1231523d3a3(org.iets3.core.expr.statemachines.editor)", "24388123200217600")));
+            try {
+            } finally {
+              _context.getEditorMenuTrace().popTraceInfo();
+            }
+            return ListSequence.fromList(result).where((it) -> it != null).toList();
+          }
+        }.query(_context)));
+      }
+    }
   }
 
   @Override

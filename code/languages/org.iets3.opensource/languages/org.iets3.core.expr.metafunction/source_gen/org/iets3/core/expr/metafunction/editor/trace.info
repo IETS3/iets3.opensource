@@ -16,7 +16,7 @@
       <unit at="22,0,93,0" name="org.iets3.core.expr.metafunction.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="26,0,75,0" name="org.iets3.core.expr.metafunction.editor.GrammarActionsDescriptor" />
+      <unit at="26,0,76,0" name="org.iets3.core.expr.metafunction.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_IMetaFunctionContext.java">
       <unit at="44,0,47,0" name="org.iets3.core.expr.metafunction.editor.GrammarCellsSubstituteMenu_IMetaFunctionContext$CONCEPTS" />

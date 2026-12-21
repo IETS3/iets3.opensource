@@ -22,18 +22,18 @@
       <unit at="25,0,184,0" name="org.iets3.req.core.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="765,0,768,0" name="org.iets3.req.core.editor.GrammarActionsDescriptor$PROPS" />
-      <unit at="769,0,772,0" name="org.iets3.req.core.editor.GrammarActionsDescriptor$LINKS" />
-      <unit at="625,59,629,27" name="org.iets3.req.core.editor.GrammarActionsDescriptor$8$1" />
-      <unit at="652,36,656,33" name="org.iets3.req.core.editor.GrammarActionsDescriptor$8$2$1" />
-      <unit at="757,0,764,0" name="org.iets3.req.core.editor.GrammarActionsDescriptor$CONCEPTS" />
-      <unit at="565,78,576,11" name="org.iets3.req.core.editor.GrammarActionsDescriptor$6" />
-      <unit at="584,78,595,11" name="org.iets3.req.core.editor.GrammarActionsDescriptor$7" />
-      <unit at="700,78,711,11" name="org.iets3.req.core.editor.GrammarActionsDescriptor$9" />
-      <unit at="719,78,730,11" name="org.iets3.req.core.editor.GrammarActionsDescriptor$10" />
-      <unit at="631,96,679,29" name="org.iets3.req.core.editor.GrammarActionsDescriptor$8$2" />
-      <unit at="603,78,692,11" name="org.iets3.req.core.editor.GrammarActionsDescriptor$8" />
-      <unit at="59,0,773,0" name="org.iets3.req.core.editor.GrammarActionsDescriptor" />
+      <unit at="781,0,784,0" name="org.iets3.req.core.editor.GrammarActionsDescriptor$PROPS" />
+      <unit at="785,0,788,0" name="org.iets3.req.core.editor.GrammarActionsDescriptor$LINKS" />
+      <unit at="642,57,646,25" name="org.iets3.req.core.editor.GrammarActionsDescriptor$8$1" />
+      <unit at="669,34,673,31" name="org.iets3.req.core.editor.GrammarActionsDescriptor$8$2$1" />
+      <unit at="773,0,780,0" name="org.iets3.req.core.editor.GrammarActionsDescriptor$CONCEPTS" />
+      <unit at="578,76,589,9" name="org.iets3.req.core.editor.GrammarActionsDescriptor$6" />
+      <unit at="599,76,610,9" name="org.iets3.req.core.editor.GrammarActionsDescriptor$7" />
+      <unit at="719,76,730,9" name="org.iets3.req.core.editor.GrammarActionsDescriptor$9" />
+      <unit at="740,76,751,9" name="org.iets3.req.core.editor.GrammarActionsDescriptor$10" />
+      <unit at="648,94,696,27" name="org.iets3.req.core.editor.GrammarActionsDescriptor$8$2" />
+      <unit at="620,76,709,9" name="org.iets3.req.core.editor.GrammarActionsDescriptor$8" />
+      <unit at="59,0,789,0" name="org.iets3.req.core.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_AbstractRequirement.java">
       <unit at="44,0,47,0" name="org.iets3.req.core.editor.GrammarCellsSubstituteMenu_AbstractRequirement$CONCEPTS" />
@@ -6841,10 +6841,10 @@
       <node id="8479184967781357738" at="431,19,432,0" concept="11" />
       <node id="8479184967781357738" at="436,21,437,57" concept="2" />
       <node id="8479184967781357738" at="438,11,439,82" concept="9" />
-      <node id="6932702030844776103" at="626,71,627,261" concept="9" />
-      <node id="6932702030868883048" at="638,90,639,312" concept="8" />
-      <node id="6932702030868883062" at="639,312,640,132" concept="9" />
-      <node id="6932702030859157789" at="653,71,654,241" concept="2" />
+      <node id="6932702030844776103" at="643,69,644,259" concept="9" />
+      <node id="6932702030868883048" at="655,88,656,310" concept="8" />
+      <node id="6932702030868883062" at="656,310,657,130" concept="9" />
+      <node id="6932702030859157789" at="670,69,671,239" concept="2" />
       <node id="8479184967781357738" at="263,86,266,25" concept="6" />
       <node id="8479184967781357738" at="271,0,274,0" concept="7" trace="query#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Z" />
       <node id="8479184967781357738" at="295,0,298,0" concept="7" trace="postprocess#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />

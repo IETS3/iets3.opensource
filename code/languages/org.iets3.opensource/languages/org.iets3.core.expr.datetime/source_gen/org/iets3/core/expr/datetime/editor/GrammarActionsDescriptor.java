@@ -291,213 +291,220 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     _context.getEditorMenuTrace().pushTraceInfo();
     _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("org.iets3.core.expr.datetime.editor.GrammarActionsDescriptor.doGetSideTransformActions", null));
     try {
-      {
-        boolean sideEnabled = false;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
-        if (sideEnabled) {
-          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
-            public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
-              List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
-              _context.getEditorMenuTrace().pushTraceInfo();
-              _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "DateDeltaLiteral", new SNodePointer("r:c12349d7-f75e-4276-9e98-381c3499ee47(org.iets3.core.expr.datetime.editor)", "9073836608781518156")));
-              try {
-                if (_context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) {
-                  final SNode sourceNode = new Parser(_context.getModel()).isEndOf(_context.getNode(), _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.Expression$D_, null);
-                  final EditorContext editorContext = _context.getEditorContext();
-
-                  if (sourceNode != null) {
-                    final SAbstractConcept sourceNodeConcept = SNodeOperations.getConcept(sourceNode);
-                    SContainmentLink link = sourceNode.getContainmentLink();
-                    final SAbstractConcept expectedConcept = (link == null ? null : link.getTargetConcept());
-                    for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(CONCEPTS.DateDeltaLiteral$Aw, _context.getModel(), DateDeltaLiteral_Editor.class, _context.getEditorContext())) {
-                      boolean wrapperAllowed = expectedConcept == null || SConceptOperations.isSubConceptOf(SNodeOperations.asSConcept(subconcept), SNodeOperations.asSConcept(expectedConcept));
-                      if (wrapperAllowed) {
-                        final Iterable<String> matchingText = Sequence.fromIterable(Sequence.<String>singleton(new Object() {
-                          public String query(SAbstractConcept subconcept) {
-                            return EditorCustomizationConfigHelper.getConfig().getConstantText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.DateDeltaLiteral$Aw), subconcept);
-                          }
-                        }.query(subconcept))).where((it) -> (it != null && it.length() > 0));
-                        if (Sequence.fromIterable(matchingText).isNotEmpty()) {
-                          boolean sideTransformationEnabled = ConstraintsCanBeFacade.checkCanBeParent(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
-                          sideTransformationEnabled &= GrammarCellsUtil.canBeAncestor(SNodeOperations.getParent(sourceNode), subconcept, sourceNode.getContainmentLink());
-                          sideTransformationEnabled &= ConstraintsCanBeFacade.checkCanBeChild(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
-                          sideTransformationEnabled &= new Object() {
-                            public boolean enabled(SNode wrappedNode) {
-                              return EditorCustomizationConfigHelper.getConfig().isWrapperCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.DateDeltaLiteral$Aw, LINKS.expr$CW3E), wrappedNode, subconcept, editorContext);
-                            }
-                          }.enabled(SNodeOperations.cast(sourceNode, CONCEPTS.Expression$D_));
-                          if (sideTransformationEnabled) {
-                            ListSequence.fromList(result).addSequence(Sequence.fromIterable(new MultiTextActionItem(matchingText, _context) {
-
-                              @Override
-                              public String getShortDescriptionText(@NotNull String pattern) {
-                                String originalText = super.getShortDescriptionText(pattern);
-                                SNode wrappedNode = _context.getNode();
-                                SAbstractConcept wrappedConcept = this.getOutputConcept();
-                                EditorContext editorContext = _context.getEditorContext();
-                                String descriptiontext = EditorCustomizationConfigHelper.getConfig().getWrapperCellSubstitutionDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.DateDeltaLiteral$Aw, LINKS.expr$CW3E), wrappedNode, wrappedConcept, subconcept, originalText, editorContext);
-                                return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : "a date delta literal");
-                              }
-                              @Override
-                              public void execute(@NotNull String pattern) {
-                                doSubstitute(_context.getEditorContext(), pattern);
-                              }
-                              protected SNode doSubstitute(@Nullable EditorContext editorContext, String pattern) {
-                                String matchingText = getMatchingText(pattern);
-                                SNode wrapper = SNodeOperations.cast(SNodeFactoryOperations.createNewNode(subconcept, null), CONCEPTS.DateDeltaLiteral$Aw);
-                                SNodeOperations.replaceWithAnother(sourceNode, wrapper);
-                                SLinkOperations.setTarget(wrapper, LINKS.expr$CW3E, SNodeOperations.cast(sourceNode, CONCEPTS.Expression$D_));
-
-                                new Object() {
-                                  public void postprocess(SNode node) {
-                                    EditorCustomizationConfigHelper.getConfig().wrapperCellSideTransformationPostProcess(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.DateDeltaLiteral$Aw, LINKS.expr$CW3E), node, editorContext);
-                                  }
-                                }.postprocess(wrapper);
-
-                                SNode newChild = ListSequence.fromList(SNodeOperations.getChildren(wrapper)).findFirst((it) -> it != sourceNode);
-                                editorContext.flushEvents();
-                                if (newChild == null) {
-                                  GrammarCellsUtil.selectCellWithText(editorContext, wrapper, matchingText);
-                                } else {
-                                  SelectionUtil.selectNode(editorContext, newChild);
-                                }
-
-                                SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-                                caretPosition.save();
-                                Parser parser = new Parser(editorContext.getModel());
-                                SNode rebalanced = parser.rebalanceIfRequired(parser.findRootExpression(wrapper));
-                                if (rebalanced != null) {
-                                  editorContext.flushEvents();
-                                  caretPosition.restore();
-                                }
-                                return newChild;
-                              }
-                              public SAbstractConcept getOutputConcept() {
-                                return subconcept;
-                              }
-                            }.getMultipleOrSingleAction(false)));
-                            addSideTransformRemoval(_context);
-                          }
-                        }
-                      }
-                    }
-                  }
-                }
-              } finally {
-                _context.getEditorMenuTrace().popTraceInfo();
-              }
-              return ListSequence.fromList(result).where((it) -> it != null).toList();
-            }
-          }.query(_context)));
-        }
-      }
-      {
-        boolean sideEnabled = false;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
-        if (sideEnabled) {
-          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
-            public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
-              List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
-              _context.getEditorMenuTrace().pushTraceInfo();
-              _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "TimeDeltaLiteral", new SNodePointer("r:c12349d7-f75e-4276-9e98-381c3499ee47(org.iets3.core.expr.datetime.editor)", "4274681253355558743")));
-              try {
-                if (_context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) {
-                  final SNode sourceNode = new Parser(_context.getModel()).isEndOf(_context.getNode(), _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.Expression$D_, null);
-                  final EditorContext editorContext = _context.getEditorContext();
-
-                  if (sourceNode != null) {
-                    final SAbstractConcept sourceNodeConcept = SNodeOperations.getConcept(sourceNode);
-                    SContainmentLink link = sourceNode.getContainmentLink();
-                    final SAbstractConcept expectedConcept = (link == null ? null : link.getTargetConcept());
-                    for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(CONCEPTS.TimeDeltaLiteral$tz, _context.getModel(), TimeDeltaLiteral_Editor.class, _context.getEditorContext())) {
-                      boolean wrapperAllowed = expectedConcept == null || SConceptOperations.isSubConceptOf(SNodeOperations.asSConcept(subconcept), SNodeOperations.asSConcept(expectedConcept));
-                      if (wrapperAllowed) {
-                        final Iterable<String> matchingText = Sequence.fromIterable(Sequence.<String>singleton(new Object() {
-                          public String query(SAbstractConcept subconcept) {
-                            return EditorCustomizationConfigHelper.getConfig().getConstantText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.TimeDeltaLiteral$tz), subconcept);
-                          }
-                        }.query(subconcept))).where((it) -> (it != null && it.length() > 0));
-                        if (Sequence.fromIterable(matchingText).isNotEmpty()) {
-                          boolean sideTransformationEnabled = ConstraintsCanBeFacade.checkCanBeParent(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
-                          sideTransformationEnabled &= GrammarCellsUtil.canBeAncestor(SNodeOperations.getParent(sourceNode), subconcept, sourceNode.getContainmentLink());
-                          sideTransformationEnabled &= ConstraintsCanBeFacade.checkCanBeChild(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
-                          sideTransformationEnabled &= new Object() {
-                            public boolean enabled(SNode wrappedNode) {
-                              return EditorCustomizationConfigHelper.getConfig().isWrapperCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.TimeDeltaLiteral$tz, LINKS.expr$CW3E), wrappedNode, subconcept, editorContext);
-                            }
-                          }.enabled(SNodeOperations.cast(sourceNode, CONCEPTS.Expression$D_));
-                          if (sideTransformationEnabled) {
-                            ListSequence.fromList(result).addSequence(Sequence.fromIterable(new MultiTextActionItem(matchingText, _context) {
-
-                              @Override
-                              public String getShortDescriptionText(@NotNull String pattern) {
-                                String originalText = super.getShortDescriptionText(pattern);
-                                SNode wrappedNode = _context.getNode();
-                                SAbstractConcept wrappedConcept = this.getOutputConcept();
-                                EditorContext editorContext = _context.getEditorContext();
-                                String descriptiontext = EditorCustomizationConfigHelper.getConfig().getWrapperCellSubstitutionDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.TimeDeltaLiteral$tz, LINKS.expr$CW3E), wrappedNode, wrappedConcept, subconcept, originalText, editorContext);
-                                return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : "a time delta literal");
-                              }
-                              @Override
-                              public void execute(@NotNull String pattern) {
-                                doSubstitute(_context.getEditorContext(), pattern);
-                              }
-                              protected SNode doSubstitute(@Nullable EditorContext editorContext, String pattern) {
-                                String matchingText = getMatchingText(pattern);
-                                SNode wrapper = SNodeOperations.cast(SNodeFactoryOperations.createNewNode(subconcept, null), CONCEPTS.TimeDeltaLiteral$tz);
-                                SNodeOperations.replaceWithAnother(sourceNode, wrapper);
-                                SLinkOperations.setTarget(wrapper, LINKS.expr$CW3E, SNodeOperations.cast(sourceNode, CONCEPTS.Expression$D_));
-
-                                new Object() {
-                                  public void postprocess(SNode node) {
-                                    EditorCustomizationConfigHelper.getConfig().wrapperCellSideTransformationPostProcess(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.TimeDeltaLiteral$tz, LINKS.expr$CW3E), node, editorContext);
-                                  }
-                                }.postprocess(wrapper);
-
-                                SNode newChild = ListSequence.fromList(SNodeOperations.getChildren(wrapper)).findFirst((it) -> it != sourceNode);
-                                editorContext.flushEvents();
-                                if (newChild == null) {
-                                  GrammarCellsUtil.selectCellWithText(editorContext, wrapper, matchingText);
-                                } else {
-                                  SelectionUtil.selectNode(editorContext, newChild);
-                                }
-
-                                SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-                                caretPosition.save();
-                                Parser parser = new Parser(editorContext.getModel());
-                                SNode rebalanced = parser.rebalanceIfRequired(parser.findRootExpression(wrapper));
-                                if (rebalanced != null) {
-                                  editorContext.flushEvents();
-                                  caretPosition.restore();
-                                }
-                                return newChild;
-                              }
-                              public SAbstractConcept getOutputConcept() {
-                                return subconcept;
-                              }
-                            }.getMultipleOrSingleAction(false)));
-                            addSideTransformRemoval(_context);
-                          }
-                        }
-                      }
-                    }
-                  }
-                }
-              } finally {
-                _context.getEditorMenuTrace().popTraceInfo();
-              }
-              return ListSequence.fromList(result).where((it) -> it != null).toList();
-            }
-          }.query(_context)));
-        }
-      }
+      sideTransformActions_93ai3n_a0a0(_context, result);
+      sideTransformActions_qq22ck_a0a0(_context, result);
     } finally {
       _context.getEditorMenuTrace().popTraceInfo();
     }
 
     return ListSequence.fromList(result).where((it) -> it != null).toList();
+  }
+
+  private void sideTransformActions_93ai3n_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+    {
+      boolean sideEnabled = false;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
+      if (sideEnabled) {
+        ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
+          public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
+            List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
+            _context.getEditorMenuTrace().pushTraceInfo();
+            _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "DateDeltaLiteral", new SNodePointer("r:c12349d7-f75e-4276-9e98-381c3499ee47(org.iets3.core.expr.datetime.editor)", "9073836608781518156")));
+            try {
+              if (_context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) {
+                final SNode sourceNode = new Parser(_context.getModel()).isEndOf(_context.getNode(), _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.Expression$D_, null);
+                final EditorContext editorContext = _context.getEditorContext();
+
+                if (sourceNode != null) {
+                  final SAbstractConcept sourceNodeConcept = SNodeOperations.getConcept(sourceNode);
+                  SContainmentLink link = sourceNode.getContainmentLink();
+                  final SAbstractConcept expectedConcept = (link == null ? null : link.getTargetConcept());
+                  for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(CONCEPTS.DateDeltaLiteral$Aw, _context.getModel(), DateDeltaLiteral_Editor.class, _context.getEditorContext())) {
+                    boolean wrapperAllowed = expectedConcept == null || SConceptOperations.isSubConceptOf(SNodeOperations.asSConcept(subconcept), SNodeOperations.asSConcept(expectedConcept));
+                    if (wrapperAllowed) {
+                      final Iterable<String> matchingText = Sequence.fromIterable(Sequence.<String>singleton(new Object() {
+                        public String query(SAbstractConcept subconcept) {
+                          return EditorCustomizationConfigHelper.getConfig().getConstantText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.DateDeltaLiteral$Aw), subconcept);
+                        }
+                      }.query(subconcept))).where((it) -> (it != null && it.length() > 0));
+                      if (Sequence.fromIterable(matchingText).isNotEmpty()) {
+                        boolean sideTransformationEnabled = ConstraintsCanBeFacade.checkCanBeParent(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
+                        sideTransformationEnabled &= GrammarCellsUtil.canBeAncestor(SNodeOperations.getParent(sourceNode), subconcept, sourceNode.getContainmentLink());
+                        sideTransformationEnabled &= ConstraintsCanBeFacade.checkCanBeChild(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
+                        sideTransformationEnabled &= new Object() {
+                          public boolean enabled(SNode wrappedNode) {
+                            return EditorCustomizationConfigHelper.getConfig().isWrapperCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.DateDeltaLiteral$Aw, LINKS.expr$CW3E), wrappedNode, subconcept, editorContext);
+                          }
+                        }.enabled(SNodeOperations.cast(sourceNode, CONCEPTS.Expression$D_));
+                        if (sideTransformationEnabled) {
+                          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new MultiTextActionItem(matchingText, _context) {
+
+                            @Override
+                            public String getShortDescriptionText(@NotNull String pattern) {
+                              String originalText = super.getShortDescriptionText(pattern);
+                              SNode wrappedNode = _context.getNode();
+                              SAbstractConcept wrappedConcept = this.getOutputConcept();
+                              EditorContext editorContext = _context.getEditorContext();
+                              String descriptiontext = EditorCustomizationConfigHelper.getConfig().getWrapperCellSubstitutionDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.DateDeltaLiteral$Aw, LINKS.expr$CW3E), wrappedNode, wrappedConcept, subconcept, originalText, editorContext);
+                              return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : "a date delta literal");
+                            }
+                            @Override
+                            public void execute(@NotNull String pattern) {
+                              doSubstitute(_context.getEditorContext(), pattern);
+                            }
+                            protected SNode doSubstitute(@Nullable EditorContext editorContext, String pattern) {
+                              String matchingText = getMatchingText(pattern);
+                              SNode wrapper = SNodeOperations.cast(SNodeFactoryOperations.createNewNode(subconcept, null), CONCEPTS.DateDeltaLiteral$Aw);
+                              SNodeOperations.replaceWithAnother(sourceNode, wrapper);
+                              SLinkOperations.setTarget(wrapper, LINKS.expr$CW3E, SNodeOperations.cast(sourceNode, CONCEPTS.Expression$D_));
+
+                              new Object() {
+                                public void postprocess(SNode node) {
+                                  EditorCustomizationConfigHelper.getConfig().wrapperCellSideTransformationPostProcess(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.DateDeltaLiteral$Aw, LINKS.expr$CW3E), node, editorContext);
+                                }
+                              }.postprocess(wrapper);
+
+                              SNode newChild = ListSequence.fromList(SNodeOperations.getChildren(wrapper)).findFirst((it) -> it != sourceNode);
+                              editorContext.flushEvents();
+                              if (newChild == null) {
+                                GrammarCellsUtil.selectCellWithText(editorContext, wrapper, matchingText);
+                              } else {
+                                SelectionUtil.selectNode(editorContext, newChild);
+                              }
+
+                              SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
+                              caretPosition.save();
+                              Parser parser = new Parser(editorContext.getModel());
+                              SNode rebalanced = parser.rebalanceIfRequired(parser.findRootExpression(wrapper));
+                              if (rebalanced != null) {
+                                editorContext.flushEvents();
+                                caretPosition.restore();
+                              }
+                              return newChild;
+                            }
+                            public SAbstractConcept getOutputConcept() {
+                              return subconcept;
+                            }
+                          }.getMultipleOrSingleAction(false)));
+                          addSideTransformRemoval(_context);
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            } finally {
+              _context.getEditorMenuTrace().popTraceInfo();
+            }
+            return ListSequence.fromList(result).where((it) -> it != null).toList();
+          }
+        }.query(_context)));
+      }
+    }
+  }
+  private void sideTransformActions_qq22ck_a0a0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+    {
+      boolean sideEnabled = false;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
+      if (sideEnabled) {
+        ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
+          public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
+            List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
+            _context.getEditorMenuTrace().pushTraceInfo();
+            _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "TimeDeltaLiteral", new SNodePointer("r:c12349d7-f75e-4276-9e98-381c3499ee47(org.iets3.core.expr.datetime.editor)", "4274681253355558743")));
+            try {
+              if (_context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) {
+                final SNode sourceNode = new Parser(_context.getModel()).isEndOf(_context.getNode(), _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.Expression$D_, null);
+                final EditorContext editorContext = _context.getEditorContext();
+
+                if (sourceNode != null) {
+                  final SAbstractConcept sourceNodeConcept = SNodeOperations.getConcept(sourceNode);
+                  SContainmentLink link = sourceNode.getContainmentLink();
+                  final SAbstractConcept expectedConcept = (link == null ? null : link.getTargetConcept());
+                  for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(CONCEPTS.TimeDeltaLiteral$tz, _context.getModel(), TimeDeltaLiteral_Editor.class, _context.getEditorContext())) {
+                    boolean wrapperAllowed = expectedConcept == null || SConceptOperations.isSubConceptOf(SNodeOperations.asSConcept(subconcept), SNodeOperations.asSConcept(expectedConcept));
+                    if (wrapperAllowed) {
+                      final Iterable<String> matchingText = Sequence.fromIterable(Sequence.<String>singleton(new Object() {
+                        public String query(SAbstractConcept subconcept) {
+                          return EditorCustomizationConfigHelper.getConfig().getConstantText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.TimeDeltaLiteral$tz), subconcept);
+                        }
+                      }.query(subconcept))).where((it) -> (it != null && it.length() > 0));
+                      if (Sequence.fromIterable(matchingText).isNotEmpty()) {
+                        boolean sideTransformationEnabled = ConstraintsCanBeFacade.checkCanBeParent(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
+                        sideTransformationEnabled &= GrammarCellsUtil.canBeAncestor(SNodeOperations.getParent(sourceNode), subconcept, sourceNode.getContainmentLink());
+                        sideTransformationEnabled &= ConstraintsCanBeFacade.checkCanBeChild(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
+                        sideTransformationEnabled &= new Object() {
+                          public boolean enabled(SNode wrappedNode) {
+                            return EditorCustomizationConfigHelper.getConfig().isWrapperCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.TimeDeltaLiteral$tz, LINKS.expr$CW3E), wrappedNode, subconcept, editorContext);
+                          }
+                        }.enabled(SNodeOperations.cast(sourceNode, CONCEPTS.Expression$D_));
+                        if (sideTransformationEnabled) {
+                          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new MultiTextActionItem(matchingText, _context) {
+
+                            @Override
+                            public String getShortDescriptionText(@NotNull String pattern) {
+                              String originalText = super.getShortDescriptionText(pattern);
+                              SNode wrappedNode = _context.getNode();
+                              SAbstractConcept wrappedConcept = this.getOutputConcept();
+                              EditorContext editorContext = _context.getEditorContext();
+                              String descriptiontext = EditorCustomizationConfigHelper.getConfig().getWrapperCellSubstitutionDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.TimeDeltaLiteral$tz, LINKS.expr$CW3E), wrappedNode, wrappedConcept, subconcept, originalText, editorContext);
+                              return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : "a time delta literal");
+                            }
+                            @Override
+                            public void execute(@NotNull String pattern) {
+                              doSubstitute(_context.getEditorContext(), pattern);
+                            }
+                            protected SNode doSubstitute(@Nullable EditorContext editorContext, String pattern) {
+                              String matchingText = getMatchingText(pattern);
+                              SNode wrapper = SNodeOperations.cast(SNodeFactoryOperations.createNewNode(subconcept, null), CONCEPTS.TimeDeltaLiteral$tz);
+                              SNodeOperations.replaceWithAnother(sourceNode, wrapper);
+                              SLinkOperations.setTarget(wrapper, LINKS.expr$CW3E, SNodeOperations.cast(sourceNode, CONCEPTS.Expression$D_));
+
+                              new Object() {
+                                public void postprocess(SNode node) {
+                                  EditorCustomizationConfigHelper.getConfig().wrapperCellSideTransformationPostProcess(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.TimeDeltaLiteral$tz, LINKS.expr$CW3E), node, editorContext);
+                                }
+                              }.postprocess(wrapper);
+
+                              SNode newChild = ListSequence.fromList(SNodeOperations.getChildren(wrapper)).findFirst((it) -> it != sourceNode);
+                              editorContext.flushEvents();
+                              if (newChild == null) {
+                                GrammarCellsUtil.selectCellWithText(editorContext, wrapper, matchingText);
+                              } else {
+                                SelectionUtil.selectNode(editorContext, newChild);
+                              }
+
+                              SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
+                              caretPosition.save();
+                              Parser parser = new Parser(editorContext.getModel());
+                              SNode rebalanced = parser.rebalanceIfRequired(parser.findRootExpression(wrapper));
+                              if (rebalanced != null) {
+                                editorContext.flushEvents();
+                                caretPosition.restore();
+                              }
+                              return newChild;
+                            }
+                            public SAbstractConcept getOutputConcept() {
+                              return subconcept;
+                            }
+                          }.getMultipleOrSingleAction(false)));
+                          addSideTransformRemoval(_context);
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            } finally {
+              _context.getEditorMenuTrace().popTraceInfo();
+            }
+            return ListSequence.fromList(result).where((it) -> it != null).toList();
+          }
+        }.query(_context)));
+      }
+    }
   }
 
   @Override

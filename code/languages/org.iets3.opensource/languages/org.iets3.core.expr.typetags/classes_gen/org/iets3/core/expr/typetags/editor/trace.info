@@ -20,25 +20,25 @@
       <unit at="19,0,114,0" name="org.iets3.core.expr.typetags.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="530,59,534,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$5$1" />
-      <unit at="557,36,561,33" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$5$2$1" />
-      <unit at="655,36,659,33" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$6$2$1" />
-      <unit at="725,59,729,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$7$1" />
-      <unit at="752,36,756,33" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$7$2$1" />
-      <unit at="822,59,826,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$8$1" />
-      <unit at="849,36,853,33" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$8$2$1" />
-      <unit at="955,0,959,0" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$LINKS" />
-      <unit at="627,59,632,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$6$1" />
-      <unit at="946,0,954,0" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$CONCEPTS" />
-      <unit at="536,96,584,29" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$5$2" />
-      <unit at="634,96,682,29" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$6$2" />
-      <unit at="731,96,779,29" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$7$2" />
-      <unit at="828,96,876,29" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$8$2" />
-      <unit at="508,78,597,11" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$5" />
-      <unit at="703,78,792,11" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$7" />
-      <unit at="800,78,889,11" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$8" />
-      <unit at="605,78,695,11" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$6" />
-      <unit at="61,0,960,0" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor" />
+      <unit at="542,57,546,25" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$5$1" />
+      <unit at="569,34,573,31" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$5$2$1" />
+      <unit at="669,34,673,31" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$6$2$1" />
+      <unit at="741,57,745,25" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$7$1" />
+      <unit at="768,34,772,31" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$7$2$1" />
+      <unit at="840,57,844,25" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$8$1" />
+      <unit at="867,34,871,31" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$8$2$1" />
+      <unit at="968,0,972,0" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$LINKS" />
+      <unit at="641,57,646,25" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$6$1" />
+      <unit at="959,0,967,0" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$CONCEPTS" />
+      <unit at="548,94,596,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$5$2" />
+      <unit at="648,94,696,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$6$2" />
+      <unit at="747,94,795,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$7$2" />
+      <unit at="846,94,894,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$8$2" />
+      <unit at="520,76,609,9" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$5" />
+      <unit at="719,76,808,9" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$7" />
+      <unit at="818,76,907,9" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$8" />
+      <unit at="619,76,709,9" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$6" />
+      <unit at="61,0,973,0" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_AbstractTaggedType.java">
       <unit at="44,0,47,0" name="org.iets3.core.expr.typetags.editor.GrammarCellsSubstituteMenu_AbstractTaggedType$CONCEPTS" />
@@ -173,39 +173,39 @@
       <node id="1759375669591506030" at="165,19,166,0" concept="10" />
       <node id="1759375669591506030" at="170,21,171,57" concept="2" />
       <node id="1759375669591506030" at="172,11,173,82" concept="8" />
-      <node id="6932702030844734624" at="531,71,532,254" concept="8" />
-      <node id="6932702030868783028" at="543,90,544,305" concept="7" />
-      <node id="6932702030868783042" at="544,305,545,132" concept="8" />
-      <node id="6932702030859096168" at="558,71,559,234" concept="2" />
-      <node id="1759375669592584569" at="912,5,913,133" concept="7" />
-      <node id="1759375669592584571" at="916,0,917,0" concept="3" trace="symbols" />
-      <node id="1759375669591506046" at="917,11,918,92" concept="2" />
-      <node id="1759375669591494863" at="918,92,919,79" concept="2" />
-      <node id="2731738422075987829" at="919,79,920,79" concept="2" />
-      <node id="1759375669592584571" at="920,79,921,88" concept="2" />
-      <node id="1759375669592584571" at="924,45,925,27" concept="8" />
-      <node id="1759375669592584571" at="928,54,929,30" concept="8" />
-      <node id="1759375669592584571" at="932,58,933,42" concept="8" />
-      <node id="1759375669592584571" at="936,36,937,40" concept="8" />
+      <node id="6932702030844734624" at="543,69,544,252" concept="8" />
+      <node id="6932702030868783028" at="555,88,556,303" concept="7" />
+      <node id="6932702030868783042" at="556,303,557,130" concept="8" />
+      <node id="6932702030859096168" at="570,69,571,232" concept="2" />
+      <node id="1759375669592584569" at="925,5,926,133" concept="7" />
+      <node id="1759375669592584571" at="929,0,930,0" concept="3" trace="symbols" />
+      <node id="1759375669591506046" at="930,11,931,92" concept="2" />
+      <node id="1759375669591494863" at="931,92,932,79" concept="2" />
+      <node id="2731738422075987829" at="932,79,933,79" concept="2" />
+      <node id="1759375669592584571" at="933,79,934,88" concept="2" />
+      <node id="1759375669592584571" at="937,45,938,27" concept="8" />
+      <node id="1759375669592584571" at="941,54,942,30" concept="8" />
+      <node id="1759375669592584571" at="945,58,946,42" concept="8" />
+      <node id="1759375669592584571" at="949,36,950,40" concept="8" />
       <node id="1759375669591506030" at="101,86,104,25" concept="5" />
       <node id="1759375669591506030" at="109,0,112,0" concept="6" trace="query#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Z" />
       <node id="1759375669591506030" at="133,0,136,0" concept="6" trace="postprocess#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1759375669591506030" at="140,89,144,38" concept="7" />
       <node id="1759375669591506030" at="151,0,155,0" concept="6" trace="getOutputConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
       <node id="1759375669591506030" at="156,0,160,0" concept="6" trace="select#(Lorg/jetbrains/mps/openapi/model/SNode;Ljava/lang/String;)V" />
-      <node id="1759375669592584571" at="923,0,927,0" concept="6" trace="getSymbols#()Ljava/util/List;" />
-      <node id="1759375669592584571" at="927,0,931,0" concept="6" trace="getOutputConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="1759375669592584571" at="931,0,935,0" concept="6" trace="getDefinedForConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="1759375669592584571" at="935,0,939,0" concept="6" trace="toString#()Ljava/lang/String;" />
+      <node id="1759375669592584571" at="936,0,940,0" concept="6" trace="getSymbols#()Ljava/util/List;" />
+      <node id="1759375669592584571" at="940,0,944,0" concept="6" trace="getOutputConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1759375669592584571" at="944,0,948,0" concept="6" trace="getDefinedForConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1759375669592584571" at="948,0,952,0" concept="6" trace="toString#()Ljava/lang/String;" />
       <node id="1759375669591506030" at="107,0,112,55" concept="2" />
       <node id="1759375669591506030" at="131,0,136,104" concept="2" />
       <node id="1759375669591506030" at="139,0,151,0" concept="6" trace="getDescriptionText#(Ljava/lang/String;)Ljava/lang/String;" />
       <node id="1759375669591506030" at="123,0,139,0" concept="6" trace="createNode#(Ljava/lang/String;)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1759375669591506030" at="98,0,115,0" concept="6" trace="invoke#(Ljetbrains/mps/openapi/editor/menus/substitute/SubstituteMenuItem;)Ljava/lang/Boolean;" />
       <node id="1759375669591506030" at="96,62,115,32" concept="7" />
-      <node id="1759375669592584571" at="914,61,939,11" concept="2" />
-      <node id="1759375669592584569" at="913,133,940,7" concept="4" />
-      <node id="1759375669592584569" at="911,0,941,5" concept="0" />
+      <node id="1759375669592584571" at="927,61,952,11" concept="2" />
+      <node id="1759375669592584569" at="926,133,953,7" concept="4" />
+      <node id="1759375669592584569" at="924,0,954,5" concept="0" />
       <node id="1759375669591506030" at="120,0,160,24" concept="7" />
       <node id="1759375669591506030" at="117,55,162,32" concept="2" />
       <node id="1759375669591506030" at="92,0,165,19" concept="5" />
@@ -221,10 +221,10 @@
       <scope id="1759375669591506030" at="152,68,153,47" />
       <scope id="1759375669591506030" at="157,97,158,127" />
       <scope id="1759375669591506030" at="170,21,171,57" />
-      <scope id="1759375669592584571" at="924,45,925,27" />
-      <scope id="1759375669592584571" at="928,54,929,30" />
-      <scope id="1759375669592584571" at="932,58,933,42" />
-      <scope id="1759375669592584571" at="936,36,937,40" />
+      <scope id="1759375669592584571" at="937,45,938,27" />
+      <scope id="1759375669592584571" at="941,54,942,30" />
+      <scope id="1759375669592584571" at="945,58,946,42" />
+      <scope id="1759375669592584571" at="949,36,950,40" />
       <scope id="1759375669591506030" at="141,95,143,135">
         <var name="description" id="1759375669591506030" />
       </scope>
@@ -241,11 +241,11 @@
         <var name="createdNode" id="1759375669591506030" />
         <var name="pattern" id="1759375669591506030" />
       </scope>
-      <scope id="1759375669592584571" at="917,11,921,88" />
-      <scope id="1759375669592584571" at="923,0,927,0" />
-      <scope id="1759375669592584571" at="927,0,931,0" />
-      <scope id="1759375669592584571" at="931,0,935,0" />
-      <scope id="1759375669592584571" at="935,0,939,0" />
+      <scope id="1759375669592584571" at="930,11,934,88" />
+      <scope id="1759375669592584571" at="936,0,940,0" />
+      <scope id="1759375669592584571" at="940,0,944,0" />
+      <scope id="1759375669592584571" at="944,0,948,0" />
+      <scope id="1759375669592584571" at="948,0,952,0" />
       <scope id="1759375669591506030" at="140,89,149,126">
         <var name="descriptiontext" id="6932702030868783029" />
         <var name="editorContext" id="1759375669591506030" />
@@ -272,11 +272,11 @@
       <scope id="1759375669591506030" at="98,0,115,0">
         <var name="it" id="1759375669591506030" />
       </scope>
-      <scope id="1759375669592584569" at="914,61,939,11" />
-      <scope id="1759375669592584569" at="913,133,940,7">
+      <scope id="1759375669592584569" at="927,61,952,11" />
+      <scope id="1759375669592584569" at="926,133,953,7">
         <var name="subconcept" id="1759375669592584569" />
       </scope>
-      <scope id="1759375669592584569" at="912,5,940,7">
+      <scope id="1759375669592584569" at="925,5,953,7">
         <var name="subconcepts" id="1759375669592584569" />
       </scope>
       <scope id="1759375669591506030" at="118,116,161,37">
@@ -310,7 +310,7 @@
       <unit id="1759375669591506030" at="108,44,112,25" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$1$1$1" />
       <unit id="1759375669591506030" at="132,30,136,27" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$1$2$1" />
       <unit id="1759375669591506030" at="97,103,115,21" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$1$1" />
-      <unit id="1759375669592584571" at="915,52,939,9" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$9" />
+      <unit id="1759375669592584571" at="928,52,952,9" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$9" />
       <unit id="1759375669591506030" at="121,55,160,23" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$1$2" />
       <unit id="1759375669591506030" at="72,74,175,7" name="org.iets3.core.expr.typetags.editor.GrammarActionsDescriptor$1" />
     </file>
@@ -1054,11 +1054,11 @@
       <node id="2147137078514312175" at="270,19,271,0" concept="10" />
       <node id="2147137078514312175" at="275,21,276,57" concept="2" />
       <node id="2147137078514312175" at="277,11,278,82" concept="8" />
-      <node id="6932702030844732002" at="628,71,629,263" concept="7" />
-      <node id="5805388625439108491" at="629,263,630,188" concept="8" />
-      <node id="6932702030868779665" at="641,90,642,301" concept="7" />
-      <node id="6932702030868779679" at="642,301,643,132" concept="8" />
-      <node id="6932702030859094271" at="656,71,657,230" concept="2" />
+      <node id="6932702030844732002" at="642,69,643,261" concept="7" />
+      <node id="5805388625439108491" at="643,261,644,186" concept="8" />
+      <node id="6932702030868779665" at="655,88,656,299" concept="7" />
+      <node id="6932702030868779679" at="656,299,657,130" concept="8" />
+      <node id="6932702030859094271" at="670,69,671,228" concept="2" />
       <node id="2147137078514312175" at="205,86,208,25" concept="5" />
       <node id="2147137078514312175" at="238,0,241,0" concept="6" trace="postprocess#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="2147137078514312175" at="213,0,217,0" concept="6" trace="query#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Z" />
@@ -2425,10 +2425,10 @@
       <node id="5805388625439274800" at="374,19,375,0" concept="10" />
       <node id="5805388625439274800" at="379,21,380,57" concept="2" />
       <node id="5805388625439274800" at="381,11,382,82" concept="8" />
-      <node id="6932702030844650355" at="726,71,727,249" concept="8" />
-      <node id="6932702030868573510" at="738,90,739,300" concept="7" />
-      <node id="6932702030868573524" at="739,300,740,132" concept="8" />
-      <node id="6932702030858821588" at="753,71,754,229" concept="2" />
+      <node id="6932702030844650355" at="742,69,743,247" concept="8" />
+      <node id="6932702030868573510" at="754,88,755,298" concept="7" />
+      <node id="6932702030868573524" at="755,298,756,130" concept="8" />
+      <node id="6932702030858821588" at="769,69,770,227" concept="2" />
       <node id="5805388625439274800" at="310,86,313,25" concept="5" />
       <node id="5805388625439274800" at="318,0,321,0" concept="6" trace="query#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Z" />
       <node id="5805388625439274800" at="342,0,345,0" concept="6" trace="postprocess#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
@@ -2843,10 +2843,10 @@
       <node id="5805388625439275141" at="478,19,479,0" concept="10" />
       <node id="5805388625439275141" at="483,21,484,57" concept="2" />
       <node id="5805388625439275141" at="485,11,486,82" concept="8" />
-      <node id="6932702030844728377" at="823,71,824,248" concept="8" />
-      <node id="6932702030868775385" at="835,90,836,299" concept="7" />
-      <node id="6932702030868775399" at="836,299,837,132" concept="8" />
-      <node id="6932702030859091447" at="850,71,851,228" concept="2" />
+      <node id="6932702030844728377" at="841,69,842,246" concept="8" />
+      <node id="6932702030868775385" at="853,88,854,297" concept="7" />
+      <node id="6932702030868775399" at="854,297,855,130" concept="8" />
+      <node id="6932702030859091447" at="868,69,869,226" concept="2" />
       <node id="5805388625439275141" at="414,86,417,25" concept="5" />
       <node id="5805388625439275141" at="422,0,425,0" concept="6" trace="query#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;)Z" />
       <node id="5805388625439275141" at="446,0,449,0" concept="6" trace="postprocess#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />

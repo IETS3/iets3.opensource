@@ -20,11 +20,11 @@
       <unit at="19,0,76,0" name="org.iets3.components.toplevel.adapter.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="266,0,269,0" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$PROPS" />
-      <unit at="270,0,273,0" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$LINKS" />
-      <unit at="261,0,265,0" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$CONCEPTS" />
-      <unit at="223,78,234,11" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$3" />
-      <unit at="52,0,274,0" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor" />
+      <unit at="270,0,273,0" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$PROPS" />
+      <unit at="274,0,277,0" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$LINKS" />
+      <unit at="265,0,269,0" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$CONCEPTS" />
+      <unit at="232,76,243,9" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor$3" />
+      <unit at="52,0,278,0" name="org.iets3.components.toplevel.adapter.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_TopLevelAdapter.java">
       <unit at="44,0,47,0" name="org.iets3.components.toplevel.adapter.editor.GrammarCellsSubstituteMenu_TopLevelAdapter$CONCEPTS" />

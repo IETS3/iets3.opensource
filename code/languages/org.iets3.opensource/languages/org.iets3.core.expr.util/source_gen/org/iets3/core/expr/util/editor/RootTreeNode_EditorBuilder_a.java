@@ -245,11 +245,7 @@ import org.jetbrains.mps.openapi.language.SProperty;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return Sequence.<String>singleton("default:");
-        }
-      }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(Sequence.<String>singleton("default:"));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {

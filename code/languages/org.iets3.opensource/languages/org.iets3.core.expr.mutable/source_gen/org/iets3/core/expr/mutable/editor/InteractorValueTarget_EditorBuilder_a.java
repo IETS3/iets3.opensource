@@ -171,11 +171,7 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
       List<TransformationMenuItem> items = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return Sequence.<String>singleton("[");
-        }
-      }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(Sequence.<String>singleton("["));
       final boolean isApplicable = ListSequence.fromList(SLinkOperations.getChildren(SNodeOperations.cast(ctx.getNode(), CONCEPTS.InteractorValueTarget$97), LINKS.contextArgs$rYw)).isEmpty();
 
       if (isApplicable && Sequence.fromIterable(matchingTexts).isNotEmpty()) {
@@ -226,11 +222,7 @@ import org.jetbrains.mps.openapi.language.SInterfaceConcept;
       EditorCell_Collection collection = as_hitga5_a0a0a0a0a0e0p(cell, EditorCell_Collection.class);
       if (collection != null) {
         final SNode sourceNode = myNode;
-        final List<String> matchingTexts = Sequence.fromIterable(new StringOrSequenceQuery() {
-          public Object queryStringOrSequence() {
-            return Sequence.<String>singleton("[");
-          }
-        }.query()).toList();
+        final List<String> matchingTexts = Sequence.fromIterable(StringOrSequenceQuery.toSequence(Sequence.<String>singleton("["))).toList();
         for (EditorCell child : Sequence.fromIterable(GrammarCellsUtil.getUnwrappedChildren(collection))) {
           if (Objects.equals(child.getSNode().getContainmentLink(), LINKS.contextArgs$rYw)) {
             final String parentCellId = collection.getCellId();
