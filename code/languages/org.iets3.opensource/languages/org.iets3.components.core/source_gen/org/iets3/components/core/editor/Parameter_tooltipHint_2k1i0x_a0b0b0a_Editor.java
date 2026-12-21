@@ -18,6 +18,6 @@ public class Parameter_tooltipHint_2k1i0x_a0b0b0a_Editor extends DefaultNodeEdit
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Parameter_tooltipHint_2k1i0x_a0b0b0a_EditorBuilder_a(editorContext, node).createCell();
+    return new Parameter_tooltipHint_2k1i0x_a0b0b0a_EditorBuilder(editorContext, node).createCell();
   }
 }

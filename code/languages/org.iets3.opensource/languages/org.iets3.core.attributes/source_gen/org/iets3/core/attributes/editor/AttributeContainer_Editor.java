@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AttributeContainer_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AttributeContainer_EditorBuilder_a(editorContext, node).createCell();
+    return new AttributeContainer_EditorBuilder(editorContext, node).createCell();
   }
 }

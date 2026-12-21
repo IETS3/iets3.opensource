@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MonthRangeYearOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MonthRangeYearOp_EditorBuilder_a(editorContext, node).createCell();
+    return new MonthRangeYearOp_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CardinalityDotTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CardinalityDotTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new CardinalityDotTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

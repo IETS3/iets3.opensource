@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TermRefTermAttribute_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TermRefTermAttribute_EditorBuilder_a(editorContext, node).createCell();
+    return new TermRefTermAttribute_EditorBuilder(editorContext, node).createCell();
   }
 }

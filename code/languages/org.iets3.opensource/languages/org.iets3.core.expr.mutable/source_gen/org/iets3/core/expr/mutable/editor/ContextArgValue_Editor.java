@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ContextArgValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ContextArgValue_EditorBuilder_a(editorContext, node).createCell();
+    return new ContextArgValue_EditorBuilder(editorContext, node).createCell();
   }
 }

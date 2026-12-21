@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ExpressionConstraint_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ExpressionConstraint_EditorBuilder_a(editorContext, node).createCell();
+    return new ExpressionConstraint_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new ExpressionConstraint_InspectorBuilder_a(editorContext, node).createCell();
+    return new ExpressionConstraint_InspectorBuilder(editorContext, node).createCell();
   }
 }

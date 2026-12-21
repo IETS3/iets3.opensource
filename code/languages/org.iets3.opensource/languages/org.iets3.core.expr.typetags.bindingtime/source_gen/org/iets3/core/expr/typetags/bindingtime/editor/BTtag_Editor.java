@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class BTtag_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new BTtag_EditorBuilder_a(editorContext, node).createCell();
+    return new BTtag_EditorBuilder(editorContext, node).createCell();
   }
 }

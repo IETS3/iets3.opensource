@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class HardwarePortCategory_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new HardwarePortCategory_EditorBuilder_a(editorContext, node).createCell();
+    return new HardwarePortCategory_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new HardwarePortCategory_InspectorBuilder_a(editorContext, node).createCell();
+    return new HardwarePortCategory_InspectorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MinOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MinOp_EditorBuilder_a(editorContext, node).createCell();
+    return new MinOp_EditorBuilder(editorContext, node).createCell();
   }
 }

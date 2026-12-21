@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AbstractCountOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AbstractCountOp_EditorBuilder_a(editorContext, node).createCell();
+    return new AbstractCountOp_EditorBuilder(editorContext, node).createCell();
   }
 }

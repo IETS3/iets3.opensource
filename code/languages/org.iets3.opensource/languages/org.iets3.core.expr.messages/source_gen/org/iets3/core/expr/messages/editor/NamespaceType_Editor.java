@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class NamespaceType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new NamespaceType_EditorBuilder_a(editorContext, node).createCell();
+    return new NamespaceType_EditorBuilder(editorContext, node).createCell();
   }
 }

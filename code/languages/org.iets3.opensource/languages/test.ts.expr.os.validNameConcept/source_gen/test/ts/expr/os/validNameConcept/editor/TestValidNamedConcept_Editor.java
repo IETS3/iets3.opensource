@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TestValidNamedConcept_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TestValidNamedConcept_EditorBuilder_a(editorContext, node).createCell();
+    return new TestValidNamedConcept_EditorBuilder(editorContext, node).createCell();
   }
 }

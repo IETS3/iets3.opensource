@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class AlwaysValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new AlwaysValue_EditorBuilder_a(editorContext, node).createCell();
+    return new AlwaysValue_EditorBuilder(editorContext, node).createCell();
   }
 }

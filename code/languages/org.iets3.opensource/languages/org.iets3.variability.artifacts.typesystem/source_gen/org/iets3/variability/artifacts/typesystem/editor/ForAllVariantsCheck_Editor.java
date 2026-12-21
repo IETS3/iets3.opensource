@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ForAllVariantsCheck_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ForAllVariantsCheck_EditorBuilder_a(editorContext, node).createCell();
+    return new ForAllVariantsCheck_EditorBuilder(editorContext, node).createCell();
   }
 }

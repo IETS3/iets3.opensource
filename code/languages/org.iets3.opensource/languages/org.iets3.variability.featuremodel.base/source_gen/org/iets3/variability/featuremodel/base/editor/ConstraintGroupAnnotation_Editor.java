@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ConstraintGroupAnnotation_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ConstraintGroupAnnotation_EditorBuilder_a(editorContext, node).createCell();
+    return new ConstraintGroupAnnotation_EditorBuilder(editorContext, node).createCell();
   }
 }

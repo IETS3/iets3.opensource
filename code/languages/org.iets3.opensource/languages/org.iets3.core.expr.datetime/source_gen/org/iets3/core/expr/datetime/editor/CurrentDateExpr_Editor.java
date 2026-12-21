@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CurrentDateExpr_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CurrentDateExpr_EditorBuilder_a(editorContext, node).createCell();
+    return new CurrentDateExpr_EditorBuilder(editorContext, node).createCell();
   }
 }

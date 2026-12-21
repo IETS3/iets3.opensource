@@ -18,6 +18,6 @@ public class ICanHaveConstraint_tooltipHint_zei613_a0a_Editor extends DefaultNod
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ICanHaveConstraint_tooltipHint_zei613_a0a_EditorBuilder_a(editorContext, node).createCell();
+    return new ICanHaveConstraint_tooltipHint_zei613_a0a_EditorBuilder(editorContext, node).createCell();
   }
 }

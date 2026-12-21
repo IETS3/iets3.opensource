@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MetaFunArgRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MetaFunArgRef_EditorBuilder_a(editorContext, node).createCell();
+    return new MetaFunArgRef_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -16,6 +16,6 @@ public class ComponentInstanceBase_Diagram_Header implements ConceptEditorCompon
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ComponentInstanceBase_Diagram_Header_ComponentBuilder_a(editorContext, node).createCell();
+    return new ComponentInstanceBase_Diagram_Header_ComponentBuilder(editorContext, node).createCell();
   }
 }

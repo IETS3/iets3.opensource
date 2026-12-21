@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RecordComparisonOrder_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RecordComparisonOrder_EditorBuilder_a(editorContext, node).createCell();
+    return new RecordComparisonOrder_EditorBuilder(editorContext, node).createCell();
   }
 }

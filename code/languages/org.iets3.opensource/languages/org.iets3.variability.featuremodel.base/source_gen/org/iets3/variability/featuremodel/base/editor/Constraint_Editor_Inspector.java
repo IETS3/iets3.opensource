@@ -16,6 +16,6 @@ public class Constraint_Editor_Inspector implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new Constraint_Editor_Inspector_ComponentBuilder_a(editorContext, node).createCell();
+    return new Constraint_Editor_Inspector_ComponentBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class GlobalClockPragma_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new GlobalClockPragma_EditorBuilder_a(editorContext, node).createCell();
+    return new GlobalClockPragma_EditorBuilder(editorContext, node).createCell();
   }
 }

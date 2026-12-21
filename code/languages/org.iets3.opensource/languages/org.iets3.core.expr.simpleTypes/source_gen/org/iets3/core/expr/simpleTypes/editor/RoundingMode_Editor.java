@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class RoundingMode_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RoundingMode_EditorBuilder_a(editorContext, node).createCell();
+    return new RoundingMode_EditorBuilder(editorContext, node).createCell();
   }
 }
