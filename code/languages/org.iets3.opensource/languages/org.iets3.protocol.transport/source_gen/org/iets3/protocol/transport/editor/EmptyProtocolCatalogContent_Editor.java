@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EmptyProtocolCatalogContent_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EmptyProtocolCatalogContent_EditorBuilder_a(editorContext, node).createCell();
+    return new EmptyProtocolCatalogContent_EditorBuilder(editorContext, node).createCell();
   }
 }

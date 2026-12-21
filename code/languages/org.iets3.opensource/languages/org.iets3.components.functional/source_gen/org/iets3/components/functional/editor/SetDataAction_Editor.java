@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class SetDataAction_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new SetDataAction_EditorBuilder_a(editorContext, node).createCell();
+    return new SetDataAction_EditorBuilder(editorContext, node).createCell();
   }
 }

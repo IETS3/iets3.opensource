@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MessageNamespaceRef_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MessageNamespaceRef_EditorBuilder_a(editorContext, node).createCell();
+    return new MessageNamespaceRef_EditorBuilder(editorContext, node).createCell();
   }
 }

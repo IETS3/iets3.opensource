@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ThrowInterceptor_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ThrowInterceptor_EditorBuilder_a(editorContext, node).createCell();
+    return new ThrowInterceptor_EditorBuilder(editorContext, node).createCell();
   }
 }

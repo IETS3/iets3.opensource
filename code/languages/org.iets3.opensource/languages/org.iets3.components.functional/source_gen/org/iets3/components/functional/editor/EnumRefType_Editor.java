@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EnumRefType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EnumRefType_EditorBuilder_a(editorContext, node).createCell();
+    return new EnumRefType_EditorBuilder(editorContext, node).createCell();
   }
 }

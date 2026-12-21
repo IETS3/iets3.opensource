@@ -16,6 +16,6 @@ public class PresentContext implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PresentContext_ComponentBuilder_a(editorContext, node).createCell();
+    return new PresentContext_ComponentBuilder(editorContext, node).createCell();
   }
 }

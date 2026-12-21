@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TickTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TickTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new TickTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -18,6 +18,6 @@ public class FeatureTreeNode_tooltipHint_8y44ph_a0a_Editor extends DefaultNodeEd
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureTreeNode_tooltipHint_8y44ph_a0a_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureTreeNode_tooltipHint_8y44ph_a0a_EditorBuilder(editorContext, node).createCell();
   }
 }

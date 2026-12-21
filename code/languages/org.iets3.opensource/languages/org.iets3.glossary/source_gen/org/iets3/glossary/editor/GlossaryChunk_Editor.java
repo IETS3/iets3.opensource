@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class GlossaryChunk_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new GlossaryChunk_EditorBuilder_a(editorContext, node).createCell();
+    return new GlossaryChunk_EditorBuilder(editorContext, node).createCell();
   }
 }

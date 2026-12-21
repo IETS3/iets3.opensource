@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class CheckStatement_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new CheckStatement_EditorBuilder_a(editorContext, node).createCell();
+    return new CheckStatement_EditorBuilder(editorContext, node).createCell();
   }
 }

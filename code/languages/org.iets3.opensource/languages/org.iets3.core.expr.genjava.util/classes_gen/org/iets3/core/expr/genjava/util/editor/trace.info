@@ -17,17 +17,17 @@
   </root>
   <root nodeRef="r:2d0abef4-e1b2-401f-a284-be814dde7d84(org.iets3.core.expr.genjava.util.editor)/3084582384762072004">
     <file name="KFMultiOr_Editor.java">
-      <node id="3084582384762072004" at="11,79,12,75" concept="6" />
+      <node id="3084582384762072004" at="11,79,12,73" concept="6" />
       <node id="3084582384762072004" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3084582384762072004" at="11,79,12,75" />
+      <scope id="3084582384762072004" at="11,79,12,73" />
       <scope id="3084582384762072004" at="11,0,14,0">
         <var name="editorContext" id="3084582384762072004" />
         <var name="node" id="3084582384762072004" />
       </scope>
       <unit id="3084582384762072004" at="10,0,15,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_Editor" />
     </file>
-    <file name="KFMultiOr_EditorBuilder_a.java">
-      <node id="3084582384762072004" at="34,89,35,19" concept="8" />
+    <file name="KFMultiOr_EditorBuilder.java">
+      <node id="3084582384762072004" at="34,87,35,19" concept="8" />
       <node id="3084582384762072004" at="35,19,36,18" concept="1" />
       <node id="3084582384762072004" at="41,26,42,18" concept="6" />
       <node id="3084582384762072004" at="45,39,46,32" concept="6" />
@@ -97,7 +97,7 @@
       <node id="3084582384762072004" at="45,0,48,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3084582384762072004" at="90,0,93,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="3084582384762072004" at="93,0,96,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="3084582384762072004" at="34,0,38,0" concept="0" trace="KFMultiOr_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3084582384762072004" at="34,0,38,0" concept="0" trace="KFMultiOr_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3084582384762072207" at="60,0,64,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3084582384762072004" at="81,0,85,0" concept="0" trace="operandsListHandler_mij5th_c0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="3084582384762072004" at="86,0,90,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -125,7 +125,7 @@
       <scope id="3084582384762072004" at="90,40,91,33" />
       <scope id="3084582384762072004" at="93,48,94,36" />
       <scope id="3084582384762072004" at="111,17,112,42" />
-      <scope id="3084582384762072004" at="34,89,36,18" />
+      <scope id="3084582384762072004" at="34,87,36,18" />
       <scope id="3084582384762072207" at="60,42,62,22">
         <var name="editorCell" id="3084582384762072207" />
       </scope>
@@ -194,25 +194,25 @@
         <var name="elementNode" id="3084582384762072004" />
         <var name="isEmptyCell" id="3084582384762072004" />
       </scope>
-      <unit id="3084582384762072004" at="165,0,168,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_EditorBuilder_a$LINKS" />
-      <unit id="3084582384762072004" at="169,0,172,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_EditorBuilder_a$CONCEPTS" />
-      <unit id="3084582384762072004" at="77,0,158,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_EditorBuilder_a$operandsListHandler_mij5th_c0" />
-      <unit id="3084582384762072004" at="30,0,173,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_EditorBuilder_a" />
+      <unit id="3084582384762072004" at="165,0,168,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_EditorBuilder$LINKS" />
+      <unit id="3084582384762072004" at="169,0,172,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_EditorBuilder$CONCEPTS" />
+      <unit id="3084582384762072004" at="77,0,158,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_EditorBuilder$operandsListHandler_mij5th_c0" />
+      <unit id="3084582384762072004" at="30,0,173,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiOr_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:2d0abef4-e1b2-401f-a284-be814dde7d84(org.iets3.core.expr.genjava.util.editor)/3084582384762286413">
     <file name="KFMaybeNot_Editor.java">
-      <node id="3084582384762286413" at="11,79,12,76" concept="6" />
+      <node id="3084582384762286413" at="11,79,12,74" concept="6" />
       <node id="3084582384762286413" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3084582384762286413" at="11,79,12,76" />
+      <scope id="3084582384762286413" at="11,79,12,74" />
       <scope id="3084582384762286413" at="11,0,14,0">
         <var name="editorContext" id="3084582384762286413" />
         <var name="node" id="3084582384762286413" />
       </scope>
       <unit id="3084582384762286413" at="10,0,15,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_Editor" />
     </file>
-    <file name="KFMaybeNot_EditorBuilder_a.java">
-      <node id="3084582384762286413" at="40,90,41,19" concept="8" />
+    <file name="KFMaybeNot_EditorBuilder.java">
+      <node id="3084582384762286413" at="40,88,41,19" concept="8" />
       <node id="3084582384762286413" at="41,19,42,18" concept="1" />
       <node id="3084582384762286413" at="47,26,48,18" concept="6" />
       <node id="3084582384762286413" at="51,39,52,32" concept="6" />
@@ -287,7 +287,7 @@
       <node id="3084582384762286413" at="136,87,139,7" concept="3" />
       <node id="3084582384762286413" at="139,7,142,7" concept="3" />
       <node id="3084582384762286413" at="158,0,161,0" concept="4" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="3084582384762286413" at="40,0,44,0" concept="0" trace="KFMaybeNot_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3084582384762286413" at="40,0,44,0" concept="0" trace="KFMaybeNot_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3084582384762286413" at="107,0,111,0" concept="4" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3084582384762286413" at="115,0,119,0" concept="0" trace="exprSingleRoleHandler_8por2r_e0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="3084582384762286413" at="45,0,50,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -312,7 +312,7 @@
       <scope id="3084582384762286413" at="140,42,141,45" />
       <scope id="3084582384762286413" at="154,17,155,42" />
       <scope id="3084582384762286413" at="158,40,159,25" />
-      <scope id="3084582384762286413" at="40,90,42,18" />
+      <scope id="3084582384762286413" at="40,88,42,18" />
       <scope id="3084582384762286829" at="86,74,88,145">
         <var name="manager" id="3084582384762286829" />
       </scope>
@@ -379,26 +379,26 @@
       <scope id="3084582384762286413" at="144,0,158,0" />
       <scope id="3084582384762286829" at="74,41,93,5" />
       <scope id="3084582384762286829" at="74,0,95,0" />
-      <unit id="3084582384762286413" at="169,0,172,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder_a$PROPS" />
-      <unit id="3084582384762286413" at="173,0,176,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder_a$CONCEPTS" />
-      <unit id="3084582384762286413" at="177,0,180,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder_a$LINKS" />
-      <unit id="3084582384762286413" at="111,0,162,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder_a$exprSingleRoleHandler_8por2r_e0" />
-      <unit id="3084582384762286413" at="36,0,181,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder_a" />
+      <unit id="3084582384762286413" at="169,0,172,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder$PROPS" />
+      <unit id="3084582384762286413" at="173,0,176,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder$CONCEPTS" />
+      <unit id="3084582384762286413" at="177,0,180,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder$LINKS" />
+      <unit id="3084582384762286413" at="111,0,162,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder$exprSingleRoleHandler_8por2r_e0" />
+      <unit id="3084582384762286413" at="36,0,181,0" name="org.iets3.core.expr.genjava.util.editor.KFMaybeNot_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:2d0abef4-e1b2-401f-a284-be814dde7d84(org.iets3.core.expr.genjava.util.editor)/6620322410583109573">
     <file name="KFMultiConditional_Editor.java">
-      <node id="6620322410583109573" at="11,79,12,84" concept="6" />
+      <node id="6620322410583109573" at="11,79,12,82" concept="6" />
       <node id="6620322410583109573" at="11,0,14,0" concept="4" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="6620322410583109573" at="11,79,12,84" />
+      <scope id="6620322410583109573" at="11,79,12,82" />
       <scope id="6620322410583109573" at="11,0,14,0">
         <var name="editorContext" id="6620322410583109573" />
         <var name="node" id="6620322410583109573" />
       </scope>
       <unit id="6620322410583109573" at="10,0,15,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_Editor" />
     </file>
-    <file name="KFMultiConditional_EditorBuilder_a.java">
-      <node id="6620322410583109573" at="34,98,35,19" concept="8" />
+    <file name="KFMultiConditional_EditorBuilder.java">
+      <node id="6620322410583109573" at="34,96,35,19" concept="8" />
       <node id="6620322410583109573" at="35,19,36,18" concept="1" />
       <node id="6620322410583109573" at="41,26,42,18" concept="6" />
       <node id="6620322410583109573" at="45,39,46,32" concept="6" />
@@ -468,7 +468,7 @@
       <node id="6620322410583109573" at="45,0,48,0" concept="4" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6620322410583109573" at="90,0,93,0" concept="4" trace="getSLink#()Lorg/jetbrains/mps/openapi/language/SContainmentLink;" />
       <node id="6620322410583109573" at="93,0,96,0" concept="4" trace="getChildSConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="6620322410583109573" at="34,0,38,0" concept="0" trace="KFMultiConditional_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="6620322410583109573" at="34,0,38,0" concept="0" trace="KFMultiConditional_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="6620322410583109585" at="60,0,64,0" concept="4" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="6620322410583109573" at="81,0,85,0" concept="0" trace="operandsListHandler_qhkcy_c0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="6620322410583109573" at="86,0,90,0" concept="4" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -496,7 +496,7 @@
       <scope id="6620322410583109573" at="90,40,91,33" />
       <scope id="6620322410583109573" at="93,48,94,36" />
       <scope id="6620322410583109573" at="111,17,112,42" />
-      <scope id="6620322410583109573" at="34,98,36,18" />
+      <scope id="6620322410583109573" at="34,96,36,18" />
       <scope id="6620322410583109585" at="60,42,62,22">
         <var name="editorCell" id="6620322410583109585" />
       </scope>
@@ -565,10 +565,10 @@
         <var name="elementNode" id="6620322410583109573" />
         <var name="isEmptyCell" id="6620322410583109573" />
       </scope>
-      <unit id="6620322410583109573" at="165,0,168,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_EditorBuilder_a$LINKS" />
-      <unit id="6620322410583109573" at="169,0,172,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_EditorBuilder_a$CONCEPTS" />
-      <unit id="6620322410583109573" at="77,0,158,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_EditorBuilder_a$operandsListHandler_qhkcy_c0" />
-      <unit id="6620322410583109573" at="30,0,173,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_EditorBuilder_a" />
+      <unit id="6620322410583109573" at="165,0,168,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_EditorBuilder$LINKS" />
+      <unit id="6620322410583109573" at="169,0,172,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_EditorBuilder$CONCEPTS" />
+      <unit id="6620322410583109573" at="77,0,158,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_EditorBuilder$operandsListHandler_qhkcy_c0" />
+      <unit id="6620322410583109573" at="30,0,173,0" name="org.iets3.core.expr.genjava.util.editor.KFMultiConditional_EditorBuilder" />
     </file>
   </root>
 </debug-info>

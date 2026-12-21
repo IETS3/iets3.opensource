@@ -16,6 +16,6 @@ public class InspectorFeatureBase implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new InspectorFeatureBase_ComponentBuilder_a(editorContext, node).createCell();
+    return new InspectorFeatureBase_ComponentBuilder(editorContext, node).createCell();
   }
 }

@@ -11,6 +11,7 @@
     <use id="7866978e-a0f0-4cc7-81bc-4d213d9375e1" name="jetbrains.mps.lang.smodel" version="19" />
     <use id="83888646-71ce-4f1c-9c53-c54016f6ad4f" name="jetbrains.mps.baseLanguage.collections" version="2" />
     <use id="c7fb639f-be78-4307-89b0-b5959c3fa8c8" name="jetbrains.mps.lang.text" version="0" />
+    <use id="af65afd8-f0dd-4942-87d9-63a55f2a9db1" name="jetbrains.mps.lang.behavior" version="2" />
     <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
@@ -341,73 +342,43 @@
             </node>
           </node>
         </node>
-        <node concept="3cpWs8" id="1PleJWg5c$D" role="3cqZAp">
-          <node concept="3cpWsn" id="1PleJWg5c$E" role="3cpWs9">
-            <property role="TrG5h" value="newModuleLoc" />
-            <node concept="17QB3L" id="1PleJWg5ckS" role="1tU5fm" />
-            <node concept="3cpWs3" id="1PleJWg5c$H" role="33vP2m">
-              <node concept="3cpWs3" id="1PleJWg5c$I" role="3uHU7B">
-                <node concept="2OqwBi" id="1PleJWg5c$J" role="3uHU7B">
-                  <node concept="2OqwBi" id="1PleJWg5c$K" role="2Oq$k0">
-                    <node concept="2OqwBi" id="1PleJWg5c$L" role="2Oq$k0">
-                      <node concept="37vLTw" id="1PleJWg5c$M" role="2Oq$k0">
-                        <ref role="3cqZAo" node="2ogmEtTjLmq" resolve="myModuleOriginal" />
-                      </node>
-                      <node concept="liA8E" id="1PleJWg5c$N" role="2OqNvi">
-                        <ref role="37wK5l" to="z1c3:~AbstractModule.getModuleSourceDir()" resolve="getModuleSourceDir" />
-                      </node>
-                    </node>
-                    <node concept="liA8E" id="1PleJWg5c$O" role="2OqNvi">
-                      <ref role="37wK5l" to="3ju5:~IFile.getParent()" resolve="getParent" />
-                    </node>
-                  </node>
-                  <node concept="liA8E" id="1PleJWg5c$P" role="2OqNvi">
-                    <ref role="37wK5l" to="3ju5:~IFile.getPath()" resolve="getPath" />
-                  </node>
-                </node>
-                <node concept="10M0yZ" id="1PleJWg5c$Q" role="3uHU7w">
-                  <ref role="3cqZAo" to="guwi:~File.separator" resolve="separator" />
-                  <ref role="1PxDUh" to="guwi:~File" resolve="File" />
-                </node>
-              </node>
-              <node concept="37vLTw" id="1PleJWg5omb" role="3uHU7w">
-                <ref role="3cqZAo" node="1PleJWg5om7" resolve="moduleName" />
-              </node>
-            </node>
-          </node>
-        </node>
         <node concept="3clFbH" id="1PleJWg56xI" role="3cqZAp" />
-        <node concept="3cpWs8" id="6sKuV4a3oRL" role="3cqZAp">
-          <node concept="3cpWsn" id="6sKuV4a3oRM" role="3cpWs9">
+        <node concept="3cpWs8" id="4FoQ2ooznmt" role="3cqZAp">
+          <node concept="3cpWsn" id="4FoQ2ooznms" role="3cpWs9">
             <property role="TrG5h" value="newModuleLocationFile" />
-            <node concept="3uibUv" id="6sKuV4a3oRH" role="1tU5fm">
+            <node concept="3uibUv" id="4FoQ2ooznmu" role="1tU5fm">
               <ref role="3uigEE" to="3ju5:~IFile" resolve="IFile" />
             </node>
-            <node concept="2OqwBi" id="2Nc5YhPCcoA" role="33vP2m">
-              <node concept="2OqwBi" id="6sKuV4a3oRN" role="2Oq$k0">
-                <node concept="2OqwBi" id="6sKuV4a3oRO" role="2Oq$k0">
-                  <node concept="37vLTw" id="6sKuV4a3oRP" role="2Oq$k0">
-                    <ref role="3cqZAo" node="2ogmEtTjLmq" resolve="myModuleOriginal" />
+            <node concept="2OqwBi" id="4FoQ2ooznqv" role="33vP2m">
+              <node concept="2OqwBi" id="4FoQ2ooznpu" role="2Oq$k0">
+                <node concept="2OqwBi" id="4FoQ2ooznoQ" role="2Oq$k0">
+                  <node concept="2OqwBi" id="4FoQ2ooznof" role="2Oq$k0">
+                    <node concept="37vLTw" id="4FoQ2ooznnx" role="2Oq$k0">
+                      <ref role="3cqZAo" node="2ogmEtTjLmq" resolve="myModuleOriginal" />
+                    </node>
+                    <node concept="liA8E" id="4FoQ2ooznog" role="2OqNvi">
+                      <ref role="37wK5l" to="z1c3:~AbstractModule.getModuleSourceDir()" resolve="getModuleSourceDir" />
+                    </node>
                   </node>
-                  <node concept="liA8E" id="6sKuV4a3oRQ" role="2OqNvi">
-                    <ref role="37wK5l" to="z1c3:~AbstractModule.getFileSystem()" resolve="getFileSystem" />
+                  <node concept="liA8E" id="4FoQ2ooznoR" role="2OqNvi">
+                    <ref role="37wK5l" to="3ju5:~IFile.getParent()" resolve="getParent" />
                   </node>
                 </node>
-                <node concept="liA8E" id="6sKuV4a3oRR" role="2OqNvi">
-                  <ref role="37wK5l" to="w827:~FileSystem.getFile(java.lang.String)" resolve="getFile" />
-                  <node concept="37vLTw" id="1PleJWg5lTg" role="37wK5m">
-                    <ref role="3cqZAo" node="1PleJWg5c$E" resolve="newModuleLoc" />
+                <node concept="liA8E" id="4FoQ2ooznpv" role="2OqNvi">
+                  <ref role="37wK5l" to="3ju5:~IFile.findChild(java.lang.String)" resolve="findChild" />
+                  <node concept="37vLTw" id="4FoQ2ooznpw" role="37wK5m">
+                    <ref role="3cqZAo" node="1PleJWg5om7" resolve="moduleName" />
                   </node>
                 </node>
               </node>
-              <node concept="liA8E" id="2Nc5YhPCcH9" role="2OqNvi">
+              <node concept="liA8E" id="4FoQ2ooznqw" role="2OqNvi">
                 <ref role="37wK5l" to="3ju5:~IFile.findChild(java.lang.String)" resolve="findChild" />
-                <node concept="3cpWs3" id="2Nc5YhPCiu2" role="37wK5m">
-                  <node concept="1rXfSq" id="2Nc5YhPCiui" role="3uHU7w">
-                    <ref role="37wK5l" node="2ogmEtTj_bj" resolve="getExtension" />
-                  </node>
-                  <node concept="37vLTw" id="1PleJWg6qKu" role="3uHU7B">
+                <node concept="3cpWs3" id="4FoQ2ooznqx" role="37wK5m">
+                  <node concept="37vLTw" id="4FoQ2ooznqy" role="3uHU7B">
                     <ref role="3cqZAo" node="1PleJWg5om7" resolve="moduleName" />
+                  </node>
+                  <node concept="1rXfSq" id="4FoQ2ooznqz" role="3uHU7w">
+                    <ref role="37wK5l" node="2ogmEtTj_bj" resolve="getExtension" />
                   </node>
                 </node>
               </node>
@@ -433,7 +404,7 @@
                     <ref role="3cqZAo" node="1PleJWg5om7" resolve="moduleName" />
                   </node>
                   <node concept="37vLTw" id="3Uuqq8awMFq" role="37wK5m">
-                    <ref role="3cqZAo" node="6sKuV4a3oRM" resolve="newModuleLocationFile" />
+                    <ref role="3cqZAo" node="4FoQ2ooznms" resolve="newModuleLocationFile" />
                   </node>
                   <node concept="37vLTw" id="3Uuqq8awMFr" role="37wK5m">
                     <ref role="3cqZAo" node="2nvU_IukgPu" resolve="myVirtualFolder" />

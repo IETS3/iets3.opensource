@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FunctionalSolverAssQuery_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FunctionalSolverAssQuery_EditorBuilder_a(editorContext, node).createCell();
+    return new FunctionalSolverAssQuery_EditorBuilder(editorContext, node).createCell();
   }
 }

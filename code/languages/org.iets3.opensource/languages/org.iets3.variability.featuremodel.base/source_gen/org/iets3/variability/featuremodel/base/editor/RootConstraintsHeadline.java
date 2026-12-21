@@ -16,6 +16,6 @@ public class RootConstraintsHeadline implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new RootConstraintsHeadline_ComponentBuilder_a(editorContext, node).createCell();
+    return new RootConstraintsHeadline_ComponentBuilder(editorContext, node).createCell();
   }
 }

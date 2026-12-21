@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class PokeTarget_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PokeTarget_EditorBuilder_a(editorContext, node).createCell();
+    return new PokeTarget_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -18,6 +18,6 @@ public class MetaFunctionArgument_detailedMetaFunctions_Editor extends DefaultNo
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MetaFunctionArgument_detailedMetaFunctions_EditorBuilder_a(editorContext, node).createCell();
+    return new MetaFunctionArgument_detailedMetaFunctions_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -191,17 +191,17 @@
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/1465660935951861036">
     <file name="EmptyProtocolContent_Editor.java">
-      <node id="1465660935951861036" at="11,79,12,86" concept="8" />
+      <node id="1465660935951861036" at="11,79,12,84" concept="8" />
       <node id="1465660935951861036" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="1465660935951861036" at="11,79,12,86" />
+      <scope id="1465660935951861036" at="11,79,12,84" />
       <scope id="1465660935951861036" at="11,0,14,0">
         <var name="editorContext" id="1465660935951861036" />
         <var name="node" id="1465660935951861036" />
       </scope>
       <unit id="1465660935951861036" at="10,0,15,0" name="org.iets3.protocol.transport.editor.EmptyProtocolContent_Editor" />
     </file>
-    <file name="EmptyProtocolContent_EditorBuilder_a.java">
-      <node id="1465660935951861036" at="19,100,20,19" concept="12" />
+    <file name="EmptyProtocolContent_EditorBuilder.java">
+      <node id="1465660935951861036" at="19,98,20,19" concept="12" />
       <node id="1465660935951861036" at="20,19,21,18" concept="2" />
       <node id="1465660935951861036" at="26,26,27,18" concept="8" />
       <node id="1465660935951861036" at="30,39,31,30" concept="8" />
@@ -216,12 +216,12 @@
       <node id="1465660935951861038" at="42,34,43,22" concept="8" />
       <node id="1465660935951861036" at="16,0,18,0" concept="3" trace="myNode" />
       <node id="1465660935951861036" at="30,0,33,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="1465660935951861036" at="19,0,23,0" concept="1" trace="EmptyProtocolContent_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="1465660935951861036" at="19,0,23,0" concept="1" trace="EmptyProtocolContent_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="1465660935951861036" at="24,0,29,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="1465660935951861038" at="34,0,45,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="1465660935951861036" at="26,26,27,18" />
       <scope id="1465660935951861036" at="30,39,31,30" />
-      <scope id="1465660935951861036" at="19,100,21,18" />
+      <scope id="1465660935951861036" at="19,98,21,18" />
       <scope id="1465660935951861036" at="30,0,33,0" />
       <scope id="1465660935951861036" at="19,0,23,0">
         <var name="context" id="1465660935951861036" />
@@ -233,7 +233,7 @@
         <var name="style" id="1465660935951861038" />
       </scope>
       <scope id="1465660935951861038" at="34,0,45,0" />
-      <unit id="1465660935951861036" at="15,0,46,0" name="org.iets3.protocol.transport.editor.EmptyProtocolContent_EditorBuilder_a" />
+      <unit id="1465660935951861036" at="15,0,46,0" name="org.iets3.protocol.transport.editor.EmptyProtocolContent_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/1465660935951861066">
@@ -247,17 +247,17 @@
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/3124623705569344558">
     <file name="ProtocolMapSection_Editor.java">
-      <node id="3124623705569344558" at="11,79,12,84" concept="8" />
+      <node id="3124623705569344558" at="11,79,12,82" concept="8" />
       <node id="3124623705569344558" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3124623705569344558" at="11,79,12,84" />
+      <scope id="3124623705569344558" at="11,79,12,82" />
       <scope id="3124623705569344558" at="11,0,14,0">
         <var name="editorContext" id="3124623705569344558" />
         <var name="node" id="3124623705569344558" />
       </scope>
       <unit id="3124623705569344558" at="10,0,15,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_Editor" />
     </file>
-    <file name="ProtocolMapSection_EditorBuilder_a.java">
-      <node id="3124623705569344558" at="41,98,42,19" concept="12" />
+    <file name="ProtocolMapSection_EditorBuilder.java">
+      <node id="3124623705569344558" at="41,96,42,19" concept="12" />
       <node id="3124623705569344558" at="42,19,43,18" concept="2" />
       <node id="3124623705569344558" at="48,26,49,18" concept="8" />
       <node id="3124623705569344558" at="52,39,53,32" concept="8" />
@@ -355,7 +355,7 @@
       <node id="3124623705569344558" at="137,0,140,0" concept="6" trace="createNodeToInsert#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3124623705569344558" at="141,0,144,0" concept="6" trace="nodeFactory#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3124623705569344558" at="184,96,187,9" concept="5" />
-      <node id="3124623705569344558" at="41,0,45,0" concept="1" trace="ProtocolMapSection_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3124623705569344558" at="41,0,45,0" concept="1" trace="ProtocolMapSection_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3124623705569344558" at="122,0,126,0" concept="1" trace="contentListHandler_u3fxid_d0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="3124623705569344558" at="127,0,131,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3124623705569344558" at="166,97,170,9" concept="5" />
@@ -390,7 +390,7 @@
       <scope id="3124623705570410217" at="141,73,142,215" />
       <scope id="3124623705569344558" at="158,17,159,42" />
       <scope id="3124623705569344558" at="185,34,186,91" />
-      <scope id="3124623705569344558" at="41,98,43,18" />
+      <scope id="3124623705569344558" at="41,96,43,18" />
       <scope id="3124623705569344558" at="122,81,124,25" />
       <scope id="3124623705569344558" at="167,122,169,146" />
       <scope id="3124623705569344558" at="173,34,175,142" />
@@ -493,25 +493,25 @@
         <var name="elementNode" id="3124623705569344558" />
         <var name="isEmptyCell" id="3124623705569344558" />
       </scope>
-      <unit id="3124623705569344558" at="210,0,213,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_EditorBuilder_a$LINKS" />
-      <unit id="3124623705569344558" at="214,0,217,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_EditorBuilder_a$CONCEPTS" />
-      <unit id="3124623705569344558" at="118,0,191,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_EditorBuilder_a$contentListHandler_u3fxid_d0" />
-      <unit id="3124623705569344558" at="37,0,218,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_EditorBuilder_a" />
+      <unit id="3124623705569344558" at="210,0,213,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_EditorBuilder$LINKS" />
+      <unit id="3124623705569344558" at="214,0,217,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_EditorBuilder$CONCEPTS" />
+      <unit id="3124623705569344558" at="118,0,191,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_EditorBuilder$contentListHandler_u3fxid_d0" />
+      <unit id="3124623705569344558" at="37,0,218,0" name="org.iets3.protocol.transport.editor.ProtocolMapSection_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/3124623705570206935">
     <file name="EmptyProtocolMapContainerContent_Editor.java">
-      <node id="3124623705570206935" at="11,79,12,98" concept="8" />
+      <node id="3124623705570206935" at="11,79,12,96" concept="8" />
       <node id="3124623705570206935" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3124623705570206935" at="11,79,12,98" />
+      <scope id="3124623705570206935" at="11,79,12,96" />
       <scope id="3124623705570206935" at="11,0,14,0">
         <var name="editorContext" id="3124623705570206935" />
         <var name="node" id="3124623705570206935" />
       </scope>
       <unit id="3124623705570206935" at="10,0,15,0" name="org.iets3.protocol.transport.editor.EmptyProtocolMapContainerContent_Editor" />
     </file>
-    <file name="EmptyProtocolMapContainerContent_EditorBuilder_a.java">
-      <node id="3124623705570206935" at="19,112,20,19" concept="12" />
+    <file name="EmptyProtocolMapContainerContent_EditorBuilder.java">
+      <node id="3124623705570206935" at="19,110,20,19" concept="12" />
       <node id="3124623705570206935" at="20,19,21,18" concept="2" />
       <node id="3124623705570206935" at="26,26,27,18" concept="8" />
       <node id="3124623705570206935" at="30,39,31,30" concept="8" />
@@ -526,12 +526,12 @@
       <node id="3124623705570206937" at="42,34,43,22" concept="8" />
       <node id="3124623705570206935" at="16,0,18,0" concept="3" trace="myNode" />
       <node id="3124623705570206935" at="30,0,33,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="3124623705570206935" at="19,0,23,0" concept="1" trace="EmptyProtocolMapContainerContent_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3124623705570206935" at="19,0,23,0" concept="1" trace="EmptyProtocolMapContainerContent_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3124623705570206935" at="24,0,29,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3124623705570206937" at="34,0,45,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="3124623705570206935" at="26,26,27,18" />
       <scope id="3124623705570206935" at="30,39,31,30" />
-      <scope id="3124623705570206935" at="19,112,21,18" />
+      <scope id="3124623705570206935" at="19,110,21,18" />
       <scope id="3124623705570206935" at="30,0,33,0" />
       <scope id="3124623705570206935" at="19,0,23,0">
         <var name="context" id="3124623705570206935" />
@@ -543,22 +543,22 @@
         <var name="style" id="3124623705570206937" />
       </scope>
       <scope id="3124623705570206937" at="34,0,45,0" />
-      <unit id="3124623705570206935" at="15,0,46,0" name="org.iets3.protocol.transport.editor.EmptyProtocolMapContainerContent_EditorBuilder_a" />
+      <unit id="3124623705570206935" at="15,0,46,0" name="org.iets3.protocol.transport.editor.EmptyProtocolMapContainerContent_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/3124623705570770157">
     <file name="IncludeProtocol_Editor.java">
-      <node id="3124623705570770157" at="11,79,12,81" concept="8" />
+      <node id="3124623705570770157" at="11,79,12,79" concept="8" />
       <node id="3124623705570770157" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3124623705570770157" at="11,79,12,81" />
+      <scope id="3124623705570770157" at="11,79,12,79" />
       <scope id="3124623705570770157" at="11,0,14,0">
         <var name="editorContext" id="3124623705570770157" />
         <var name="node" id="3124623705570770157" />
       </scope>
       <unit id="3124623705570770157" at="10,0,15,0" name="org.iets3.protocol.transport.editor.IncludeProtocol_Editor" />
     </file>
-    <file name="IncludeProtocol_EditorBuilder_a.java">
-      <node id="3124623705570770157" at="30,95,31,19" concept="12" />
+    <file name="IncludeProtocol_EditorBuilder.java">
+      <node id="3124623705570770157" at="30,93,31,19" concept="12" />
       <node id="3124623705570770157" at="31,19,32,18" concept="2" />
       <node id="3124623705570770157" at="37,26,38,18" concept="8" />
       <node id="3124623705570770157" at="41,39,42,32" concept="8" />
@@ -604,7 +604,7 @@
       <node id="3124623705570770157" at="92,87,95,7" concept="5" />
       <node id="3124623705570770157" at="95,7,98,7" concept="5" />
       <node id="3124623705570770157" at="114,0,117,0" concept="6" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="3124623705570770157" at="30,0,34,0" concept="1" trace="IncludeProtocol_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3124623705570770157" at="30,0,34,0" concept="1" trace="IncludeProtocol_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3124623705570770157" at="63,0,67,0" concept="6" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3124623705570770157" at="71,0,75,0" concept="1" trace="refSingleRoleHandler_9surau_b0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="3124623705570770157" at="35,0,40,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -622,7 +622,7 @@
       <scope id="3124623705570770157" at="96,42,97,44" />
       <scope id="3124623705570770157" at="110,17,111,42" />
       <scope id="3124623705570770157" at="114,40,115,24" />
-      <scope id="3124623705570770157" at="30,95,32,18" />
+      <scope id="3124623705570770157" at="30,93,32,18" />
       <scope id="3124623705570770157" at="63,40,65,33">
         <var name="provider" id="3124623705570770157" />
       </scope>
@@ -667,24 +667,24 @@
       <scope id="3124623705570770159" at="54,0,63,0" />
       <scope id="3124623705570770157" at="101,44,112,7" />
       <scope id="3124623705570770157" at="100,0,114,0" />
-      <unit id="3124623705570770157" at="119,0,122,0" name="org.iets3.protocol.transport.editor.IncludeProtocol_EditorBuilder_a$LINKS" />
-      <unit id="3124623705570770157" at="67,0,118,0" name="org.iets3.protocol.transport.editor.IncludeProtocol_EditorBuilder_a$refSingleRoleHandler_9surau_b0" />
-      <unit id="3124623705570770157" at="26,0,123,0" name="org.iets3.protocol.transport.editor.IncludeProtocol_EditorBuilder_a" />
+      <unit id="3124623705570770157" at="119,0,122,0" name="org.iets3.protocol.transport.editor.IncludeProtocol_EditorBuilder$LINKS" />
+      <unit id="3124623705570770157" at="67,0,118,0" name="org.iets3.protocol.transport.editor.IncludeProtocol_EditorBuilder$refSingleRoleHandler_9surau_b0" />
+      <unit id="3124623705570770157" at="26,0,123,0" name="org.iets3.protocol.transport.editor.IncludeProtocol_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/3124623705571027838">
     <file name="ProtocolLibraryRef_Editor.java">
-      <node id="3124623705571027838" at="11,79,12,84" concept="8" />
+      <node id="3124623705571027838" at="11,79,12,82" concept="8" />
       <node id="3124623705571027838" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3124623705571027838" at="11,79,12,84" />
+      <scope id="3124623705571027838" at="11,79,12,82" />
       <scope id="3124623705571027838" at="11,0,14,0">
         <var name="editorContext" id="3124623705571027838" />
         <var name="node" id="3124623705571027838" />
       </scope>
       <unit id="3124623705571027838" at="10,0,15,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_Editor" />
     </file>
-    <file name="ProtocolLibraryRef_EditorBuilder_a.java">
-      <node id="3124623705571027838" at="43,98,44,19" concept="12" />
+    <file name="ProtocolLibraryRef_EditorBuilder.java">
+      <node id="3124623705571027838" at="43,96,44,19" concept="12" />
       <node id="3124623705571027838" at="44,19,45,18" concept="2" />
       <node id="3124623705571027838" at="50,26,51,18" concept="8" />
       <node id="3124623705571027838" at="54,39,55,32" concept="8" />
@@ -747,7 +747,7 @@
       <node id="3124623705571027849" at="102,0,104,0" concept="3" trace="myNode" />
       <node id="3124623705571027838" at="54,0,57,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3124623705571027849" at="112,0,115,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="3124623705571027838" at="43,0,47,0" concept="1" trace="ProtocolLibraryRef_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3124623705571027838" at="43,0,47,0" concept="1" trace="ProtocolLibraryRef_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3124623705571027838" at="87,0,91,5" concept="5" />
       <node id="3124623705571027838" at="48,0,53,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3124623705571027838" at="94,205,99,22" concept="5" />
@@ -766,7 +766,7 @@
       <scope id="3124623705571027849" at="112,41,113,32" />
       <scope id="3124623705571027849" at="118,28,119,20" />
       <scope id="3124623705571027856" at="142,17,143,42" />
-      <scope id="3124623705571027838" at="43,98,45,18" />
+      <scope id="3124623705571027838" at="43,96,45,18" />
       <scope id="3124623705571027838" at="88,40,90,42" />
       <scope id="3124623705571027838" at="95,73,97,145">
         <var name="manager" id="3124623705571027838" />
@@ -821,12 +821,12 @@
         <var name="referenceLink" id="3124623705571027838" />
       </scope>
       <scope id="3124623705571027838" at="66,0,101,0" />
-      <unit id="3124623705571027838" at="148,0,151,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder_a$LINKS" />
-      <unit id="3124623705571027838" at="157,0,160,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder_a$PROPS" />
-      <unit id="3124623705571027838" at="152,0,156,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder_a$CONCEPTS" />
-      <unit id="3124623705571027838" at="68,42,83,5" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder_a$1" />
-      <unit id="3124623705571027849" at="101,0,147,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder_a$Inline_Builder0" />
-      <unit id="3124623705571027838" at="39,0,161,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder_a" />
+      <unit id="3124623705571027838" at="148,0,151,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder$LINKS" />
+      <unit id="3124623705571027838" at="157,0,160,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder$PROPS" />
+      <unit id="3124623705571027838" at="152,0,156,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder$CONCEPTS" />
+      <unit id="3124623705571027838" at="68,42,83,5" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder$1" />
+      <unit id="3124623705571027849" at="101,0,147,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder$Inline_Builder0" />
+      <unit id="3124623705571027838" at="39,0,161,0" name="org.iets3.protocol.transport.editor.ProtocolLibraryRef_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/3124623705575310503">
@@ -850,17 +850,17 @@
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/3124623705576511648">
     <file name="ProtocoledComponentMappingAttr_Editor.java">
-      <node id="3124623705576511648" at="11,79,12,96" concept="8" />
+      <node id="3124623705576511648" at="11,79,12,94" concept="8" />
       <node id="3124623705576511648" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="3124623705576511648" at="11,79,12,96" />
+      <scope id="3124623705576511648" at="11,79,12,94" />
       <scope id="3124623705576511648" at="11,0,14,0">
         <var name="editorContext" id="3124623705576511648" />
         <var name="node" id="3124623705576511648" />
       </scope>
       <unit id="3124623705576511648" at="10,0,15,0" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_Editor" />
     </file>
-    <file name="ProtocoledComponentMappingAttr_EditorBuilder_a.java">
-      <node id="3124623705576511648" at="34,110,35,19" concept="12" />
+    <file name="ProtocoledComponentMappingAttr_EditorBuilder.java">
+      <node id="3124623705576511648" at="34,108,35,19" concept="12" />
       <node id="3124623705576511648" at="35,19,36,18" concept="2" />
       <node id="3124623705576511648" at="41,26,42,18" concept="8" />
       <node id="3124623705576511648" at="45,39,46,32" concept="8" />
@@ -917,7 +917,7 @@
       <node id="3124623705576511648" at="112,87,115,7" concept="5" />
       <node id="3124623705576511648" at="115,7,118,7" concept="5" />
       <node id="3124623705576511648" at="134,0,137,0" concept="6" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="3124623705576511648" at="34,0,38,0" concept="1" trace="ProtocoledComponentMappingAttr_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3124623705576511648" at="34,0,38,0" concept="1" trace="ProtocoledComponentMappingAttr_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3124623705576511648" at="83,0,87,0" concept="6" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3124623705576511648" at="91,0,95,0" concept="1" trace="protocolSingleRoleHandler_41qewp_c0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="3124623705576511648" at="39,0,44,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -938,7 +938,7 @@
       <scope id="3124623705576511648" at="116,42,117,49" />
       <scope id="3124623705576511648" at="130,17,131,42" />
       <scope id="3124623705576511648" at="134,40,135,29" />
-      <scope id="3124623705576511648" at="34,110,36,18" />
+      <scope id="3124623705576511648" at="34,108,36,18" />
       <scope id="3124623705576511648" at="83,40,85,33">
         <var name="provider" id="3124623705576511648" />
       </scope>
@@ -989,20 +989,20 @@
       </scope>
       <scope id="3124623705576511648" at="120,0,134,0" />
       <scope id="3124623705577357536" at="59,0,74,0" />
-      <unit id="3124623705576511648" at="139,0,142,0" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_EditorBuilder_a$LINKS" />
-      <unit id="3124623705577357536" at="60,88,64,5" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_EditorBuilder_a$1" />
-      <unit id="3124623705576511648" at="87,0,138,0" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_EditorBuilder_a$protocolSingleRoleHandler_41qewp_c0" />
-      <unit id="3124623705576511648" at="30,0,143,0" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_EditorBuilder_a" />
+      <unit id="3124623705576511648" at="139,0,142,0" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_EditorBuilder$LINKS" />
+      <unit id="3124623705577357536" at="60,88,64,5" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_EditorBuilder$1" />
+      <unit id="3124623705576511648" at="87,0,138,0" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_EditorBuilder$protocolSingleRoleHandler_41qewp_c0" />
+      <unit id="3124623705576511648" at="30,0,143,0" name="org.iets3.protocol.transport.editor.ProtocoledComponentMappingAttr_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/3644223135361832937">
     <file name="DummyForGrammarCells.java">
       <node id="3644223135361832937" at="15,47,16,35" concept="8" />
-      <node id="3644223135361832937" at="18,79,19,89" concept="8" />
+      <node id="3644223135361832937" at="18,79,19,87" concept="8" />
       <node id="3644223135361832937" at="18,0,21,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="3644223135361832937" at="14,0,18,0" concept="6" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="3644223135361832937" at="15,47,16,35" />
-      <scope id="3644223135361832937" at="18,79,19,89" />
+      <scope id="3644223135361832937" at="18,79,19,87" />
       <scope id="3644223135361832937" at="18,0,21,0">
         <var name="editorContext" id="3644223135361832937" />
         <var name="node" id="3644223135361832937" />
@@ -1010,8 +1010,8 @@
       <scope id="3644223135361832937" at="14,0,18,0" />
       <unit id="3644223135361832937" at="13,0,22,0" name="org.iets3.protocol.transport.editor.DummyForGrammarCells" />
     </file>
-    <file name="DummyForGrammarCells_ComponentBuilder_a.java">
-      <node id="3644223135361832937" at="16,103,17,19" concept="12" />
+    <file name="DummyForGrammarCells_ComponentBuilder.java">
+      <node id="3644223135361832937" at="16,101,17,19" concept="12" />
       <node id="3644223135361832937" at="17,19,18,18" concept="2" />
       <node id="3644223135361832937" at="23,26,24,18" concept="8" />
       <node id="3644223135361832937" at="27,39,28,30" concept="8" />
@@ -1021,12 +1021,12 @@
       <node id="3644223135361832938" at="34,34,35,22" concept="8" />
       <node id="3644223135361832937" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="3644223135361832937" at="27,0,30,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="3644223135361832937" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="3644223135361832937" at="16,0,20,0" concept="1" trace="DummyForGrammarCells_ComponentBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="3644223135361832937" at="21,0,26,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="3644223135361832938" at="31,0,37,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="3644223135361832937" at="23,26,24,18" />
       <scope id="3644223135361832937" at="27,39,28,30" />
-      <scope id="3644223135361832937" at="16,103,18,18" />
+      <scope id="3644223135361832937" at="16,101,18,18" />
       <scope id="3644223135361832937" at="27,0,30,0" />
       <scope id="3644223135361832937" at="16,0,20,0">
         <var name="context" id="3644223135361832937" />
@@ -1037,22 +1037,22 @@
       </scope>
       <scope id="3644223135361832937" at="21,0,26,0" />
       <scope id="3644223135361832938" at="31,0,37,0" />
-      <unit id="3644223135361832937" at="12,0,38,0" name="org.iets3.protocol.transport.editor.DummyForGrammarCells_ComponentBuilder_a" />
+      <unit id="3644223135361832937" at="12,0,38,0" name="org.iets3.protocol.transport.editor.DummyForGrammarCells_ComponentBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/571807164492363585">
     <file name="Protocol_Editor.java">
-      <node id="571807164492363585" at="11,79,12,74" concept="8" />
+      <node id="571807164492363585" at="11,79,12,72" concept="8" />
       <node id="571807164492363585" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="571807164492363585" at="11,79,12,74" />
+      <scope id="571807164492363585" at="11,79,12,72" />
       <scope id="571807164492363585" at="11,0,14,0">
         <var name="editorContext" id="571807164492363585" />
         <var name="node" id="571807164492363585" />
       </scope>
       <unit id="571807164492363585" at="10,0,15,0" name="org.iets3.protocol.transport.editor.Protocol_Editor" />
     </file>
-    <file name="Protocol_EditorBuilder_a.java">
-      <node id="571807164492363585" at="16,88,17,19" concept="12" />
+    <file name="Protocol_EditorBuilder.java">
+      <node id="571807164492363585" at="16,86,17,19" concept="12" />
       <node id="571807164492363585" at="17,19,18,18" concept="2" />
       <node id="571807164492363585" at="23,26,24,18" concept="8" />
       <node id="571807164492363585" at="27,39,28,31" concept="8" />
@@ -1063,13 +1063,13 @@
       <node id="571807164492363587" at="37,5,38,22" concept="8" />
       <node id="571807164492363585" at="13,0,15,0" concept="3" trace="myNode" />
       <node id="571807164492363585" at="27,0,30,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="571807164492363585" at="16,0,20,0" concept="1" trace="Protocol_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="571807164492363585" at="16,0,20,0" concept="1" trace="Protocol_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="571807164492363587" at="33,72,37,5" concept="5" />
       <node id="571807164492363585" at="21,0,26,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="571807164492363587" at="31,0,40,0" concept="6" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="571807164492363585" at="23,26,24,18" />
       <scope id="571807164492363585" at="27,39,28,31" />
-      <scope id="571807164492363585" at="16,88,18,18" />
+      <scope id="571807164492363585" at="16,86,18,18" />
       <scope id="571807164492363587" at="34,26,36,30" />
       <scope id="571807164492363585" at="27,0,30,0" />
       <scope id="571807164492363585" at="16,0,20,0">
@@ -1082,7 +1082,7 @@
         <var name="editorCell" id="571807164492363587" />
       </scope>
       <scope id="571807164492363587" at="31,0,40,0" />
-      <unit id="571807164492363585" at="12,0,41,0" name="org.iets3.protocol.transport.editor.Protocol_EditorBuilder_a" />
+      <unit id="571807164492363585" at="12,0,41,0" name="org.iets3.protocol.transport.editor.Protocol_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/64695812013365257">
@@ -1096,17 +1096,17 @@
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663216455970">
     <file name="EmptyProtocolCatalogContent_Editor.java">
-      <node id="7772536663216455970" at="11,79,12,93" concept="8" />
+      <node id="7772536663216455970" at="11,79,12,91" concept="8" />
       <node id="7772536663216455970" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7772536663216455970" at="11,79,12,93" />
+      <scope id="7772536663216455970" at="11,79,12,91" />
       <scope id="7772536663216455970" at="11,0,14,0">
         <var name="editorContext" id="7772536663216455970" />
         <var name="node" id="7772536663216455970" />
       </scope>
       <unit id="7772536663216455970" at="10,0,15,0" name="org.iets3.protocol.transport.editor.EmptyProtocolCatalogContent_Editor" />
     </file>
-    <file name="EmptyProtocolCatalogContent_EditorBuilder_a.java">
-      <node id="7772536663216455970" at="19,107,20,19" concept="12" />
+    <file name="EmptyProtocolCatalogContent_EditorBuilder.java">
+      <node id="7772536663216455970" at="19,105,20,19" concept="12" />
       <node id="7772536663216455970" at="20,19,21,18" concept="2" />
       <node id="7772536663216455970" at="26,26,27,18" concept="8" />
       <node id="7772536663216455970" at="30,39,31,30" concept="8" />
@@ -1121,12 +1121,12 @@
       <node id="7772536663216455972" at="42,34,43,22" concept="8" />
       <node id="7772536663216455970" at="16,0,18,0" concept="3" trace="myNode" />
       <node id="7772536663216455970" at="30,0,33,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663216455970" at="19,0,23,0" concept="1" trace="EmptyProtocolCatalogContent_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7772536663216455970" at="19,0,23,0" concept="1" trace="EmptyProtocolCatalogContent_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7772536663216455970" at="24,0,29,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7772536663216455972" at="34,0,45,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7772536663216455970" at="26,26,27,18" />
       <scope id="7772536663216455970" at="30,39,31,30" />
-      <scope id="7772536663216455970" at="19,107,21,18" />
+      <scope id="7772536663216455970" at="19,105,21,18" />
       <scope id="7772536663216455970" at="30,0,33,0" />
       <scope id="7772536663216455970" at="19,0,23,0">
         <var name="context" id="7772536663216455970" />
@@ -1138,7 +1138,7 @@
         <var name="style" id="7772536663216455972" />
       </scope>
       <scope id="7772536663216455972" at="34,0,45,0" />
-      <unit id="7772536663216455970" at="15,0,46,0" name="org.iets3.protocol.transport.editor.EmptyProtocolCatalogContent_EditorBuilder_a" />
+      <unit id="7772536663216455970" at="15,0,46,0" name="org.iets3.protocol.transport.editor.EmptyProtocolCatalogContent_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663216682443">
@@ -1202,17 +1202,17 @@
       <unit id="6142232665969984315" at="50,74,86,7" name="org.iets3.protocol.transport.editor.GrammarActionsDescriptor$1" />
     </file>
     <file name="ProtocolMapCatalog_Editor.java">
-      <node id="7772536663216682443" at="11,79,12,84" concept="8" />
+      <node id="7772536663216682443" at="11,79,12,82" concept="8" />
       <node id="7772536663216682443" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7772536663216682443" at="11,79,12,84" />
+      <scope id="7772536663216682443" at="11,79,12,82" />
       <scope id="7772536663216682443" at="11,0,14,0">
         <var name="editorContext" id="7772536663216682443" />
         <var name="node" id="7772536663216682443" />
       </scope>
       <unit id="7772536663216682443" at="10,0,15,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_Editor" />
     </file>
-    <file name="ProtocolMapCatalog_EditorBuilder_a.java">
-      <node id="7772536663216682443" at="64,98,65,19" concept="12" />
+    <file name="ProtocolMapCatalog_EditorBuilder.java">
+      <node id="7772536663216682443" at="64,96,65,19" concept="12" />
       <node id="7772536663216682443" at="65,19,66,18" concept="2" />
       <node id="7772536663216682443" at="71,26,72,18" concept="8" />
       <node id="7772536663216682443" at="75,39,76,32" concept="8" />
@@ -1246,12 +1246,12 @@
       <node id="7772536663216682443" at="114,40,115,22" concept="8" />
       <node id="7772536663216682443" at="117,46,118,64" concept="8" />
       <node id="7772536663216682443" at="120,44,121,40" concept="7" />
-      <node id="7772536663216682443" at="121,40,122,57" concept="2" />
-      <node id="7772536663216682443" at="122,57,123,33" concept="7" />
+      <node id="7772536663216682443" at="121,40,122,44" concept="2" />
+      <node id="7772536663216682443" at="122,44,123,33" concept="7" />
       <node id="7772536663216682443" at="124,31,125,43" concept="2" />
       <node id="7772536663216682443" at="126,12,127,59" concept="2" />
       <node id="7772536663216682443" at="128,5,129,22" concept="8" />
-      <node id="7772536663216682443" at="131,49,132,76" concept="7" />
+      <node id="7772536663216682443" at="131,36,132,76" concept="7" />
       <node id="7772536663216682443" at="133,33,134,19" concept="8" />
       <node id="7772536663216682443" at="135,5,136,0" concept="9" />
       <node id="7772536663216682443" at="136,0,137,16" concept="8" />
@@ -1387,7 +1387,7 @@
       <node id="7772536663216682443" at="281,0,284,0" concept="6" trace="createNodeToInsert#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7772536663216682443" at="285,0,288,0" concept="6" trace="nodeFactory#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7772536663216682443" at="328,96,331,9" concept="5" />
-      <node id="7772536663216682443" at="64,0,68,0" concept="1" trace="ProtocolMapCatalog_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7772536663216682443" at="64,0,68,0" concept="1" trace="ProtocolMapCatalog_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7772536663216682443" at="142,47,146,16" concept="7" />
       <node id="7772536663217360931" at="251,0,255,0" concept="6" trace="createIndentCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663216682443" at="266,0,270,0" concept="1" trace="contentListHandler_ha1uvf_b1a#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -1405,12 +1405,12 @@
       <node id="7772536663216682443" at="315,7,321,7" concept="5" />
       <node id="7772536663216682443" at="321,7,327,7" concept="5" />
       <node id="7772536663216682489" at="335,0,341,0" concept="6" trace="createConstant_5#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663216682443" at="341,0,347,0" concept="11" trace="flagSideTransformCondition_opf92r_a0a2a1t#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Z" />
+      <node id="7772536663216682443" at="341,0,347,0" concept="11" trace="flagSideTransformCondition_dmj1aa_a0a2a1t#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Z" />
       <node id="7772536663216682443" at="89,0,96,0" concept="6" trace="createSideTransformationHolderProcessor_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663216682443" at="161,0,168,0" concept="6" trace="createSideTransformationSectionCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663216682443" at="244,0,251,0" concept="6" trace="createCollection_2#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663216682443" at="255,0,262,0" concept="6" trace="createRefNodeList_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663216682443" at="131,0,139,0" concept="6" trace="nodeCondition_ha1uvf_a0a0a0#()Z" />
+      <node id="7772536663216682443" at="131,0,139,0" concept="6" trace="nodeCondition0#()Z" />
       <node id="7772536663216682443" at="152,0,161,0" concept="6" trace="createConstant_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663216682443" at="178,0,187,0" concept="6" trace="getShortDescriptionText#(Ljava/lang/String;)Ljava/lang/String;" />
       <node id="7772536663216682460" at="190,0,199,0" concept="6" trace="createConstant_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -1444,7 +1444,7 @@
       <scope id="7772536663217010576" at="285,73,286,215" />
       <scope id="7772536663216682443" at="302,17,303,42" />
       <scope id="7772536663216682443" at="329,34,330,91" />
-      <scope id="7772536663216682443" at="64,98,66,18" />
+      <scope id="7772536663216682443" at="64,96,66,18" />
       <scope id="7772536663216682443" at="143,79,145,18" />
       <scope id="7772536663216682476" at="229,74,231,145">
         <var name="manager" id="7772536663216682476" />
@@ -1527,7 +1527,7 @@
       <scope id="7772536663216682443" at="296,11,301,25">
         <var name="emptyCell" id="7772536663216682443" />
       </scope>
-      <scope id="7772536663216682443" at="131,49,137,16">
+      <scope id="7772536663216682443" at="131,36,137,16">
         <var name="access" id="7772536663216682443" />
       </scope>
       <scope id="7772536663216682484" at="238,0,244,0" />
@@ -1616,28 +1616,28 @@
         <var name="elementNode" id="7772536663216682443" />
         <var name="isEmptyCell" id="7772536663216682443" />
       </scope>
-      <unit id="7772536663216682443" at="359,0,362,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder_a$LINKS" />
-      <unit id="7772536663216682443" at="348,0,352,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder_a$PROPS" />
-      <unit id="7772536663216682443" at="353,0,358,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder_a$CONCEPTS" />
-      <unit id="7772536663216682443" at="177,102,187,7" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder_a$GenericMenuPart_a0a0a0a0$1" />
-      <unit id="7772536663216682443" at="168,0,190,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder_a$GenericMenuPart_a0a0a0a0" />
-      <unit id="7772536663216682443" at="262,0,335,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder_a$contentListHandler_ha1uvf_b1a" />
-      <unit id="7772536663216682443" at="60,0,363,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder_a" />
+      <unit id="7772536663216682443" at="359,0,362,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder$LINKS" />
+      <unit id="7772536663216682443" at="348,0,352,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder$PROPS" />
+      <unit id="7772536663216682443" at="353,0,358,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder$CONCEPTS" />
+      <unit id="7772536663216682443" at="177,102,187,7" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder$GenericMenuPart_a0a0a0a0$1" />
+      <unit id="7772536663216682443" at="168,0,190,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder$GenericMenuPart_a0a0a0a0" />
+      <unit id="7772536663216682443" at="262,0,335,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder$contentListHandler_ha1uvf_b1a" />
+      <unit id="7772536663216682443" at="60,0,363,0" name="org.iets3.protocol.transport.editor.ProtocolMapCatalog_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663216767530">
     <file name="IncludeProtocolMap_Editor.java">
-      <node id="7772536663216767530" at="11,79,12,84" concept="8" />
+      <node id="7772536663216767530" at="11,79,12,82" concept="8" />
       <node id="7772536663216767530" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7772536663216767530" at="11,79,12,84" />
+      <scope id="7772536663216767530" at="11,79,12,82" />
       <scope id="7772536663216767530" at="11,0,14,0">
         <var name="editorContext" id="7772536663216767530" />
         <var name="node" id="7772536663216767530" />
       </scope>
       <unit id="7772536663216767530" at="10,0,15,0" name="org.iets3.protocol.transport.editor.IncludeProtocolMap_Editor" />
     </file>
-    <file name="IncludeProtocolMap_EditorBuilder_a.java">
-      <node id="7772536663216767530" at="30,98,31,19" concept="12" />
+    <file name="IncludeProtocolMap_EditorBuilder.java">
+      <node id="7772536663216767530" at="30,96,31,19" concept="12" />
       <node id="7772536663216767530" at="31,19,32,18" concept="2" />
       <node id="7772536663216767530" at="37,26,38,18" concept="8" />
       <node id="7772536663216767530" at="41,39,42,32" concept="8" />
@@ -1683,7 +1683,7 @@
       <node id="7772536663216767530" at="92,87,95,7" concept="5" />
       <node id="7772536663216767530" at="95,7,98,7" concept="5" />
       <node id="7772536663216767530" at="114,0,117,0" concept="6" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="7772536663216767530" at="30,0,34,0" concept="1" trace="IncludeProtocolMap_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7772536663216767530" at="30,0,34,0" concept="1" trace="IncludeProtocolMap_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7772536663216767530" at="63,0,67,0" concept="6" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663216767530" at="71,0,75,0" concept="1" trace="protocolMapSingleRoleHandler_7hx508_b0#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="7772536663216767530" at="35,0,40,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -1701,7 +1701,7 @@
       <scope id="7772536663216767530" at="96,42,97,52" />
       <scope id="7772536663216767530" at="110,17,111,42" />
       <scope id="7772536663216767530" at="114,40,115,32" />
-      <scope id="7772536663216767530" at="30,98,32,18" />
+      <scope id="7772536663216767530" at="30,96,32,18" />
       <scope id="7772536663216767530" at="63,40,65,33">
         <var name="provider" id="7772536663216767530" />
       </scope>
@@ -1746,24 +1746,24 @@
       <scope id="7772536663216767538" at="54,0,63,0" />
       <scope id="7772536663216767530" at="101,44,112,7" />
       <scope id="7772536663216767530" at="100,0,114,0" />
-      <unit id="7772536663216767530" at="119,0,122,0" name="org.iets3.protocol.transport.editor.IncludeProtocolMap_EditorBuilder_a$LINKS" />
-      <unit id="7772536663216767530" at="67,0,118,0" name="org.iets3.protocol.transport.editor.IncludeProtocolMap_EditorBuilder_a$protocolMapSingleRoleHandler_7hx508_b0" />
-      <unit id="7772536663216767530" at="26,0,123,0" name="org.iets3.protocol.transport.editor.IncludeProtocolMap_EditorBuilder_a" />
+      <unit id="7772536663216767530" at="119,0,122,0" name="org.iets3.protocol.transport.editor.IncludeProtocolMap_EditorBuilder$LINKS" />
+      <unit id="7772536663216767530" at="67,0,118,0" name="org.iets3.protocol.transport.editor.IncludeProtocolMap_EditorBuilder$protocolMapSingleRoleHandler_7hx508_b0" />
+      <unit id="7772536663216767530" at="26,0,123,0" name="org.iets3.protocol.transport.editor.IncludeProtocolMap_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663216846613">
     <file name="ProtocolMapRef_Editor.java">
-      <node id="7772536663216846613" at="11,79,12,80" concept="8" />
+      <node id="7772536663216846613" at="11,79,12,78" concept="8" />
       <node id="7772536663216846613" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7772536663216846613" at="11,79,12,80" />
+      <scope id="7772536663216846613" at="11,79,12,78" />
       <scope id="7772536663216846613" at="11,0,14,0">
         <var name="editorContext" id="7772536663216846613" />
         <var name="node" id="7772536663216846613" />
       </scope>
       <unit id="7772536663216846613" at="10,0,15,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_Editor" />
     </file>
-    <file name="ProtocolMapRef_EditorBuilder_a.java">
-      <node id="7772536663216846613" at="43,94,44,19" concept="12" />
+    <file name="ProtocolMapRef_EditorBuilder.java">
+      <node id="7772536663216846613" at="43,92,44,19" concept="12" />
       <node id="7772536663216846613" at="44,19,45,18" concept="2" />
       <node id="7772536663216846613" at="50,26,51,18" concept="8" />
       <node id="7772536663216846613" at="54,39,55,32" concept="8" />
@@ -1826,7 +1826,7 @@
       <node id="7772536663216846617" at="102,0,104,0" concept="3" trace="myNode" />
       <node id="7772536663216846613" at="54,0,57,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663216846617" at="112,0,115,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663216846613" at="43,0,47,0" concept="1" trace="ProtocolMapRef_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7772536663216846613" at="43,0,47,0" concept="1" trace="ProtocolMapRef_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7772536663216846613" at="87,0,91,5" concept="5" />
       <node id="7772536663216846613" at="48,0,53,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7772536663216846613" at="94,205,99,22" concept="5" />
@@ -1845,7 +1845,7 @@
       <scope id="7772536663216846617" at="112,41,113,32" />
       <scope id="7772536663216846617" at="118,28,119,20" />
       <scope id="7772536663216846624" at="142,17,143,42" />
-      <scope id="7772536663216846613" at="43,94,45,18" />
+      <scope id="7772536663216846613" at="43,92,45,18" />
       <scope id="7772536663216846613" at="88,40,90,53" />
       <scope id="7772536663216846613" at="95,73,97,145">
         <var name="manager" id="7772536663216846613" />
@@ -1900,12 +1900,12 @@
         <var name="referenceLink" id="7772536663216846613" />
       </scope>
       <scope id="7772536663216846613" at="66,0,101,0" />
-      <unit id="7772536663216846613" at="148,0,151,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder_a$LINKS" />
-      <unit id="7772536663216846613" at="157,0,160,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder_a$PROPS" />
-      <unit id="7772536663216846613" at="152,0,156,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder_a$CONCEPTS" />
-      <unit id="7772536663216846613" at="68,42,83,5" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder_a$1" />
-      <unit id="7772536663216846617" at="101,0,147,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder_a$Inline_Builder0" />
-      <unit id="7772536663216846613" at="39,0,161,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder_a" />
+      <unit id="7772536663216846613" at="148,0,151,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder$LINKS" />
+      <unit id="7772536663216846613" at="157,0,160,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder$PROPS" />
+      <unit id="7772536663216846613" at="152,0,156,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder$CONCEPTS" />
+      <unit id="7772536663216846613" at="68,42,83,5" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder$1" />
+      <unit id="7772536663216846617" at="101,0,147,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder$Inline_Builder0" />
+      <unit id="7772536663216846613" at="39,0,161,0" name="org.iets3.protocol.transport.editor.ProtocolMapRef_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663217837429">
@@ -1969,17 +1969,17 @@
       <unit id="7772536663217925847" at="87,74,123,7" name="org.iets3.protocol.transport.editor.GrammarActionsDescriptor$2" />
     </file>
     <file name="ProtocolMap_Editor.java">
-      <node id="7772536663217837429" at="11,79,12,77" concept="8" />
+      <node id="7772536663217837429" at="11,79,12,75" concept="8" />
       <node id="7772536663217837429" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7772536663217837429" at="11,79,12,77" />
+      <scope id="7772536663217837429" at="11,79,12,75" />
       <scope id="7772536663217837429" at="11,0,14,0">
         <var name="editorContext" id="7772536663217837429" />
         <var name="node" id="7772536663217837429" />
       </scope>
       <unit id="7772536663217837429" at="10,0,15,0" name="org.iets3.protocol.transport.editor.ProtocolMap_Editor" />
     </file>
-    <file name="ProtocolMap_EditorBuilder_a.java">
-      <node id="7772536663217837429" at="70,91,71,19" concept="12" />
+    <file name="ProtocolMap_EditorBuilder.java">
+      <node id="7772536663217837429" at="70,89,71,19" concept="12" />
       <node id="7772536663217837429" at="71,19,72,18" concept="2" />
       <node id="7772536663217837429" at="77,26,78,18" concept="8" />
       <node id="7772536663217837429" at="81,39,82,32" concept="8" />
@@ -2015,12 +2015,12 @@
       <node id="7772536663217837429" at="122,40,123,22" concept="8" />
       <node id="7772536663217837429" at="125,46,126,64" concept="8" />
       <node id="7772536663217837429" at="128,44,129,40" concept="7" />
-      <node id="7772536663217837429" at="129,40,130,57" concept="2" />
-      <node id="7772536663217837429" at="130,57,131,33" concept="7" />
+      <node id="7772536663217837429" at="129,40,130,44" concept="2" />
+      <node id="7772536663217837429" at="130,44,131,33" concept="7" />
       <node id="7772536663217837429" at="132,31,133,43" concept="2" />
       <node id="7772536663217837429" at="134,12,135,59" concept="2" />
       <node id="7772536663217837429" at="136,5,137,22" concept="8" />
-      <node id="7772536663217837429" at="139,49,140,76" concept="7" />
+      <node id="7772536663217837429" at="139,36,140,76" concept="7" />
       <node id="7772536663217837429" at="141,33,142,19" concept="8" />
       <node id="7772536663217837429" at="143,5,144,0" concept="9" />
       <node id="7772536663217837429" at="144,0,145,16" concept="8" />
@@ -2125,12 +2125,12 @@
       <node id="7772536663217837429" at="338,17,339,42" concept="2" />
       <node id="7772536663217837429" at="342,40,343,29" concept="8" />
       <node id="7772536663217837429" at="346,44,347,40" concept="7" />
-      <node id="7772536663217837429" at="347,40,348,56" concept="2" />
-      <node id="7772536663217837429" at="348,56,349,33" concept="7" />
+      <node id="7772536663217837429" at="347,40,348,44" concept="2" />
+      <node id="7772536663217837429" at="348,44,349,33" concept="7" />
       <node id="7772536663217837429" at="350,31,351,43" concept="2" />
       <node id="7772536663217837429" at="352,12,353,59" concept="2" />
       <node id="7772536663217837429" at="354,5,355,22" concept="8" />
-      <node id="7772536663217837429" at="357,48,358,127" concept="8" />
+      <node id="7772536663217837429" at="357,36,358,127" concept="8" />
       <node id="7772536663217837429" at="360,97,361,0" concept="9" />
       <node id="7772536663217837429" at="361,0,362,0" concept="9" />
       <node id="7772536663217837429" at="362,0,363,49" concept="7" />
@@ -2279,7 +2279,7 @@
       <node id="7772536663217837429" at="317,87,320,7" concept="5" />
       <node id="7772536663217837429" at="320,7,323,7" concept="5" />
       <node id="7772536663217837429" at="342,0,345,0" concept="6" trace="getNoTargetText#()Ljava/lang/String;" />
-      <node id="7772536663217837429" at="357,0,360,0" concept="6" trace="nodeCondition_eipcus_a6a0a#()Z" />
+      <node id="7772536663217837429" at="357,0,360,0" concept="6" trace="nodeCondition1#()Z" />
       <node id="7772536663217837429" at="372,0,375,0" concept="6" trace="createCustomFactory_5#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663217837429" at="420,87,423,7" concept="5" />
       <node id="7772536663217837429" at="423,7,426,7" concept="5" />
@@ -2292,7 +2292,7 @@
       <node id="7772536663217837429" at="542,0,545,0" concept="6" trace="nodeFactory#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;I)Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7772536663217837429" at="585,96,588,9" concept="5" />
       <node id="509610514783127134" at="594,0,597,0" concept="6" trace="getText#()Ljava/lang/String;" />
-      <node id="7772536663217837429" at="70,0,74,0" concept="1" trace="ProtocolMap_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7772536663217837429" at="70,0,74,0" concept="1" trace="ProtocolMap_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7772536663217837429" at="150,47,154,16" concept="7" />
       <node id="7772536663217837429" at="224,0,228,0" concept="6" trace="createRefNode_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663217837429" at="232,0,236,0" concept="1" trace="protocolMapTargetSingleRoleHandler_eipcus_a3a0a#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/language/SContainmentLink;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
@@ -2323,7 +2323,7 @@
       <node id="7772536663217837429" at="572,7,578,7" concept="5" />
       <node id="7772536663217837429" at="578,7,584,7" concept="5" />
       <node id="1465660935951860954" at="608,0,614,0" concept="6" trace="createConstant_6#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663217837429" at="614,0,620,0" concept="11" trace="flagSideTransformCondition_74p8je_a0a2a1t#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Z" />
+      <node id="7772536663217837429" at="614,0,620,0" concept="11" trace="flagSideTransformCondition_owzi09_a0a2a1t#(Ljetbrains/mps/openapi/editor/menus/transformation/TransformationMenuContext;)Z" />
       <node id="7772536663217837429" at="95,0,102,0" concept="6" trace="createSideTransformationHolderProcessor_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663217837429" at="169,0,176,0" concept="6" trace="createSideTransformationSectionCell_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663217837429" at="243,0,250,0" concept="6" trace="createChildCell#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
@@ -2331,7 +2331,7 @@
       <node id="7772536663217837429" at="375,0,382,0" concept="6" trace="createCollection_2#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663217837429" at="410,0,417,0" concept="6" trace="createChildCell#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663217837429" at="446,0,453,0" concept="6" trace="createSideTransformationSectionCell_1#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663217837429" at="139,0,147,0" concept="6" trace="nodeCondition_eipcus_a0a0a0#()Z" />
+      <node id="7772536663217837429" at="139,0,147,0" concept="6" trace="nodeCondition0#()Z" />
       <node id="7772536663217837429" at="216,0,224,0" concept="6" trace="createTooltip_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7772536663217837429" at="253,0,261,0" concept="6" trace="installCellInfo#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/cells/EditorCell;Z)V" />
       <node id="7772536663217837429" at="420,0,428,0" concept="6" trace="installCellInfo#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/cells/EditorCell;Z)V" />
@@ -2387,7 +2387,7 @@
       <scope id="7772536663217837429" at="342,40,343,29" />
       <scope id="7772536663217837429" at="350,31,351,43" />
       <scope id="7772536663217837429" at="352,12,353,59" />
-      <scope id="7772536663217837429" at="357,48,358,127" />
+      <scope id="7772536663217837429" at="357,36,358,127" />
       <scope id="7772536663217837429" at="372,46,373,64" />
       <scope id="7772536663217837429" at="406,28,407,20" />
       <scope id="7772536663217837429" at="421,118,422,137" />
@@ -2405,7 +2405,7 @@
       <scope id="7772536663217837429" at="559,17,560,42" />
       <scope id="7772536663217837429" at="586,34,587,91" />
       <scope id="509610514783127140" at="594,31,595,113" />
-      <scope id="7772536663217837429" at="70,91,72,18" />
+      <scope id="7772536663217837429" at="70,89,72,18" />
       <scope id="7772536663217837429" at="151,79,153,18" />
       <scope id="7772536663217837429" at="224,40,226,33">
         <var name="provider" id="7772536663217837429" />
@@ -2552,7 +2552,7 @@
       <scope id="7772536663217837429" at="553,11,558,25">
         <var name="emptyCell" id="7772536663217837429" />
       </scope>
-      <scope id="7772536663217837429" at="139,49,145,16">
+      <scope id="7772536663217837429" at="139,36,145,16">
         <var name="access" id="7772536663217837429" />
       </scope>
       <scope id="7772536663217837429" at="216,40,222,22">
@@ -2724,30 +2724,30 @@
       <scope id="7772536663217837429" at="455,0,498,0">
         <var name="ctx" id="7772536663217837429" />
       </scope>
-      <unit id="7772536663217837429" at="621,0,624,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$PROPS" />
-      <unit id="7772536663217837429" at="461,49,465,7" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$GenericMenuPart_a0a6a0a$1" />
-      <unit id="7772536663217837429" at="474,16,478,13" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$GenericMenuPart_a0a6a0a$2$1" />
-      <unit id="509610514783127134" at="593,88,597,5" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$1" />
-      <unit id="7772536663217837429" at="625,0,629,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$CONCEPTS" />
-      <unit id="7772536663217837429" at="630,0,636,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$LINKS" />
-      <unit id="7772536663217837429" at="185,102,195,7" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$GenericMenuPart_a0a0a0a0_0$1" />
-      <unit id="7772536663217837429" at="176,0,198,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$GenericMenuPart_a0a0a0a0_0" />
-      <unit id="7772536663217837429" at="468,53,494,9" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$GenericMenuPart_a0a6a0a$2" />
-      <unit id="7772536663217837429" at="453,0,499,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$GenericMenuPart_a0a6a0a" />
-      <unit id="7772536663217837429" at="228,0,279,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$protocolMapTargetSingleRoleHandler_eipcus_a3a0a" />
-      <unit id="7772536663217837429" at="395,0,446,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$optionalNameSingleRoleHandler_eipcus_b0a6a0a" />
-      <unit id="7772536663217837429" at="292,0,346,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$protocolSingleRoleHandler_eipcus_f0a0" />
-      <unit id="7772536663217837429" at="519,0,592,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a$protocolMapContentListHandler_eipcus_b0" />
-      <unit id="7772536663217837429" at="66,0,637,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder_a" />
+      <unit id="7772536663217837429" at="621,0,624,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$PROPS" />
+      <unit id="7772536663217837429" at="461,49,465,7" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$GenericMenuPart_a0a6a0a$1" />
+      <unit id="7772536663217837429" at="474,16,478,13" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$GenericMenuPart_a0a6a0a$2$1" />
+      <unit id="509610514783127134" at="593,88,597,5" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$1" />
+      <unit id="7772536663217837429" at="625,0,629,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$CONCEPTS" />
+      <unit id="7772536663217837429" at="630,0,636,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$LINKS" />
+      <unit id="7772536663217837429" at="185,102,195,7" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$GenericMenuPart_a0a0a0a0_0$1" />
+      <unit id="7772536663217837429" at="176,0,198,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$GenericMenuPart_a0a0a0a0_0" />
+      <unit id="7772536663217837429" at="468,53,494,9" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$GenericMenuPart_a0a6a0a$2" />
+      <unit id="7772536663217837429" at="453,0,499,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$GenericMenuPart_a0a6a0a" />
+      <unit id="7772536663217837429" at="228,0,279,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$protocolMapTargetSingleRoleHandler_eipcus_a3a0a" />
+      <unit id="7772536663217837429" at="395,0,446,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$optionalNameSingleRoleHandler_eipcus_b0a6a0a" />
+      <unit id="7772536663217837429" at="292,0,346,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$protocolSingleRoleHandler_eipcus_f0a0" />
+      <unit id="7772536663217837429" at="519,0,592,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder$protocolMapContentListHandler_eipcus_b0" />
+      <unit id="7772536663217837429" at="66,0,637,0" name="org.iets3.protocol.transport.editor.ProtocolMap_EditorBuilder" />
     </file>
     <file name="ProtocolMap_tooltipHint_eipcus_d0a0_Editor.java">
       <node id="7015533061430191274" at="14,0,15,0" concept="3" trace="myContextHints" />
       <node id="7015533061430191274" at="17,47,18,26" concept="8" />
-      <node id="7015533061430191274" at="20,79,21,101" concept="8" />
+      <node id="7015533061430191274" at="20,79,21,99" concept="8" />
       <node id="7015533061430191274" at="20,0,23,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7015533061430191274" at="15,0,20,0" concept="6" trace="getContextHints#()Ljava/util/Collection;" />
       <scope id="7015533061430191274" at="17,47,18,26" />
-      <scope id="7015533061430191274" at="20,79,21,101" />
+      <scope id="7015533061430191274" at="20,79,21,99" />
       <scope id="7015533061430191274" at="20,0,23,0">
         <var name="editorContext" id="7015533061430191274" />
         <var name="node" id="7015533061430191274" />
@@ -2755,8 +2755,8 @@
       <scope id="7015533061430191274" at="15,0,20,0" />
       <unit id="7015533061430191274" at="13,0,24,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_Editor" />
     </file>
-    <file name="ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder_a.java">
-      <node id="7015533061430191274" at="37,115,38,19" concept="12" />
+    <file name="ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder.java">
+      <node id="7015533061430191274" at="37,113,38,19" concept="12" />
       <node id="7015533061430191274" at="38,19,39,18" concept="2" />
       <node id="7015533061430191274" at="44,26,45,18" concept="8" />
       <node id="7015533061430191274" at="48,39,49,32" concept="8" />
@@ -2766,11 +2766,11 @@
       <node id="7015533061430191274" at="55,28,56,31" concept="2" />
       <node id="7015533061430191274" at="57,9,58,41" concept="2" />
       <node id="7015533061430191274" at="58,41,59,138" concept="2" />
-      <node id="7015533061430191274" at="60,39,61,54" concept="2" />
+      <node id="7015533061430191274" at="60,29,61,54" concept="2" />
       <node id="7015533061430191274" at="62,7,63,39" concept="2" />
       <node id="7015533061430191274" at="64,15,65,40" concept="2" />
       <node id="7015533061430191274" at="66,5,67,22" concept="8" />
-      <node id="7015533061430306192" at="69,46,70,85" concept="8" />
+      <node id="7015533061430306192" at="69,36,70,85" concept="8" />
       <node id="7015533061430191274" at="72,42,73,0" concept="9" />
       <node id="7015533061430191274" at="73,0,74,99" concept="7" />
       <node id="7015533061430191274" at="74,99,75,87" concept="7" />
@@ -2822,14 +2822,14 @@
       <node id="7015533061430191274" at="140,12,142,7" concept="0" />
       <node id="7015533061430191274" at="48,0,51,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7015533061430191274" at="59,138,62,7" concept="5" />
-      <node id="7015533061430305169" at="69,0,72,0" concept="6" trace="nodeCondition_o8faa3_a0a#()Z" />
+      <node id="7015533061430305169" at="69,0,72,0" concept="6" trace="nodeCondition0#()Z" />
       <node id="7015533061430191274" at="99,0,102,0" concept="6" trace="getElementRole#()Ljava/lang/String;" />
       <node id="7015533061430191274" at="102,0,105,0" concept="6" trace="getElementSRole#()Lorg/jetbrains/mps/openapi/language/SConceptFeature;" />
       <node id="7015533061430191274" at="126,9,129,9" concept="5" />
       <node id="7015533061430191274" at="132,0,135,0" concept="6" trace="executeQuery#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)Ljava/lang/Object;" />
       <node id="7015533061430191274" at="148,0,151,0" concept="6" trace="insertNewNode#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;ZLjetbrains/mps/openapi/editor/EditorContext;)V" />
       <node id="7015533061430191274" at="151,0,154,0" concept="6" trace="deleteNode#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/openapi/editor/EditorContext;)V" />
-      <node id="7015533061430191274" at="37,0,41,0" concept="1" trace="ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7015533061430191274" at="37,0,41,0" concept="1" trace="ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7015533061430191274" at="90,0,94,0" concept="1" trace="QueryListHandler_o8faa3_a0#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;Z)V" />
       <node id="7015533061430191274" at="144,0,148,0" concept="6" trace="getSubstituteInfo#(Lorg/jetbrains/mps/openapi/model/SNode;Lorg/jetbrains/mps/openapi/model/SNode;Lcom/mbeddr/mpsutil/editor/querylist/runtime/SubstituteInfoFactory;Ljetbrains/mps/openapi/editor/EditorContext;)Ljetbrains/mps/openapi/editor/cells/SubstituteInfo;" />
       <node id="7015533061430191274" at="42,0,47,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
@@ -2851,9 +2851,9 @@
       <scope id="7015533061430191274" at="152,107,152,107" />
       <scope id="7015533061430191274" at="44,26,45,18" />
       <scope id="7015533061430191274" at="48,39,49,32" />
-      <scope id="7015533061430191274" at="60,39,61,54" />
+      <scope id="7015533061430191274" at="60,29,61,54" />
       <scope id="7015533061430191274" at="64,15,65,40" />
-      <scope id="7015533061430305170" at="69,46,70,85" />
+      <scope id="7015533061430305170" at="69,36,70,85" />
       <scope id="7015533061430191274" at="96,28,97,20" />
       <scope id="7015533061430191274" at="99,36,100,18" />
       <scope id="7015533061430191274" at="102,46,103,18" />
@@ -2863,7 +2863,7 @@
       <scope id="7015533061430191274" at="140,14,141,62" />
       <scope id="7015533061430191274" at="145,158,146,41" />
       <scope id="7015533061430191274" at="161,17,162,42" />
-      <scope id="7015533061430191274" at="37,115,39,18" />
+      <scope id="7015533061430191274" at="37,113,39,18" />
       <scope id="7015533061430191274" at="90,97,92,25" />
       <scope id="7015533061430191274" at="158,11,160,303" />
       <scope id="7015533061430191274" at="48,0,51,0" />
@@ -2951,25 +2951,25 @@
         <var name="listOwner" id="7015533061430191274" />
       </scope>
       <scope id="7015533061430191274" at="52,0,69,0" />
-      <unit id="7015533061430191274" at="175,0,178,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder_a$LINKS" />
-      <unit id="7015533061430191274" at="179,0,182,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder_a$CONCEPTS" />
-      <unit id="7015533061430191274" at="85,0,174,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder_a$QueryListHandler_o8faa3_a0" />
-      <unit id="7015533061430191274" at="33,0,183,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder_a" />
+      <unit id="7015533061430191274" at="175,0,178,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder$LINKS" />
+      <unit id="7015533061430191274" at="179,0,182,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder$CONCEPTS" />
+      <unit id="7015533061430191274" at="85,0,174,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder$QueryListHandler_o8faa3_a0" />
+      <unit id="7015533061430191274" at="33,0,183,0" name="org.iets3.protocol.transport.editor.ProtocolMap_tooltipHint_eipcus_d0a0_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663218223437">
     <file name="SomeIPProtocol_Editor.java">
-      <node id="7772536663218223437" at="11,79,12,80" concept="8" />
+      <node id="7772536663218223437" at="11,79,12,78" concept="8" />
       <node id="7772536663218223437" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7772536663218223437" at="11,79,12,80" />
+      <scope id="7772536663218223437" at="11,79,12,78" />
       <scope id="7772536663218223437" at="11,0,14,0">
         <var name="editorContext" id="7772536663218223437" />
         <var name="node" id="7772536663218223437" />
       </scope>
       <unit id="7772536663218223437" at="10,0,15,0" name="org.iets3.protocol.transport.editor.SomeIPProtocol_Editor" />
     </file>
-    <file name="SomeIPProtocol_EditorBuilder_a.java">
-      <node id="7772536663218223437" at="19,94,20,19" concept="12" />
+    <file name="SomeIPProtocol_EditorBuilder.java">
+      <node id="7772536663218223437" at="19,92,20,19" concept="12" />
       <node id="7772536663218223437" at="20,19,21,18" concept="2" />
       <node id="7772536663218223437" at="26,26,27,18" concept="8" />
       <node id="7772536663218223437" at="30,39,31,31" concept="8" />
@@ -2983,13 +2983,13 @@
       <node id="7772536663218312507" at="43,40,44,22" concept="8" />
       <node id="7772536663218223437" at="16,0,18,0" concept="3" trace="myNode" />
       <node id="7772536663218223437" at="30,0,33,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663218223437" at="19,0,23,0" concept="1" trace="SomeIPProtocol_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7772536663218223437" at="19,0,23,0" concept="1" trace="SomeIPProtocol_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7772536663218312507" at="36,72,40,5" concept="5" />
       <node id="7772536663218223437" at="24,0,29,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7772536663218312507" at="34,0,46,0" concept="6" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7772536663218223437" at="26,26,27,18" />
       <scope id="7772536663218223437" at="30,39,31,31" />
-      <scope id="7772536663218223437" at="19,94,21,18" />
+      <scope id="7772536663218223437" at="19,92,21,18" />
       <scope id="7772536663218312507" at="37,26,39,30" />
       <scope id="7772536663218223437" at="30,0,33,0" />
       <scope id="7772536663218223437" at="19,0,23,0">
@@ -3003,22 +3003,22 @@
         <var name="style" id="7772536663218312507" />
       </scope>
       <scope id="7772536663218312507" at="34,0,46,0" />
-      <unit id="7772536663218223437" at="15,0,47,0" name="org.iets3.protocol.transport.editor.SomeIPProtocol_EditorBuilder_a" />
+      <unit id="7772536663218223437" at="15,0,47,0" name="org.iets3.protocol.transport.editor.SomeIPProtocol_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663218223450">
     <file name="TCPProtocol_Editor.java">
-      <node id="7772536663218223450" at="11,79,12,77" concept="8" />
+      <node id="7772536663218223450" at="11,79,12,75" concept="8" />
       <node id="7772536663218223450" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7772536663218223450" at="11,79,12,77" />
+      <scope id="7772536663218223450" at="11,79,12,75" />
       <scope id="7772536663218223450" at="11,0,14,0">
         <var name="editorContext" id="7772536663218223450" />
         <var name="node" id="7772536663218223450" />
       </scope>
       <unit id="7772536663218223450" at="10,0,15,0" name="org.iets3.protocol.transport.editor.TCPProtocol_Editor" />
     </file>
-    <file name="TCPProtocol_EditorBuilder_a.java">
-      <node id="7772536663218223450" at="19,91,20,19" concept="12" />
+    <file name="TCPProtocol_EditorBuilder.java">
+      <node id="7772536663218223450" at="19,89,20,19" concept="12" />
       <node id="7772536663218223450" at="20,19,21,18" concept="2" />
       <node id="7772536663218223450" at="26,26,27,18" concept="8" />
       <node id="7772536663218223450" at="30,39,31,31" concept="8" />
@@ -3032,13 +3032,13 @@
       <node id="7772536663218312511" at="43,40,44,22" concept="8" />
       <node id="7772536663218223450" at="16,0,18,0" concept="3" trace="myNode" />
       <node id="7772536663218223450" at="30,0,33,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663218223450" at="19,0,23,0" concept="1" trace="TCPProtocol_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7772536663218223450" at="19,0,23,0" concept="1" trace="TCPProtocol_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7772536663218312511" at="36,72,40,5" concept="5" />
       <node id="7772536663218223450" at="24,0,29,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7772536663218312511" at="34,0,46,0" concept="6" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7772536663218223450" at="26,26,27,18" />
       <scope id="7772536663218223450" at="30,39,31,31" />
-      <scope id="7772536663218223450" at="19,91,21,18" />
+      <scope id="7772536663218223450" at="19,89,21,18" />
       <scope id="7772536663218312511" at="37,26,39,30" />
       <scope id="7772536663218223450" at="30,0,33,0" />
       <scope id="7772536663218223450" at="19,0,23,0">
@@ -3052,22 +3052,22 @@
         <var name="style" id="7772536663218312511" />
       </scope>
       <scope id="7772536663218312511" at="34,0,46,0" />
-      <unit id="7772536663218223450" at="15,0,47,0" name="org.iets3.protocol.transport.editor.TCPProtocol_EditorBuilder_a" />
+      <unit id="7772536663218223450" at="15,0,47,0" name="org.iets3.protocol.transport.editor.TCPProtocol_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663218223463">
     <file name="UDPProtocol_Editor.java">
-      <node id="7772536663218223463" at="11,79,12,77" concept="8" />
+      <node id="7772536663218223463" at="11,79,12,75" concept="8" />
       <node id="7772536663218223463" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7772536663218223463" at="11,79,12,77" />
+      <scope id="7772536663218223463" at="11,79,12,75" />
       <scope id="7772536663218223463" at="11,0,14,0">
         <var name="editorContext" id="7772536663218223463" />
         <var name="node" id="7772536663218223463" />
       </scope>
       <unit id="7772536663218223463" at="10,0,15,0" name="org.iets3.protocol.transport.editor.UDPProtocol_Editor" />
     </file>
-    <file name="UDPProtocol_EditorBuilder_a.java">
-      <node id="7772536663218223463" at="19,91,20,19" concept="12" />
+    <file name="UDPProtocol_EditorBuilder.java">
+      <node id="7772536663218223463" at="19,89,20,19" concept="12" />
       <node id="7772536663218223463" at="20,19,21,18" concept="2" />
       <node id="7772536663218223463" at="26,26,27,18" concept="8" />
       <node id="7772536663218223463" at="30,39,31,31" concept="8" />
@@ -3081,13 +3081,13 @@
       <node id="7772536663218312515" at="43,40,44,22" concept="8" />
       <node id="7772536663218223463" at="16,0,18,0" concept="3" trace="myNode" />
       <node id="7772536663218223463" at="30,0,33,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7772536663218223463" at="19,0,23,0" concept="1" trace="UDPProtocol_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7772536663218223463" at="19,0,23,0" concept="1" trace="UDPProtocol_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7772536663218312515" at="36,72,40,5" concept="5" />
       <node id="7772536663218223463" at="24,0,29,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7772536663218312515" at="34,0,46,0" concept="6" trace="createComponent_0#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <scope id="7772536663218223463" at="26,26,27,18" />
       <scope id="7772536663218223463" at="30,39,31,31" />
-      <scope id="7772536663218223463" at="19,91,21,18" />
+      <scope id="7772536663218223463" at="19,89,21,18" />
       <scope id="7772536663218312515" at="37,26,39,30" />
       <scope id="7772536663218223463" at="30,0,33,0" />
       <scope id="7772536663218223463" at="19,0,23,0">
@@ -3101,7 +3101,7 @@
         <var name="style" id="7772536663218312515" />
       </scope>
       <scope id="7772536663218312515" at="34,0,46,0" />
-      <unit id="7772536663218223463" at="15,0,47,0" name="org.iets3.protocol.transport.editor.UDPProtocol_EditorBuilder_a" />
+      <unit id="7772536663218223463" at="15,0,47,0" name="org.iets3.protocol.transport.editor.UDPProtocol_EditorBuilder" />
     </file>
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7772536663219913092">
@@ -3115,17 +3115,17 @@
   </root>
   <root nodeRef="r:dca54e10-ad81-46c8-9c50-fced708b2acd(org.iets3.protocol.transport.editor)/7992633464162810342">
     <file name="InterfaceTarget_Editor.java">
-      <node id="7992633464162810342" at="11,79,12,81" concept="8" />
+      <node id="7992633464162810342" at="11,79,12,79" concept="8" />
       <node id="7992633464162810342" at="11,0,14,0" concept="6" trace="createEditorCell#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <scope id="7992633464162810342" at="11,79,12,81" />
+      <scope id="7992633464162810342" at="11,79,12,79" />
       <scope id="7992633464162810342" at="11,0,14,0">
         <var name="editorContext" id="7992633464162810342" />
         <var name="node" id="7992633464162810342" />
       </scope>
       <unit id="7992633464162810342" at="10,0,15,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_Editor" />
     </file>
-    <file name="InterfaceTarget_EditorBuilder_a.java">
-      <node id="7992633464162810342" at="43,95,44,19" concept="12" />
+    <file name="InterfaceTarget_EditorBuilder.java">
+      <node id="7992633464162810342" at="43,93,44,19" concept="12" />
       <node id="7992633464162810342" at="44,19,45,18" concept="2" />
       <node id="7992633464162810342" at="50,26,51,18" concept="8" />
       <node id="7992633464162810342" at="54,39,55,32" concept="8" />
@@ -3188,7 +3188,7 @@
       <node id="7992633464162810346" at="102,0,104,0" concept="3" trace="myNode" />
       <node id="7992633464162810342" at="54,0,57,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
       <node id="7992633464162810346" at="112,0,115,0" concept="6" trace="createCell#()Ljetbrains/mps/openapi/editor/cells/EditorCell;" />
-      <node id="7992633464162810342" at="43,0,47,0" concept="1" trace="InterfaceTarget_EditorBuilder_a#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
+      <node id="7992633464162810342" at="43,0,47,0" concept="1" trace="InterfaceTarget_EditorBuilder#(Ljetbrains/mps/openapi/editor/EditorContext;Lorg/jetbrains/mps/openapi/model/SNode;)V" />
       <node id="7992633464162810342" at="87,0,91,5" concept="5" />
       <node id="7992633464162810342" at="48,0,53,0" concept="6" trace="getNode#()Lorg/jetbrains/mps/openapi/model/SNode;" />
       <node id="7992633464162810342" at="94,205,99,22" concept="5" />
@@ -3207,7 +3207,7 @@
       <scope id="7992633464162810346" at="112,41,113,32" />
       <scope id="7992633464162810346" at="118,28,119,20" />
       <scope id="7992633464162810356" at="142,17,143,42" />
-      <scope id="7992633464162810342" at="43,95,45,18" />
+      <scope id="7992633464162810342" at="43,93,45,18" />
       <scope id="7992633464162810342" at="88,40,90,50" />
       <scope id="7992633464162810342" at="95,73,97,145">
         <var name="manager" id="7992633464162810342" />
@@ -3262,12 +3262,12 @@
         <var name="referenceLink" id="7992633464162810342" />
       </scope>
       <scope id="7992633464162810342" at="66,0,101,0" />
-      <unit id="7992633464162810342" at="148,0,151,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder_a$LINKS" />
-      <unit id="7992633464162810342" at="157,0,160,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder_a$PROPS" />
-      <unit id="7992633464162810342" at="152,0,156,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder_a$CONCEPTS" />
-      <unit id="7992633464162810342" at="68,42,83,5" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder_a$1" />
-      <unit id="7992633464162810346" at="101,0,147,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder_a$Inline_Builder0" />
-      <unit id="7992633464162810342" at="39,0,161,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder_a" />
+      <unit id="7992633464162810342" at="148,0,151,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder$LINKS" />
+      <unit id="7992633464162810342" at="157,0,160,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder$PROPS" />
+      <unit id="7992633464162810342" at="152,0,156,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder$CONCEPTS" />
+      <unit id="7992633464162810342" at="68,42,83,5" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder$1" />
+      <unit id="7992633464162810346" at="101,0,147,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder$Inline_Builder0" />
+      <unit id="7992633464162810342" at="39,0,161,0" name="org.iets3.protocol.transport.editor.InterfaceTarget_EditorBuilder" />
     </file>
   </root>
 </debug-info>

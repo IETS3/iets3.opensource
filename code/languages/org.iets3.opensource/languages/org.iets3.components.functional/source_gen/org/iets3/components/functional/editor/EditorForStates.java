@@ -16,6 +16,6 @@ public class EditorForStates implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EditorForStates_ComponentBuilder_a(editorContext, node).createCell();
+    return new EditorForStates_ComponentBuilder(editorContext, node).createCell();
   }
 }

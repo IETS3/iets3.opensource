@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FieldSetter_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FieldSetter_EditorBuilder_a(editorContext, node).createCell();
+    return new FieldSetter_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class QuantityExponentType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new QuantityExponentType_EditorBuilder_a(editorContext, node).createCell();
+    return new QuantityExponentType_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,7 +9,6 @@ import jetbrains.mps.project.MPSExtentions;
 import jetbrains.mps.project.Solution;
 import java.util.Optional;
 import jetbrains.mps.extapi.persistence.CopyNotSupportedException;
-import java.io.File;
 import jetbrains.mps.vfs.IFile;
 import jetbrains.mps.ide.newModuleDialogs.CopyModuleHelper;
 import org.apache.commons.lang3.StringUtils;
@@ -33,9 +32,8 @@ public class ModuleClonerFacade {
 
   public Optional<AbstractModule> copyClone() throws CopyNotSupportedException {
     String moduleName = myModuleOriginal.getModuleName() + nameSuffix;
-    String newModuleLoc = myModuleOriginal.getModuleSourceDir().getParent().getPath() + File.separator + moduleName;
 
-    IFile newModuleLocationFile = myModuleOriginal.getFileSystem().getFile(newModuleLoc).findChild(moduleName + getExtension());
+    IFile newModuleLocationFile = myModuleOriginal.getModuleSourceDir().getParent().findChild(moduleName).findChild(moduleName + getExtension());
 
     return Optional.ofNullable(new CopyModuleHelper(myProject, myModuleOriginal, moduleName, newModuleLocationFile, myVirtualFolder).copy());
   }

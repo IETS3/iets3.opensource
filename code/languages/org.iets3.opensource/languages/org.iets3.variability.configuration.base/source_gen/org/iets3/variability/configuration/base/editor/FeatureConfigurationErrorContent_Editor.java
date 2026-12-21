@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FeatureConfigurationErrorContent_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureConfigurationErrorContent_EditorBuilder_a(editorContext, node).createCell();
+    return new FeatureConfigurationErrorContent_EditorBuilder(editorContext, node).createCell();
   }
 }
