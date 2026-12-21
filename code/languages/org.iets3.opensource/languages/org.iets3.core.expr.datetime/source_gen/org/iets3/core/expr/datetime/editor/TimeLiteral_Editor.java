@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TimeLiteral_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TimeLiteral_EditorBuilder_a(editorContext, node).createCell();
+    return new TimeLiteral_EditorBuilder(editorContext, node).createCell();
   }
 }

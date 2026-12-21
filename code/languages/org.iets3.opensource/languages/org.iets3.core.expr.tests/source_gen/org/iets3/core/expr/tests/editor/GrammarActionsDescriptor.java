@@ -35,16 +35,15 @@ import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuItem;
 import jetbrains.mps.openapi.editor.menus.transformation.TransformationMenuContext;
 import jetbrains.mps.baseLanguage.tuples.runtime.Tuples;
 import jetbrains.mps.baseLanguage.tuples.runtime.MultiTuple;
-import com.mbeddr.mpsutil.grammarcells.runtime.Parser;
-import jetbrains.mps.lang.editor.menus.transformation.MenuLocations;
-import java.util.Objects;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SPropertyOperations;
 import com.mbeddr.mpsutil.grammarcells.runtime.StringOrSequenceQuery;
 import com.mbeddr.mpsutil.grammarcells.runtime.MultiTextActionItem;
 import org.jetbrains.mps.openapi.language.SProperty;
 import jetbrains.mps.editor.runtime.selection.SelectionUtil;
 import jetbrains.mps.editor.runtime.cells.CellIdManager;
+import jetbrains.mps.lang.editor.menus.transformation.MenuLocations;
 import com.mbeddr.mpsutil.grammarcells.runtime.EditorHierachyCache;
+import com.mbeddr.mpsutil.grammarcells.runtime.Parser;
 import jetbrains.mps.smodel.constraints.ConstraintsCanBeFacade;
 import jetbrains.mps.core.aspects.constraints.rules.kinds.ContainmentContext;
 import org.jetbrains.annotations.Nullable;
@@ -71,14 +70,6 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     _context.getEditorMenuTrace().pushTraceInfo();
     _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("org.iets3.core.expr.tests.editor.GrammarActionsDescriptor.getActions", null));
     try {
-      ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
-        public Iterable<SubstituteMenuItem> query() {
-          List<SubstituteMenuItem> result = ListSequence.fromList(new ArrayList<SubstituteMenuItem>());
-
-
-          return result;
-        }
-      }.query()));
       ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
         public Iterable<SubstituteMenuItem> query() {
           List<SubstituteMenuItem> result = ListSequence.fromList(new ArrayList<SubstituteMenuItem>());
@@ -301,514 +292,469 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
     _context.getEditorMenuTrace().pushTraceInfo();
     _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("org.iets3.core.expr.tests.editor.GrammarActionsDescriptor.doGetSideTransformActions", null));
     try {
-      {
-        final EditorContext editorContext = _context.getEditorContext();
-        List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
-        ListSequence.fromList(redirectedBefore).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from(new Object() {
-          public TransformationMenuContext redirect() {
-            // redirect to actual
-            final SNode sourceNode = _context.getNode();
-
-            // Use the grammar rules for a deep search
-            SNode parentNode = new Parser(_context.getModel()).isEndOf(sourceNode, _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.ConstraintFailedTestItem$8Z, LINKS.actual$HavJ);
-            if (parentNode != null) {
-              return _context.withNode(parentNode);
-            }
-
-            // There might be no grammar for some concepts. Try a single level check.
-            if (SNodeOperations.isInstanceOf(sourceNode, CONCEPTS.Expression$D_) && SNodeOperations.isInstanceOf(SNodeOperations.getParent(sourceNode), CONCEPTS.ConstraintFailedTestItem$8Z) && Objects.equals(sourceNode.getContainmentLink(), LINKS.actual$HavJ) && (_context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) == true) {
-              TransformationMenuContext parentContext = _context.withNode(_context.getNode().getParent());
-              return parentContext;
-            }
-
-            return null;
-          }
-        }.redirect(), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return true;
-        })));
-        ListSequence.fromList(redirectedBefore).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return true;
-        })));
-
-        List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedAfter = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
-        ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return new Object() {
-            public boolean renderingCondition(SNode node) {
-              return node.getProperty(PROPS.errmsg$RJqM) != null;
-            }
-          }.renderingCondition(sourceNode);
-        })));
-        ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return new Object() {
-            public boolean renderingCondition(SNode node) {
-              return node.getProperty(PROPS.errmsg$RJqM) != null;
-            }
-          }.renderingCondition(sourceNode);
-        })));
-        ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return true;
-        })));
-        ListSequence.fromList(redirectedAfter).addElement(null);
-        ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return new Object() {
-            public boolean renderingCondition(SNode node) {
-              return SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(node, CONCEPTS.TestSuite$it, false, false), PROPS.showTypes$Hb9J);
-            }
-          }.renderingCondition(sourceNode);
-        })));
-        ListSequence.fromList(redirectedAfter).addElement(null);
-        new Object() {
-          public void withRedirectedContext(final TransformationMenuContext _context) {
-            if (_context == null) {
-              return;
-            }
-            final SNode sourceNode = _context.getNode();
-            EditorContext editorContext = _context.getEditorContext();
-            if (SNodeOperations.isInstanceOf(sourceNode, CONCEPTS.ConstraintFailedTestItem$8Z)) {
-              final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  EditorContext editorContext = _context.getEditorContext();
-                  return new Object() {
-                    public Iterable<String> query(SNode node) {
-                      return new StringOrSequenceQuery() {
-                        public Object queryStringOrSequence() {
-                          String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellTransformationText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.ConstraintFailedTestItem$8Z, PROPS.errmsg$RJqM), node, editorContext);
-                          return ((description != null && description.length() > 0) ? description : "with");
-                        }
-                      }.query();
-                    }
-
-                  }.query(sourceNode);
-                }
-              }.query();
-              final boolean isApplicable = new Object() {
-                public boolean query() {
-                  return _context.getNode().getProperty(PROPS.errmsg$RJqM) == null;
-                }
-              }.query();
-
-              if (isApplicable && Sequence.fromIterable(matchingTexts).isNotEmpty()) {
-                ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, _context) {
-                  @Override
-                  public void execute(@NotNull String pattern) {
-                    doSubstitute(pattern);
-                  }
-                  public SNode doSubstitute(@NotNull String pattern) {
-                    SProperty property = PROPS.errmsg$RJqM;
-                    _context.getNode().setProperty(property, "");
-                    SelectionUtil.selectCell(editorContext, _context.getNode(), "*" + CellIdManager.createPropertyId(property.getName()));
-                    new Object() {
-                      public void postprocess(SNode node) {
-                        EditorCustomizationConfigHelper.getConfig().postProcessOptionalCell(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.ConstraintFailedTestItem$8Z, PROPS.errmsg$RJqM), node, editorContext);
-                      }
-                    }.postprocess(_context.getNode());
-                    return _context.getNode();
-                  }
-                  @Override
-                  public String getShortDescriptionText(@NotNull String pattern) {
-                    String originalText = super.getShortDescriptionText(pattern);
-                    SNode node = _context.getNode();
-                    EditorContext editorContext = _context.getEditorContext();
-                    String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.ConstraintFailedTestItem$8Z, PROPS.errmsg$RJqM), node, originalText, editorContext);
-                    return ((description != null && description.length() > 0) ? description : "add an error message for the constraint failed test item");
-                  }
-
-                  @Override
-                  public SAbstractConcept getOutputConcept() {
-                    return CONCEPTS.ConstraintFailedTestItem$8Z;
-                  }
-                });
-              }
-            }
-          }
-          public void withRedirectedContext(List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> beforeContexts, List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> afterContexts) {
-
-            List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> contexts = (_context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM ? afterContexts : beforeContexts);
-            contexts = ListSequence.fromList(contexts).where((it) -> it != null).toList();
-
-            for (int validIndex = 0; validIndex < ListSequence.fromList(contexts).count(); validIndex++) {
-              TransformationMenuContext redirectedContext = ListSequence.fromList(contexts).getElement(validIndex)._0();
-              if (redirectedContext == null) {
-                continue;
-              }
-
-              boolean anyBeforeVisible = false;
-              for (int i = 0; i < validIndex; i++) {
-                anyBeforeVisible = anyBeforeVisible || ListSequence.fromList(contexts).getElement(i)._1().invoke(redirectedContext);
-              }
-              if (anyBeforeVisible) {
-                continue;
-              }
-
-              if (!(EditorHierachyCache.getInstance().isActiveEditor(ConstraintFailedTestItem_Editor.class, redirectedContext.getNode().getConcept(), GrammarCellsUtil.getSelectionHints(_context.getEditorContext())))) {
-                continue;
-              }
-
-              withRedirectedContext(redirectedContext);
-              break;
-            }
-          }
-        }.withRedirectedContext(redirectedBefore, redirectedAfter);
-      }
-      {
-        final EditorContext editorContext = _context.getEditorContext();
-        List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
-        ListSequence.fromList(redirectedBefore).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from(new Object() {
-          public TransformationMenuContext redirect() {
-            // redirect to actual
-            final SNode sourceNode = _context.getNode();
-
-            // Use the grammar rules for a deep search
-            SNode parentNode = new Parser(_context.getModel()).isEndOf(sourceNode, _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.InvalidValueTestItem$XR, LINKS.actual$kjlt);
-            if (parentNode != null) {
-              return _context.withNode(parentNode);
-            }
-
-            // There might be no grammar for some concepts. Try a single level check.
-            if (SNodeOperations.isInstanceOf(sourceNode, CONCEPTS.Expression$D_) && SNodeOperations.isInstanceOf(SNodeOperations.getParent(sourceNode), CONCEPTS.InvalidValueTestItem$XR) && Objects.equals(sourceNode.getContainmentLink(), LINKS.actual$kjlt) && (_context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) == true) {
-              TransformationMenuContext parentContext = _context.withNode(_context.getNode().getParent());
-              return parentContext;
-            }
-
-            return null;
-          }
-        }.redirect(), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return true;
-        })));
-        ListSequence.fromList(redirectedBefore).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return true;
-        })));
-
-        List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedAfter = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
-        ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return new Object() {
-            public boolean renderingCondition(SNode node) {
-              return node.getProperty(PROPS.errmsg$HvfE) != null;
-            }
-          }.renderingCondition(sourceNode);
-        })));
-        ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return new Object() {
-            public boolean renderingCondition(SNode node) {
-              return node.getProperty(PROPS.errmsg$HvfE) != null;
-            }
-          }.renderingCondition(sourceNode);
-        })));
-        ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return true;
-        })));
-        ListSequence.fromList(redirectedAfter).addElement(null);
-        ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
-          final SNode sourceNode = parentContext.getNode();
-          return new Object() {
-            public boolean renderingCondition(SNode node) {
-              return SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(node, CONCEPTS.TestSuite$it, false, false), PROPS.showTypes$Hb9J);
-            }
-          }.renderingCondition(sourceNode);
-        })));
-        new Object() {
-          public void withRedirectedContext(final TransformationMenuContext _context) {
-            if (_context == null) {
-              return;
-            }
-            final SNode sourceNode = _context.getNode();
-            EditorContext editorContext = _context.getEditorContext();
-            if (SNodeOperations.isInstanceOf(sourceNode, CONCEPTS.InvalidValueTestItem$XR)) {
-              final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  EditorContext editorContext = _context.getEditorContext();
-                  return new Object() {
-                    public Iterable<String> query(SNode node) {
-                      return new StringOrSequenceQuery() {
-                        public Object queryStringOrSequence() {
-                          String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellTransformationText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.InvalidValueTestItem$XR, PROPS.errmsg$HvfE), node, editorContext);
-                          return ((description != null && description.length() > 0) ? description : "with");
-                        }
-                      }.query();
-                    }
-
-                  }.query(sourceNode);
-                }
-              }.query();
-              final boolean isApplicable = new Object() {
-                public boolean query() {
-                  return _context.getNode().getProperty(PROPS.errmsg$HvfE) == null;
-                }
-              }.query();
-
-              if (isApplicable && Sequence.fromIterable(matchingTexts).isNotEmpty()) {
-                ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, _context) {
-                  @Override
-                  public void execute(@NotNull String pattern) {
-                    doSubstitute(pattern);
-                  }
-                  public SNode doSubstitute(@NotNull String pattern) {
-                    SProperty property = PROPS.errmsg$HvfE;
-                    _context.getNode().setProperty(property, "");
-                    SelectionUtil.selectCell(editorContext, _context.getNode(), "*" + CellIdManager.createPropertyId(property.getName()));
-                    new Object() {
-                      public void postprocess(SNode node) {
-                        EditorCustomizationConfigHelper.getConfig().postProcessOptionalCell(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.InvalidValueTestItem$XR, PROPS.errmsg$HvfE), node, editorContext);
-                      }
-                    }.postprocess(_context.getNode());
-                    return _context.getNode();
-                  }
-                  @Override
-                  public String getShortDescriptionText(@NotNull String pattern) {
-                    String originalText = super.getShortDescriptionText(pattern);
-                    SNode node = _context.getNode();
-                    EditorContext editorContext = _context.getEditorContext();
-                    String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.InvalidValueTestItem$XR, PROPS.errmsg$HvfE), node, originalText, editorContext);
-                    return ((description != null && description.length() > 0) ? description : "add an error message for the invalid value test item");
-                  }
-
-                  @Override
-                  public SAbstractConcept getOutputConcept() {
-                    return CONCEPTS.InvalidValueTestItem$XR;
-                  }
-                });
-              }
-            }
-          }
-          public void withRedirectedContext(List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> beforeContexts, List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> afterContexts) {
-
-            List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> contexts = (_context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM ? afterContexts : beforeContexts);
-            contexts = ListSequence.fromList(contexts).where((it) -> it != null).toList();
-
-            for (int validIndex = 0; validIndex < ListSequence.fromList(contexts).count(); validIndex++) {
-              TransformationMenuContext redirectedContext = ListSequence.fromList(contexts).getElement(validIndex)._0();
-              if (redirectedContext == null) {
-                continue;
-              }
-
-              boolean anyBeforeVisible = false;
-              for (int i = 0; i < validIndex; i++) {
-                anyBeforeVisible = anyBeforeVisible || ListSequence.fromList(contexts).getElement(i)._1().invoke(redirectedContext);
-              }
-              if (anyBeforeVisible) {
-                continue;
-              }
-
-              if (!(EditorHierachyCache.getInstance().isActiveEditor(InvalidValueTestItem_Editor.class, redirectedContext.getNode().getConcept(), GrammarCellsUtil.getSelectionHints(_context.getEditorContext())))) {
-                continue;
-              }
-
-              withRedirectedContext(redirectedContext);
-              break;
-            }
-          }
-        }.withRedirectedContext(redirectedBefore, redirectedAfter);
-      }
-      {
-        boolean sideEnabled = false;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
-        if (sideEnabled) {
-          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
-            public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
-              List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
-              _context.getEditorMenuTrace().pushTraceInfo();
-              _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "AndMatcher", new SNodePointer("r:ec4fadfa-b752-42e1-9d44-ff41929cb381(org.iets3.core.expr.tests.editor)", "1925389232535425916")));
-              try {
-                if (_context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) {
-                  final SNode sourceNode = new Parser(_context.getModel()).isEndOf(_context.getNode(), _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.AbstractValueMatcher$uv, null);
-                  final EditorContext editorContext = _context.getEditorContext();
-
-                  if (sourceNode != null) {
-                    final SAbstractConcept sourceNodeConcept = SNodeOperations.getConcept(sourceNode);
-                    SContainmentLink link = sourceNode.getContainmentLink();
-                    final SAbstractConcept expectedConcept = (link == null ? null : link.getTargetConcept());
-                    for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(CONCEPTS.AndMatcher$FE, _context.getModel(), AndMatcher_Editor.class, _context.getEditorContext())) {
-                      boolean wrapperAllowed = expectedConcept == null || SConceptOperations.isSubConceptOf(SNodeOperations.asSConcept(subconcept), SNodeOperations.asSConcept(expectedConcept));
-                      if (wrapperAllowed) {
-                        final Iterable<String> matchingText = Sequence.<String>singleton("and");
-                        if (Sequence.fromIterable(matchingText).isNotEmpty()) {
-                          boolean sideTransformationEnabled = ConstraintsCanBeFacade.checkCanBeParent(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
-                          sideTransformationEnabled &= GrammarCellsUtil.canBeAncestor(SNodeOperations.getParent(sourceNode), subconcept, sourceNode.getContainmentLink());
-                          sideTransformationEnabled &= ConstraintsCanBeFacade.checkCanBeChild(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
-                          sideTransformationEnabled &= new Object() {
-                            public boolean enabled(SNode wrappedNode) {
-                              return EditorCustomizationConfigHelper.getConfig().isWrapperCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.left$lODp), wrappedNode, subconcept, editorContext);
-                            }
-                          }.enabled(SNodeOperations.cast(sourceNode, CONCEPTS.AbstractValueMatcher$uv));
-                          if (sideTransformationEnabled) {
-                            ListSequence.fromList(result).addSequence(Sequence.fromIterable(new MultiTextActionItem(matchingText, _context) {
-
-                              @Override
-                              public String getShortDescriptionText(@NotNull String pattern) {
-                                String originalText = super.getShortDescriptionText(pattern);
-                                SNode wrappedNode = _context.getNode();
-                                SAbstractConcept wrappedConcept = this.getOutputConcept();
-                                EditorContext editorContext = _context.getEditorContext();
-                                String descriptiontext = EditorCustomizationConfigHelper.getConfig().getWrapperCellSubstitutionDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.left$lODp), wrappedNode, wrappedConcept, subconcept, originalText, editorContext);
-                                return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : originalText);
-                              }
-                              @Override
-                              public void execute(@NotNull String pattern) {
-                                doSubstitute(_context.getEditorContext(), pattern);
-                              }
-                              protected SNode doSubstitute(@Nullable EditorContext editorContext, String pattern) {
-                                String matchingText = getMatchingText(pattern);
-                                SNode wrapper = SNodeOperations.cast(SNodeFactoryOperations.createNewNode(subconcept, null), CONCEPTS.AndMatcher$FE);
-                                SNodeOperations.replaceWithAnother(sourceNode, wrapper);
-                                SLinkOperations.setTarget(wrapper, LINKS.left$lODp, SNodeOperations.cast(sourceNode, CONCEPTS.AbstractValueMatcher$uv));
-
-                                new Object() {
-                                  public void postprocess(SNode node) {
-                                    EditorCustomizationConfigHelper.getConfig().wrapperCellSideTransformationPostProcess(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.left$lODp), node, editorContext);
-                                  }
-                                }.postprocess(wrapper);
-
-                                SNode newChild = ListSequence.fromList(SNodeOperations.getChildren(wrapper)).findFirst((it) -> it != sourceNode);
-                                editorContext.flushEvents();
-                                if (newChild == null) {
-                                  GrammarCellsUtil.selectCellWithText(editorContext, wrapper, matchingText);
-                                } else {
-                                  SelectionUtil.selectNode(editorContext, newChild);
-                                }
-
-                                SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-                                caretPosition.save();
-                                Parser parser = new Parser(editorContext.getModel());
-                                SNode rebalanced = parser.rebalanceIfRequired(parser.findRootExpression(wrapper));
-                                if (rebalanced != null) {
-                                  editorContext.flushEvents();
-                                  caretPosition.restore();
-                                }
-                                return newChild;
-                              }
-                              public SAbstractConcept getOutputConcept() {
-                                return subconcept;
-                              }
-                            }.getMultipleOrSingleAction(false)));
-                            addSideTransformRemoval(_context);
-                          }
-                        }
-                      }
-                    }
-                  }
-                }
-              } finally {
-                _context.getEditorMenuTrace().popTraceInfo();
-              }
-              return ListSequence.fromList(result).where((it) -> it != null).toList();
-            }
-          }.query(_context)));
-        }
-      }
-      {
-        boolean sideEnabled = false;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
-        sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
-        if (sideEnabled) {
-          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
-            public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
-              List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
-              _context.getEditorMenuTrace().pushTraceInfo();
-              _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "AndMatcher", new SNodePointer("r:ec4fadfa-b752-42e1-9d44-ff41929cb381(org.iets3.core.expr.tests.editor)", "6965353666330308361")));
-              try {
-                if (_context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM) {
-                  final SNode sourceNode = new Parser(_context.getModel()).isEndOf(_context.getNode(), _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.AbstractValueMatcher$uv, null);
-                  final EditorContext editorContext = _context.getEditorContext();
-
-                  if (sourceNode != null) {
-                    final SAbstractConcept sourceNodeConcept = SNodeOperations.getConcept(sourceNode);
-                    SContainmentLink link = sourceNode.getContainmentLink();
-                    final SAbstractConcept expectedConcept = (link == null ? null : link.getTargetConcept());
-                    for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(CONCEPTS.AndMatcher$FE, _context.getModel(), AndMatcher_Editor.class, _context.getEditorContext())) {
-                      boolean wrapperAllowed = expectedConcept == null || SConceptOperations.isSubConceptOf(SNodeOperations.asSConcept(subconcept), SNodeOperations.asSConcept(expectedConcept));
-                      if (wrapperAllowed) {
-                        final Iterable<String> matchingText = Sequence.<String>singleton("and");
-                        if (Sequence.fromIterable(matchingText).isNotEmpty()) {
-                          boolean sideTransformationEnabled = ConstraintsCanBeFacade.checkCanBeParent(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
-                          sideTransformationEnabled &= GrammarCellsUtil.canBeAncestor(SNodeOperations.getParent(sourceNode), subconcept, sourceNode.getContainmentLink());
-                          sideTransformationEnabled &= ConstraintsCanBeFacade.checkCanBeChild(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
-                          sideTransformationEnabled &= new Object() {
-                            public boolean enabled(SNode wrappedNode) {
-                              return EditorCustomizationConfigHelper.getConfig().isWrapperCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.right$lP7r), wrappedNode, subconcept, editorContext);
-                            }
-                          }.enabled(SNodeOperations.cast(sourceNode, CONCEPTS.AbstractValueMatcher$uv));
-                          if (sideTransformationEnabled) {
-                            ListSequence.fromList(result).addSequence(Sequence.fromIterable(new MultiTextActionItem(matchingText, _context) {
-
-                              @Override
-                              public String getShortDescriptionText(@NotNull String pattern) {
-                                String originalText = super.getShortDescriptionText(pattern);
-                                SNode wrappedNode = _context.getNode();
-                                SAbstractConcept wrappedConcept = this.getOutputConcept();
-                                EditorContext editorContext = _context.getEditorContext();
-                                String descriptiontext = EditorCustomizationConfigHelper.getConfig().getWrapperCellSubstitutionDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.right$lP7r), wrappedNode, wrappedConcept, subconcept, originalText, editorContext);
-                                return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : originalText);
-                              }
-                              @Override
-                              public void execute(@NotNull String pattern) {
-                                doSubstitute(_context.getEditorContext(), pattern);
-                              }
-                              protected SNode doSubstitute(@Nullable EditorContext editorContext, String pattern) {
-                                String matchingText = getMatchingText(pattern);
-                                SNode wrapper = SNodeOperations.cast(SNodeFactoryOperations.createNewNode(subconcept, null), CONCEPTS.AndMatcher$FE);
-                                SNodeOperations.replaceWithAnother(sourceNode, wrapper);
-                                SLinkOperations.setTarget(wrapper, LINKS.right$lP7r, SNodeOperations.cast(sourceNode, CONCEPTS.AbstractValueMatcher$uv));
-
-                                new Object() {
-                                  public void postprocess(SNode node) {
-                                    EditorCustomizationConfigHelper.getConfig().wrapperCellSideTransformationPostProcess(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.right$lP7r), node, editorContext);
-                                  }
-                                }.postprocess(wrapper);
-
-                                SNode newChild = ListSequence.fromList(SNodeOperations.getChildren(wrapper)).findFirst((it) -> it != sourceNode);
-                                editorContext.flushEvents();
-                                if (newChild == null) {
-                                  GrammarCellsUtil.selectCellWithText(editorContext, wrapper, matchingText);
-                                } else {
-                                  SelectionUtil.selectNode(editorContext, newChild);
-                                }
-
-                                SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
-                                caretPosition.save();
-                                Parser parser = new Parser(editorContext.getModel());
-                                SNode rebalanced = parser.rebalanceIfRequired(parser.findRootExpression(wrapper));
-                                if (rebalanced != null) {
-                                  editorContext.flushEvents();
-                                  caretPosition.restore();
-                                }
-                                return newChild;
-                              }
-                              public SAbstractConcept getOutputConcept() {
-                                return subconcept;
-                              }
-                            }.getMultipleOrSingleAction(false)));
-                            addSideTransformRemoval(_context);
-                          }
-                        }
-                      }
-                    }
-                  }
-                }
-              } finally {
-                _context.getEditorMenuTrace().popTraceInfo();
-              }
-              return ListSequence.fromList(result).where((it) -> it != null).toList();
-            }
-          }.query(_context)));
-        }
-      }
+      sideTransformActions_ezmyp2_c0(_context, result);
+      sideTransformActions_os50g6_c0(_context, result);
+      sideTransformActions_z7k0o8_a0a(_context, result);
+      sideTransformActions_z7k0o8_a2a(_context, result);
     } finally {
       _context.getEditorMenuTrace().popTraceInfo();
     }
 
     return ListSequence.fromList(result).where((it) -> it != null).toList();
+  }
+
+  private void sideTransformActions_ezmyp2_c0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+    {
+      final EditorContext editorContext = _context.getEditorContext();
+      List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
+      ListSequence.fromList(redirectedBefore).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from(GrammarCellsUtil.redirectToParentOfChild(_context, LINKS.actual$HavJ, CONCEPTS.ConstraintFailedTestItem$8Z, CONCEPTS.Expression$D_, true), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return true;
+      })));
+      ListSequence.fromList(redirectedBefore).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return true;
+      })));
+
+      List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedAfter = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
+      ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return node.getProperty(PROPS.errmsg$RJqM) != null;
+      })));
+      ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return node.getProperty(PROPS.errmsg$RJqM) != null;
+      })));
+      ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return true;
+      })));
+      ListSequence.fromList(redirectedAfter).addElement(null);
+      ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.ConstraintFailedTestItem$8Z) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(node, CONCEPTS.TestSuite$it, false, false), PROPS.showTypes$Hb9J);
+      })));
+      ListSequence.fromList(redirectedAfter).addElement(null);
+      new Object() {
+        public void withRedirectedContext(final TransformationMenuContext _context) {
+          if (_context == null) {
+            return;
+          }
+          final SNode sourceNode = _context.getNode();
+          EditorContext editorContext = _context.getEditorContext();
+          if (SNodeOperations.isInstanceOf(sourceNode, CONCEPTS.ConstraintFailedTestItem$8Z)) {
+            final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
+              public Object queryStringOrSequence() {
+                EditorContext editorContext = _context.getEditorContext();
+                return new Object() {
+                  public Iterable<String> query(SNode node) {
+                    return new StringOrSequenceQuery() {
+                      public Object queryStringOrSequence() {
+                        String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellTransformationText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.ConstraintFailedTestItem$8Z, PROPS.errmsg$RJqM), node, editorContext);
+                        return ((description != null && description.length() > 0) ? description : "with");
+                      }
+                    }.query();
+                  }
+
+                }.query(sourceNode);
+              }
+            }.query();
+            final boolean isApplicable = _context.getNode().getProperty(PROPS.errmsg$RJqM) == null;
+
+            if (isApplicable && Sequence.fromIterable(matchingTexts).isNotEmpty()) {
+              ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, _context) {
+                @Override
+                public void execute(@NotNull String pattern) {
+                  doSubstitute(pattern);
+                }
+                public SNode doSubstitute(@NotNull String pattern) {
+                  SProperty property = PROPS.errmsg$RJqM;
+                  _context.getNode().setProperty(property, "");
+                  SelectionUtil.selectCell(editorContext, _context.getNode(), "*" + CellIdManager.createPropertyId(property.getName()));
+                  new Object() {
+                    public void postprocess(SNode node) {
+                      EditorCustomizationConfigHelper.getConfig().postProcessOptionalCell(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.ConstraintFailedTestItem$8Z, PROPS.errmsg$RJqM), node, editorContext);
+                    }
+                  }.postprocess(_context.getNode());
+                  return _context.getNode();
+                }
+                @Override
+                public String getShortDescriptionText(@NotNull String pattern) {
+                  String originalText = super.getShortDescriptionText(pattern);
+                  SNode node = _context.getNode();
+                  EditorContext editorContext = _context.getEditorContext();
+                  String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.ConstraintFailedTestItem$8Z, PROPS.errmsg$RJqM), node, originalText, editorContext);
+                  return ((description != null && description.length() > 0) ? description : "add an error message for the constraint failed test item");
+                }
+
+                @Override
+                public SAbstractConcept getOutputConcept() {
+                  return CONCEPTS.ConstraintFailedTestItem$8Z;
+                }
+              });
+            }
+          }
+        }
+        public void withRedirectedContext(List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> beforeContexts, List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> afterContexts) {
+
+          List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> contexts = (_context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM ? afterContexts : beforeContexts);
+          contexts = ListSequence.fromList(contexts).where((it) -> it != null).toList();
+
+          for (int validIndex = 0; validIndex < ListSequence.fromList(contexts).count(); validIndex++) {
+            TransformationMenuContext redirectedContext = ListSequence.fromList(contexts).getElement(validIndex)._0();
+            if (redirectedContext == null) {
+              continue;
+            }
+
+            boolean anyBeforeVisible = false;
+            for (int i = 0; i < validIndex; i++) {
+              anyBeforeVisible = anyBeforeVisible || ListSequence.fromList(contexts).getElement(i)._1().invoke(redirectedContext);
+            }
+            if (anyBeforeVisible) {
+              continue;
+            }
+
+            if (!(EditorHierachyCache.getInstance().isActiveEditor(ConstraintFailedTestItem_Editor.class, redirectedContext.getNode().getConcept(), GrammarCellsUtil.getSelectionHints(_context.getEditorContext())))) {
+              continue;
+            }
+
+            withRedirectedContext(redirectedContext);
+            break;
+          }
+        }
+      }.withRedirectedContext(redirectedBefore, redirectedAfter);
+    }
+  }
+  private void sideTransformActions_os50g6_c0(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+    {
+      final EditorContext editorContext = _context.getEditorContext();
+      List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedBefore = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
+      ListSequence.fromList(redirectedBefore).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from(GrammarCellsUtil.redirectToParentOfChild(_context, LINKS.actual$kjlt, CONCEPTS.InvalidValueTestItem$XR, CONCEPTS.Expression$D_, true), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return true;
+      })));
+      ListSequence.fromList(redirectedBefore).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return true;
+      })));
+
+      List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> redirectedAfter = ListSequence.fromList(new ArrayList<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>>());
+      ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return node.getProperty(PROPS.errmsg$HvfE) != null;
+      })));
+      ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return node.getProperty(PROPS.errmsg$HvfE) != null;
+      })));
+      ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return true;
+      })));
+      ListSequence.fromList(redirectedAfter).addElement(null);
+      ListSequence.fromList(redirectedAfter).addElement(MultiTuple.<TransformationMenuContext,_FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>from((SNodeOperations.isInstanceOf(((SNode) _context.getNode()), CONCEPTS.InvalidValueTestItem$XR) ? _context : null), ((_FunctionTypes._return_P1_E0<Boolean, TransformationMenuContext>) (TransformationMenuContext parentContext) -> {
+        final SNode sourceNode = parentContext.getNode();
+        final SNode node = sourceNode;
+        return SPropertyOperations.getBoolean(SNodeOperations.getNodeAncestor(node, CONCEPTS.TestSuite$it, false, false), PROPS.showTypes$Hb9J);
+      })));
+      new Object() {
+        public void withRedirectedContext(final TransformationMenuContext _context) {
+          if (_context == null) {
+            return;
+          }
+          final SNode sourceNode = _context.getNode();
+          EditorContext editorContext = _context.getEditorContext();
+          if (SNodeOperations.isInstanceOf(sourceNode, CONCEPTS.InvalidValueTestItem$XR)) {
+            final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
+              public Object queryStringOrSequence() {
+                EditorContext editorContext = _context.getEditorContext();
+                return new Object() {
+                  public Iterable<String> query(SNode node) {
+                    return new StringOrSequenceQuery() {
+                      public Object queryStringOrSequence() {
+                        String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellTransformationText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.InvalidValueTestItem$XR, PROPS.errmsg$HvfE), node, editorContext);
+                        return ((description != null && description.length() > 0) ? description : "with");
+                      }
+                    }.query();
+                  }
+
+                }.query(sourceNode);
+              }
+            }.query();
+            final boolean isApplicable = _context.getNode().getProperty(PROPS.errmsg$HvfE) == null;
+
+            if (isApplicable && Sequence.fromIterable(matchingTexts).isNotEmpty()) {
+              ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, _context) {
+                @Override
+                public void execute(@NotNull String pattern) {
+                  doSubstitute(pattern);
+                }
+                public SNode doSubstitute(@NotNull String pattern) {
+                  SProperty property = PROPS.errmsg$HvfE;
+                  _context.getNode().setProperty(property, "");
+                  SelectionUtil.selectCell(editorContext, _context.getNode(), "*" + CellIdManager.createPropertyId(property.getName()));
+                  new Object() {
+                    public void postprocess(SNode node) {
+                      EditorCustomizationConfigHelper.getConfig().postProcessOptionalCell(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.InvalidValueTestItem$XR, PROPS.errmsg$HvfE), node, editorContext);
+                    }
+                  }.postprocess(_context.getNode());
+                  return _context.getNode();
+                }
+                @Override
+                public String getShortDescriptionText(@NotNull String pattern) {
+                  String originalText = super.getShortDescriptionText(pattern);
+                  SNode node = _context.getNode();
+                  EditorContext editorContext = _context.getEditorContext();
+                  String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.InvalidValueTestItem$XR, PROPS.errmsg$HvfE), node, originalText, editorContext);
+                  return ((description != null && description.length() > 0) ? description : "add an error message for the invalid value test item");
+                }
+
+                @Override
+                public SAbstractConcept getOutputConcept() {
+                  return CONCEPTS.InvalidValueTestItem$XR;
+                }
+              });
+            }
+          }
+        }
+        public void withRedirectedContext(List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> beforeContexts, List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> afterContexts) {
+
+          List<Tuples._2<TransformationMenuContext, _FunctionTypes._return_P1_E0<? extends Boolean, ? super TransformationMenuContext>>> contexts = (_context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM ? afterContexts : beforeContexts);
+          contexts = ListSequence.fromList(contexts).where((it) -> it != null).toList();
+
+          for (int validIndex = 0; validIndex < ListSequence.fromList(contexts).count(); validIndex++) {
+            TransformationMenuContext redirectedContext = ListSequence.fromList(contexts).getElement(validIndex)._0();
+            if (redirectedContext == null) {
+              continue;
+            }
+
+            boolean anyBeforeVisible = false;
+            for (int i = 0; i < validIndex; i++) {
+              anyBeforeVisible = anyBeforeVisible || ListSequence.fromList(contexts).getElement(i)._1().invoke(redirectedContext);
+            }
+            if (anyBeforeVisible) {
+              continue;
+            }
+
+            if (!(EditorHierachyCache.getInstance().isActiveEditor(InvalidValueTestItem_Editor.class, redirectedContext.getNode().getConcept(), GrammarCellsUtil.getSelectionHints(_context.getEditorContext())))) {
+              continue;
+            }
+
+            withRedirectedContext(redirectedContext);
+            break;
+          }
+        }
+      }.withRedirectedContext(redirectedBefore, redirectedAfter);
+    }
+  }
+  private void sideTransformActions_z7k0o8_a0a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+    {
+      boolean sideEnabled = false;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
+      if (sideEnabled) {
+        ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
+          public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
+            List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
+            _context.getEditorMenuTrace().pushTraceInfo();
+            _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "AndMatcher", new SNodePointer("r:ec4fadfa-b752-42e1-9d44-ff41929cb381(org.iets3.core.expr.tests.editor)", "1925389232535425916")));
+            try {
+              if (_context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM) {
+                final SNode sourceNode = new Parser(_context.getModel()).isEndOf(_context.getNode(), _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.AbstractValueMatcher$uv, null);
+                final EditorContext editorContext = _context.getEditorContext();
+
+                if (sourceNode != null) {
+                  final SAbstractConcept sourceNodeConcept = SNodeOperations.getConcept(sourceNode);
+                  SContainmentLink link = sourceNode.getContainmentLink();
+                  final SAbstractConcept expectedConcept = (link == null ? null : link.getTargetConcept());
+                  for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(CONCEPTS.AndMatcher$FE, _context.getModel(), AndMatcher_Editor.class, _context.getEditorContext())) {
+                    boolean wrapperAllowed = expectedConcept == null || SConceptOperations.isSubConceptOf(SNodeOperations.asSConcept(subconcept), SNodeOperations.asSConcept(expectedConcept));
+                    if (wrapperAllowed) {
+                      final Iterable<String> matchingText = Sequence.<String>singleton("and");
+                      if (Sequence.fromIterable(matchingText).isNotEmpty()) {
+                        boolean sideTransformationEnabled = ConstraintsCanBeFacade.checkCanBeParent(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
+                        sideTransformationEnabled &= GrammarCellsUtil.canBeAncestor(SNodeOperations.getParent(sourceNode), subconcept, sourceNode.getContainmentLink());
+                        sideTransformationEnabled &= ConstraintsCanBeFacade.checkCanBeChild(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
+                        sideTransformationEnabled &= new Object() {
+                          public boolean enabled(SNode wrappedNode) {
+                            return EditorCustomizationConfigHelper.getConfig().isWrapperCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.left$lODp), wrappedNode, subconcept, editorContext);
+                          }
+                        }.enabled(SNodeOperations.cast(sourceNode, CONCEPTS.AbstractValueMatcher$uv));
+                        if (sideTransformationEnabled) {
+                          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new MultiTextActionItem(matchingText, _context) {
+
+                            @Override
+                            public String getShortDescriptionText(@NotNull String pattern) {
+                              String originalText = super.getShortDescriptionText(pattern);
+                              SNode wrappedNode = _context.getNode();
+                              SAbstractConcept wrappedConcept = this.getOutputConcept();
+                              EditorContext editorContext = _context.getEditorContext();
+                              String descriptiontext = EditorCustomizationConfigHelper.getConfig().getWrapperCellSubstitutionDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.left$lODp), wrappedNode, wrappedConcept, subconcept, originalText, editorContext);
+                              return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : originalText);
+                            }
+                            @Override
+                            public void execute(@NotNull String pattern) {
+                              doSubstitute(_context.getEditorContext(), pattern);
+                            }
+                            protected SNode doSubstitute(@Nullable EditorContext editorContext, String pattern) {
+                              String matchingText = getMatchingText(pattern);
+                              SNode wrapper = SNodeOperations.cast(SNodeFactoryOperations.createNewNode(subconcept, null), CONCEPTS.AndMatcher$FE);
+                              SNodeOperations.replaceWithAnother(sourceNode, wrapper);
+                              SLinkOperations.setTarget(wrapper, LINKS.left$lODp, SNodeOperations.cast(sourceNode, CONCEPTS.AbstractValueMatcher$uv));
+
+                              new Object() {
+                                public void postprocess(SNode node) {
+                                  EditorCustomizationConfigHelper.getConfig().wrapperCellSideTransformationPostProcess(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.left$lODp), node, editorContext);
+                                }
+                              }.postprocess(wrapper);
+
+                              SNode newChild = ListSequence.fromList(SNodeOperations.getChildren(wrapper)).findFirst((it) -> it != sourceNode);
+                              editorContext.flushEvents();
+                              if (newChild == null) {
+                                GrammarCellsUtil.selectCellWithText(editorContext, wrapper, matchingText);
+                              } else {
+                                SelectionUtil.selectNode(editorContext, newChild);
+                              }
+
+                              SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
+                              caretPosition.save();
+                              Parser parser = new Parser(editorContext.getModel());
+                              SNode rebalanced = parser.rebalanceIfRequired(parser.findRootExpression(wrapper));
+                              if (rebalanced != null) {
+                                editorContext.flushEvents();
+                                caretPosition.restore();
+                              }
+                              return newChild;
+                            }
+                            public SAbstractConcept getOutputConcept() {
+                              return subconcept;
+                            }
+                          }.getMultipleOrSingleAction(false)));
+                          addSideTransformRemoval(_context);
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            } finally {
+              _context.getEditorMenuTrace().popTraceInfo();
+            }
+            return ListSequence.fromList(result).where((it) -> it != null).toList();
+          }
+        }.query(_context)));
+      }
+    }
+  }
+  private void sideTransformActions_z7k0o8_a2a(final TransformationMenuContext _context, final List<TransformationMenuItem> result) {
+    {
+      boolean sideEnabled = false;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM;
+      sideEnabled |= _context.getMenuLocation() == MenuLocations.RIGHT_SIDE_TRANSFORM;
+      if (sideEnabled) {
+        ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
+          public Iterable<TransformationMenuItem> query(final TransformationMenuContext _context) {
+            List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
+            _context.getEditorMenuTrace().pushTraceInfo();
+            _context.getEditorMenuTrace().setDescriptor(new EditorMenuDescriptorBase("grammar.wrap in " + "AndMatcher", new SNodePointer("r:ec4fadfa-b752-42e1-9d44-ff41929cb381(org.iets3.core.expr.tests.editor)", "6965353666330308361")));
+            try {
+              if (_context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM) {
+                final SNode sourceNode = new Parser(_context.getModel()).isEndOf(_context.getNode(), _context.getMenuLocation() == MenuLocations.LEFT_SIDE_TRANSFORM, CONCEPTS.AbstractValueMatcher$uv, null);
+                final EditorContext editorContext = _context.getEditorContext();
+
+                if (sourceNode != null) {
+                  final SAbstractConcept sourceNodeConcept = SNodeOperations.getConcept(sourceNode);
+                  SContainmentLink link = sourceNode.getContainmentLink();
+                  final SAbstractConcept expectedConcept = (link == null ? null : link.getTargetConcept());
+                  for (final SAbstractConcept subconcept : GrammarCellsUtil.getVisibleSubconceptsNonAbstract(CONCEPTS.AndMatcher$FE, _context.getModel(), AndMatcher_Editor.class, _context.getEditorContext())) {
+                    boolean wrapperAllowed = expectedConcept == null || SConceptOperations.isSubConceptOf(SNodeOperations.asSConcept(subconcept), SNodeOperations.asSConcept(expectedConcept));
+                    if (wrapperAllowed) {
+                      final Iterable<String> matchingText = Sequence.<String>singleton("and");
+                      if (Sequence.fromIterable(matchingText).isNotEmpty()) {
+                        boolean sideTransformationEnabled = ConstraintsCanBeFacade.checkCanBeParent(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
+                        sideTransformationEnabled &= GrammarCellsUtil.canBeAncestor(SNodeOperations.getParent(sourceNode), subconcept, sourceNode.getContainmentLink());
+                        sideTransformationEnabled &= ConstraintsCanBeFacade.checkCanBeChild(new ContainmentContext.Builder().parentNode(SNodeOperations.getParent(sourceNode)).childConcept(subconcept).link(sourceNode.getContainmentLink()).build()).isEmpty();
+                        sideTransformationEnabled &= new Object() {
+                          public boolean enabled(SNode wrappedNode) {
+                            return EditorCustomizationConfigHelper.getConfig().isWrapperCellSideTransformationActivated(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.right$lP7r), wrappedNode, subconcept, editorContext);
+                          }
+                        }.enabled(SNodeOperations.cast(sourceNode, CONCEPTS.AbstractValueMatcher$uv));
+                        if (sideTransformationEnabled) {
+                          ListSequence.fromList(result).addSequence(Sequence.fromIterable(new MultiTextActionItem(matchingText, _context) {
+
+                            @Override
+                            public String getShortDescriptionText(@NotNull String pattern) {
+                              String originalText = super.getShortDescriptionText(pattern);
+                              SNode wrappedNode = _context.getNode();
+                              SAbstractConcept wrappedConcept = this.getOutputConcept();
+                              EditorContext editorContext = _context.getEditorContext();
+                              String descriptiontext = EditorCustomizationConfigHelper.getConfig().getWrapperCellSubstitutionDescriptionText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.right$lP7r), wrappedNode, wrappedConcept, subconcept, originalText, editorContext);
+                              return ((descriptiontext != null && descriptiontext.length() > 0) ? descriptiontext : originalText);
+                            }
+                            @Override
+                            public void execute(@NotNull String pattern) {
+                              doSubstitute(_context.getEditorContext(), pattern);
+                            }
+                            protected SNode doSubstitute(@Nullable EditorContext editorContext, String pattern) {
+                              String matchingText = getMatchingText(pattern);
+                              SNode wrapper = SNodeOperations.cast(SNodeFactoryOperations.createNewNode(subconcept, null), CONCEPTS.AndMatcher$FE);
+                              SNodeOperations.replaceWithAnother(sourceNode, wrapper);
+                              SLinkOperations.setTarget(wrapper, LINKS.right$lP7r, SNodeOperations.cast(sourceNode, CONCEPTS.AbstractValueMatcher$uv));
+
+                              new Object() {
+                                public void postprocess(SNode node) {
+                                  EditorCustomizationConfigHelper.getConfig().wrapperCellSideTransformationPostProcess(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.AndMatcher$FE, LINKS.right$lP7r), node, editorContext);
+                                }
+                              }.postprocess(wrapper);
+
+                              SNode newChild = ListSequence.fromList(SNodeOperations.getChildren(wrapper)).findFirst((it) -> it != sourceNode);
+                              editorContext.flushEvents();
+                              if (newChild == null) {
+                                GrammarCellsUtil.selectCellWithText(editorContext, wrapper, matchingText);
+                              } else {
+                                SelectionUtil.selectNode(editorContext, newChild);
+                              }
+
+                              SavedCaretPosition caretPosition = new SavedCaretPosition(editorContext);
+                              caretPosition.save();
+                              Parser parser = new Parser(editorContext.getModel());
+                              SNode rebalanced = parser.rebalanceIfRequired(parser.findRootExpression(wrapper));
+                              if (rebalanced != null) {
+                                editorContext.flushEvents();
+                                caretPosition.restore();
+                              }
+                              return newChild;
+                            }
+                            public SAbstractConcept getOutputConcept() {
+                              return subconcept;
+                            }
+                          }.getMultipleOrSingleAction(false)));
+                          addSideTransformRemoval(_context);
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            } finally {
+              _context.getEditorMenuTrace().popTraceInfo();
+            }
+            return ListSequence.fromList(result).where((it) -> it != null).toList();
+          }
+        }.query(_context)));
+      }
+    }
   }
 
   @Override

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FMParam_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FMParam_EditorBuilder_a(editorContext, node).createCell();
+    return new FMParam_EditorBuilder(editorContext, node).createCell();
   }
 }

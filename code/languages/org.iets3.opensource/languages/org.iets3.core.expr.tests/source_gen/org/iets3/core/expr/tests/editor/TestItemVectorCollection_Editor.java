@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class TestItemVectorCollection_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new TestItemVectorCollection_EditorBuilder_a(editorContext, node).createCell();
+    return new TestItemVectorCollection_EditorBuilder(editorContext, node).createCell();
   }
 }

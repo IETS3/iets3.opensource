@@ -84,14 +84,6 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
           return result;
         }
       }.query()));
-      ListSequence.fromList(result).addSequence(Sequence.fromIterable(new Object() {
-        public Iterable<SubstituteMenuItem> query() {
-          List<SubstituteMenuItem> result = ListSequence.fromList(new ArrayList<SubstituteMenuItem>());
-
-
-          return result;
-        }
-      }.query()));
     } finally {
       _context.getEditorMenuTrace().popTraceInfo();
     }
@@ -112,6 +104,7 @@ public class GrammarActionsDescriptor extends AbstractGrammarActionDescriptor im
 
     return ListSequence.fromList(result).where((it) -> it != null).toList();
   }
+
 
   @Override
   public List<SubstituteAction> getConstantReplaceActions(final IOperationContext operationContext, final NodeSubstituteActionsFactoryContext _context, final List<IToken> elementsBefore, final List<IToken> elementsAfter) {

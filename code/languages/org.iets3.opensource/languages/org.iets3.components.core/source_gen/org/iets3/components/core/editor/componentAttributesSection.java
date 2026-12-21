@@ -16,6 +16,6 @@ public class componentAttributesSection implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new componentAttributesSection_ComponentBuilder_a(editorContext, node).createCell();
+    return new componentAttributesSection_ComponentBuilder(editorContext, node).createCell();
   }
 }

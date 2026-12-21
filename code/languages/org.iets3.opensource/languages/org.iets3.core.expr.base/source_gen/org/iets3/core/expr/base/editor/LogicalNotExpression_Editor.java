@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class LogicalNotExpression_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new LogicalNotExpression_EditorBuilder_a(editorContext, node).createCell();
+    return new LogicalNotExpression_EditorBuilder(editorContext, node).createCell();
   }
 }

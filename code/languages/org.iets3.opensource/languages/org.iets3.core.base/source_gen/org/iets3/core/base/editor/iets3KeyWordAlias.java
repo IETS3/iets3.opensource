@@ -16,6 +16,6 @@ public class iets3KeyWordAlias implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new iets3KeyWordAlias_ComponentBuilder_a(editorContext, node).createCell();
+    return new iets3KeyWordAlias_ComponentBuilder(editorContext, node).createCell();
   }
 }

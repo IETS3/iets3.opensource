@@ -16,6 +16,6 @@ public class FeatureModelInclude_InExplorer implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FeatureModelInclude_InExplorer_ComponentBuilder_a(editorContext, node).createCell();
+    return new FeatureModelInclude_InExplorer_ComponentBuilder(editorContext, node).createCell();
   }
 }

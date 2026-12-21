@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ExposureValue_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ExposureValue_EditorBuilder_a(editorContext, node).createCell();
+    return new ExposureValue_EditorBuilder(editorContext, node).createCell();
   }
 }

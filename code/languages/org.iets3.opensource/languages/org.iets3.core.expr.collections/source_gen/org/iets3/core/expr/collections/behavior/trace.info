@@ -16,7 +16,7 @@
   <concept fqn="c:f3061a53-9226-4cc5-a443-f952ceaf5816/1164991038168:jetbrains.mps.baseLanguage.structure.ThrowStatement" />
   <root>
     <file name="BehaviorAspectDescriptor.java">
-      <unit at="14,0,155,0" name="org.iets3.core.expr.collections.behavior.BehaviorAspectDescriptor" />
+      <unit at="14,0,161,0" name="org.iets3.core.expr.collections.behavior.BehaviorAspectDescriptor" />
     </file>
   </root>
   <root nodeRef="r:2c0153cb-f6d9-49f3-b0fe-e4f726698ef0(org.iets3.core.expr.collections.behavior)/1777352991476722662">
@@ -2787,81 +2787,127 @@
   </root>
   <root nodeRef="r:2c0153cb-f6d9-49f3-b0fe-e4f726698ef0(org.iets3.core.expr.collections.behavior)/7554398283339759567">
     <file name="ListLiteral__BehaviorDescriptor.java">
-      <node id="7554398283339759567" at="23,0,24,0" concept="10" trace="CONCEPT" />
-      <node id="7554398283339759567" at="25,0,26,0" concept="10" trace="renderReadable_id4Y0vh0cfqjE" />
-      <node id="7554398283339759567" at="26,0,27,0" concept="10" trace="getChildrenForCoverage_id5IKJrJHNCE8" />
-      <node id="7554398283339759567" at="27,0,28,0" concept="10" trace="effectDescriptor_id6GySMNjjWfO" />
-      <node id="7554398283339759567" at="29,0,30,0" concept="3" trace="BH_METHODS" />
-      <node id="7554398283339759602" at="32,87,33,173" concept="8" />
-      <node id="2332754719753244392" at="35,104,36,74" concept="8" />
-      <node id="5096753237490116301" at="38,99,39,101" concept="8" />
-      <node id="7554398283339759567" at="47,114,48,49" concept="7" />
-      <node id="7554398283339759567" at="49,26,50,56" concept="13" />
-      <node id="7554398283339759567" at="53,13,54,65" concept="8" />
-      <node id="7554398283339759567" at="55,13,56,82" concept="8" />
-      <node id="7554398283339759567" at="57,13,58,77" concept="8" />
-      <node id="7554398283339759567" at="59,14,60,58" concept="13" />
-      <node id="7554398283339759567" at="65,128,66,49" concept="7" />
-      <node id="7554398283339759567" at="67,26,68,56" concept="13" />
-      <node id="7554398283339759567" at="71,14,72,58" concept="13" />
-      <node id="7554398283339759567" at="78,48,79,22" concept="8" />
-      <node id="7554398283339759567" at="84,40,85,19" concept="8" />
-      <node id="7554398283339759567" at="89,0,90,0" concept="10" trace="elements$_r5J" />
-      <node id="7554398283339759567" at="42,0,44,0" concept="1" trace="ListLiteral__BehaviorDescriptor#()V" />
-      <node id="7554398283339759567" at="32,0,35,0" concept="11" trace="renderReadable_id4Y0vh0cfqjE#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/String;" />
-      <node id="7554398283339759567" at="35,0,38,0" concept="11" trace="getChildrenForCoverage_id5IKJrJHNCE8#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/Iterable;" />
-      <node id="7554398283339759567" at="38,0,41,0" concept="11" trace="effectDescriptor_id6GySMNjjWfO#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/iets3/core/expr/base/plugin/EffectDescriptor;" />
-      <node id="7554398283339759567" at="48,49,51,5" concept="5" />
-      <node id="7554398283339759567" at="66,49,69,5" concept="5" />
-      <node id="7554398283339759567" at="69,5,73,5" concept="12" />
-      <node id="7554398283339759567" at="76,0,81,0" concept="6" trace="getDeclaredMethods#()Ljava/util/List;" />
-      <node id="7554398283339759567" at="82,0,87,0" concept="6" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="7554398283339759567" at="51,5,61,5" concept="12" />
-      <node id="7554398283339759567" at="64,0,75,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
-      <node id="7554398283339759567" at="46,0,63,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
-      <scope id="7554398283339759567" at="42,49,42,49" />
-      <scope id="7554398283339759574" at="32,87,33,173" />
-      <scope id="2332754719753243225" at="35,104,36,74" />
-      <scope id="5096753237490108453" at="38,99,39,101" />
-      <scope id="7554398283339759567" at="49,26,50,56" />
-      <scope id="7554398283339759567" at="53,13,54,65" />
-      <scope id="7554398283339759567" at="55,13,56,82" />
-      <scope id="7554398283339759567" at="57,13,58,77" />
-      <scope id="7554398283339759567" at="59,14,60,58" />
-      <scope id="7554398283339759567" at="67,26,68,56" />
-      <scope id="7554398283339759567" at="71,14,72,58" />
-      <scope id="7554398283339759567" at="78,48,79,22" />
-      <scope id="7554398283339759567" at="84,40,85,19" />
-      <scope id="7554398283339759567" at="42,0,44,0" />
-      <scope id="7554398283339759567" at="32,0,35,0">
+      <node id="7554398283339759567" at="29,0,30,0" concept="10" trace="CONCEPT" />
+      <node id="7554398283339759567" at="31,0,32,0" concept="10" trace="renderReadable_id4Y0vh0cfqjE" />
+      <node id="7554398283339759567" at="32,0,33,0" concept="10" trace="getChildrenForCoverage_id5IKJrJHNCE8" />
+      <node id="7554398283339759567" at="33,0,34,0" concept="10" trace="effectDescriptor_id6GySMNjjWfO" />
+      <node id="7554398283339759567" at="34,0,35,0" concept="10" trace="hasConditionalOrSpreadElements_id7SXhoe9Hw7Y" />
+      <node id="7554398283339759567" at="35,0,36,0" concept="10" trace="isVerticalLayout_id1wpDbQfWl5W" />
+      <node id="7554398283339759567" at="37,0,38,0" concept="3" trace="BH_METHODS" />
+      <node id="7554398283339759602" at="40,87,41,173" concept="8" />
+      <node id="2332754719753244392" at="43,104,44,74" concept="8" />
+      <node id="5096753237490116301" at="46,99,47,101" concept="8" />
+      <node id="9096503253611708949" at="49,104,50,258" concept="8" />
+      <node id="1736600265398979303" at="52,90,53,37" concept="7" />
+      <node id="1736600265398979309" at="54,85,55,18" concept="8" />
+      <node id="1736600265398979342" at="57,337,58,18" concept="8" />
+      <node id="1736600265398979347" at="59,5,60,19" concept="7" />
+      <node id="1736600265398979364" at="61,107,62,99" concept="2" />
+      <node id="1736600265398979370" at="63,39,64,20" concept="8" />
+      <node id="1736600265398979373" at="66,5,67,17" concept="8" />
+      <node id="7554398283339759567" at="75,114,76,49" concept="7" />
+      <node id="7554398283339759567" at="77,26,78,56" concept="13" />
+      <node id="7554398283339759567" at="81,13,82,65" concept="8" />
+      <node id="7554398283339759567" at="83,13,84,82" concept="8" />
+      <node id="7554398283339759567" at="85,13,86,77" concept="8" />
+      <node id="7554398283339759567" at="87,13,88,82" concept="8" />
+      <node id="7554398283339759567" at="89,13,90,68" concept="8" />
+      <node id="7554398283339759567" at="91,14,92,58" concept="13" />
+      <node id="7554398283339759567" at="97,128,98,49" concept="7" />
+      <node id="7554398283339759567" at="99,26,100,56" concept="13" />
+      <node id="7554398283339759567" at="103,14,104,58" concept="13" />
+      <node id="7554398283339759567" at="110,48,111,22" concept="8" />
+      <node id="7554398283339759567" at="116,40,117,19" concept="8" />
+      <node id="7554398283339759567" at="121,0,122,0" concept="10" trace="elements$_r5J" />
+      <node id="7554398283339759567" at="122,0,123,0" concept="10" trace="smodelAttribute$KJ43" />
+      <node id="7554398283339759567" at="126,0,127,0" concept="10" trace="ConditionalCollectionElement$VV" />
+      <node id="7554398283339759567" at="127,0,128,0" concept="10" trace="SpreadCollectionElement$Vp" />
+      <node id="7554398283339759567" at="128,0,129,0" concept="10" trace="IBigExpression$gz" />
+      <node id="7554398283339759567" at="129,0,130,0" concept="10" trace="IIsDocumentationComment$W9" />
+      <node id="7554398283339759567" at="133,0,134,0" concept="10" trace="useVerticalLayout$Iucy" />
+      <node id="7554398283339759567" at="70,0,72,0" concept="1" trace="ListLiteral__BehaviorDescriptor#()V" />
+      <node id="7554398283339759567" at="40,0,43,0" concept="11" trace="renderReadable_id4Y0vh0cfqjE#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/String;" />
+      <node id="7554398283339759567" at="43,0,46,0" concept="11" trace="getChildrenForCoverage_id5IKJrJHNCE8#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/Iterable;" />
+      <node id="7554398283339759567" at="46,0,49,0" concept="11" trace="effectDescriptor_id6GySMNjjWfO#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/iets3/core/expr/base/plugin/EffectDescriptor;" />
+      <node id="7554398283339759567" at="49,0,52,0" concept="11" trace="hasConditionalOrSpreadElements_id7SXhoe9Hw7Y#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="1736600265398979304" at="53,37,56,5" concept="5" />
+      <node id="1736600265398979311" at="56,5,59,5" concept="5" />
+      <node id="1736600265398979365" at="62,99,65,7" concept="5" />
+      <node id="7554398283339759567" at="76,49,79,5" concept="5" />
+      <node id="7554398283339759567" at="98,49,101,5" concept="5" />
+      <node id="7554398283339759567" at="101,5,105,5" concept="12" />
+      <node id="7554398283339759567" at="108,0,113,0" concept="6" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="7554398283339759567" at="114,0,119,0" concept="6" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="1736600265398979349" at="60,19,66,5" concept="4" />
+      <node id="7554398283339759567" at="96,0,107,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="7554398283339759567" at="79,5,93,5" concept="12" />
+      <node id="7554398283339759567" at="52,0,69,0" concept="11" trace="isVerticalLayout_id1wpDbQfWl5W#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="7554398283339759567" at="74,0,95,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <scope id="7554398283339759567" at="70,49,70,49" />
+      <scope id="7554398283339759574" at="40,87,41,173" />
+      <scope id="2332754719753243225" at="43,104,44,74" />
+      <scope id="5096753237490108453" at="46,99,47,101" />
+      <scope id="9096503253611708929" at="49,104,50,258" />
+      <scope id="1736600265398979308" at="54,85,55,18" />
+      <scope id="1736600265398979341" at="57,337,58,18" />
+      <scope id="1736600265398979369" at="63,39,64,20" />
+      <scope id="7554398283339759567" at="77,26,78,56" />
+      <scope id="7554398283339759567" at="81,13,82,65" />
+      <scope id="7554398283339759567" at="83,13,84,82" />
+      <scope id="7554398283339759567" at="85,13,86,77" />
+      <scope id="7554398283339759567" at="87,13,88,82" />
+      <scope id="7554398283339759567" at="89,13,90,68" />
+      <scope id="7554398283339759567" at="91,14,92,58" />
+      <scope id="7554398283339759567" at="99,26,100,56" />
+      <scope id="7554398283339759567" at="103,14,104,58" />
+      <scope id="7554398283339759567" at="110,48,111,22" />
+      <scope id="7554398283339759567" at="116,40,117,19" />
+      <scope id="7554398283339759567" at="70,0,72,0" />
+      <scope id="7554398283339759567" at="40,0,43,0">
         <var name="__thisNode__" id="7554398283339759567" />
       </scope>
-      <scope id="7554398283339759567" at="35,0,38,0">
+      <scope id="7554398283339759567" at="43,0,46,0">
         <var name="__thisNode__" id="7554398283339759567" />
       </scope>
-      <scope id="7554398283339759567" at="38,0,41,0">
+      <scope id="7554398283339759567" at="46,0,49,0">
         <var name="__thisNode__" id="7554398283339759567" />
       </scope>
-      <scope id="7554398283339759567" at="76,0,81,0" />
-      <scope id="7554398283339759567" at="82,0,87,0" />
-      <scope id="7554398283339759567" at="65,128,73,5">
+      <scope id="7554398283339759567" at="49,0,52,0">
+        <var name="__thisNode__" id="7554398283339759567" />
+      </scope>
+      <scope id="1736600265398979354" at="61,107,65,7" />
+      <scope id="7554398283339759567" at="108,0,113,0" />
+      <scope id="7554398283339759567" at="114,0,119,0" />
+      <scope id="1736600265398979349" at="60,19,66,5">
+        <var name="e" id="1736600265398979353" />
+      </scope>
+      <scope id="7554398283339759567" at="97,128,105,5">
         <var name="methodIndex" id="7554398283339759567" />
       </scope>
-      <scope id="7554398283339759567" at="64,0,75,0">
+      <scope id="7554398283339759567" at="96,0,107,0">
         <var name="concept" id="7554398283339759567" />
         <var name="method" id="7554398283339759567" />
         <var name="parameters" id="7554398283339759567" />
       </scope>
-      <scope id="7554398283339759567" at="47,114,61,5">
+      <scope id="1736600265398979299" at="52,90,67,17">
+        <var name="MAX_INLINE_LENGTH" id="1736600265398979300" />
+        <var name="length" id="1736600265398979344" />
+      </scope>
+      <scope id="7554398283339759567" at="52,0,69,0">
+        <var name="__thisNode__" id="7554398283339759567" />
+      </scope>
+      <scope id="7554398283339759567" at="75,114,93,5">
         <var name="methodIndex" id="7554398283339759567" />
       </scope>
-      <scope id="7554398283339759567" at="46,0,63,0">
+      <scope id="7554398283339759567" at="74,0,95,0">
         <var name="method" id="7554398283339759567" />
         <var name="node" id="7554398283339759567" />
         <var name="parameters" id="7554398283339759567" />
       </scope>
-      <unit id="7554398283339759567" at="88,0,91,0" name="org.iets3.core.expr.collections.behavior.ListLiteral__BehaviorDescriptor$LINKS" />
-      <unit id="7554398283339759567" at="22,0,92,0" name="org.iets3.core.expr.collections.behavior.ListLiteral__BehaviorDescriptor" />
+      <unit id="7554398283339759567" at="132,0,135,0" name="org.iets3.core.expr.collections.behavior.ListLiteral__BehaviorDescriptor$PROPS" />
+      <unit id="7554398283339759567" at="120,0,124,0" name="org.iets3.core.expr.collections.behavior.ListLiteral__BehaviorDescriptor$LINKS" />
+      <unit id="7554398283339759567" at="125,0,131,0" name="org.iets3.core.expr.collections.behavior.ListLiteral__BehaviorDescriptor$CONCEPTS" />
+      <unit id="7554398283339759567" at="28,0,136,0" name="org.iets3.core.expr.collections.behavior.ListLiteral__BehaviorDescriptor" />
     </file>
   </root>
   <root nodeRef="r:2c0153cb-f6d9-49f3-b0fe-e4f726698ef0(org.iets3.core.expr.collections.behavior)/7554398283339795555">
@@ -3692,72 +3738,225 @@
   </root>
   <root nodeRef="r:2c0153cb-f6d9-49f3-b0fe-e4f726698ef0(org.iets3.core.expr.collections.behavior)/8872269265520081365">
     <file name="SetLiteral__BehaviorDescriptor.java">
-      <node id="8872269265520081365" at="23,0,24,0" concept="10" trace="CONCEPT" />
-      <node id="8872269265520081365" at="25,0,26,0" concept="10" trace="renderReadable_id4Y0vh0cfqjE" />
-      <node id="8872269265520081365" at="26,0,27,0" concept="10" trace="effectDescriptor_id6GySMNjjWfO" />
-      <node id="8872269265520081365" at="28,0,29,0" concept="3" trace="BH_METHODS" />
-      <node id="8872269265520081371" at="31,87,32,172" concept="8" />
-      <node id="5096753237490125159" at="34,99,35,101" concept="8" />
-      <node id="8872269265520081365" at="43,114,44,49" concept="7" />
-      <node id="8872269265520081365" at="45,26,46,56" concept="13" />
-      <node id="8872269265520081365" at="49,13,50,65" concept="8" />
-      <node id="8872269265520081365" at="51,13,52,77" concept="8" />
-      <node id="8872269265520081365" at="53,14,54,58" concept="13" />
-      <node id="8872269265520081365" at="59,128,60,49" concept="7" />
-      <node id="8872269265520081365" at="61,26,62,56" concept="13" />
-      <node id="8872269265520081365" at="65,14,66,58" concept="13" />
-      <node id="8872269265520081365" at="72,48,73,22" concept="8" />
-      <node id="8872269265520081365" at="78,40,79,19" concept="8" />
-      <node id="8872269265520081365" at="83,0,84,0" concept="10" trace="elements$psbq" />
-      <node id="8872269265520081365" at="38,0,40,0" concept="1" trace="SetLiteral__BehaviorDescriptor#()V" />
-      <node id="8872269265520081365" at="31,0,34,0" concept="11" trace="renderReadable_id4Y0vh0cfqjE#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/String;" />
-      <node id="8872269265520081365" at="34,0,37,0" concept="11" trace="effectDescriptor_id6GySMNjjWfO#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/iets3/core/expr/base/plugin/EffectDescriptor;" />
-      <node id="8872269265520081365" at="44,49,47,5" concept="5" />
-      <node id="8872269265520081365" at="60,49,63,5" concept="5" />
-      <node id="8872269265520081365" at="63,5,67,5" concept="12" />
-      <node id="8872269265520081365" at="70,0,75,0" concept="6" trace="getDeclaredMethods#()Ljava/util/List;" />
-      <node id="8872269265520081365" at="76,0,81,0" concept="6" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="8872269265520081365" at="47,5,55,5" concept="12" />
-      <node id="8872269265520081365" at="58,0,69,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
-      <node id="8872269265520081365" at="42,0,57,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
-      <scope id="8872269265520081365" at="38,48,38,48" />
-      <scope id="8872269265520081370" at="31,87,32,172" />
-      <scope id="5096753237490124124" at="34,99,35,101" />
-      <scope id="8872269265520081365" at="45,26,46,56" />
-      <scope id="8872269265520081365" at="49,13,50,65" />
-      <scope id="8872269265520081365" at="51,13,52,77" />
-      <scope id="8872269265520081365" at="53,14,54,58" />
-      <scope id="8872269265520081365" at="61,26,62,56" />
-      <scope id="8872269265520081365" at="65,14,66,58" />
-      <scope id="8872269265520081365" at="72,48,73,22" />
-      <scope id="8872269265520081365" at="78,40,79,19" />
-      <scope id="8872269265520081365" at="38,0,40,0" />
-      <scope id="8872269265520081365" at="31,0,34,0">
+      <node id="8872269265520081365" at="26,0,27,0" concept="10" trace="CONCEPT" />
+      <node id="8872269265520081365" at="28,0,29,0" concept="10" trace="renderReadable_id4Y0vh0cfqjE" />
+      <node id="8872269265520081365" at="29,0,30,0" concept="10" trace="effectDescriptor_id6GySMNjjWfO" />
+      <node id="8872269265520081365" at="30,0,31,0" concept="10" trace="hasConditionalOrSpreadElements_id7SXhoe9Hw8n" />
+      <node id="8872269265520081365" at="32,0,33,0" concept="3" trace="BH_METHODS" />
+      <node id="8872269265520081371" at="35,87,36,172" concept="8" />
+      <node id="5096753237490125159" at="38,99,39,101" concept="8" />
+      <node id="9096503253611708974" at="41,104,42,258" concept="8" />
+      <node id="8872269265520081365" at="50,114,51,49" concept="7" />
+      <node id="8872269265520081365" at="52,26,53,56" concept="13" />
+      <node id="8872269265520081365" at="56,13,57,65" concept="8" />
+      <node id="8872269265520081365" at="58,13,59,77" concept="8" />
+      <node id="8872269265520081365" at="60,13,61,82" concept="8" />
+      <node id="8872269265520081365" at="62,14,63,58" concept="13" />
+      <node id="8872269265520081365" at="68,128,69,49" concept="7" />
+      <node id="8872269265520081365" at="70,26,71,56" concept="13" />
+      <node id="8872269265520081365" at="74,14,75,58" concept="13" />
+      <node id="8872269265520081365" at="81,48,82,22" concept="8" />
+      <node id="8872269265520081365" at="87,40,88,19" concept="8" />
+      <node id="8872269265520081365" at="92,0,93,0" concept="10" trace="elements$psbq" />
+      <node id="8872269265520081365" at="96,0,97,0" concept="10" trace="ConditionalCollectionElement$VV" />
+      <node id="8872269265520081365" at="97,0,98,0" concept="10" trace="SpreadCollectionElement$Vp" />
+      <node id="8872269265520081365" at="45,0,47,0" concept="1" trace="SetLiteral__BehaviorDescriptor#()V" />
+      <node id="8872269265520081365" at="35,0,38,0" concept="11" trace="renderReadable_id4Y0vh0cfqjE#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/String;" />
+      <node id="8872269265520081365" at="38,0,41,0" concept="11" trace="effectDescriptor_id6GySMNjjWfO#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/iets3/core/expr/base/plugin/EffectDescriptor;" />
+      <node id="8872269265520081365" at="41,0,44,0" concept="11" trace="hasConditionalOrSpreadElements_id7SXhoe9Hw8n#(Lorg/jetbrains/mps/openapi/model/SNode;)Z" />
+      <node id="8872269265520081365" at="51,49,54,5" concept="5" />
+      <node id="8872269265520081365" at="69,49,72,5" concept="5" />
+      <node id="8872269265520081365" at="72,5,76,5" concept="12" />
+      <node id="8872269265520081365" at="79,0,84,0" concept="6" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="8872269265520081365" at="85,0,90,0" concept="6" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8872269265520081365" at="54,5,64,5" concept="12" />
+      <node id="8872269265520081365" at="67,0,78,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="8872269265520081365" at="49,0,66,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <scope id="8872269265520081365" at="45,48,45,48" />
+      <scope id="8872269265520081370" at="35,87,36,172" />
+      <scope id="5096753237490124124" at="38,99,39,101" />
+      <scope id="9096503253611708954" at="41,104,42,258" />
+      <scope id="8872269265520081365" at="52,26,53,56" />
+      <scope id="8872269265520081365" at="56,13,57,65" />
+      <scope id="8872269265520081365" at="58,13,59,77" />
+      <scope id="8872269265520081365" at="60,13,61,82" />
+      <scope id="8872269265520081365" at="62,14,63,58" />
+      <scope id="8872269265520081365" at="70,26,71,56" />
+      <scope id="8872269265520081365" at="74,14,75,58" />
+      <scope id="8872269265520081365" at="81,48,82,22" />
+      <scope id="8872269265520081365" at="87,40,88,19" />
+      <scope id="8872269265520081365" at="45,0,47,0" />
+      <scope id="8872269265520081365" at="35,0,38,0">
         <var name="__thisNode__" id="8872269265520081365" />
       </scope>
-      <scope id="8872269265520081365" at="34,0,37,0">
+      <scope id="8872269265520081365" at="38,0,41,0">
         <var name="__thisNode__" id="8872269265520081365" />
       </scope>
-      <scope id="8872269265520081365" at="70,0,75,0" />
-      <scope id="8872269265520081365" at="76,0,81,0" />
-      <scope id="8872269265520081365" at="59,128,67,5">
+      <scope id="8872269265520081365" at="41,0,44,0">
+        <var name="__thisNode__" id="8872269265520081365" />
+      </scope>
+      <scope id="8872269265520081365" at="79,0,84,0" />
+      <scope id="8872269265520081365" at="85,0,90,0" />
+      <scope id="8872269265520081365" at="68,128,76,5">
         <var name="methodIndex" id="8872269265520081365" />
       </scope>
-      <scope id="8872269265520081365" at="58,0,69,0">
+      <scope id="8872269265520081365" at="67,0,78,0">
         <var name="concept" id="8872269265520081365" />
         <var name="method" id="8872269265520081365" />
         <var name="parameters" id="8872269265520081365" />
       </scope>
-      <scope id="8872269265520081365" at="43,114,55,5">
+      <scope id="8872269265520081365" at="50,114,64,5">
         <var name="methodIndex" id="8872269265520081365" />
       </scope>
-      <scope id="8872269265520081365" at="42,0,57,0">
+      <scope id="8872269265520081365" at="49,0,66,0">
         <var name="method" id="8872269265520081365" />
         <var name="node" id="8872269265520081365" />
         <var name="parameters" id="8872269265520081365" />
       </scope>
-      <unit id="8872269265520081365" at="82,0,85,0" name="org.iets3.core.expr.collections.behavior.SetLiteral__BehaviorDescriptor$LINKS" />
-      <unit id="8872269265520081365" at="22,0,86,0" name="org.iets3.core.expr.collections.behavior.SetLiteral__BehaviorDescriptor" />
+      <unit id="8872269265520081365" at="91,0,94,0" name="org.iets3.core.expr.collections.behavior.SetLiteral__BehaviorDescriptor$LINKS" />
+      <unit id="8872269265520081365" at="95,0,99,0" name="org.iets3.core.expr.collections.behavior.SetLiteral__BehaviorDescriptor$CONCEPTS" />
+      <unit id="8872269265520081365" at="25,0,100,0" name="org.iets3.core.expr.collections.behavior.SetLiteral__BehaviorDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:2c0153cb-f6d9-49f3-b0fe-e4f726698ef0(org.iets3.core.expr.collections.behavior)/9096503253604707572">
+    <file name="ConditionalCollectionElement__BehaviorDescriptor.java">
+      <node id="9096503253604707572" at="23,0,24,0" concept="10" trace="CONCEPT" />
+      <node id="9096503253604707572" at="25,0,26,0" concept="10" trace="renderReadable_id4Y0vh0cfqjE" />
+      <node id="9096503253604707572" at="26,0,27,0" concept="10" trace="effectDescriptor_id6GySMNjjWfO" />
+      <node id="9096503253604707572" at="28,0,29,0" concept="3" trace="BH_METHODS" />
+      <node id="9096503253604707598" at="31,87,32,289" concept="8" />
+      <node id="9096503253604707611" at="34,99,35,158" concept="8" />
+      <node id="9096503253604707572" at="43,114,44,49" concept="7" />
+      <node id="9096503253604707572" at="45,26,46,56" concept="13" />
+      <node id="9096503253604707572" at="49,13,50,65" concept="8" />
+      <node id="9096503253604707572" at="51,13,52,77" concept="8" />
+      <node id="9096503253604707572" at="53,14,54,58" concept="13" />
+      <node id="9096503253604707572" at="59,128,60,49" concept="7" />
+      <node id="9096503253604707572" at="61,26,62,56" concept="13" />
+      <node id="9096503253604707572" at="65,14,66,58" concept="13" />
+      <node id="9096503253604707572" at="72,48,73,22" concept="8" />
+      <node id="9096503253604707572" at="78,40,79,19" concept="8" />
+      <node id="9096503253604707572" at="83,0,84,0" concept="10" trace="condition$DTiY" />
+      <node id="9096503253604707572" at="84,0,85,0" concept="10" trace="then$bDV2" />
+      <node id="9096503253604707572" at="38,0,40,0" concept="1" trace="ConditionalCollectionElement__BehaviorDescriptor#()V" />
+      <node id="9096503253604707572" at="31,0,34,0" concept="11" trace="renderReadable_id4Y0vh0cfqjE#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/String;" />
+      <node id="9096503253604707572" at="34,0,37,0" concept="11" trace="effectDescriptor_id6GySMNjjWfO#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/iets3/core/expr/base/plugin/EffectDescriptor;" />
+      <node id="9096503253604707572" at="44,49,47,5" concept="5" />
+      <node id="9096503253604707572" at="60,49,63,5" concept="5" />
+      <node id="9096503253604707572" at="63,5,67,5" concept="12" />
+      <node id="9096503253604707572" at="70,0,75,0" concept="6" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="9096503253604707572" at="76,0,81,0" concept="6" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="9096503253604707572" at="47,5,55,5" concept="12" />
+      <node id="9096503253604707572" at="58,0,69,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="9096503253604707572" at="42,0,57,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <scope id="9096503253604707572" at="38,66,38,66" />
+      <scope id="9096503253604707582" at="31,87,32,289" />
+      <scope id="9096503253604707603" at="34,99,35,158" />
+      <scope id="9096503253604707572" at="45,26,46,56" />
+      <scope id="9096503253604707572" at="49,13,50,65" />
+      <scope id="9096503253604707572" at="51,13,52,77" />
+      <scope id="9096503253604707572" at="53,14,54,58" />
+      <scope id="9096503253604707572" at="61,26,62,56" />
+      <scope id="9096503253604707572" at="65,14,66,58" />
+      <scope id="9096503253604707572" at="72,48,73,22" />
+      <scope id="9096503253604707572" at="78,40,79,19" />
+      <scope id="9096503253604707572" at="38,0,40,0" />
+      <scope id="9096503253604707572" at="31,0,34,0">
+        <var name="__thisNode__" id="9096503253604707572" />
+      </scope>
+      <scope id="9096503253604707572" at="34,0,37,0">
+        <var name="__thisNode__" id="9096503253604707572" />
+      </scope>
+      <scope id="9096503253604707572" at="70,0,75,0" />
+      <scope id="9096503253604707572" at="76,0,81,0" />
+      <scope id="9096503253604707572" at="59,128,67,5">
+        <var name="methodIndex" id="9096503253604707572" />
+      </scope>
+      <scope id="9096503253604707572" at="58,0,69,0">
+        <var name="concept" id="9096503253604707572" />
+        <var name="method" id="9096503253604707572" />
+        <var name="parameters" id="9096503253604707572" />
+      </scope>
+      <scope id="9096503253604707572" at="43,114,55,5">
+        <var name="methodIndex" id="9096503253604707572" />
+      </scope>
+      <scope id="9096503253604707572" at="42,0,57,0">
+        <var name="method" id="9096503253604707572" />
+        <var name="node" id="9096503253604707572" />
+        <var name="parameters" id="9096503253604707572" />
+      </scope>
+      <unit id="9096503253604707572" at="82,0,86,0" name="org.iets3.core.expr.collections.behavior.ConditionalCollectionElement__BehaviorDescriptor$LINKS" />
+      <unit id="9096503253604707572" at="22,0,87,0" name="org.iets3.core.expr.collections.behavior.ConditionalCollectionElement__BehaviorDescriptor" />
+    </file>
+  </root>
+  <root nodeRef="r:2c0153cb-f6d9-49f3-b0fe-e4f726698ef0(org.iets3.core.expr.collections.behavior)/9096503253604707575">
+    <file name="SpreadCollectionElement__BehaviorDescriptor.java">
+      <node id="9096503253604707575" at="23,0,24,0" concept="10" trace="CONCEPT" />
+      <node id="9096503253604707575" at="25,0,26,0" concept="10" trace="renderReadable_id4Y0vh0cfqjE" />
+      <node id="9096503253604707575" at="26,0,27,0" concept="10" trace="effectDescriptor_id6GySMNjjWfO" />
+      <node id="9096503253604707575" at="28,0,29,0" concept="3" trace="BH_METHODS" />
+      <node id="9096503253604707624" at="31,87,32,150" concept="8" />
+      <node id="9096503253604707634" at="34,99,35,100" concept="8" />
+      <node id="9096503253604707575" at="43,114,44,49" concept="7" />
+      <node id="9096503253604707575" at="45,26,46,56" concept="13" />
+      <node id="9096503253604707575" at="49,13,50,65" concept="8" />
+      <node id="9096503253604707575" at="51,13,52,77" concept="8" />
+      <node id="9096503253604707575" at="53,14,54,58" concept="13" />
+      <node id="9096503253604707575" at="59,128,60,49" concept="7" />
+      <node id="9096503253604707575" at="61,26,62,56" concept="13" />
+      <node id="9096503253604707575" at="65,14,66,58" concept="13" />
+      <node id="9096503253604707575" at="72,48,73,22" concept="8" />
+      <node id="9096503253604707575" at="78,40,79,19" concept="8" />
+      <node id="9096503253604707575" at="83,0,84,0" concept="10" trace="collection$1kgD" />
+      <node id="9096503253604707575" at="38,0,40,0" concept="1" trace="SpreadCollectionElement__BehaviorDescriptor#()V" />
+      <node id="9096503253604707575" at="31,0,34,0" concept="11" trace="renderReadable_id4Y0vh0cfqjE#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljava/lang/String;" />
+      <node id="9096503253604707575" at="34,0,37,0" concept="11" trace="effectDescriptor_id6GySMNjjWfO#(Lorg/jetbrains/mps/openapi/model/SNode;)Lorg/iets3/core/expr/base/plugin/EffectDescriptor;" />
+      <node id="9096503253604707575" at="44,49,47,5" concept="5" />
+      <node id="9096503253604707575" at="60,49,63,5" concept="5" />
+      <node id="9096503253604707575" at="63,5,67,5" concept="12" />
+      <node id="9096503253604707575" at="70,0,75,0" concept="6" trace="getDeclaredMethods#()Ljava/util/List;" />
+      <node id="9096503253604707575" at="76,0,81,0" concept="6" trace="getConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="9096503253604707575" at="47,5,55,5" concept="12" />
+      <node id="9096503253604707575" at="58,0,69,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/language/SAbstractConcept;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <node id="9096503253604707575" at="42,0,57,0" concept="6" trace="invokeSpecial0#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/core/aspects/behaviour/api/SMethod;[Ljava/lang/Object;)null" />
+      <scope id="9096503253604707575" at="38,61,38,61" />
+      <scope id="9096503253604707616" at="31,87,32,150" />
+      <scope id="9096503253604707629" at="34,99,35,100" />
+      <scope id="9096503253604707575" at="45,26,46,56" />
+      <scope id="9096503253604707575" at="49,13,50,65" />
+      <scope id="9096503253604707575" at="51,13,52,77" />
+      <scope id="9096503253604707575" at="53,14,54,58" />
+      <scope id="9096503253604707575" at="61,26,62,56" />
+      <scope id="9096503253604707575" at="65,14,66,58" />
+      <scope id="9096503253604707575" at="72,48,73,22" />
+      <scope id="9096503253604707575" at="78,40,79,19" />
+      <scope id="9096503253604707575" at="38,0,40,0" />
+      <scope id="9096503253604707575" at="31,0,34,0">
+        <var name="__thisNode__" id="9096503253604707575" />
+      </scope>
+      <scope id="9096503253604707575" at="34,0,37,0">
+        <var name="__thisNode__" id="9096503253604707575" />
+      </scope>
+      <scope id="9096503253604707575" at="70,0,75,0" />
+      <scope id="9096503253604707575" at="76,0,81,0" />
+      <scope id="9096503253604707575" at="59,128,67,5">
+        <var name="methodIndex" id="9096503253604707575" />
+      </scope>
+      <scope id="9096503253604707575" at="58,0,69,0">
+        <var name="concept" id="9096503253604707575" />
+        <var name="method" id="9096503253604707575" />
+        <var name="parameters" id="9096503253604707575" />
+      </scope>
+      <scope id="9096503253604707575" at="43,114,55,5">
+        <var name="methodIndex" id="9096503253604707575" />
+      </scope>
+      <scope id="9096503253604707575" at="42,0,57,0">
+        <var name="method" id="9096503253604707575" />
+        <var name="node" id="9096503253604707575" />
+        <var name="parameters" id="9096503253604707575" />
+      </scope>
+      <unit id="9096503253604707575" at="82,0,85,0" name="org.iets3.core.expr.collections.behavior.SpreadCollectionElement__BehaviorDescriptor$LINKS" />
+      <unit id="9096503253604707575" at="22,0,86,0" name="org.iets3.core.expr.collections.behavior.SpreadCollectionElement__BehaviorDescriptor" />
     </file>
   </root>
   <root nodeRef="r:2c0153cb-f6d9-49f3-b0fe-e4f726698ef0(org.iets3.core.expr.collections.behavior)/9097157441622598448">

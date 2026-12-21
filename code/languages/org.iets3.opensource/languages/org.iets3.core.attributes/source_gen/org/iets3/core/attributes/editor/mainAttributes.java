@@ -16,6 +16,6 @@ public class mainAttributes implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new mainAttributes_ComponentBuilder_a(editorContext, node).createCell();
+    return new mainAttributes_ComponentBuilder(editorContext, node).createCell();
   }
 }

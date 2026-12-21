@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ElementTypeConstraintMap_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ElementTypeConstraintMap_EditorBuilder_a(editorContext, node).createCell();
+    return new ElementTypeConstraintMap_EditorBuilder(editorContext, node).createCell();
   }
 }

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class EmptyToplevelContent_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new EmptyToplevelContent_EditorBuilder_a(editorContext, node).createCell();
+    return new EmptyToplevelContent_EditorBuilder(editorContext, node).createCell();
   }
 }

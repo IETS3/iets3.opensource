@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class MapSizeOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MapSizeOp_EditorBuilder_a(editorContext, node).createCell();
+    return new MapSizeOp_EditorBuilder(editorContext, node).createCell();
   }
 }

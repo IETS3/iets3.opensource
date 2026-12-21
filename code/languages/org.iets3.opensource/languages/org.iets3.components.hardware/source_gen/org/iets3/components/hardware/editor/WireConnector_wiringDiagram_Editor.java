@@ -18,6 +18,6 @@ public class WireConnector_wiringDiagram_Editor extends DefaultNodeEditor {
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new WireConnector_wiringDiagram_EditorBuilder_a(editorContext, node).createCell();
+    return new WireConnector_wiringDiagram_EditorBuilder(editorContext, node).createCell();
   }
 }

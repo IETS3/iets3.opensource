@@ -9,9 +9,9 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class ServicePortType_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new ServicePortType_EditorBuilder_a(editorContext, node).createCell();
+    return new ServicePortType_EditorBuilder(editorContext, node).createCell();
   }
   public EditorCell createInspectedCell(EditorContext editorContext, SNode node) {
-    return new ServicePortType_InspectorBuilder_a(editorContext, node).createCell();
+    return new ServicePortType_InspectorBuilder(editorContext, node).createCell();
   }
 }

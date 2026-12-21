@@ -18,6 +18,6 @@ public class MessageTarget_tooltipHint_ix7vsa_a0_Editor extends DefaultNodeEdito
     return myContextHints;
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new MessageTarget_tooltipHint_ix7vsa_a0_EditorBuilder_a(editorContext, node).createCell();
+    return new MessageTarget_tooltipHint_ix7vsa_a0_EditorBuilder(editorContext, node).createCell();
   }
 }

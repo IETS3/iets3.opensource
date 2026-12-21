@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<product version="3" modelHash="bitdvn30ndcxak7eqeo7ltq20zwhiu5">
-  <files names="TestAsyncFromSingleThread_Test.java:TestAsyncMultiThreads_Test.java:TestCancellation_Test.java:TestUtil.java" />
+<product version="3" modelHash="ar18bhrby3k795wt0a2zvtgk2lu6nvb">
+  <files names="TestAsyncFromSingleThread_Test.java:TestAsyncMultiThreads_Test.java:TestCancellation_Test.java:TestCheckResultInReadOnlyModel_Test.java:TestUtil.java" />
 </product>
 

@@ -9,6 +9,6 @@ import org.jetbrains.mps.openapi.model.SNode;
 
 public class FoldOp_Editor extends DefaultNodeEditor {
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new FoldOp_EditorBuilder_a(editorContext, node).createCell();
+    return new FoldOp_EditorBuilder(editorContext, node).createCell();
   }
 }

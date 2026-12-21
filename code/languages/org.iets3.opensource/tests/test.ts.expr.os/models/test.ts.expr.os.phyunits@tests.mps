@@ -61,7 +61,6 @@
         <property id="852155438140865198" name="allowWarnings" index="G7GLP" />
         <property id="3743352646565420194" name="includeSelf" index="GvXf4" />
       </concept>
-      <concept id="8578280453509464010" name="jetbrains.mps.lang.test.structure.NodeTypeSystemWarningCheckOperation" flags="ng" index="o5Tdl" />
       <concept id="511191073233700873" name="jetbrains.mps.lang.test.structure.ScopesTest" flags="ng" index="2rqxmr">
         <reference id="5449224527592117654" name="checkingReference" index="1BTHP0" />
         <child id="3655334166513314307" name="nodes" index="3KTr4d" />
@@ -6708,7 +6707,7 @@
                 <ref role="CIi3I" node="1FkCRmRXPlo" resolve="u1" />
               </node>
               <node concept="7CXmI" id="2x0M_l2$0RV" role="lGtFl">
-                <node concept="o5Tdl" id="2x0M_l2$8en" role="7EUXB" />
+                <node concept="29bkU" id="4FoQ2oqxcjg" role="7EUXB" />
                 <node concept="1TM$A" id="2x0M_l2$8eo" role="7EUXB">
                   <node concept="2PYRI3" id="2x0M_l2$8ep" role="3lydEf">
                     <ref role="39XzEq" to="x0pf:20xYXnqtdG8" />
@@ -7273,7 +7272,7 @@
               <ref role="CIi3I" node="1FkCRmRXPlu" resolve="myMs" />
             </node>
             <node concept="7CXmI" id="1BdB9zGpXRO" role="lGtFl">
-              <node concept="o5Tdl" id="1BdB9zGq4dD" role="7EUXB" />
+              <node concept="29bkU" id="4FoQ2oqxcjh" role="7EUXB" />
               <node concept="1TM$A" id="1BdB9zGq4dE" role="7EUXB">
                 <node concept="2PYRI3" id="1BdB9zGq4dF" role="3lydEf">
                   <ref role="39XzEq" to="x0pf:yGiRIEWkAm" />
@@ -7323,7 +7322,7 @@
                 <ref role="CIi3I" node="1FkCRmRXPlu" resolve="myMs" />
               </node>
               <node concept="7CXmI" id="1BdB9zGqg4v" role="lGtFl">
-                <node concept="o5Tdl" id="1BdB9zGqmqE" role="7EUXB" />
+                <node concept="29bkU" id="4FoQ2oqxcji" role="7EUXB" />
                 <node concept="1TM$A" id="1BdB9zGqmqF" role="7EUXB">
                   <node concept="2PYRI3" id="1BdB9zGqmqG" role="3lydEf">
                     <ref role="39XzEq" to="x0pf:yGiRIEWkAm" />
@@ -8321,7 +8320,7 @@
           <property role="TrG5h" value="noUnitToStrip" />
           <node concept="2yh1Mg" id="EsE2hyiDes" role="2lDidJ">
             <node concept="7CXmI" id="EsE2hyiDf7" role="lGtFl">
-              <node concept="o5Tdl" id="EsE2hyiDge" role="7EUXB" />
+              <node concept="29bkU" id="4FoQ2oqxcjj" role="7EUXB" />
               <node concept="1TM$A" id="EsE2hyiDgf" role="7EUXB">
                 <node concept="2PYRI3" id="EsE2hyiDgg" role="3lydEf">
                   <ref role="39XzEq" to="x0pf:5XaocLWKnE0" />
@@ -8417,7 +8416,7 @@
                   <ref role="39XzEq" to="x0pf:yGiRIEWkAm" />
                 </node>
               </node>
-              <node concept="o5Tdl" id="7F14or$g9kf" role="7EUXB" />
+              <node concept="29bkU" id="4FoQ2oqxcjk" role="7EUXB" />
               <node concept="1TM$A" id="7F14or$g9kg" role="7EUXB">
                 <node concept="2PYRI3" id="7F14or$g9kh" role="3lydEf">
                   <ref role="39XzEq" to="x0pf:6RONOaUn1yk" />

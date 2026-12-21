@@ -16,6 +16,6 @@ public class PresenceCondition implements ConceptEditorComponent {
     return Collections.emptyList();
   }
   public EditorCell createEditorCell(EditorContext editorContext, SNode node) {
-    return new PresenceCondition_ComponentBuilder_a(editorContext, node).createCell();
+    return new PresenceCondition_ComponentBuilder(editorContext, node).createCell();
   }
 }
