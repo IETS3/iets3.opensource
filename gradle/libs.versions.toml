@@ -1,5 +1,5 @@
 [versions]
-mpsVersion = "263.9005.627"
+mpsVersion = "263.9005.644"
 mpsQaVersion = "9999.9.1521.e2414a6"
 # if you want to build against a specific mbeddr branch, prepend it here with a dot.
 # NOTE: instances of '/' in the branch name need to be replaced by '-'
