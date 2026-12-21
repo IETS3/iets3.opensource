@@ -683,21 +683,17 @@ import org.jetbrains.mps.openapi.language.SConcept;
       List<TransformationMenuItem> result = ListSequence.fromList(new ArrayList<TransformationMenuItem>());
       final SNode sourceNode = ctx.getNode();
       EditorContext editorContext = ctx.getEditorContext();
-      final Iterable<String> matchingTexts = new StringOrSequenceQuery() {
-        public Object queryStringOrSequence() {
-          return new Object() {
-            public Iterable<String> query(SNode node) {
-              return new StringOrSequenceQuery() {
-                public Object queryStringOrSequence() {
-                  String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellTransformationText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.RecordDeclaration$9r, LINKS.contract$U1k2), node, editorContext);
-                  return ((description != null && description.length() > 0) ? description : "where");
-                }
-              }.query();
+      final Iterable<String> matchingTexts = StringOrSequenceQuery.toSequence(new Object() {
+        public Iterable<String> query(SNode node) {
+          return new StringOrSequenceQuery() {
+            public Object queryStringOrSequence() {
+              String description = EditorCustomizationConfigHelper.getConfig().getOptionalCellTransformationText(EditorCustomizationConfigHelper.getIdentifier(CONCEPTS.RecordDeclaration$9r, LINKS.contract$U1k2), node, editorContext);
+              return ((description != null && description.length() > 0) ? description : "where");
             }
-
-          }.query(sourceNode);
+          }.query();
         }
-      }.query();
+
+      }.query(sourceNode));
 
       if (Sequence.fromIterable(matchingTexts).isNotEmpty()) {
         ListSequence.fromList(result).addElement(new MultiTextActionItem(matchingTexts, ctx) {

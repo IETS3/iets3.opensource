@@ -20,10 +20,10 @@
       <unit at="20,0,181,0" name="org.iets3.core.expr.typetags.units.editor.EditorAspectDescriptorImpl" />
     </file>
     <file name="GrammarActionsDescriptor.java">
-      <unit at="165,0,168,0" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor$PROPS" />
-      <unit at="160,0,164,0" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor$CONCEPTS" />
-      <unit at="169,0,173,0" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor$LINKS" />
-      <unit at="45,0,174,0" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor" />
+      <unit at="166,0,169,0" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor$PROPS" />
+      <unit at="161,0,165,0" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor$CONCEPTS" />
+      <unit at="170,0,174,0" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor$LINKS" />
+      <unit at="45,0,175,0" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor" />
     </file>
     <file name="GrammarCellsSubstituteMenu_ConversionRule.java">
       <unit at="44,0,47,0" name="org.iets3.core.expr.typetags.units.editor.GrammarCellsSubstituteMenu_ConversionRule$CONCEPTS" />
@@ -3758,39 +3758,39 @@
   </root>
   <root nodeRef="r:5d3c1e26-8102-4cf4-aae4-75b28fa3d3a6(org.iets3.core.expr.typetags.units.editor)/8337440621612555385">
     <file name="GrammarActionsDescriptor.java">
-      <node id="8196347919645362791" at="127,5,128,136" concept="7" />
-      <node id="8196347919645362793" at="131,0,132,0" concept="3" trace="symbols" />
-      <node id="8196347919646021039" at="132,11,133,92" concept="2" />
-      <node id="8196347919646021059" at="133,92,134,92" concept="2" />
-      <node id="8196347919645362793" at="134,92,135,88" concept="2" />
-      <node id="8196347919645362793" at="138,45,139,27" concept="8" />
-      <node id="8196347919645362793" at="142,54,143,30" concept="8" />
-      <node id="8196347919645362793" at="146,58,147,45" concept="8" />
-      <node id="8196347919645362793" at="150,36,151,40" concept="8" />
-      <node id="8196347919645362793" at="137,0,141,0" concept="6" trace="getSymbols#()Ljava/util/List;" />
-      <node id="8196347919645362793" at="141,0,145,0" concept="6" trace="getOutputConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="8196347919645362793" at="145,0,149,0" concept="6" trace="getDefinedForConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="8196347919645362793" at="149,0,153,0" concept="6" trace="toString#()Ljava/lang/String;" />
-      <node id="8196347919645362793" at="129,61,153,11" concept="2" />
-      <node id="8196347919645362791" at="128,136,154,7" concept="4" />
-      <node id="8196347919645362791" at="126,0,155,5" concept="0" />
-      <scope id="8196347919645362793" at="138,45,139,27" />
-      <scope id="8196347919645362793" at="142,54,143,30" />
-      <scope id="8196347919645362793" at="146,58,147,45" />
-      <scope id="8196347919645362793" at="150,36,151,40" />
-      <scope id="8196347919645362793" at="132,11,135,88" />
-      <scope id="8196347919645362793" at="137,0,141,0" />
-      <scope id="8196347919645362793" at="141,0,145,0" />
-      <scope id="8196347919645362793" at="145,0,149,0" />
-      <scope id="8196347919645362793" at="149,0,153,0" />
-      <scope id="8196347919645362791" at="129,61,153,11" />
-      <scope id="8196347919645362791" at="128,136,154,7">
+      <node id="8196347919645362791" at="128,5,129,136" concept="7" />
+      <node id="8196347919645362793" at="132,0,133,0" concept="3" trace="symbols" />
+      <node id="8196347919646021039" at="133,11,134,92" concept="2" />
+      <node id="8196347919646021059" at="134,92,135,92" concept="2" />
+      <node id="8196347919645362793" at="135,92,136,88" concept="2" />
+      <node id="8196347919645362793" at="139,45,140,27" concept="8" />
+      <node id="8196347919645362793" at="143,54,144,30" concept="8" />
+      <node id="8196347919645362793" at="147,58,148,45" concept="8" />
+      <node id="8196347919645362793" at="151,36,152,40" concept="8" />
+      <node id="8196347919645362793" at="138,0,142,0" concept="6" trace="getSymbols#()Ljava/util/List;" />
+      <node id="8196347919645362793" at="142,0,146,0" concept="6" trace="getOutputConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8196347919645362793" at="146,0,150,0" concept="6" trace="getDefinedForConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="8196347919645362793" at="150,0,154,0" concept="6" trace="toString#()Ljava/lang/String;" />
+      <node id="8196347919645362793" at="130,61,154,11" concept="2" />
+      <node id="8196347919645362791" at="129,136,155,7" concept="4" />
+      <node id="8196347919645362791" at="127,0,156,5" concept="0" />
+      <scope id="8196347919645362793" at="139,45,140,27" />
+      <scope id="8196347919645362793" at="143,54,144,30" />
+      <scope id="8196347919645362793" at="147,58,148,45" />
+      <scope id="8196347919645362793" at="151,36,152,40" />
+      <scope id="8196347919645362793" at="133,11,136,88" />
+      <scope id="8196347919645362793" at="138,0,142,0" />
+      <scope id="8196347919645362793" at="142,0,146,0" />
+      <scope id="8196347919645362793" at="146,0,150,0" />
+      <scope id="8196347919645362793" at="150,0,154,0" />
+      <scope id="8196347919645362791" at="130,61,154,11" />
+      <scope id="8196347919645362791" at="129,136,155,7">
         <var name="subconcept" id="8196347919645362791" />
       </scope>
-      <scope id="8196347919645362791" at="127,5,154,7">
+      <scope id="8196347919645362791" at="128,5,155,7">
         <var name="subconcepts" id="8196347919645362791" />
       </scope>
-      <unit id="8196347919645362793" at="130,52,153,9" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor$2" />
+      <unit id="8196347919645362793" at="131,52,154,9" name="org.iets3.core.expr.typetags.units.editor.GrammarActionsDescriptor$2" />
     </file>
     <file name="PresentationProviders.java">
       <node id="8297803270193781718" at="11,0,12,0" concept="11" trace="PRESENTATION_tapd9e_a0a0a0" />
