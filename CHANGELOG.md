@@ -11,6 +11,10 @@ The project does _not_ follow Semantic Versioning and the changes are documented
 
 - Variability: Find Usages (Alt+F7) on a feature model shows its configurations, including inline configurations of included feature models (#2116).
 
+### Fixed
+
+- Physical units: typechecking large list literals of unit-tagged numbers is faster (#2127). A unit specification that references a unit (e.g. `<N⋅m>`) is now typed via the unit's own definition instead of a freshly reduced copy of it per occurrence; the resulting types are unchanged.
+
 ## November 2026
 
 ### Added

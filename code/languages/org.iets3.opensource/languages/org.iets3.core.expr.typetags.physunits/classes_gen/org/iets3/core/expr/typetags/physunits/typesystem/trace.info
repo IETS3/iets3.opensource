@@ -996,51 +996,49 @@
       </scope>
     </file>
     <file name="typeof_UnitSpecification_InferenceRule.java">
-      <node id="3588228104258245631" at="24,5,25,322" concept="10" />
-      <node id="3588228104258250111" at="27,9,28,63" concept="10" />
-      <node id="3588228104258250111" at="28,63,29,219" concept="10" />
-      <node id="3588228104258250111" at="29,219,30,399" concept="4" />
-      <node id="3862918465890058047" at="35,50,36,41" concept="11" />
-      <node id="3862918465890058047" at="38,68,39,102" concept="11" />
-      <node id="3862918465890058047" at="41,30,42,17" concept="11" />
-      <node id="3862918465890058047" at="46,0,47,0" concept="14" trace="specification$d6YI" />
-      <node id="3862918465890058047" at="50,0,51,0" concept="14" trace="IGroupLike$8t" />
-      <node id="3862918465890058047" at="51,0,52,0" concept="14" trace="UnitSpecification$6j" />
-      <node id="3862918465890058047" at="21,0,23,0" concept="2" trace="typeof_UnitSpecification_InferenceRule#()V" />
-      <node id="3862918465890058047" at="35,0,38,0" concept="9" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
-      <node id="3862918465890058047" at="38,0,41,0" concept="9" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
-      <node id="3862918465890058047" at="41,0,44,0" concept="9" trace="overrides#()Z" />
-      <node id="3588228104258250111" at="26,56,31,9" concept="0" />
-      <node id="3588228104258245631" at="25,322,32,139" concept="4" />
-      <node id="3588228104258245631" at="23,130,33,5" concept="0" />
-      <node id="3862918465890058047" at="23,0,35,0" concept="9" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
-      <scope id="3862918465890058047" at="21,51,21,51" />
-      <scope id="3862918465890058047" at="35,50,36,41" />
-      <scope id="3862918465890058047" at="38,68,39,102" />
-      <scope id="3862918465890058047" at="41,30,42,17" />
-      <scope id="3862918465890058047" at="21,0,23,0" />
-      <scope id="3588228104258250111" at="27,9,30,399">
+      <node id="3588228104258245631" at="22,5,23,292" concept="10" />
+      <node id="3588228104258250111" at="25,9,26,63" concept="10" />
+      <node id="3588228104258250111" at="26,63,27,219" concept="10" />
+      <node id="3588228104258250111" at="27,219,28,399" concept="4" />
+      <node id="3862918465890058047" at="33,50,34,41" concept="11" />
+      <node id="3862918465890058047" at="36,68,37,102" concept="11" />
+      <node id="3862918465890058047" at="39,30,40,17" concept="11" />
+      <node id="3862918465890058047" at="44,0,45,0" concept="14" trace="IGroupLike$8t" />
+      <node id="3862918465890058047" at="45,0,46,0" concept="14" trace="UnitSpecification$6j" />
+      <node id="3862918465890058047" at="19,0,21,0" concept="2" trace="typeof_UnitSpecification_InferenceRule#()V" />
+      <node id="3862918465890058047" at="33,0,36,0" concept="9" trace="getApplicableConcept#()Lorg/jetbrains/mps/openapi/language/SAbstractConcept;" />
+      <node id="3862918465890058047" at="36,0,39,0" concept="9" trace="isApplicableAndPattern#(Lorg/jetbrains/mps/openapi/model/SNode;)Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;" />
+      <node id="3862918465890058047" at="39,0,42,0" concept="9" trace="overrides#()Z" />
+      <node id="3588228104258250111" at="24,56,29,9" concept="0" />
+      <node id="3588228104258245631" at="23,292,30,139" concept="4" />
+      <node id="3588228104258245631" at="21,130,31,5" concept="0" />
+      <node id="3862918465890058047" at="21,0,33,0" concept="9" trace="applyRule#(Lorg/jetbrains/mps/openapi/model/SNode;Ljetbrains/mps/typesystem/inference/TypeCheckingContext;Ljetbrains/mps/lang/typesystem/runtime/IsApplicableStatus;)V" />
+      <scope id="3862918465890058047" at="19,51,19,51" />
+      <scope id="3862918465890058047" at="33,50,34,41" />
+      <scope id="3862918465890058047" at="36,68,37,102" />
+      <scope id="3862918465890058047" at="39,30,40,17" />
+      <scope id="3862918465890058047" at="19,0,21,0" />
+      <scope id="3588228104258250111" at="25,9,28,399">
         <var name="_info_12389875345" id="3588228104258250111" />
         <var name="_nodeToCheck_1029348928467" id="3588228104258250111" />
       </scope>
-      <scope id="3862918465890058047" at="35,0,38,0" />
-      <scope id="3862918465890058047" at="38,0,41,0">
+      <scope id="3862918465890058047" at="33,0,36,0" />
+      <scope id="3862918465890058047" at="36,0,39,0">
         <var name="argument" id="3862918465890058047" />
       </scope>
-      <scope id="3862918465890058047" at="41,0,44,0" />
-      <scope id="3588228104258245633" at="26,56,31,9" />
-      <scope id="3588228104258245631" at="24,5,32,139">
+      <scope id="3862918465890058047" at="39,0,42,0" />
+      <scope id="3588228104258245633" at="24,56,29,9" />
+      <scope id="3588228104258245631" at="22,5,30,139">
         <var name="specType" id="3588228104258245631" />
       </scope>
-      <scope id="3862918465890058048" at="23,130,33,5" />
-      <scope id="3862918465890058047" at="23,0,35,0">
+      <scope id="3862918465890058048" at="21,130,31,5" />
+      <scope id="3862918465890058047" at="21,0,33,0">
         <var name="status" id="3862918465890058047" />
         <var name="typeCheckingContext" id="3862918465890058047" />
         <var name="unitSpecification" id="3862918465890058047" />
       </scope>
-      <unit id="3862918465890058047" at="45,0,48,0" name="org.iets3.core.expr.typetags.physunits.typesystem.typeof_UnitSpecification_InferenceRule$LINKS" />
-      <unit id="3862918465890058047" at="49,0,53,0" name="org.iets3.core.expr.typetags.physunits.typesystem.typeof_UnitSpecification_InferenceRule$CONCEPTS" />
-      <unit id="3862918465890058047" at="20,0,54,0" name="org.iets3.core.expr.typetags.physunits.typesystem.typeof_UnitSpecification_InferenceRule" />
+      <unit id="3862918465890058047" at="43,0,47,0" name="org.iets3.core.expr.typetags.physunits.typesystem.typeof_UnitSpecification_InferenceRule$CONCEPTS" />
+      <unit id="3862918465890058047" at="18,0,48,0" name="org.iets3.core.expr.typetags.physunits.typesystem.typeof_UnitSpecification_InferenceRule" />
     </file>
   </root>
   <root nodeRef="r:d4f1532d-fc5c-419f-84ee-daef42867c8e(org.iets3.core.expr.typetags.physunits.typesystem)/4020487592981822626">

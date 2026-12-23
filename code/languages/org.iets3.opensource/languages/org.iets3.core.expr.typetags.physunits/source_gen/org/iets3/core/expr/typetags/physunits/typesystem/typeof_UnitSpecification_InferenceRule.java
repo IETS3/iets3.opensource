@@ -7,14 +7,12 @@ import jetbrains.mps.lang.typesystem.runtime.InferenceRule_Runtime;
 import org.jetbrains.mps.openapi.model.SNode;
 import jetbrains.mps.typesystem.inference.TypeCheckingContext;
 import jetbrains.mps.lang.typesystem.runtime.IsApplicableStatus;
-import org.iets3.core.expr.typetags.physunits.behavior.UnitExpression__BehaviorDescriptor;
-import jetbrains.mps.lang.smodel.generator.smodelAdapter.SLinkOperations;
+import org.iets3.core.expr.typetags.physunits.behavior.UnitSpecification__BehaviorDescriptor;
 import jetbrains.mps.typesystem.inference.EquationInfo;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import org.jetbrains.mps.openapi.language.SAbstractConcept;
-import org.jetbrains.mps.openapi.language.SContainmentLink;
-import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SInterfaceConcept;
+import jetbrains.mps.smodel.adapter.structure.MetaAdapterFactory;
 import org.jetbrains.mps.openapi.language.SConcept;
 
 public class typeof_UnitSpecification_InferenceRule extends AbstractInferenceRule_Runtime implements InferenceRule_Runtime {
@@ -22,7 +20,7 @@ public class typeof_UnitSpecification_InferenceRule extends AbstractInferenceRul
   }
   public void applyRule(final SNode unitSpecification, final TypeCheckingContext typeCheckingContext, IsApplicableStatus status) {
     {
-      final SNode specType = typeCheckingContext.typeOf(UnitExpression__BehaviorDescriptor.getReducedExpr_id7Mca05npOsl.invoke(SLinkOperations.getTarget(unitSpecification, LINKS.specification$d6YI)), "r:d4f1532d-fc5c-419f-84ee-daef42867c8e(org.iets3.core.expr.typetags.physunits.typesystem)", "3588228104258245895", true);
+      final SNode specType = typeCheckingContext.typeOf(UnitSpecification__BehaviorDescriptor.getReferencedUnitSpecOrReducedExpr_id4U$ew76CLUX.invoke(unitSpecification), "r:d4f1532d-fc5c-419f-84ee-daef42867c8e(org.iets3.core.expr.typetags.physunits.typesystem)", "3588228104258245895", true);
       typeCheckingContext.whenConcrete(specType, () -> {
         {
           SNode _nodeToCheck_1029348928467 = unitSpecification;
@@ -40,10 +38,6 @@ public class typeof_UnitSpecification_InferenceRule extends AbstractInferenceRul
   }
   public boolean overrides() {
     return false;
-  }
-
-  private static final class LINKS {
-    /*package*/ static final SContainmentLink specification$d6YI = MetaAdapterFactory.getContainmentLink(0x7ee265bd59864709L, 0x86ed2c6daa33cd8cL, 0x73b48a125b0d411dL, 0x73b48a125b0dab03L, "specification");
   }
 
   private static final class CONCEPTS {

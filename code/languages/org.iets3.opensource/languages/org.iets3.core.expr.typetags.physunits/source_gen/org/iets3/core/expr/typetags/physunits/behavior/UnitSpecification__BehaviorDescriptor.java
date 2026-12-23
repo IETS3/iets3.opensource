@@ -22,6 +22,7 @@ import jetbrains.mps.internal.collections.runtime.ListSequence;
 import jetbrains.mps.lang.smodel.generator.smodelAdapter.SNodeOperations;
 import jetbrains.mps.smodel.SNodeMatcher;
 import org.iets3.core.expr.typetags.behavior.ITag__BehaviorDescriptor;
+import com.mbeddr.core.base.behavior.IDetectCycle__BehaviorDescriptor;
 import org.jetbrains.annotations.Nullable;
 import jetbrains.mps.core.aspects.behaviour.api.BHMethodNotFoundException;
 import jetbrains.mps.smodel.builder.SNodeBuilder;
@@ -47,8 +48,9 @@ public final class UnitSpecification__BehaviorDescriptor extends BaseBHDescripto
   public static final SMethod<Boolean> isSameAs_id4HxogODPWaJ = new SMethodBuilder<>(Boolean.TYPE).name("isSameAs").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5431729334750003887L).languageId(0xa9df73d9e86c27d3L, 0x5186c6ce428c4f09L).build2(SMethodBuilder.createJavaParameter(SNode.class, "other"));
   public static final SMethod<Boolean> requireBraces_id3wrpJuuH6pN = new SMethodBuilder<>(Boolean.TYPE).name("requireBraces").modifiers(8, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(4042938304200730227L).languageId(0xa9df73d9e86c27d3L, 0x5186c6ce428c4f09L).build2();
   public static final SMethod<Boolean> contributesToLiteralSideTransform_id6OI5j2OlTY_ = new SMethodBuilder<>(Boolean.TYPE).name("contributesToLiteralSideTransform").modifiers(9, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(7867248897991090085L).languageId(0xa9df73d9e86c27d3L, 0x5186c6ce428c4f09L).build2();
+  public static final SMethod<SNode> getReferencedUnitSpecOrReducedExpr_id4U$ew76CLUX = new SMethodBuilder<>(SNode.class).name("getReferencedUnitSpecOrReducedExpr").modifiers(0, AccessPrivileges.PUBLIC).concept(CONCEPT).baseMethodId(5666718010440883901L).languageId(0x86ed2c6daa33cd8cL, 0x7ee265bd59864709L).build2();
 
-  private final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getExpression_id6q45UTytEvW, getPresentation_idhEwIMiw, canTagExpression_id2Ux6GHgZEiG, getName_id76ZhK6XVfon, getDescription_id76ZhK6XViJl, getTaggedExpressionScope_id76ZhK6XUPd6, canSubstitute_id42$mjgeIjbE, combine_idV9WAJSLzx5, subsumes_id1RcasK0V7Pl, getGroupingTagConcept_idx_aN5M65iL, components_id1KUmgSF_6Sp, isSameAs_id4HxogODPWaJ, requireBraces_id3wrpJuuH6pN, contributesToLiteralSideTransform_id6OI5j2OlTY_);
+  private final List<SMethod<?>> BH_METHODS = Arrays.<SMethod<?>>asList(getExpression_id6q45UTytEvW, getPresentation_idhEwIMiw, canTagExpression_id2Ux6GHgZEiG, getName_id76ZhK6XVfon, getDescription_id76ZhK6XViJl, getTaggedExpressionScope_id76ZhK6XUPd6, canSubstitute_id42$mjgeIjbE, combine_idV9WAJSLzx5, subsumes_id1RcasK0V7Pl, getGroupingTagConcept_idx_aN5M65iL, components_id1KUmgSF_6Sp, isSameAs_id4HxogODPWaJ, requireBraces_id3wrpJuuH6pN, contributesToLiteralSideTransform_id6OI5j2OlTY_, getReferencedUnitSpecOrReducedExpr_id4U$ew76CLUX);
 
 
   /*package*/ static SNode getExpression_id6q45UTytEvW(@NotNull SNode __thisNode__) {
@@ -101,6 +103,16 @@ public final class UnitSpecification__BehaviorDescriptor extends BaseBHDescripto
   /*package*/ static boolean contributesToLiteralSideTransform_id6OI5j2OlTY_(@NotNull SAbstractConcept __thisConcept__) {
     return false;
   }
+  /*package*/ static SNode getReferencedUnitSpecOrReducedExpr_id4U$ew76CLUX(@NotNull SNode __thisNode__) {
+    SNode ref = SNodeOperations.as(SLinkOperations.getTarget(__thisNode__, LINKS.specification$d6YI), CONCEPTS.UnitReference$Zo);
+    if (ref != null && SLinkOperations.getTarget(ref, LINKS.unit$nTeG) != null && !((boolean) IDetectCycle__BehaviorDescriptor.isInvolvedInCycle_id59HbAIOYtvQ.invoke(SLinkOperations.getTarget(ref, LINKS.unit$nTeG)))) {
+      SNode unitSpec = SNodeOperations.as(IUnit__BehaviorDescriptor.specification_id1KUmgSF_6QP.invoke(SLinkOperations.getTarget(ref, LINKS.unit$nTeG)), CONCEPTS.UnitSpecification$6j);
+      if (unitSpec != null && SLinkOperations.getTarget(unitSpec, LINKS.specification$d6YI) != null) {
+        return unitSpec;
+      }
+    }
+    return UnitExpression__BehaviorDescriptor.getReducedExpr_id7Mca05npOsl.invoke(SLinkOperations.getTarget(__thisNode__, LINKS.specification$d6YI));
+  }
 
   /*package*/ UnitSpecification__BehaviorDescriptor() {
   }
@@ -127,6 +139,8 @@ public final class UnitSpecification__BehaviorDescriptor extends BaseBHDescripto
         return (T) ((Boolean) isSameAs_id4HxogODPWaJ(node, (SNode) parameters[0]));
       case 12:
         return (T) ((Boolean) requireBraces_id3wrpJuuH6pN(node));
+      case 14:
+        return (T) ((SNode) getReferencedUnitSpecOrReducedExpr_id4U$ew76CLUX(node));
       default:
         throw new BHMethodNotFoundException(this, method);
     }

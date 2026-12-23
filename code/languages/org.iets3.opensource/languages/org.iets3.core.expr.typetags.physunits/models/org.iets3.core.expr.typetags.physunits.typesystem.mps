@@ -12240,17 +12240,12 @@
           </node>
         </node>
         <node concept="1Z2H0r" id="37bWBcnoHk7" role="nvjzm">
-          <node concept="2OqwBi" id="3NzJkzBeDIK" role="1Z2MuG">
-            <node concept="2OqwBi" id="37bWBcnoHzw" role="2Oq$k0">
-              <node concept="1YBJjd" id="37bWBcnoHod" role="2Oq$k0">
-                <ref role="1YBMHb" node="3mrPY3bF7X2" resolve="unitSpecification" />
-              </node>
-              <node concept="3TrEf2" id="37bWBcnoHRO" role="2OqNvi">
-                <ref role="3Tt5mk" to="i3ya:7eOyx9r3qG3" resolve="specification" />
-              </node>
+          <node concept="2OqwBi" id="4U$ew78j4zy" role="1Z2MuG">
+            <node concept="1YBJjd" id="4U$ew78j4zz" role="2Oq$k0">
+              <ref role="1YBMHb" node="3mrPY3bF7X2" resolve="unitSpecification" />
             </node>
-            <node concept="3zqWPK" id="5DJjBfj0bnW" role="2OqNvi">
-              <ref role="37wK5l" to="rppw:7Mca05npOsl" resolve="getReducedExpr" />
+            <node concept="3zqWPK" id="4U$ew78j4z$" role="2OqNvi">
+              <ref role="37wK5l" to="rppw:4U$ew76CLUX" resolve="getReferencedUnitSpecOrReducedExpr" />
             </node>
           </node>
         </node>
